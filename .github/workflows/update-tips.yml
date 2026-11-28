@@ -2,14 +2,17 @@ name: Update tips and results
 
 on:
   schedule:
-    # Morning: scrape cards + first tips of the day (frozen after this)
+    # Multiple morning slots — GitHub cron is often late or skips a slot
+    - cron: "0 6 * * *"
     - cron: "30 7 * * *"
-    # Backup morning tips (if 07:30 ran before cards published, this fills the day)
+    - cron: "0 8 * * *"
     - cron: "0 9 * * *"
-    # Optional: refresh racecards only (odds on site data) — does NOT rewrite tips
+    - cron: "30 9 * * *"
     - cron: "0 10 * * *"
+    - cron: "0 11 * * *"
     # Results + settle
     - cron: "0 16 * * *"
+    - cron: "0 18 * * *"
     - cron: "15 21 * * *"
     - cron: "0 23 * * *"
   workflow_dispatch:
@@ -45,21 +48,31 @@ jobs:
       - name: Decide mode
         id: mode
         run: |
-          # Robust mode pick: cron expression match is unreliable on GitHub;
-          # also branch on UTC hour so morning tips always run.
+          # GitHub schedules are often delayed by hours. Prefer CRON string when
+          # present; otherwise use UTC hour. Morning window always tries tips.
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
           else
             HOUR=$(date -u +%H)
             CRON="${{ github.event.schedule }}"
             echo "UTC hour=$HOUR cron='$CRON'"
-            if [ "$CRON" = "0 10 * * *" ] || [ "$HOUR" = "10" ]; then
-              echo "mode=cards" >> $GITHUB_OUTPUT
-            elif [ "$CRON" = "30 7 * * *" ] || [ "$CRON" = "0 9 * * *" ] || [ "$HOUR" = "07" ] || [ "$HOUR" = "08" ] || [ "$HOUR" = "09" ]; then
-              echo "mode=tips" >> $GITHUB_OUTPUT
-            else
-              echo "mode=results" >> $GITHUB_OUTPUT
-            fi
+            # Any morning cron → tips
+            case "$CRON" in
+              "0 6 * * *"|"30 7 * * *"|"0 8 * * *"|"0 9 * * *"|"30 9 * * *"|"0 10 * * *"|"0 11 * * *")
+                echo "mode=tips" >> $GITHUB_OUTPUT
+                ;;
+              "0 16 * * *"|"0 18 * * *"|"15 21 * * *"|"0 23 * * *")
+                echo "mode=results" >> $GITHUB_OUTPUT
+                ;;
+              *)
+                # Delayed job with empty/unknown cron: morning hours → tips
+                if [ "$HOUR" -ge 6 ] && [ "$HOUR" -le 12 ]; then
+                  echo "mode=tips" >> $GITHUB_OUTPUT
+                else
+                  echo "mode=results" >> $GITHUB_OUTPUT
+                fi
+                ;;
+            esac
           fi
           echo "UTC now: $(date -u)"
 
@@ -131,6 +144,27 @@ jobs:
           import json, pathlib
           lb = json.loads(pathlib.Path("leaderboard.json").read_text())
           print("last_settled=", lb.get("last_settled"))
+          PY
+
+      - name: Safety – fill today tips if still empty
+        if: steps.mode.outputs.mode == 'results' || steps.mode.outputs.mode == 'tips' || steps.mode.outputs.mode == 'both' || steps.mode.outputs.mode == 'cards'
+        run: |
+          python - <<'PY'
+          import json, pathlib, subprocess, sys
+          from datetime import date
+          t = pathlib.Path(f"tips-{date.today().isoformat()}.json")
+          n = 0
+          if t.exists():
+              try:
+                  n = len(json.loads(t.read_text()).get("races") or [])
+              except Exception:
+                  n = 0
+          if n >= 1:
+              print(f"Tips already present ({n} races) — no safety generate")
+              raise SystemExit(0)
+          print("Safety: today tips missing/empty — scrape + generate")
+          subprocess.check_call([sys.executable, "scrape_racecards.py", "--date", "today"])
+          subprocess.check_call([sys.executable, "generate_tips.py", "--date", "today"])
           PY
 
       - name: Commit and push
