@@ -1,13 +1,13 @@
 {
   "date": "2026-11-28",
-  "settled_at": "2026-11-28T19:57:33.825070Z",
+  "settled_at": "2026-11-28T22:19:47.431209Z",
   "summary": {
     "date": "2026-11-28",
     "tips": 94,
-    "settled": 65,
-    "unknown": 13,
-    "pnl": -5.899999999999999,
-    "voids": 16
+    "settled": 67,
+    "unknown": 10,
+    "pnl": 1.1000000000000014,
+    "voids": 17
   },
   "races": [
     {
@@ -1765,11 +1765,11 @@
           "class_move": "up",
           "reason": "Tawajjah is the form pick on this card. The form figures on the card are 312122 \u2014 finished third last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Doncaster over 1m 2f 43y (Good) on 2026-09-12. Course evidence at Southwell: 2nd over 1m 13y on 2024-10-05. Today's race: Southwell, 1m 13y, going Standard, Class 2, field of 8. This is a step up in grade (Class 2 today versus recent Class 4 form), so improvement is required rather than assumed. Also on the card: official rating 88; carries 9-5; about 4lb lower than a comparable winning weight on the card. Connections: trained by Oli Rix; Jonny Peate rides and has 2 booked today. The market is led by Lord D'or around 2.10 (form 242222); Tawajjah is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
           "stars": 2,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "win",
+          "stake": 1.0,
+          "return": 4.5,
+          "pnl": 3.5,
+          "position": 1,
           "course": "Southwell",
           "time": "20:30",
           "race": "Make The Move To Midnite Handicap (GBBPlus Race) (Class 2)"
@@ -1784,11 +1784,12 @@
           "class_move": "similar",
           "reason": "Connections angle points me at Castle Cove. The form figures on the card are 014461 \u2014 was out of the first three last time; has 2 recent wins in the figures. Latest recorded start: 13th at Doncaster over 1m 3f 197y (Good to Soft (Soft in places)) on 2026-11-07. Today's race: Southwell, 1m 13y, going Standard, Class 2, field of 8. Also on the card: official rating 99; carries 10-2; hood. Connections: trained by W J Haggas (3 on the card today); Cieren Fallon rides and has 4 booked today. Jockey\u2013trainer combo 10% together from 12 runs we have logged. The market is led by Lord D'or around 2.10 (form 242222); Castle Cove is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
+          "outcome": "void",
           "stake": 0.0,
           "return": 0.0,
           "pnl": 0.0,
           "position": null,
+          "void_reason": "non-runner",
           "course": "Southwell",
           "time": "20:30",
           "race": "Make The Move To Midnite Handicap (GBBPlus Race) (Class 2)"
@@ -1803,11 +1804,11 @@
           "class_move": "up",
           "reason": "I prefer Tawajjah to the more obvious names in the market. The form figures on the card are 312122 \u2014 finished third last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Doncaster over 1m 2f 43y (Good) on 2026-09-12. Course evidence at Southwell: 2nd over 1m 13y on 2024-10-05. Today's race: Southwell, 1m 13y, going Standard, Class 2, field of 8. This is a step up in grade (Class 2 today versus recent Class 4 form), so improvement is required rather than assumed. Also on the card: official rating 88; carries 9-5; about 4lb lower than a comparable winning weight on the card. Connections: trained by Oli Rix; Jonny Peate rides and has 2 booked today. The market is led by Lord D'or around 2.10 (form 242222); Tawajjah is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
           "stars": 2,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "win",
+          "stake": 1.0,
+          "return": 4.5,
+          "pnl": 3.5,
+          "position": 1,
           "course": "Southwell",
           "time": "20:30",
           "race": "Make The Move To Midnite Handicap (GBBPlus Race) (Class 2)"
