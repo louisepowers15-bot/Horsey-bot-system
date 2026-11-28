@@ -4,9 +4,8 @@ Match tips to results and update leaderboard.json
 
 Settlement rules (level £1 stake):
   WIN tip:  win  -> return = odds; else 0
-  E/W tip:  stake split 0.5 win + 0.5 place
-            place terms by field size: >=12 -> 1/4 odds 3 places;
-            >=8 -> 1/5 odds 3 places; >=5 -> 1/4 odds 2 places; else win-only
+  E/W tip:  £1 win + £1 place = £2 total stake (same as placing 1 x 2 on a bookie)
+            place terms: enhanced by field size / handicap (extra places model)
 
 Idempotent: each run writes settled-YYYY-MM-DD.json for that day, then
 rebuilds leaderboard.json from ALL settled-*.json files so re-runs do not double-count.
@@ -20,7 +19,7 @@ import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(".").resolve()
 
 # Leaderboard counts only settled days on/after this date (reset point)
 LEADERBOARD_FROM = date(2026, 11, 25)
@@ -170,8 +169,10 @@ def settle_tip(tip, pos, field_size, race_name: str = "", enhanced: bool = True)
         }
 
     frac, places = terms
-    win_stake = 0.5
-    place_stake = 0.5
+    # User bets E/W as £1 win + £1 place (1 x 2), not a £1 total split in half
+    win_stake = 1.0
+    place_stake = 1.0
+    total_stake = win_stake + place_stake  # £2
     win_ret = (odds * win_stake) if pos == 1 else 0.0
     place_odds = 1.0 + (odds - 1.0) * frac
     place_ret = (place_odds * place_stake) if pos is not None and pos <= places else 0.0
@@ -184,13 +185,14 @@ def settle_tip(tip, pos, field_size, race_name: str = "", enhanced: bool = True)
         outcome = "lose"
     return {
         "outcome": outcome,
-        "stake": stake,
+        "stake": total_stake,
         "return": total,
-        "pnl": total - stake,
+        "pnl": total - total_stake,
         "position": pos if pos < 99 else None,
         "place_terms": f"{frac} odds, {places} places",
         "places_paid": places,
         "enhanced_places": enhanced,
+        "ew_stake": "1x2",
     }
 
 
