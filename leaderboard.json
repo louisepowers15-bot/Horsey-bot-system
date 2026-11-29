@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:19:47.442571+00:00",
+  "updated_at": "2026-11-29T02:02:26.334195+00:00",
   "reset_from": "2026-11-25",
   "bots": {
     "FormFox": {
@@ -1170,7 +1170,14 @@
       "settled": 67,
       "unknown": 10,
       "pnl": 1.1
+    },
+    {
+      "date": "2026-11-29",
+      "tips": 0,
+      "settled": 0,
+      "unknown": 0,
+      "pnl": 0.0
     }
   ],
-  "last_settled": "2026-11-28"
+  "last_settled": "2026-11-29"
 }
