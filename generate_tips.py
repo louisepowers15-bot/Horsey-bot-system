@@ -1307,10 +1307,13 @@ def build_tips_for_races(d, flat_races):
             "tips": tips,
         })
 
-    # --- Daily Hot Picks: 3+ bots, avg conf >= 55, not pure longshot spam ---
+    # --- ONE Hot Pick of the day (best single horse, not a list) ---
+    # Rank by bot agreement, confidence, then avoid odds-on and silly longshots.
     horse_agg = {}
     for race in races_out:
         for t in race.get("tips") or []:
+            if t.get("bot") == "PlaceHunter":
+                continue  # EW specialist does not drive the day's win hot pick
             key = (race.get("course"), race.get("time"), t.get("horse"))
             horse_agg.setdefault(key, {
                 "course": race.get("course"),
@@ -1327,35 +1330,31 @@ def build_tips_for_races(d, flat_races):
             horse_agg[key]["types"].append(t.get("type") or "win")
             horse_agg[key]["odds"] = t.get("odds")
 
-    hot = []
+    candidates = []
     for key, v in horse_agg.items():
         n = len(v["bots"])
         if n < 2:
             continue
         avg_conf = sum(v["confs"]) / max(1, n)
-        if n < 3:
-            continue
-        if avg_conf < 58:
-            continue
-        if n == 3 and avg_conf < 62:
-            continue
         odds = float(v.get("odds") or 99)
-        if odds < 2.5 or odds > 12:
+        if odds < 2.2 or odds > 14:
             continue
-        hot.append({
+        # Prefer agreement + confidence; small bonus for mid prices over odds-on
+        score = n * 12 + avg_conf + max(0, 10 - abs(odds - 5.0))
+        candidates.append({
             "course": v["course"],
             "time": v["time"],
-            "race": v["name"],
+            "name": v["name"],
             "horse": v["horse"],
             "odds": v["odds"],
             "bots": v["bots"],
             "bot_count": n,
             "avg_conf": round(avg_conf, 1),
             "type": "ew" if v["types"].count("ew") > v["types"].count("win") else "win",
-            "score": round(n * 10 + avg_conf + max(0, 12 - odds), 2),
+            "score": round(score, 2),
         })
-    hot.sort(key=lambda x: -x["score"])
-    hot = hot[:12]
+    candidates.sort(key=lambda x: (-x["bot_count"], -x["avg_conf"], -x["score"]))
+    hot = candidates[:1]  # exactly one horse of the day (or empty if nothing qualifies)
 
     return {
         "date": d.isoformat(),
@@ -1366,7 +1365,7 @@ def build_tips_for_races(d, flat_races):
         "note": "4 bots only (FormFox, HotTrainer, BloodlineBetty, DevilAdvocate). Selective no-bet; history when available.",
         "meta": {
             "history_runs": int(hist_index.get("runs") or 0),
-            "hot_pick_rules": "min_bots=3, min_avg_conf=58, odds 2.5-12",
+            "hot_pick_rules": "single horse of the day: max bots then conf; odds 2.2-14; PlaceHunter excluded",
         },
     }
 
