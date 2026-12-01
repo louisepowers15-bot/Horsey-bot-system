@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-01T09:56:28.352795+00:00",
+  "updated_at": "2026-12-01T11:22:36.637201+00:00",
   "reset_from": "2026-11-25",
   "bots": {
     "FormFox": {
-      "tips": 67,
+      "tips": 66,
       "wins": 17,
       "places": 3,
-      "losses": 47,
-      "unknown": 26,
+      "losses": 46,
+      "unknown": 27,
       "voids": 6,
-      "stakes": 86.0,
+      "stakes": 85.0,
       "returns": 101.56,
-      "pnl": 15.56,
-      "avg_odds": 5.92,
+      "pnl": 16.56,
+      "avg_odds": 5.83,
       "style": {
-        "win": 48,
+        "win": 47,
         "ew": 19
       },
-      "win_tips": 48,
+      "win_tips": 47,
       "win_wins": 14,
       "ew_tips": 19,
       "ew_places": 6,
@@ -29,9 +29,9 @@
           "win_pct": 0.0
         },
         "mid": {
-          "n": 36,
+          "n": 35,
           "wins": 6,
-          "win_pct": 16.7
+          "win_pct": 17.1
         },
         "high": {
           "n": 31,
@@ -39,11 +39,11 @@
           "win_pct": 35.5
         }
       },
-      "win_pct": 25.4,
-      "win_bet_pct": 29.2,
+      "win_pct": 25.8,
+      "win_bet_pct": 29.8,
       "ew_place_pct": 31.6,
       "ew_win_pct": 15.8,
-      "roi_pct": 18.1
+      "roi_pct": 19.5
     },
     "HotTrainer": {
       "tips": 54,
@@ -132,21 +132,21 @@
       "roi_pct": 32.5
     },
     "DevilAdvocate": {
-      "tips": 64,
+      "tips": 63,
       "wins": 11,
       "places": 9,
-      "losses": 44,
-      "unknown": 24,
+      "losses": 43,
+      "unknown": 25,
       "voids": 6,
-      "stakes": 91.0,
+      "stakes": 90.0,
       "returns": 94.13,
-      "pnl": 3.13,
-      "avg_odds": 7.0,
+      "pnl": 4.13,
+      "avg_odds": 6.92,
       "style": {
-        "win": 37,
+        "win": 36,
         "ew": 27
       },
-      "win_tips": 37,
+      "win_tips": 36,
       "win_wins": 8,
       "ew_tips": 27,
       "ew_places": 12,
@@ -158,9 +158,9 @@
           "win_pct": 0.0
         },
         "mid": {
-          "n": 33,
+          "n": 32,
           "wins": 4,
-          "win_pct": 12.1
+          "win_pct": 12.5
         },
         "high": {
           "n": 31,
@@ -168,11 +168,11 @@
           "win_pct": 22.6
         }
       },
-      "win_pct": 17.2,
-      "win_bet_pct": 21.6,
+      "win_pct": 17.5,
+      "win_bet_pct": 22.2,
       "ew_place_pct": 44.4,
       "ew_win_pct": 11.1,
-      "roi_pct": 3.4
+      "roi_pct": 4.6
     },
     "PlaceHunter": {
       "tips": 36,
@@ -222,21 +222,21 @@
     "all": {
       "bots": {
         "FormFox": {
-          "tips": 67,
+          "tips": 66,
           "wins": 17,
           "places": 3,
-          "losses": 47,
-          "unknown": 26,
+          "losses": 46,
+          "unknown": 27,
           "voids": 6,
-          "stakes": 86.0,
+          "stakes": 85.0,
           "returns": 101.56,
-          "pnl": 15.56,
-          "avg_odds": 5.92,
+          "pnl": 16.56,
+          "avg_odds": 5.83,
           "style": {
-            "win": 48,
+            "win": 47,
             "ew": 19
           },
-          "win_tips": 48,
+          "win_tips": 47,
           "win_wins": 14,
           "ew_tips": 19,
           "ew_places": 6,
@@ -248,9 +248,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 36,
+              "n": 35,
               "wins": 6,
-              "win_pct": 16.7
+              "win_pct": 17.1
             },
             "high": {
               "n": 31,
@@ -258,11 +258,11 @@
               "win_pct": 35.5
             }
           },
-          "win_pct": 25.4,
-          "win_bet_pct": 29.2,
+          "win_pct": 25.8,
+          "win_bet_pct": 29.8,
           "ew_place_pct": 31.6,
           "ew_win_pct": 15.8,
-          "roi_pct": 18.1
+          "roi_pct": 19.5
         },
         "HotTrainer": {
           "tips": 54,
@@ -351,21 +351,21 @@
           "roi_pct": 32.5
         },
         "DevilAdvocate": {
-          "tips": 64,
+          "tips": 63,
           "wins": 11,
           "places": 9,
-          "losses": 44,
-          "unknown": 24,
+          "losses": 43,
+          "unknown": 25,
           "voids": 6,
-          "stakes": 91.0,
+          "stakes": 90.0,
           "returns": 94.13,
-          "pnl": 3.13,
-          "avg_odds": 7.0,
+          "pnl": 4.13,
+          "avg_odds": 6.92,
           "style": {
-            "win": 37,
+            "win": 36,
             "ew": 27
           },
-          "win_tips": 37,
+          "win_tips": 36,
           "win_wins": 8,
           "ew_tips": 27,
           "ew_places": 12,
@@ -377,9 +377,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 33,
+              "n": 32,
               "wins": 4,
-              "win_pct": 12.1
+              "win_pct": 12.5
             },
             "high": {
               "n": 31,
@@ -387,11 +387,11 @@
               "win_pct": 22.6
             }
           },
-          "win_pct": 17.2,
-          "win_bet_pct": 21.6,
+          "win_pct": 17.5,
+          "win_bet_pct": 22.2,
           "ew_place_pct": 44.4,
           "ew_win_pct": 11.1,
-          "roi_pct": 3.4
+          "roi_pct": 4.6
         },
         "PlaceHunter": {
           "tips": 36,
@@ -443,21 +443,21 @@
     "week": {
       "bots": {
         "FormFox": {
-          "tips": 67,
+          "tips": 66,
           "wins": 17,
           "places": 3,
-          "losses": 47,
-          "unknown": 26,
+          "losses": 46,
+          "unknown": 27,
           "voids": 6,
-          "stakes": 86.0,
+          "stakes": 85.0,
           "returns": 101.56,
-          "pnl": 15.56,
-          "avg_odds": 5.92,
+          "pnl": 16.56,
+          "avg_odds": 5.83,
           "style": {
-            "win": 48,
+            "win": 47,
             "ew": 19
           },
-          "win_tips": 48,
+          "win_tips": 47,
           "win_wins": 14,
           "ew_tips": 19,
           "ew_places": 6,
@@ -469,9 +469,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 36,
+              "n": 35,
               "wins": 6,
-              "win_pct": 16.7
+              "win_pct": 17.1
             },
             "high": {
               "n": 31,
@@ -479,11 +479,11 @@
               "win_pct": 35.5
             }
           },
-          "win_pct": 25.4,
-          "win_bet_pct": 29.2,
+          "win_pct": 25.8,
+          "win_bet_pct": 29.8,
           "ew_place_pct": 31.6,
           "ew_win_pct": 15.8,
-          "roi_pct": 18.1
+          "roi_pct": 19.5
         },
         "HotTrainer": {
           "tips": 54,
@@ -572,21 +572,21 @@
           "roi_pct": 32.5
         },
         "DevilAdvocate": {
-          "tips": 64,
+          "tips": 63,
           "wins": 11,
           "places": 9,
-          "losses": 44,
-          "unknown": 24,
+          "losses": 43,
+          "unknown": 25,
           "voids": 6,
-          "stakes": 91.0,
+          "stakes": 90.0,
           "returns": 94.13,
-          "pnl": 3.13,
-          "avg_odds": 7.0,
+          "pnl": 4.13,
+          "avg_odds": 6.92,
           "style": {
-            "win": 37,
+            "win": 36,
             "ew": 27
           },
-          "win_tips": 37,
+          "win_tips": 36,
           "win_wins": 8,
           "ew_tips": 27,
           "ew_places": 12,
@@ -598,9 +598,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 33,
+              "n": 32,
               "wins": 4,
-              "win_pct": 12.1
+              "win_pct": 12.5
             },
             "high": {
               "n": 31,
@@ -608,11 +608,11 @@
               "win_pct": 22.6
             }
           },
-          "win_pct": 17.2,
-          "win_bet_pct": 21.6,
+          "win_pct": 17.5,
+          "win_bet_pct": 22.2,
           "ew_place_pct": 44.4,
           "ew_win_pct": 11.1,
-          "roi_pct": 3.4
+          "roi_pct": 4.6
         },
         "PlaceHunter": {
           "tips": 36,
@@ -664,21 +664,21 @@
     "month": {
       "bots": {
         "FormFox": {
-          "tips": 67,
+          "tips": 66,
           "wins": 17,
           "places": 3,
-          "losses": 47,
-          "unknown": 26,
+          "losses": 46,
+          "unknown": 27,
           "voids": 6,
-          "stakes": 86.0,
+          "stakes": 85.0,
           "returns": 101.56,
-          "pnl": 15.56,
-          "avg_odds": 5.92,
+          "pnl": 16.56,
+          "avg_odds": 5.83,
           "style": {
-            "win": 48,
+            "win": 47,
             "ew": 19
           },
-          "win_tips": 48,
+          "win_tips": 47,
           "win_wins": 14,
           "ew_tips": 19,
           "ew_places": 6,
@@ -690,9 +690,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 36,
+              "n": 35,
               "wins": 6,
-              "win_pct": 16.7
+              "win_pct": 17.1
             },
             "high": {
               "n": 31,
@@ -700,11 +700,11 @@
               "win_pct": 35.5
             }
           },
-          "win_pct": 25.4,
-          "win_bet_pct": 29.2,
+          "win_pct": 25.8,
+          "win_bet_pct": 29.8,
           "ew_place_pct": 31.6,
           "ew_win_pct": 15.8,
-          "roi_pct": 18.1
+          "roi_pct": 19.5
         },
         "HotTrainer": {
           "tips": 54,
@@ -793,21 +793,21 @@
           "roi_pct": 32.5
         },
         "DevilAdvocate": {
-          "tips": 64,
+          "tips": 63,
           "wins": 11,
           "places": 9,
-          "losses": 44,
-          "unknown": 24,
+          "losses": 43,
+          "unknown": 25,
           "voids": 6,
-          "stakes": 91.0,
+          "stakes": 90.0,
           "returns": 94.13,
-          "pnl": 3.13,
-          "avg_odds": 7.0,
+          "pnl": 4.13,
+          "avg_odds": 6.92,
           "style": {
-            "win": 37,
+            "win": 36,
             "ew": 27
           },
-          "win_tips": 37,
+          "win_tips": 36,
           "win_wins": 8,
           "ew_tips": 27,
           "ew_places": 12,
@@ -819,9 +819,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 33,
+              "n": 32,
               "wins": 4,
-              "win_pct": 12.1
+              "win_pct": 12.5
             },
             "high": {
               "n": 31,
@@ -829,11 +829,11 @@
               "win_pct": 22.6
             }
           },
-          "win_pct": 17.2,
-          "win_bet_pct": 21.6,
+          "win_pct": 17.5,
+          "win_bet_pct": 22.2,
           "ew_place_pct": 44.4,
           "ew_win_pct": 11.1,
-          "roi_pct": 3.4
+          "roi_pct": 4.6
         },
         "PlaceHunter": {
           "tips": 36,
@@ -885,21 +885,21 @@
     "year": {
       "bots": {
         "FormFox": {
-          "tips": 67,
+          "tips": 66,
           "wins": 17,
           "places": 3,
-          "losses": 47,
-          "unknown": 26,
+          "losses": 46,
+          "unknown": 27,
           "voids": 6,
-          "stakes": 86.0,
+          "stakes": 85.0,
           "returns": 101.56,
-          "pnl": 15.56,
-          "avg_odds": 5.92,
+          "pnl": 16.56,
+          "avg_odds": 5.83,
           "style": {
-            "win": 48,
+            "win": 47,
             "ew": 19
           },
-          "win_tips": 48,
+          "win_tips": 47,
           "win_wins": 14,
           "ew_tips": 19,
           "ew_places": 6,
@@ -911,9 +911,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 36,
+              "n": 35,
               "wins": 6,
-              "win_pct": 16.7
+              "win_pct": 17.1
             },
             "high": {
               "n": 31,
@@ -921,11 +921,11 @@
               "win_pct": 35.5
             }
           },
-          "win_pct": 25.4,
-          "win_bet_pct": 29.2,
+          "win_pct": 25.8,
+          "win_bet_pct": 29.8,
           "ew_place_pct": 31.6,
           "ew_win_pct": 15.8,
-          "roi_pct": 18.1
+          "roi_pct": 19.5
         },
         "HotTrainer": {
           "tips": 54,
@@ -1014,21 +1014,21 @@
           "roi_pct": 32.5
         },
         "DevilAdvocate": {
-          "tips": 64,
+          "tips": 63,
           "wins": 11,
           "places": 9,
-          "losses": 44,
-          "unknown": 24,
+          "losses": 43,
+          "unknown": 25,
           "voids": 6,
-          "stakes": 91.0,
+          "stakes": 90.0,
           "returns": 94.13,
-          "pnl": 3.13,
-          "avg_odds": 7.0,
+          "pnl": 4.13,
+          "avg_odds": 6.92,
           "style": {
-            "win": 37,
+            "win": 36,
             "ew": 27
           },
-          "win_tips": 37,
+          "win_tips": 36,
           "win_wins": 8,
           "ew_tips": 27,
           "ew_places": 12,
@@ -1040,9 +1040,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 33,
+              "n": 32,
               "wins": 4,
-              "win_pct": 12.1
+              "win_pct": 12.5
             },
             "high": {
               "n": 31,
@@ -1050,11 +1050,11 @@
               "win_pct": 22.6
             }
           },
-          "win_pct": 17.2,
-          "win_bet_pct": 21.6,
+          "win_pct": 17.5,
+          "win_bet_pct": 22.2,
           "ew_place_pct": 44.4,
           "ew_win_pct": 11.1,
-          "roi_pct": 3.4
+          "roi_pct": 4.6
         },
         "PlaceHunter": {
           "tips": 36,
@@ -1193,9 +1193,9 @@
     {
       "date": "2026-11-30",
       "tips": 47,
-      "settled": 34,
-      "unknown": 12,
-      "pnl": -30.5
+      "settled": 32,
+      "unknown": 14,
+      "pnl": -28.5
     },
     {
       "date": "2026-12-01",
