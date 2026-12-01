@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-01T11:22:29.840875Z",
+  "scraped_at": "2026-12-01T19:03:54.930794Z",
   "meetings": [
     {
       "course": "Plumpton",
@@ -12,19 +12,49 @@
           "course": "Plumpton",
           "distance": "2m 3f 166y",
           "going": "Good to Soft (Good in places)",
-          "field_size": 2,
+          "field_size": 7,
           "runners": [
             {
               "name": "Onewayortother",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 3.5
             },
             {
               "name": "Sea Thrift",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 12.0
+            },
+            {
+              "name": "Purple Owl",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Thankyouandplease",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Painted Wolf",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Alright Dai",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Birdman Bob",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 8.0
             }
           ]
         },
@@ -34,25 +64,61 @@
           "course": "Plumpton",
           "distance": "1m 7f 207y",
           "going": "Good to Soft (Good in places)",
-          "field_size": 3,
+          "field_size": 9,
           "runners": [
             {
               "name": "L'aurige",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.88
             },
             {
               "name": "The Lightmaker",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 3.25
             },
             {
               "name": "Masked Mistress",
               "position": 3,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 19.0
+            },
+            {
+              "name": "The Green Mile",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "So Alex",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Raulin",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Orchard",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Look Back Smiling",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Monrocco Moonlight",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 126.0
             }
           ]
         },
@@ -311,25 +377,91 @@
           "course": "Kempton",
           "distance": "7f",
           "going": "Standard / Slow",
-          "field_size": 3,
+          "field_size": 14,
           "runners": [
             {
               "name": "Superstorm",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 4.5
             },
             {
               "name": "Aplaceinthesun",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 10.0
             },
             {
               "name": "Based",
               "position": 3,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 3.5
+            },
+            {
+              "name": "Leia Antilles",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Northern Tempest",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Anorah Unleashed",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Telling Time",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Amazing Anita",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Savvi Row",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Dusk Damsel",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "It's A Mugs Game",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Miss Ayala",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Wild Act",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Seapearl",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 17.0
             }
           ]
         },
@@ -497,19 +629,61 @@
           "course": "Kempton",
           "distance": "1m",
           "going": "Standard / Slow",
-          "field_size": 2,
+          "field_size": 9,
           "runners": [
             {
               "name": "Zeuster",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.0
             },
             {
               "name": "No Nay Forever",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.75
+            },
+            {
+              "name": "Rock Show",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Perfect Pairs",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Southbound Again",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Cracksdown",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Perfect Echo",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 201.0
+            },
+            {
+              "name": "Onesmallstepforman",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Final Impact",
+              "position": 0,
+              "status": "NON_RUNNER",
+              "sp": 7.0
             }
           ]
         },
