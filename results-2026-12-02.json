@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "source": "sportinglife",
-  "scraped_at": "2026-12-02T16:48:13.684051Z",
+  "scraped_at": "2026-12-02T17:56:51.807387Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -1293,6 +1293,134 @@
               "sp": 15.0
             }
           ]
+        },
+        {
+          "time": "17:00",
+          "name": "Midnite Its Actually Pretty Good EBF Maiden Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "Red Caberneigh",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 3.12
+            },
+            {
+              "name": "Public Affection",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.1
+            },
+            {
+              "name": "Thai Ginger",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Backstage Pass",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Alittleluck",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Kissamee",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Windy Ridge",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Namrood",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Rogue Prince",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "Annaf",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 3.75
+            },
+            {
+              "name": "Germanic",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Fivethousandtoone",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Hammer The Hammer",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Sword",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Marching Mac",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "So Darn Hot",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Badri",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Betsen",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 29.0
+            }
+          ]
         }
       ]
     },
@@ -1476,6 +1604,240 @@
               "position": 7,
               "status": "RUNNER",
               "sp": 251.0
+            }
+          ]
+        },
+        {
+          "time": "16:50",
+          "name": "All-Weather Championship Is Back Handicap",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 13,
+          "runners": [
+            {
+              "name": "Frankies Dream",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 3.75
+            },
+            {
+              "name": "Superposition",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Khaleejy",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "The Angel King",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 7.0
+            },
+            {
+              "name": "New Vega",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Grand Traverse",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Beale Street",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Caragio",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Lord Capulet",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Society Kiss",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "County Carlow",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Pol Roger",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Midnight Lion",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "17:20",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 11,
+          "runners": [
+            {
+              "name": "Paroda Diva",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Red Dahlia",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Blue Hill",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Viviana",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Amber Hamur",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Master Of Entropy",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 2.62
+            },
+            {
+              "name": "Henry Halflight",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Jackabi",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Trumph",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Mali Star",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Dolo's Star",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "17:50",
+          "name": "AWC Season 14 Has Begun Handicap (Div 1)",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 10,
+          "runners": [
+            {
+              "name": "Flowstate",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "The Gay Blade",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Roaring Ralph",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Moonstone Boy",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Bowood",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Ecclefechan",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Sea Legend",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "South Kensington",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Spartan Fighter",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Victory Sound",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 2.62
             }
           ]
         }
@@ -1715,6 +2077,230 @@
               "position": 0,
               "status": "NONRUNNER",
               "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "17:10",
+          "name": "Saddle Cocktail Bar At Dundalk Stadium Handicap",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 17,
+          "runners": [
+            {
+              "name": "Moyassr",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Go Out",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.5
+            },
+            {
+              "name": "Cash Me",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Lahore Da King",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 7.0
+            },
+            {
+              "name": "Thaloria",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Brewing",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Real Force",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Jazzit",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Darkdeserthighway",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Albion Power",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Coasting",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Ransom",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Tai Tam Bay",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Phoenix Pairc",
+              "position": 14,
+              "status": "RUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "True Statesman",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Zheleznaya Dama",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Alfred Tennyson",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "17:40",
+          "name": "Now Racing Every Wednesday At Dundalk Handicap (0-60)",
+          "course": "Dundalk",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 17,
+          "runners": [
+            {
+              "name": "Hero Of The Hour",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "This Guy",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Inishmot Prince",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Chester Nimitz",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "One Cool Bear",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "The Cosy Corner",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Aughlish",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Treasured Royal",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Perfect Base",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Pansy Poe",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Platino Bianco",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Caislean Ni Cuan",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Phil's Dream",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Venerated",
+              "position": 14,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Call The Cavalry",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Whatswrongnow",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Sovereign Banter",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 12.0
             }
           ]
         }
