@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "source": "sportinglife",
-  "scraped_at": "2026-12-01T19:04:30.148813Z",
+  "scraped_at": "2026-12-02T13:26:07.746059Z",
   "meetings": [
     {
       "course": "Sedgefield",
@@ -1756,6 +1756,198 @@
               "position": 0,
               "status": "NONRUNNER",
               "sp": 21.0
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "name": "ARC 1M Bonus Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 12,
+          "runners": [
+            {
+              "name": "Dragon Leader",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Sergeant Pep",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 7.0
+            },
+            {
+              "name": "Enricher",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Chalk Mountain",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Reciprocated",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Warm Spell",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Tonal",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Packetofbiscuits",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Mighty Vega",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "One Smack Mac",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Viking Glory",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Documenting",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "19:45",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 8,
+          "runners": [
+            {
+              "name": "The Sweet Escape",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "Zryan",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Sea Founder",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "The Anthony Gover",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Silent City",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Great Blasket",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Variety Act",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Kaaranah",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "20:15",
+          "name": "Midnite A Next Generation Betting App Handicap (GBBPlus Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "field_size": 7,
+          "runners": [
+            {
+              "name": "Nolton Cross",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.38
+            },
+            {
+              "name": "Sibling Rivelry",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Appier",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Serious Look",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Moment Of Light",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 2.75
+            },
+            {
+              "name": "Lyric",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Caramay",
+              "position": 0,
+              "status": "NON_RUNNER",
+              "sp": 6.0
             }
           ]
         }
