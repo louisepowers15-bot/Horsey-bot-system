@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "source": "sportinglife",
-  "scraped_at": "2026-12-02T17:56:51.807387Z",
+  "scraped_at": "2026-12-02T19:41:56.651788Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -1792,52 +1792,286 @@
               "sp": 51.0
             },
             {
-              "name": "Roaring Ralph",
-              "position": 3,
-              "status": "RUNNER",
-              "sp": 10.0
-            },
-            {
               "name": "Moonstone Boy",
               "position": 3,
               "status": "RUNNER",
               "sp": 5.0
             },
             {
-              "name": "Bowood",
-              "position": 0,
+              "name": "Roaring Ralph",
+              "position": 3,
               "status": "RUNNER",
-              "sp": 9.5
-            },
-            {
-              "name": "Ecclefechan",
-              "position": 0,
-              "status": "RUNNER",
-              "sp": 34.0
+              "sp": 10.0
             },
             {
               "name": "Sea Legend",
-              "position": 0,
+              "position": 5,
               "status": "RUNNER",
               "sp": 13.0
             },
             {
-              "name": "South Kensington",
-              "position": 0,
+              "name": "Victory Sound",
+              "position": 6,
               "status": "RUNNER",
-              "sp": 8.5
+              "sp": 2.62
             },
             {
               "name": "Spartan Fighter",
-              "position": 0,
+              "position": 7,
               "status": "RUNNER",
               "sp": 29.0
             },
             {
-              "name": "Victory Sound",
+              "name": "South Kensington",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Ecclefechan",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Bowood",
               "position": 0,
               "status": "RUNNER",
-              "sp": 2.62
+              "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "18:20",
+          "name": "AWC Season 14 Has Begun Handicap (Div 2)",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "Cavallo Pazzo",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Jamaican Storm",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Tough Enough",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Boubyan",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Lady Vega",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Criminal Shore",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Hassaniya",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Coolree",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Jkr Cobbler",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "18:50",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 11,
+          "runners": [
+            {
+              "name": "Methgal",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "Prosperitas",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Lumenbourg",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Aberama Gold",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Harry's Halo",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Tactical Blitz",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Veydari",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Brave Traveller",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Pit Boss",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Pal Joey",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Judgment Call",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "19:20",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 14,
+          "runners": [
+            {
+              "name": "Teardrops",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Uncle Sam",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Ottawa",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Stock Market",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Lord Abama",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Penny Mountain",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Tickets",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "April Diamond",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Spun To Gold",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Pivotal Terms",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Queensmaite",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Reenie's Dream",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Beach Partee",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Sedgemoor",
+              "position": 14,
+              "status": "RUNNER",
+              "sp": 23.0
             }
           ]
         }
@@ -2301,6 +2535,146 @@
               "position": 0,
               "status": "NONRUNNER",
               "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "18:10",
+          "name": "Christmas Party Nights At Dundalk Stadium Nursery Handicap",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "Yellow Sky",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.0
+            },
+            {
+              "name": "Maxims Of Equity",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Fire Thunder",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Pennsylvania Ave",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Elzante",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Mutamarid Lsk",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Gus Mccrae",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Angel Invincible",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Sevengrandchildren",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "name": "Dundalk Stadium Gift Vouchers Available Online Handicap",
+          "course": "Dundalk",
+          "distance": "1m 2f 150y",
+          "going": "Standard",
+          "field_size": 11,
+          "runners": [
+            {
+              "name": "Ohailbhic",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Unterberg",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Sinbad My Dad",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Honouramongthieves",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "Selenic",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Spodo Komodo",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Anvika",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "New Radical",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Drummond Hill",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 2.5
+            },
+            {
+              "name": "Nakasero",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Calm The Jets",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 11.0
             }
           ]
         }
