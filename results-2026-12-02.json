@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "source": "sportinglife",
-  "scraped_at": "2026-12-02T14:44:15.468253Z",
+  "scraped_at": "2026-12-02T15:20:22.700624Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -287,16 +287,58 @@
           "field_size": 12,
           "runners": [
             {
+              "name": "Corner Forward",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.5
+            },
+            {
+              "name": "Queen Maeve",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
               "name": "Tintintin",
-              "position": 0,
+              "position": 3,
               "status": "RUNNER",
               "sp": 8.0
             },
             {
-              "name": "Corner Forward",
-              "position": 0,
+              "name": "Blues Singer",
+              "position": 4,
               "status": "RUNNER",
-              "sp": 2.5
+              "sp": 9.5
+            },
+            {
+              "name": "All Well And Good",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Winds Of Winter",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Itsinthename",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Cowper Hall",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Famous Liss",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 151.0
             },
             {
               "name": "How About No",
@@ -311,52 +353,80 @@
               "sp": 8.0
             },
             {
-              "name": "Blues Singer",
+              "name": "High Dancer",
               "position": 0,
-              "status": "RUNNER",
-              "sp": 9.5
-            },
-            {
-              "name": "Cowper Hall",
-              "position": 0,
-              "status": "RUNNER",
-              "sp": 34.0
-            },
-            {
-              "name": "Itsinthename",
-              "position": 0,
-              "status": "RUNNER",
+              "status": "NONRUNNER",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:13",
+          "name": "CopyBet BOG Now For Racing Handicap Chase (GBB Race)",
+          "course": "Haydock",
+          "distance": "2m 3f 203y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 10,
+          "runners": [
+            {
+              "name": "Rock On Jet",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 12.0
             },
             {
-              "name": "All Well And Good",
+              "name": "Count Adhemar",
               "position": 0,
               "status": "RUNNER",
               "sp": 6.0
             },
             {
-              "name": "High Dancer",
+              "name": "Timmys Jet Away",
               "position": 0,
-              "status": "NONRUNNER",
+              "status": "RUNNER",
               "sp": 11.0
             },
             {
-              "name": "Queen Maeve",
+              "name": "Krak",
               "position": 0,
               "status": "RUNNER",
-              "sp": 5.0
+              "sp": 29.0
             },
             {
-              "name": "Winds Of Winter",
+              "name": "Ned Tanner",
               "position": 0,
               "status": "RUNNER",
-              "sp": 34.0
+              "sp": 21.0
             },
             {
-              "name": "Famous Liss",
+              "name": "Windsurfer",
               "position": 0,
               "status": "RUNNER",
-              "sp": 151.0
+              "sp": 15.0
+            },
+            {
+              "name": "Joyau Allen",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 2.1
+            },
+            {
+              "name": "Hors Jeu",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Lasko Des Obeaux",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Diligent Militia",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 41.0
             }
           ]
         }
@@ -618,6 +688,46 @@
               "sp": 67.0
             }
           ]
+        },
+        {
+          "time": "14:50",
+          "name": "Every Race Live On Racing TV Novices' Handicap Chase (GBB Race)",
+          "course": "Catterick",
+          "distance": "1m 7f 145y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 5,
+          "runners": [
+            {
+              "name": "Ade Boy",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 3.25
+            },
+            {
+              "name": "Myrighthandman",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.1
+            },
+            {
+              "name": "Applejack Poet",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Start Again",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Disco Annie",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 8.0
+            }
+          ]
         }
       ]
     },
@@ -837,6 +947,82 @@
               "position": 0,
               "status": "NONRUNNER",
               "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 11,
+          "runners": [
+            {
+              "name": "Toastmaster",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.0
+            },
+            {
+              "name": "Mwafaq",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Hale End",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Studious",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Cogitate",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Benacre",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Tolstoy",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Kitaro Kich",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Oratorical",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Foothold",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Physique",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
             }
           ]
         }
