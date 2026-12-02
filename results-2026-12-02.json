@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "source": "sportinglife",
-  "scraped_at": "2026-12-02T15:20:22.700624Z",
+  "scraped_at": "2026-12-02T16:48:13.684051Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -369,16 +369,40 @@
           "field_size": 10,
           "runners": [
             {
-              "name": "Rock On Jet",
-              "position": 0,
+              "name": "Ned Tanner",
+              "position": 1,
               "status": "RUNNER",
-              "sp": 12.0
+              "sp": 21.0
+            },
+            {
+              "name": "Lasko Des Obeaux",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 5.5
             },
             {
               "name": "Count Adhemar",
-              "position": 0,
+              "position": 3,
               "status": "RUNNER",
               "sp": 6.0
+            },
+            {
+              "name": "Joyau Allen",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 2.1
+            },
+            {
+              "name": "Diligent Militia",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Rock On Jet",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 12.0
             },
             {
               "name": "Timmys Jet Away",
@@ -393,40 +417,16 @@
               "sp": 29.0
             },
             {
-              "name": "Ned Tanner",
-              "position": 0,
-              "status": "RUNNER",
-              "sp": 21.0
-            },
-            {
-              "name": "Windsurfer",
-              "position": 0,
-              "status": "RUNNER",
-              "sp": 15.0
-            },
-            {
-              "name": "Joyau Allen",
-              "position": 0,
-              "status": "RUNNER",
-              "sp": 2.1
-            },
-            {
               "name": "Hors Jeu",
               "position": 0,
               "status": "NONRUNNER",
               "sp": 5.5
             },
             {
-              "name": "Lasko Des Obeaux",
+              "name": "Windsurfer",
               "position": 0,
               "status": "RUNNER",
-              "sp": 5.5
-            },
-            {
-              "name": "Diligent Militia",
-              "position": 0,
-              "status": "RUNNER",
-              "sp": 41.0
+              "sp": 15.0
             }
           ]
         }
@@ -728,6 +728,46 @@
               "sp": 8.0
             }
           ]
+        },
+        {
+          "time": "15:22",
+          "name": "Racing Again 17th December Mares' Open NH Flat Race (GBB Race)",
+          "course": "Catterick",
+          "distance": "1m 7f 156y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 5,
+          "runners": [
+            {
+              "name": "Moorland Belle",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.38
+            },
+            {
+              "name": "Royal Salamah",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Wicked Intentions",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Kiki K",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Belle Justice",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 19.0
+            }
+          ]
         }
       ]
     },
@@ -1023,6 +1063,658 @@
               "position": 0,
               "status": "NONRUNNER",
               "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "15:30",
+          "name": "AWC Season 14 Has Begun Nursery",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 8,
+          "runners": [
+            {
+              "name": "Bella Lucia",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "Kaito",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Mino",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Boy Basilica",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Princess Lottie",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Kigali",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Afif",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Arlecchino's Moon",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "16:00",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Div 1)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 13,
+          "runners": [
+            {
+              "name": "Bad Habits",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Diligent Henry",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.25
+            },
+            {
+              "name": "Shaws Phoenix",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Travis",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Tomorrow Day",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 2.25
+            },
+            {
+              "name": "She's A Goldigger",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Phidias Ovation",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "El Ghuwah",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Esplanade",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Homer Stokes",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Thank The Lord",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Spirited Dancer",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Mariselle",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "16:30",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Div 2)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 12,
+          "runners": [
+            {
+              "name": "Mehmar",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.25
+            },
+            {
+              "name": "Ardaddy",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Mickey Mongoose",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Homme De Fer",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Little Roy",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 2.38
+            },
+            {
+              "name": "Brother Dave",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Danrana",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Likeadyinwasp",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Mister Sky Blue",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Blue Jay Way",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Keskon",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Searchingtheblues",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 15.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "races": [
+        {
+          "time": "15:18",
+          "name": "Midnite A Next Generation Betting App Novice Stakes (GBB/GBBPlus Race)",
+          "course": "Newcastle",
+          "distance": "1m 4f 98y",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "The Resdev Tyke",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Danseuse",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.62
+            },
+            {
+              "name": "Don't Hurry Love",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 1.67
+            },
+            {
+              "name": "Last Man Standing",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Fridaysman",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Rocky River",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 301.0
+            },
+            {
+              "name": "Lilac Dandy",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 301.0
+            },
+            {
+              "name": "Little Mayhem",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 301.0
+            },
+            {
+              "name": "Super Crown",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:50",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "Power Strike",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Whatever Bruce",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Archangel Josepi",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Liquid Cooled",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Ice Show",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Shush A Minute",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Scheffler",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Elemma",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Crown Inn To Win",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "16:20",
+          "name": "Midnite A Next Generation Betting App Maiden Stakes (GBB Race)",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 7,
+          "runners": [
+            {
+              "name": "National History",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Battlefield Boy",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 7.0
+            },
+            {
+              "name": "Provencal",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Keble Forever",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 1.73
+            },
+            {
+              "name": "Ruthless Ambition",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Burrows Silver",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Full Of Magic",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 251.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "races": [
+        {
+          "time": "15:40",
+          "name": "Irish Stallion Farms EBF Maiden",
+          "course": "Dundalk",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 13,
+          "runners": [
+            {
+              "name": "Sapphire Sun",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Scrap The Lot",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Eagle Eclipse",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "New World Order",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Kilcullen",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "James Anthony",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "The Little Things",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Rosay Queen",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Lira Na Realta",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Cafe Oh Lait",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Yacht Club",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Nando The Great",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Sonny Hayes",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "16:10",
+          "name": "Irishinjuredjockeys.com Claiming Race",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 15,
+          "runners": [
+            {
+              "name": "Go Athletico",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.1
+            },
+            {
+              "name": "Mehman",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Shoot To Kill",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Alissam",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 7.0
+            },
+            {
+              "name": "Apache Outlaw",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Zabriskie Point",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Daler",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Time Bender",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Ocean Echo",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Callhimasulike",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Hasiyna",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Wiltshire",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Jolly Jack Tar",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Notforalongtime",
+              "position": 14,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Sayonara",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "16:40",
+          "name": "Irish Stallion Farms EBF Median Auction Race",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 6,
+          "runners": [
+            {
+              "name": "Barrow Boy",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "The Pipeman",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.25
+            },
+            {
+              "name": "Supreme Lord",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Avalon Queen",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 2.5
+            },
+            {
+              "name": "Edward Thatch",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Catuai",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 8.0
             }
           ]
         }
