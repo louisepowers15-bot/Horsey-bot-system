@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(".").resolve()
 
 # Leaderboard counts only settled days on/after this date (reset point)
-LEADERBOARD_FROM = date(2026, 11, 25)
+LEADERBOARD_FROM = date(2026, 12, 2)
 
 BOTS = ["BloodlineBetty", "PlaceHunter"]
 
@@ -434,45 +434,54 @@ def rebuild_leaderboard_from_settled() -> dict:
                 if age <= 365:
                     _apply_tip(periods["year"]["bots"], tip)
 
-            # Hot pick = horse with most bot agreement in the race (stars >= 3)
-            if not tips:
-                continue
-            best_stars = max(int(t.get("stars") or 0) for t in tips)
-            if best_stars < 3:
-                continue
-            # one representative tip for that horse (prefer highest conf)
-            consensus = [t for t in tips if int(t.get("stars") or 0) == best_stars]
-            consensus.sort(key=lambda t: int(t.get("conf") or 0), reverse=True)
-            hp = consensus[0]
-            outcome = hp.get("outcome") or "unknown"
-            if outcome == "unknown":
-                continue
-            stake = 1.0
-            ret = float(hp.get("return") or 0)
-            # if this tip was EW, return is already for £1 total; use as-is
-            # for consensus we treat as win-only level £1 using odds if win else 0
-            if (hp.get("type") or "win").lower() == "ew":
-                # approximate win-only settlement for consensus card
-                odds = float(hp.get("odds") or 0)
-                ret = odds if outcome == "win" else 0.0
-            pnl = ret - stake
-            hot["n"] += 1
-            hot["stakes"] += stake
-            hot["returns"] += ret
-            hot["pnl"] += pnl
-            day_hot["n"] += 1
-            day_hot["pnl"] += pnl
-            if outcome == "win":
-                hot["wins"] += 1
-                day_hot["wins"] += 1
-            elif outcome == "place":
-                hot["places"] += 1
+            # (per-race multi-bot consensus removed — hot pick is one per day from tips file)
+            pass
+        # Hot Pick of the day: from tips-{date}.json hot_picks[0], not 3+ bot agreement
+        tips_day = load_json(ROOT / f"tips-{ds}.json") if ds else None
+        hp_list = (tips_day or {}).get("hot_picks") or []
+        if hp_list:
+            hp0 = hp_list[0]
+            h_course = (hp0.get("course") or "").strip().lower()
+            h_time = (hp0.get("time") or "").strip()
+            h_horse = (hp0.get("horse") or "").strip().lower()
+            matched = None
+            for race in data.get("races") or []:
+                if (race.get("course") or "").strip().lower() != h_course:
+                    continue
+                if (race.get("time") or "").strip() != h_time:
+                    continue
+                for tip in race.get("tips") or []:
+                    if (tip.get("horse") or "").strip().lower() == h_horse:
+                        matched = tip
+                        break
+                if matched:
+                    break
+            if matched:
+                outcome = matched.get("outcome") or "unknown"
+                if outcome != "unknown":
+                    stake = 1.0
+                    odds = float(matched.get("odds") or hp0.get("odds") or 0)
+                    # Hot pick tracked as level £1 win bet
+                    ret = odds if outcome == "win" else 0.0
+                    pnl = ret - stake
+                    hot["n"] += 1
+                    hot["stakes"] += stake
+                    hot["returns"] += ret
+                    hot["pnl"] += pnl
+                    day_hot["n"] += 1
+                    day_hot["pnl"] += pnl
+                    if outcome == "win":
+                        hot["wins"] += 1
+                        day_hot["wins"] += 1
+                    elif outcome == "place":
+                        hot["places"] += 1
         if day_hot["n"]:
             hot["days"].append({
                 "date": ds,
                 "n": day_hot["n"],
                 "wins": day_hot["wins"],
                 "pnl": round(day_hot["pnl"], 2),
+                "horse": (hp_list[0].get("horse") if hp_list else None),
             })
 
     for period in periods.values():

@@ -253,7 +253,7 @@
     </header>
 
     <div class="info-box">
-      Blue/green bar on each race = what to back (most bots agree) · Stars = bots on that horse · Hot Pick tab = best of the day · Click a tip for reasoning
+      🔥 on a race = Hot Pick of the day (Betty’s best) · Only BloodlineBetty (wins) + PlaceHunter (EW) · Click a tip for reasoning
     </div>
 
     <div class="tabs" id="main-tabs">
@@ -423,22 +423,16 @@ function renderRacecards(dataSet) {
       html += '<div class="race"><div class="race-header">' +
         '<span class="race-time">' + (race.time || "") + '</span>' +
         '<span class="race-name">' + (race.name || "") + (extra ? ' <span style="color:#94a3b8;font-weight:400;font-size:0.85em">· ' + extra + '</span>' : '') + '</span></div>';
-      // WHAT TO BACK — race consensus
-      const cons = race.consensus;
-      if (cons && cons.horse) {
-        const strength = cons.strength || (cons.bot_count >= 4 ? "strong" : cons.bot_count >= 3 ? "solid" : cons.bot_count >= 2 ? "lean" : "split");
-        const label = strength === "strong" ? "BACK THIS · Strong consensus"
-          : strength === "solid" ? "BACK THIS · Solid consensus"
-          : strength === "lean" ? "Lean tip · 2 bots agree"
-          : "Slight edge · bots split";
-        html += '<div class="consensus-bar ' + strength + '">' +
-          '<div><div class="c-label">' + label + '</div>' +
-          '<div class="c-horse">' + cons.horse +
-          (cons.type === "ew" ? ' <span class="ew-flag">E/W</span>' : '') +
+      // HOT PICK OF THE DAY — highlight if this race is the single daily selection
+      const dayHot = (Array.isArray(dataSet.hot_picks) && dataSet.hot_picks[0]) ? dataSet.hot_picks[0] : null;
+      if (dayHot && dayHot.horse && dayHot.course === race.course && dayHot.time === race.time) {
+        html += '<div class="consensus-bar strong">' +
+          '<div><div class="c-label">🔥 HOT PICK OF THE DAY</div>' +
+          '<div class="c-horse">' + dayHot.horse +
+          (dayHot.type === "ew" ? ' <span class="ew-flag">E/W</span>' : '') +
           '</div></div>' +
-          '<div class="c-meta"><b>' + (cons.bot_count || 0) + ' bots</b> · conf ' + (cons.avg_conf || "?") +
-          ' · ' + (cons.type || "win") + ' @ ' + (cons.odds || "?") + '</div>' +
-          '<div class="c-meta" style="width:100%;font-size:0.8rem">' + (cons.bots || []).join(", ") + '</div>' +
+          '<div class="c-meta">BloodlineBetty · conf ' + (dayHot.avg_conf || "?") +
+          ' · ' + (dayHot.type || "win") + ' @ ' + (dayHot.odds || "?") + '</div>' +
           '</div>';
       }
       html += '<div class="col-headers"><div>Bot</div><div>Horse</div>' +
@@ -517,7 +511,7 @@ function getHotPick(dataSet) {
 function renderHotPick() {
   const list = (todayData && Array.isArray(todayData.hot_picks)) ? todayData.hot_picks : null;
   if (list && list.length) {
-    let html = '<div class="section-title">Daily Hot Picks</div><p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 1rem">3+ bots agreed · avg confidence ≥ 55</p>';
+    let html = '<div class="section-title">Daily Hot Picks</div><p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 1rem">BloodlineBetty’s single best win tip of the day</p>';
     list.slice(0, 8).forEach(function (hot) {
       html += '<div class="card hot-pick"><h3>' + (hot.horse || "") + '</h3>' +
         '<div style="color:#94a3b8;font-size:0.9rem">' + (hot.course || "") + " " + (hot.time || "") +
@@ -529,7 +523,7 @@ function renderHotPick() {
     return html;
   }
   const hot = getHotPick(todayData);
-  if (!hot) return '<p style="color:#94a3b8;text-align:center;padding:2rem">No hot pick available yet (need 3+ bots on one horse with solid confidence).</p>';
+  if (!hot) return '<p style="color:#94a3b8;text-align:center;padding:2rem">No hot pick today — Betty did not clear the quality bar on any race.</p>';
   return '<div class="section-title">Today’s Hot Pick</div>' +
     '<div class="card hot-pick"><h3>' + hot.horse + '</h3>' +
     '<div style="color:#94a3b8">' + (hot.course || "") + " " + (hot.time || "") + "</div>" +
@@ -579,7 +573,7 @@ function renderDoubles() {
     combo(winPicks, 3, "Winners Treble") +
     combo(ewPicks, 3, "Each-Way Treble") +
     combo(allPicks, 6, "6-Fold (mixed)") +
-    '<p style="color:#94a3b8;font-size:0.85rem;margin-top:1rem">From strongest bot consensus. Check current odds.</p>';
+    '<p style="color:#94a3b8;font-size:0.85rem;margin-top:1rem">From Hot Pick / Betty win tips. Check current odds.</p>';
 }
 
 function renderBigFestivals() {
@@ -836,14 +830,14 @@ async function fillLeaderboard(period) {
   let hotHtml = "";
   if (hot && hot.n) {
     const roiCls = (hot.roi_pct || 0) >= 0 ? "lb-roi-pos" : "lb-roi-neg";
-    hotHtml = '<div class="hot-card"><h3>🔥 Consensus Hot Pick track record</h3>' +
+    hotHtml = '<div class="hot-card"><h3>🔥 Hot Pick of the day — track record</h3>' +
       '<div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:baseline">' +
         '<div><span style="color:#94a3b8;font-size:0.8rem">Settled</span><div style="font-weight:700;font-size:1.1rem">' + hot.n + '</div></div>' +
         '<div><span style="color:#94a3b8;font-size:0.8rem">Win%</span><div style="font-weight:700;font-size:1.1rem">' + (hot.win_pct || 0) + '%</div></div>' +
         '<div><span style="color:#94a3b8;font-size:0.8rem">ROI</span><div class="' + roiCls + '" style="font-size:1.1rem">' + ((hot.roi_pct || 0) >= 0 ? "+" : "") + (hot.roi_pct || 0) + '%</div></div>' +
         '<div><span style="color:#94a3b8;font-size:0.8rem">P&amp;L</span><div style="font-weight:700">' + ((hot.pnl || 0) >= 0 ? "+" : "") + (hot.pnl || 0) + '</div></div>' +
       '</div>' +
-      '<p style="color:#94a3b8;font-size:0.78rem;margin-top:0.45rem">Horses where 3+ bots agreed · level £1 win stakes</p></div>';
+      '<p style="color:#94a3b8;font-size:0.78rem;margin-top:0.45rem">One pick per day (Betty’s best) · level £1 win stakes · reset from leaderboard date</p></div>';
   }
 
   const podium =
