@@ -24,9 +24,7 @@ ROOT = Path(".").resolve()
 # Leaderboard counts only settled days on/after this date (reset point)
 LEADERBOARD_FROM = date(2026, 11, 25)
 
-BOTS = [
-    "FormFox", "HotTrainer", "BloodlineBetty", "DevilAdvocate", "PlaceHunter",
-]
+BOTS = ["BloodlineBetty", "PlaceHunter"]
 
 
 def parse_date(arg: str) -> date:

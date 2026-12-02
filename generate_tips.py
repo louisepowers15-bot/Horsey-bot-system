@@ -36,20 +36,13 @@ except Exception:
         return []
 
 BOT_NAMES = [
-    "FormFox",         # recent form + trend
-    "HotTrainer",      # trainer + jockey-trainer combo
-    "BloodlineBetty",  # trip + going
-    "DevilAdvocate",   # balanced sceptic / light value
-    "PlaceHunter",     # EW only, 10/1+, big enough fields, can pass
+    "BloodlineBetty",  # sole win tipster — trip + going + form
+    "PlaceHunter",     # EW only, odds 8/1+, field must fit, can pass
 ]
 
 WEIGHTS = {
-    "FormFox":        {"form": 0.36, "trend": 0.14, "trainer": 0.08, "jockey": 0.06, "combo": 0.06, "value": 0.06, "field": 0.04, "going": 0.08, "trip": 0.12},
-    "HotTrainer":     {"form": 0.18, "trend": 0.08, "trainer": 0.24, "jockey": 0.12, "combo": 0.18, "value": 0.04, "field": 0.04, "going": 0.06, "trip": 0.06},
-    "BloodlineBetty": {"form": 0.16, "trend": 0.10, "trainer": 0.10, "jockey": 0.06, "combo": 0.08, "value": 0.04, "field": 0.04, "going": 0.18, "trip": 0.24},
-    "DevilAdvocate":  {"form": 0.26, "trend": 0.10, "trainer": 0.10, "jockey": 0.08, "combo": 0.10, "value": 0.14, "field": 0.06, "going": 0.08, "trip": 0.08},
-    # Place-focused: form + field + value; still uses trainer/jockey/trip/going
-    "PlaceHunter":    {"form": 0.28, "trend": 0.10, "trainer": 0.10, "jockey": 0.08, "combo": 0.08, "value": 0.18, "field": 0.12, "going": 0.03, "trip": 0.03},
+    "BloodlineBetty": {"form": 0.20, "trend": 0.12, "trainer": 0.10, "jockey": 0.06, "combo": 0.08, "value": 0.04, "field": 0.04, "going": 0.18, "trip": 0.18},
+    "PlaceHunter":    {"form": 0.26, "trend": 0.10, "trainer": 0.10, "jockey": 0.08, "combo": 0.08, "value": 0.20, "field": 0.12, "going": 0.04, "trip": 0.02},
 }
 
 # Common UK/IRE all-weather tracks
@@ -616,17 +609,21 @@ def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True)
         form = float(r.get("_form") or 0)
         rank = int(r.get("_rank") or 99)
         if bot == "PlaceHunter":
-            # EW specialist: above 10/1, field already gated by caller, need real form
-            if field_size < 8:
+            # EW specialist: 8/1+, room for places, form must support a place angle
+            # Upper cap 100/1 — only if model still ranks them (rare)
+            if field_size < 7:
                 continue
-            if odds <= 11.0:  # must be above 10/1
+            if odds < 8.0:
                 continue
-            if odds > 34:  # avoid pure no-hopers
+            if odds > 100.0:
                 continue
-            if form < 0.46:
+            if form < 0.44:
                 continue
-            if rank == 1:
-                continue  # not a short fav EW play
+            if rank == 1 and odds < 8.5:
+                continue
+            # Prefer horses with some place shape in figures (not total blanks)
+            if not (r.get("_form_raw") or r.get("form") or "").strip() and form < 0.50:
+                continue
             candidates.append((prob, r))
             continue
         if odds >= 14 and form < 0.58:
@@ -729,7 +726,7 @@ def tipster_reason(bot, r, tip_type, conf, field_size, rivals: list | None = Non
         trip = (r.get("_trip_txt") or "").strip()
         bits = []
         bits.append(
-            f"{name} is an each-way play at around {odds:.2f} — only considered because the field is big enough for place terms and the price is over 10/1."
+            f"{name} is an each-way play at around {odds:.2f} — field supports place terms and the price is 8/1 or bigger."
         )
         if form:
             bits.append(f"Form figures ({form}) are enough to make a place case, not a pure lottery ticket.")
@@ -1194,18 +1191,16 @@ def build_tips_for_races(d, flat_races):
             # --- Selective: each bot may PASS this race ---
             pass_reason = None
             if bot == "PlaceHunter":
-                # Strict EW book: 10/1+, field terms, form, can always pass
-                if field_size < 8:
+                # EW book: 8/1+ up to 100/1, field must support places
+                if field_size < 7:
                     pass_reason = "field too small for EW place terms"
-                elif field_size < 12 and odds_f < 13:
-                    pass_reason = "want bigger field or bigger price for 2-place terms"
-                elif odds_f <= 11.0:
-                    pass_reason = "price not above 10/1"
-                elif odds_f > 34:
-                    pass_reason = "price too huge — no realistic place case"
-                elif form_f < 0.48:
+                elif odds_f < 8.0:
+                    pass_reason = "price under 8/1 — not an EW target"
+                elif odds_f > 100.0:
+                    pass_reason = "price over 100/1 — no tip"
+                elif form_f < 0.44:
                     pass_reason = "form too soft for EW at the price"
-                elif conf < 52:
+                elif conf < 50:
                     pass_reason = "confidence below PlaceHunter bar"
                 else:
                     tip_type = "ew"  # force
@@ -1244,53 +1239,29 @@ def build_tips_for_races(d, flat_races):
         for t in tips:
             t["stars"] = counts[t["horse"]]
 
-        # Race-level no-bet: need at least 2 win-bots, but keep PlaceHunter EW solos
+        # Win tips = BloodlineBetty only; PlaceHunter may still post EW alone
         ph_tips = [x for x in tips if x.get("bot") == "PlaceHunter"]
-        core_tips = [x for x in tips if x.get("bot") != "PlaceHunter"]
-        no_bet = len(core_tips) < 2
+        betty_tips = [x for x in tips if x.get("bot") == "BloodlineBetty"]
+        no_bet = len(betty_tips) == 0 and len(ph_tips) == 0
         no_bet_reason = None
-        if no_bet:
-            no_bet_reason = "No clear win angle — fewer than 2 core bots cleared the bar."
-            tips = list(ph_tips)  # may still show PlaceHunter EW if it spoke
-            no_bet = len(tips) == 0  # only true empty if PH also silent
+        if len(betty_tips) == 0 and len(ph_tips) > 0:
+            no_bet_reason = None  # EW-only race card line is fine
+        elif no_bet:
+            no_bet_reason = "No tip — Betty passed and PlaceHunter saw no EW value."
 
-        # Race consensus only when real agreement (core win tips)
-        by_horse = {}
-        for tip in tips:
-            if tip.get("bot") == "PlaceHunter":
-                continue  # EW specialist does not drive win consensus bar
-            h = tip["horse"]
-            by_horse.setdefault(h, {"horse": h, "bots": [], "confs": [], "odds": tip["odds"], "types": []})
-            by_horse[h]["bots"].append(tip["bot"])
-            by_horse[h]["confs"].append(int(tip.get("conf") or 0))
-            by_horse[h]["odds"] = tip.get("odds")
-            by_horse[h]["types"].append(tip.get("type") or "win")
+        # Consensus = BloodlineBetty's tip when she speaks (sole win voice)
         consensus = None
-        if by_horse and not no_bet:
-            ranked_h = sorted(
-                by_horse.values(),
-                key=lambda v: (
-                    -len(v["bots"]),
-                    -sum(v["confs"]) / max(1, len(v["confs"])),
-                    float(v.get("odds") or 99),
-                ),
-            )
-            top = ranked_h[0]
-            n = len(top["bots"])
-            avg_c = sum(top["confs"]) / max(1, n)
-            tip_type = "ew" if top["types"].count("ew") > top["types"].count("win") else "win"
-            strength = "strong" if n >= 4 else ("solid" if n >= 3 else ("lean" if n >= 2 else "split"))
-            # Only publish consensus for solid/strong
-            if strength in ("solid", "strong") and avg_c >= 56:
-                consensus = {
-                    "horse": top["horse"],
-                    "odds": top["odds"],
-                    "bot_count": n,
-                    "avg_conf": round(avg_c, 1),
-                    "bots": top["bots"],
-                    "type": tip_type,
-                    "strength": strength,
-                }
+        if betty_tips:
+            t0 = max(betty_tips, key=lambda x: int(x.get("conf") or 0))
+            consensus = {
+                "horse": t0.get("horse"),
+                "odds": t0.get("odds"),
+                "bot_count": 1,
+                "avg_conf": t0.get("conf"),
+                "bots": ["BloodlineBetty"],
+                "type": t0.get("type") or "win",
+                "strength": "betty",
+            }
 
         races_out.append({
             "course": course or "Unknown",
@@ -1307,54 +1278,31 @@ def build_tips_for_races(d, flat_races):
             "tips": tips,
         })
 
-    # --- ONE Hot Pick of the day (best single horse, not a list) ---
-    # Rank by bot agreement, confidence, then avoid odds-on and silly longshots.
-    horse_agg = {}
+    # --- ONE Hot Pick of the day = BloodlineBetty's highest-confidence win tip ---
+    betty_day = []
     for race in races_out:
         for t in race.get("tips") or []:
-            if t.get("bot") == "PlaceHunter":
-                continue  # EW specialist does not drive the day's win hot pick
-            key = (race.get("course"), race.get("time"), t.get("horse"))
-            horse_agg.setdefault(key, {
+            if t.get("bot") != "BloodlineBetty":
+                continue
+            if (t.get("type") or "win") == "ew":
+                continue
+            odds = float(t.get("odds") or 99)
+            if odds < 2.2 or odds > 16:
+                continue
+            betty_day.append({
                 "course": race.get("course"),
                 "time": race.get("time"),
                 "name": race.get("name"),
                 "horse": t.get("horse"),
                 "odds": t.get("odds"),
-                "bots": [],
-                "confs": [],
-                "types": [],
+                "bots": ["BloodlineBetty"],
+                "bot_count": 1,
+                "avg_conf": int(t.get("conf") or 0),
+                "type": "win",
+                "score": float(t.get("conf") or 0) + max(0, 8 - abs(odds - 5.0)),
             })
-            horse_agg[key]["bots"].append(t.get("bot"))
-            horse_agg[key]["confs"].append(int(t.get("conf") or 0))
-            horse_agg[key]["types"].append(t.get("type") or "win")
-            horse_agg[key]["odds"] = t.get("odds")
-
-    candidates = []
-    for key, v in horse_agg.items():
-        n = len(v["bots"])
-        if n < 2:
-            continue
-        avg_conf = sum(v["confs"]) / max(1, n)
-        odds = float(v.get("odds") or 99)
-        if odds < 2.2 or odds > 14:
-            continue
-        # Prefer agreement + confidence; small bonus for mid prices over odds-on
-        score = n * 12 + avg_conf + max(0, 10 - abs(odds - 5.0))
-        candidates.append({
-            "course": v["course"],
-            "time": v["time"],
-            "name": v["name"],
-            "horse": v["horse"],
-            "odds": v["odds"],
-            "bots": v["bots"],
-            "bot_count": n,
-            "avg_conf": round(avg_conf, 1),
-            "type": "ew" if v["types"].count("ew") > v["types"].count("win") else "win",
-            "score": round(score, 2),
-        })
-    candidates.sort(key=lambda x: (-x["bot_count"], -x["avg_conf"], -x["score"]))
-    hot = candidates[:1]  # exactly one horse of the day (or empty if nothing qualifies)
+    betty_day.sort(key=lambda x: (-x["avg_conf"], -x["score"]))
+    hot = betty_day[:1]
 
     return {
         "date": d.isoformat(),
@@ -1362,10 +1310,12 @@ def build_tips_for_races(d, flat_races):
         "races": races_out,
         "hot_picks": hot,
         "generated_at": datetime.utcnow().isoformat() + "Z",
-        "note": "4 bots only (FormFox, HotTrainer, BloodlineBetty, DevilAdvocate). Selective no-bet; history when available.",
+        "note": "Live tipsters: BloodlineBetty (wins) + PlaceHunter (EW, 8/1–100/1). Hot Pick = Betty's best of the day.",
         "meta": {
             "history_runs": int(hist_index.get("runs") or 0),
-            "hot_pick_rules": "single horse of the day: max bots then conf; odds 2.2-14; PlaceHunter excluded",
+            "active_bots": ["BloodlineBetty", "PlaceHunter"],
+            "hot_pick_rules": "BloodlineBetty single best win tip of the day",
+            "placehunter_rules": "EW only, odds 8.0–100, field 7+, form required",
         },
     }
 
