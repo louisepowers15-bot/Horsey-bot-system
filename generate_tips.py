@@ -1,8 +1,16 @@
 #!/usr/bin/env python3
 """
-Football tip bots: 1X2 (home / draw / away) with brief reasoning + bet builder.
-First successful tips file of the day is frozen unless --force.
+Free multi-bot tips with human tipster-style reasons.
+
+Uses everything available on a free Sporting Life card:
+  form string, trainer, jockey, odds/rank, field size, going, distance,
+  surface (turf vs AW), and day-level trainer/jockey books built from the
+  full card (how busy the yard/jockey is today).
+
+Reasons vary by bot and by what data actually exists — no filler about
+empty form, and no identical sentences across bots.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -10,51 +18,37 @@ import json
 import random
 import re
 from collections import Counter, defaultdict
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
+DATA_DIR = Path(__file__).resolve().parent
+
 try:
-    import history_store
-except ImportError:
-    history_store = None
+    from history_store import load_index, lookup, horse_history_bits
+    HAS_HISTORY = True
+except Exception:
+    HAS_HISTORY = False
+    def load_index():
+        return {"runs": 0}
+    def lookup(table, *parts, default=0.12):
+        return default, 0
+    def horse_history_bits(*a, **k):
+        return []
 
-ROOT = Path(__file__).resolve().parent
-
-
-# How leagues map into site tabs
-LEAGUE_CATEGORY = {
-    "Premier League": "uk",
-    "Championship": "uk",
-    "League One": "uk",
-    "League Two": "uk",
-    "National League": "uk",
-    "Scottish Premiership": "uk",
-    "Scottish Championship": "uk",
-    "FA Cup": "cups",
-    "EFL Cup": "cups",
-    "EFL Trophy": "cups",
-    "Scottish Cup": "cups",
-    "Scottish League Cup": "cups",
-    "La Liga": "europe",
-    "Serie A": "europe",
-    "Bundesliga": "europe",
-    "Ligue 1": "europe",
-    "Eredivisie": "europe",
-    "Primeira Liga": "europe",
-    "Champions League": "uefa",
-    "Europa League": "uefa",
-    "Conference League": "uefa",
-}
-
-BOT_NAMES_1X2 = ["FormFox", "HomeStrong", "AwayHunter", "TrendSpotter"]
-BOT_GOALS = "GoalsGuru"
-BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS]
+BOT_NAMES = [
+    "BloodlineBetty",  # sole win tipster — trip + going + form
+    "PlaceHunter",     # EW only, odds 8/1+, field must fit, can pass
+]
 
 WEIGHTS = {
-    "FormFox":      {"home_form": 0.32, "away_form": 0.32, "home_adv": 0.08, "value": 0.08, "goals": 0.10, "upset": 0.10},
-    "HomeStrong":   {"home_form": 0.20, "away_form": 0.10, "home_adv": 0.42, "value": 0.08, "goals": 0.10, "upset": 0.10},
-    "AwayHunter":   {"home_form": 0.10, "away_form": 0.36, "home_adv": 0.05, "value": 0.18, "goals": 0.16, "upset": 0.15},
-    "TrendSpotter": {"home_form": 0.22, "away_form": 0.22, "home_adv": 0.10, "value": 0.26, "goals": 0.10, "upset": 0.10},
+    "BloodlineBetty": {"form": 0.20, "trend": 0.12, "trainer": 0.10, "jockey": 0.06, "combo": 0.08, "value": 0.04, "field": 0.04, "going": 0.18, "trip": 0.18},
+    "PlaceHunter":    {"form": 0.26, "trend": 0.10, "trainer": 0.10, "jockey": 0.08, "combo": 0.08, "value": 0.20, "field": 0.12, "going": 0.04, "trip": 0.02},
+}
+
+# Common UK/IRE all-weather tracks
+AW_COURSES = {
+    "newcastle", "wolverhampton", "lingfield", "chelmsford", "chelmsford city",
+    "southwell", "kempton", "dundalk",
 }
 
 
@@ -63,1196 +57,1367 @@ def parse_date(arg: str) -> date:
         return date.today()
     if arg.lower() == "tomorrow":
         return date.today() + timedelta(days=1)
-    if arg.lower() == "yesterday":
-        return date.today() - timedelta(days=1)
     return datetime.strptime(arg, "%Y-%m-%d").date()
 
 
-def parse_record(summary: str) -> dict:
-    """Parse season record string as Wins-Draws-Losses (e.g. 4-3-6 = 4 wins, 3 draws, 6 losses)."""
-    s = (summary or "").strip()
-    m = re.match(r"(\d+)\s*[-–]\s*(\d+)\s*[-–]\s*(\d+)", s)
-    if not m:
-        return {"w": 0, "d": 0, "l": 0, "n": 0, "win_pct": 0.33, "draw_pct": 0.33, "pts_pg": 1.0}
-    w, d, l = int(m.group(1)), int(m.group(2)), int(m.group(3))
-    n = w + d + l
-    if n <= 0:
-        return {"w": 0, "d": 0, "l": 0, "n": 0, "win_pct": 0.33, "draw_pct": 0.33, "pts_pg": 1.0}
-    return {
-        "w": w, "d": d, "l": l, "n": n,
-        "win_pct": w / n,
-        "draw_pct": d / n,
-        "pts_pg": (3 * w + d) / n,
-    }
+def parse_form_tokens(form: str):
+    if not form:
+        return []
+    s = str(form).strip().upper().replace("-", " ").replace("/", " ")
+    return re.findall(r"[1-9]|0|F|P|U|R|B|C|S", s)[:8]
 
 
-def parse_form_last5(form: str) -> dict:
-    """
-    Last 5 results only (most-recent first). ESPN form is usually overall, not split home/away.
-    Returns points rate, wins, unbeaten flag, string.
-    """
-    chars = re.findall(r"[WDL]", (form or "").upper())[:5]
-    if not chars:
-        return {
-            "chars": "",
-            "n": 0,
-            "wins": 0,
-            "draws": 0,
-            "losses": 0,
-            "pts": 0,
-            "pts_pg": 1.0,
-            "win_pct": 0.33,
-            "unbeaten": False,
-            "all_wins": False,
-            "score": 0.45,
-        }
-    wins = sum(1 for c in chars if c == "W")
-    draws = sum(1 for c in chars if c == "D")
-    losses = sum(1 for c in chars if c == "L")
-    pts = 3 * wins + draws
-    n = len(chars)
-    # recency-weighted score (newest counts more)
-    score = 0.0
-    weight = 0.0
-    for i, c in enumerate(chars):
-        w = 1.0 / (1.0 + i * 0.4)
-        if c == "W":
-            score += w
-        elif c == "D":
-            score += 0.45 * w
-        weight += w
-    return {
-        "chars": "".join(chars),
-        "n": n,
-        "wins": wins,
-        "draws": draws,
-        "losses": losses,
-        "pts": pts,
-        "pts_pg": pts / n,
-        "win_pct": wins / n,
-        "unbeaten": losses == 0,
-        "all_wins": wins == n and n >= 3,
-        "score": max(0.12, min(0.92, score / weight if weight else 0.45)),
-    }
+def form_metrics(form: str):
+    tokens = parse_form_tokens(form)
+    if not tokens:
+        return 0.38, 0.48
+    score = 0.30
+    for i, t in enumerate(tokens[:6]):
+        w = 1.0 - i * 0.1
+        if t == "1":
+            score += 0.12 * w
+        elif t == "2":
+            score += 0.08 * w
+        elif t == "3":
+            score += 0.05 * w
+        elif t in ("4", "5"):
+            score += 0.025 * w
+        elif t in ("F", "P", "U", "R", "B"):
+            score -= 0.07 * w
+        elif t == "0":
+            score -= 0.025 * w
+    score = max(0.15, min(0.9, score))
+
+    def half(chunk):
+        if not chunk:
+            return 0.45
+        sc = 0.38
+        for t in chunk:
+            if t == "1":
+                sc += 0.1
+            elif t in ("2", "3"):
+                sc += 0.05
+            elif t in ("F", "P", "U"):
+                sc -= 0.07
+        return max(0.2, min(0.85, sc))
+
+    trend = max(0.2, min(0.85, 0.5 + (half(tokens[:3]) - half(tokens[3:6])) * 0.75))
+    return score, trend
 
 
-def form_score_from_string(form: str) -> float:
-    return parse_form_last5(form)["score"]
-
-
-def american_to_decimal(a) -> float | None:
-    try:
-        a = float(a)
-    except (TypeError, ValueError):
+def distance_furlongs(dist: str) -> float | None:
+    if not dist:
         return None
-    if a == 0:
+    d = dist.lower().replace("½", ".5").replace("¼", ".25").replace("¾", ".75")
+    miles = 0.0
+    m = re.search(r"(\d+(?:\.\d+)?)\s*m(?:ile)?s?\b", d)
+    if m:
+        miles += float(m.group(1))
+    f = re.search(r"(\d+(?:\.\d+)?)\s*f", d)
+    if f:
+        miles += float(f.group(1)) / 8.0
+    y = re.search(r"(\d+)\s*y", d)
+    if y and not m and not f:
+        miles = float(y.group(1)) / 1760.0
+    if miles <= 0:
         return None
-    if a > 0:
-        return round(1 + a / 100.0, 2)
-    return round(1 + 100.0 / abs(a), 2)
-
-
-def normalise_odds(odds: dict | None) -> dict:
-    """Return decimal 1X2. Converts American moneylines. Does not invent 2.9 for missing sides."""
-    def to_dec(v):
-        if v is None:
-            return None
-        try:
-            x = float(v)
-        except (TypeError, ValueError):
-            return None
-        if x >= 100:
-            return round(1.0 + x / 100.0, 2)
-        if x <= -100:
-            return round(1.0 + 100.0 / abs(x), 2)
-        if x > 1.01:
-            return round(x, 2)
-        return None
-
-    if not odds or not isinstance(odds, dict):
-        return {"home": None, "draw": None, "away": None, "_est": True, "_missing": True}
-    out = {k: to_dec(odds.get(k)) for k in ("home", "draw", "away")}
-    missing = [k for k in ("home", "draw", "away") if out[k] is None]
-    out["_est"] = bool(missing)
-    out["_missing"] = bool(missing)
-    return out
-
-
-def implied_probs(dec: dict) -> dict:
-    """Implied probs from decimal odds; only home/draw/away with real prices."""
-    raw = {}
-    for k in ("home", "draw", "away"):
-        v = dec.get(k)
-        try:
-            v = float(v)
-        except (TypeError, ValueError):
-            continue
-        if v and v > 1.01:
-            raw[k] = 1.0 / v
-    if not raw:
-        return {"home": 0.34, "draw": 0.28, "away": 0.38}
-    s = sum(raw.values()) or 1.0
-    out = {k: raw.get(k, 0.0) / s for k in ("home", "draw", "away")}
-    # renormalize including zeros
-    s2 = sum(out.values()) or 1.0
-    return {k: out[k] / s2 for k in out}
-
-
-
-DERBY_PAIRS = {
-    frozenset({"liverpool", "everton"}),
-    frozenset({"man united", "man city"}),
-    frozenset({"arsenal", "tottenham"}),
-    frozenset({"arsenal", "chelsea"}),
-    frozenset({"chelsea", "tottenham"}),
-    frozenset({"newcastle", "sunderland"}),
-    frozenset({"celtic", "rangers"}),
-    frozenset({"inter", "milan"}),
-    frozenset({"roma", "lazio"}),
-    frozenset({"real madrid", "barcelona"}),
-    frozenset({"real madrid", "ath madrid"}),
-    frozenset({"barcelona", "espanol"}),
-    frozenset({"dortmund", "schalke"}),
-    frozenset({"ajax", "feyenoord"}),
-}
-
-def is_derby(home: str, away: str) -> bool:
-    try:
-        import history_store as hs
-        a, b = hs.norm(home), hs.norm(away)
-    except Exception:
-        a, b = (home or "").lower(), (away or "").lower()
-    pair = frozenset({a, b})
-    if pair in DERBY_PAIRS:
-        return True
-    # soft: same short city token
-    return False
-
-
-def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
-    """
-    Strengths from history last-5 (overall/home/away) when available,
-    else ESPN form string + season record.
-    """
-    home = match["home"]
-    away = match["away"]
-    hr = parse_record(home.get("record") or "")
-    ar = parse_record(away.get("record") or "")
-    hf = parse_form_last5(home.get("form") or "")
-    af = parse_form_last5(away.get("form") or "")
-
-    home_pack = away_pack = None
-    h2h = {"n": 0, "matches": [], "record": "0-0-0", "chars": ""}
-    if hist_matches and history_store:
-        try:
-            home_pack = history_store.team_form_pack(hist_matches, home.get("name") or "")
-            away_pack = history_store.team_form_pack(hist_matches, away.get("name") or "")
-            h2h = history_store.head_to_head(
-                hist_matches, home.get("name") or "", away.get("name") or "", limit=6
-            )
-            # Prefer venue-aware form for the side they play today
-            if home_pack and home_pack["home"]["n"] >= 2:
-                hf = {
-                    **hf,
-                    "chars": home_pack["home"]["chars"] or home_pack["overall"]["chars"],
-                    "score": 0.55 * home_pack["home"]["score"] + 0.45 * home_pack["overall"]["score"],
-                    "n": home_pack["home"]["n"],
-                    "wins": home_pack["home"]["wins"],
-                    "draws": home_pack["home"]["draws"],
-                    "losses": home_pack["home"]["losses"],
-                    "unbeaten": home_pack["home"]["unbeaten"],
-                    "all_wins": home_pack["home"]["all_wins"],
-                }
-            elif home_pack and home_pack["overall"]["n"] >= 2:
-                hf = {**hf, "chars": home_pack["overall"]["chars"], "score": home_pack["overall"]["score"],
-                      "n": home_pack["overall"]["n"], "wins": home_pack["overall"]["wins"],
-                      "draws": home_pack["overall"]["draws"], "losses": home_pack["overall"]["losses"],
-                      "unbeaten": home_pack["overall"]["unbeaten"], "all_wins": home_pack["overall"]["all_wins"]}
-            if away_pack and away_pack["away"]["n"] >= 2:
-                af = {
-                    **af,
-                    "chars": away_pack["away"]["chars"] or away_pack["overall"]["chars"],
-                    "score": 0.55 * away_pack["away"]["score"] + 0.45 * away_pack["overall"]["score"],
-                    "n": away_pack["away"]["n"],
-                    "wins": away_pack["away"]["wins"],
-                    "draws": away_pack["away"]["draws"],
-                    "losses": away_pack["away"]["losses"],
-                    "unbeaten": away_pack["away"]["unbeaten"],
-                    "all_wins": away_pack["away"]["all_wins"],
-                }
-            elif away_pack and away_pack["overall"]["n"] >= 2:
-                af = {**af, "chars": away_pack["overall"]["chars"], "score": away_pack["overall"]["score"],
-                      "n": away_pack["overall"]["n"], "wins": away_pack["overall"]["wins"],
-                      "draws": away_pack["overall"]["draws"], "losses": away_pack["overall"]["losses"],
-                      "unbeaten": away_pack["overall"]["unbeaten"], "all_wins": away_pack["overall"]["all_wins"]}
-        except Exception:
-            home_pack = away_pack = None
-
-    # Season quality matters more when we have a real sample (stops 18% sides beating 45% sides on home alone)
-    def blend(l5, rec):
-        season = 0.25 + 0.7 * rec.get("win_pct", 0.33)  # maps 0%→0.25, 50%→0.60
-        if rec.get("n", 0) >= 8:
-            season_w, form_w = 0.55, 0.45  # enough games: trust table more
-        elif rec.get("n", 0) >= 4:
-            season_w, form_w = 0.40, 0.60
-        else:
-            season_w, form_w = 0.25, 0.75
-        if l5.get("n"):
-            return form_w * l5["score"] + season_w * season
-        return season
-
-    home_str = blend(hf, hr)
-    away_str = blend(af, ar)
-
-    return {
-        "home_form": max(0.12, min(0.9, home_str)),
-        "away_form": max(0.12, min(0.9, away_str)),
-        "home_adv": 0.52,  # mild — must not override a large quality gap
-        "home_rec": hr,
-        "away_rec": ar,
-        "home_l5": hf,
-        "away_l5": af,
-        "home_hist": home_pack,
-        "away_hist": away_pack,
-        "h2h": h2h,
-        "is_derby": is_derby(home.get("name") or "", away.get("name") or ""),
-        "_hist_matches": hist_matches or [],
-        "goals": 0.5,
-    }
-
-
-
-
-
-def draw_miss_rate() -> float:
-    """Fraction of settled 1X2 tips that picked a win but finished draw."""
-    total = miss = 0
-    for path in ROOT.glob("settled-*.json"):
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        for tip in data.get("tips") or []:
-            pick = tip.get("pick")
-            if pick not in ("home", "draw", "away"):
-                continue
-            total += 1
-            if tip.get("outcome") == "draw" and pick in ("home", "away"):
-                miss += 1
-    if total < 8:
-        return 0.12  # prior: football draws are common
-    return miss / total
-
-
-def goals_tip(match: dict, factors: dict, dec_odds: dict, model_probs: dict | None, rng: random.Random) -> dict | None:
-    """
-    GoalsGuru = VALUE bot (not totals).
-    Only tips when the book price looks too long vs model chance:
-      - tight/even games with a long draw
-      - underdogs (often away) at big odds with a realistic win %
-    Skips the match if no clear value.
-    """
-    home = (match.get("home") or {}).get("name") or "Home"
-    away = (match.get("away") or {}).get("name") or "Away"
-
-    # Model probs: prefer blend from 1X2 bots; fallback from form gap
-    if model_probs and sum(model_probs.get(k, 0) for k in ("home", "draw", "away")) > 0.5:
-        probs = {k: float(model_probs.get(k) or 0) for k in ("home", "draw", "away")}
-    else:
-        hf = float(factors.get("home_form") or 0.5)
-        af = float(factors.get("away_form") or 0.5)
-        gap = hf - af
-        closeness = max(0.0, 1.0 - abs(gap) * 3.0)
-        h = 0.30 + 0.35 * hf + 0.10 * max(0.0, gap)
-        a = 0.30 + 0.35 * af + 0.10 * max(0.0, -gap)
-        d = 0.24 + 0.22 * closeness
-        tot = h + d + a
-        probs = {"home": h / tot, "draw": d / tot, "away": a / tot}
-
-    flags = value_scan(probs, dec_odds, match)
-    if not flags:
-        return None  # no value tip this match
-
-    best = flags[0]
-    pick = best["outcome"]  # home | draw | away
-    odds = float(best["odds"])
-    model_p = best["model_pct"] / 100.0
-    conf = int(round(48 + best["edge"] * 180 + min(12, (odds - 2.5) * 2)))
-    conf = max(52, min(86, conf))
-
-    labels = {
-        "home": f"{home} win",
-        "draw": "Draw",
-        "away": f"{away} win",
-    }
-    pick_label = f"{labels[pick]} @ {odds:.2f} (value)"
-
-    reason = (
-        f"GoalsGuru hunts prices that are too big, not favourites. "
-        f"{best['note']} "
-        f"Model {best['model_pct']}% vs market ~{best['implied_pct']}% — edge ~{best['edge']:.0%}. "
-        f"Only tips when the odds look longer than the real chance (long draws / underdogs)."
-    )
-    if abs(float(factors.get("home_form") or 0.5) - float(factors.get("away_form") or 0.5)) <= 0.10 and pick == "draw":
-        reason += " Form is tight, so a draw is a live outcome at a long price."
-    if pick == "away":
-        reason += f" {away} are priced as outsiders; model still gives them a realistic shot."
-    if pick == "home" and odds >= 3.5:
-        reason += f" {home} are not short; model still likes their chance more than the book."
-
-    return {
-        "bot": BOT_GOALS,
-        "pick": pick,
-        "pick_label": pick_label,
-        "market": "1X2 value",
-        "selection": labels[pick],
-        "conf": conf,
-        "odds": odds,
-        "probs": {k: round(v, 3) for k, v in probs.items()},
-        "value_flags": flags,
-        "reason": reason,
-        "kind": "value",
-        "edge": best["edge"],
-        "model_pct": best["model_pct"],
-        "implied_pct": best["implied_pct"],
-    }
-
-
-
-def value_scan(model_probs: dict, dec_odds: dict, match: dict) -> list:
-    """
-    Spot outcomes where the book price looks too long vs our model.
-    Classic edges: draws at 4.0+ when true rate ~25%, or 8–12/1 sides that win more often than 1/10.
-    Returns list of {outcome, label, model_pct, implied_pct, odds, edge, note}.
-    """
-    imp = implied_probs(dec_odds)
-    flags = []
-    home = (match.get("home") or {}).get("name") or "Home"
-    away = (match.get("away") or {}).get("name") or "Away"
-    labels = {"home": f"{home} win", "draw": "Draw", "away": f"{away} win"}
-
-    for key in ("home", "draw", "away"):
-        try:
-            odds = float(dec_odds.get(key) or 0)
-        except (TypeError, ValueError):
-            odds = 0.0
-        if odds < 1.01:
-            continue
-        model_p = float(model_probs.get(key) or 0)
-        impl_p = float(imp.get(key) or 0)
-        if model_p < 0.08:
-            continue
-        # edge in probability points and as ratio
-        edge = model_p - impl_p
-        if impl_p <= 0:
-            continue
-        ratio = model_p / impl_p
-
-        # Draw: market often underprices ~25% true rate
-        if key == "draw":
-            if odds >= 3.40 and model_p >= 0.22 and edge >= 0.04:
-                flags.append({
-                    "outcome": key,
-                    "label": labels[key],
-                    "model_pct": int(round(model_p * 100)),
-                    "implied_pct": int(round(impl_p * 100)),
-                    "odds": round(odds, 2),
-                    "edge": round(edge, 3),
-                    "note": (
-                        f"Draw at {odds:.2f} (~{impl_p:.0%} implied) but model ~{model_p:.0%}. "
-                        f"League draws land ~22–28% — this price may be long."
-                    ),
-                })
-            continue
-
-        # Long-priced sides (weaker team / underdog)
-        if odds >= 6.0 and model_p >= 0.12 and (edge >= 0.05 or ratio >= 1.35):
-            flags.append({
-                "outcome": key,
-                "label": labels[key],
-                "model_pct": int(round(model_p * 100)),
-                "implied_pct": int(round(impl_p * 100)),
-                "odds": round(odds, 2),
-                "edge": round(edge, 3),
-                "note": (
-                    f"{labels[key]} at {odds:.2f} (~{impl_p:.0%} implied) vs model ~{model_p:.0%}. "
-                    f"If that edge holds, the price is bigger than the chance."
-                ),
-            })
-        elif odds >= 4.0 and model_p >= 0.18 and edge >= 0.06:
-            flags.append({
-                "outcome": key,
-                "label": labels[key],
-                "model_pct": int(round(model_p * 100)),
-                "implied_pct": int(round(impl_p * 100)),
-                "odds": round(odds, 2),
-                "edge": round(edge, 3),
-                "note": (
-                    f"{labels[key]} at {odds:.2f} looks overpriced vs model {model_p:.0%} "
-                    f"(market ~{impl_p:.0%})."
-                ),
-            })
-
-    flags.sort(key=lambda x: -x["edge"])
-    return flags[:3]
-
-
-def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.Random) -> dict:
-    """Score home / draw / away. Draws must be reachable when sides are close."""
-    w = WEIGHTS[bot]
-    imp = implied_probs(dec_odds)
-    hf, af = factors["home_form"], factors["away_form"]
-    gap = hf - af  # +ve = home stronger
-
-    # Season draw tendency (0-1-ish)
-    hd = float((factors.get("home_draw_pct") if factors.get("home_draw_pct") is not None else 0.25) or 0.25)
-    ad = float((factors.get("away_draw_pct") if factors.get("away_draw_pct") is not None else 0.25) or 0.25)
-    draw_tend = 0.5 * (hd + ad)
-    try:
-        hs = (match.get("stats") or {}).get("home") or {}
-        aws = (match.get("stats") or {}).get("away") or {}
-        def _dp(rec):
-            parts = str(rec or "").replace("–", "-").split("-")
-            if len(parts) >= 3:
-                w, dr, l = int(parts[0]), int(parts[1]), int(parts[2])
-                n = w + dr + l
-                return (dr / n) if n else 0.25
-            return 0.25
-        hd2, ad2 = _dp(hs.get("record")), _dp(aws.get("record"))
-        draw_tend = 0.5 * (hd2 + ad2)
-    except Exception:
-        pass
-
-    # Base rates — draw starts competitive, not a residual
-    h = 0.28 + 0.36 * hf + 0.05 * factors.get("home_adv", 0.5) + 0.12 * max(0.0, gap)
-    a = 0.28 + 0.36 * af + 0.12 * max(0.0, -gap)
-    closeness = max(0.0, 1.0 - abs(gap) * 3.0)  # 1 when equal, 0 when |gap|~0.33
-    # Learn from settled: when win tips often draw, lift draw base
-    miss = draw_miss_rate()
-    d = 0.24 + 0.26 * closeness + 0.16 * draw_tend + 0.35 * miss
-
-    # Weight personality (light)
-    h += w["home_form"] * hf * 0.08 + w["home_adv"] * factors.get("home_adv", 0.5) * 0.04
-    a += w["away_form"] * af * 0.08
-    d += w["upset"] * 0.03
-
-    # Clear quality gaps still matter, but not wipe-outs for draws when mid-table clash
-    if gap <= -0.14:
-        h *= 0.86
-        a *= 1.12
-        d *= 0.92
-    elif gap >= 0.14:
-        h *= 1.12
-        a *= 0.86
-        d *= 0.92
-    elif abs(gap) <= 0.08:
-        # Toss-up / tight: draws are very live in football
-        d *= 1.22
-        h *= 0.90
-        a *= 0.90
-    elif abs(gap) <= 0.13:
-        d *= 1.12
-        h *= 0.95
-        a *= 0.95
-
-    h2h = factors.get("h2h") or {}
-    if h2h.get("n", 0) >= 2:
-        n = h2h["n"]
-        h += 0.03 * (h2h.get("wins", 0) / n)
-        a += 0.03 * (h2h.get("losses", 0) / n)
-        d += 0.06 * (h2h.get("draws", 0) / n)  # H2H draws count more for the draw
-
-    if factors.get("is_derby"):
-        d *= 1.18
-        h *= 0.94
-        a *= 0.94
-
-    # --- bot personalities ---
-    if bot == "FormFox":
-        if abs(gap) >= 0.15:
-            if gap > 0:
-                h *= 1.07
-            else:
-                a *= 1.07
-            d *= 0.92
-        elif abs(gap) <= 0.08:
-            d *= 1.12  # FormFox will call draws when form is level
-    elif bot == "HomeStrong":
-        if gap >= -0.05:
-            h *= 1.14
-            d *= 0.94
-        else:
-            h *= 0.95
-            a *= 1.05
-            # level-ish away-better games can still be draws
-            if abs(gap) <= 0.10:
-                d *= 1.06
-    elif bot == "AwayHunter":
-        a *= 1.12
-        h *= 0.94
-        if af >= hf and abs(gap) <= 0.10:
-            d *= 1.05
-        if af >= hf:
-            a *= 1.05
-    elif bot == "TrendSpotter":
-        tot = max(0.01, h + d + a)
-        ph, pd, pa = h / tot, d / tot, a / tot
-        h += max(0, ph - imp["home"]) * 0.22
-        a += max(0, pa - imp["away"]) * 0.22
-        d += max(0, pd - imp["draw"]) * 0.30  # value on draws when market short-prices a side
-        if abs(gap) <= 0.08:
-            d *= 1.10
-
-    # Market draw price high often means market sees a winner — slight fade of long draws
-    # but if both sides short, draw is live
-    if imp.get("draw", 0) >= 0.30:
-        d *= 1.06
-
-    h += rng.uniform(-0.015, 0.015)
-    d += rng.uniform(-0.015, 0.015)
-    a += rng.uniform(-0.015, 0.015)
-    total = max(0.01, h + d + a)
-    probs = {"home": h / total, "draw": d / total, "away": a / total}
-    pick = max(probs, key=probs.get)
-    conf = int(round(42 + probs[pick] * 48))
-    conf = max(44, min(84, conf))
-    return {"pick": pick, "probs": probs, "conf": conf}
-
-
-
-def outcome_label(pick: str, match: dict) -> str:
-    if pick == "home":
-        return f"{match['home']['name']} win"
-    if pick == "away":
-        return f"{match['away']['name']} win"
-    return "Draw"
-
-
-def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_odds: dict) -> str:
-    home, away = match["home"]["name"], match["away"]["name"]
-    hr, ar = factors["home_rec"], factors["away_rec"]
-    hf = factors.get("home_l5") or parse_form_last5("")
-    af = factors.get("away_l5") or parse_form_last5("")
-    league = match.get("league") or ""
-    sentences = []
-
-    openers = {
-        "FormFox": (
-            f"FormFox starts from season quality and last-5 shape, not the market. "
-            f"Here that process lands on {outcome_label(pick, match)}."
-        ),
-        "HomeStrong": (
-            f"HomeStrong only leans into home advantage when the numbers support it at {home}. "
-            f"Selection: {outcome_label(pick, match)}."
-        ),
-        "AwayHunter": (
-            f"AwayHunter asks whether {away} travel with enough away-form punch. "
-            f"Selection: {outcome_label(pick, match)}."
-        ),
-        "TrendSpotter": (
-            f"TrendSpotter weighs momentum and whether the price still has value. "
-            f"Selection: {outcome_label(pick, match)}."
-        ),
-    }
-    sentences.append(openers.get(bot, f"Selection: {outcome_label(pick, match)}."))
-
-    # Last 5 overall (primary)
-    if hf.get("n"):
-        bit = f"{home} last 5 overall: {hf['chars']} ({hf['wins']}-{hf['draws']}-{hf['losses']} in that run"
-        if hf.get("unbeaten"):
-            bit += ", unbeaten"
-        bit += ")."
-        sentences.append(bit)
-    if af.get("n"):
-        bit = f"{away} last 5 overall: {af['chars']} ({af['wins']}-{af['draws']}-{af['losses']}"
-        if af.get("unbeaten"):
-            bit += ", unbeaten"
-        bit += ")."
-        sentences.append(bit)
-
-    # Season record explained
-    if hr.get("n", 0) >= 3:
-        sentences.append(
-            f"{home} season record is {hr['w']}-{hr['d']}-{hr['l']} (wins-draws-losses overall), "
-            f"{hr['win_pct']*100:.0f}% wins, {hr['pts_pg']:.2f} pts/game."
-        )
-    if ar.get("n", 0) >= 3:
-        sentences.append(
-            f"{away} season record is {ar['w']}-{ar['d']}-{ar['l']} (W-D-L overall), "
-            f"{ar['win_pct']*100:.0f}% wins, {ar['pts_pg']:.2f} pts/game."
-        )
-
-    gap = factors["home_form"] - factors["away_form"]
-    if pick == "home":
-        sentences.append(
-            f"Recent form edges toward {home}"
-            + (f" in {league}" if league else "")
-            + f" (price about {dec_odds['home']:.2f})."
-        )
-    elif pick == "away":
-        sentences.append(
-            f"Recent form edges toward {away} away from home (price about {dec_odds['away']:.2f})."
-        )
-    else:
-        sentences.append(
-            f"Last-5 form is close (gap {gap:+.2f}), so the draw at about {dec_odds['draw']:.2f} is preferred over forcing a side."
-        )
-
-    h2h = factors.get("h2h") or {}
-    if h2h.get("n", 0) >= 1:
-        sentences.append(
-            f"H2H last {h2h['n']} (mild factor only): {h2h.get('chars') or h2h.get('record')} from {home}'s view — form still leads."
-        )
-    if factors.get("is_derby"):
-        sentences.append("Derby caution: rivalry games often ignore league form; treated as higher variance.")
-    sentences.append(f"Confidence {conf}%.")
-    return " ".join(" ".join(sentences).split())
-
-
-
-def bet_builder(
-    match: dict,
-    factors: dict,
-    consensus_pick: str,
-    dec_odds: dict,
-    conf: float,
-    goals: dict | None = None,
-) -> dict:
-    """
-    Bet builder + scoreline aligned with GoalsGuru when present.
-    Total goals leg and scoreline must not contradict Over 2.5 Yes/No.
-    """
-    home = match["home"]["name"]
-    away = match["away"]["name"]
-    legs = []
-
-    if consensus_pick == "home":
-        legs.append({"market": "Match result", "selection": f"{home} to win", "note": "Consensus 1X2"})
-    elif consensus_pick == "away":
-        legs.append({"market": "Match result", "selection": f"{away} to win", "note": "Consensus 1X2"})
-    else:
-        legs.append({"market": "Match result", "selection": "Draw", "note": "Consensus 1X2"})
-
-    goals = goals or {}
-    over_sel = (goals.get("over25") or goals.get("selection") or "").title()  # Yes/No
-    exp = float(goals.get("exp_goals") or 0) or None
-    btts_sel = (goals.get("btts") or "").title()
-    over_p = float(goals.get("over25_prob") or 0) or None
-
-    # Totals: light form proxy only (GoalsGuru is value 1X2 now, not O/U)
-    if False and goals and (goals.get("selection") or goals.get("pick_label")):
-        sel = goals.get("selection") or goals.get("pick_label")
-        exp = goals.get("exp_goals")
-        exp_h = goals.get("exp_home")
-        exp_a = goals.get("exp_away")
-        lines = goals.get("lines") or {}
-        note_bits = [f"GoalsGuru {goals.get('conf', '')}%"]
-        if exp is not None:
-            note_bits.append(f"μ~{exp:.1f}")
-        if exp_h is not None and exp_a is not None:
-            note_bits.append(f"split {exp_h:.1f}-{exp_a:.1f}")
-        for key in ("over_1.5", "over_2.5", "over_3.5"):
-            if key in lines:
-                note_bits.append(f"{key.replace('_',' ')} {lines[key].get('p',0):.0%}")
-        legs.append({
-            "market": "Total goals",
-            "selection": str(sel),
-            "note": " · ".join(note_bits),
-        })
-        # keep over_sel for scoreline logic
-        over_sel = "Yes" if float(goals.get("over25_prob") or 0) >= 0.5 else "No"
-    else:
-        if factors["home_form"] + factors["away_form"] >= 1.05:
-            over_sel = "Yes"
-            legs.append({"market": "Total goals", "selection": "Over 2.5", "note": "Form proxy"})
-        else:
-            over_sel = "No"
-            legs.append({"market": "Total goals", "selection": "Under 2.5", "note": "Form proxy"})
-    btts_sel = "Yes" if over_sel == "Yes" else "No"  # scoreline helper only, not a published leg
-
-    # Corners / cards proxies (unchanged, soft)
-    if factors["home_form"] + factors["away_form"] >= 1.0:
-        legs.append({"market": "Total corners", "selection": "Over 9.5", "note": "Proxy only — free feed has no corner averages yet"})
-    else:
-        legs.append({"market": "Total corners", "selection": "Under 10.5", "note": "Proxy only — free feed has no corner averages yet"})
-    # Cards: yellow averages + derby/tight uplift
-    yh = (factors.get("yellow_home_avg") or 0) or 0
-    ya = (factors.get("yellow_away_avg") or 0) or 0
-    base_yc = yh + ya
-    card_note_bits = []
-    if yh or ya:
-        card_note_bits.append(f"L5 yellow avg H {yh:.1f} + A {ya:.1f} = {base_yc:.1f}")
-    uplift = 0.0
-    if factors.get("is_derby"):
-        uplift += 1.0
-        card_note_bits.append("DERBY — expect extra bookings")
-    gap = abs(factors.get("home_form", 0.5) - factors.get("away_form", 0.5))
-    if gap < 0.10:
-        uplift += 0.6
-        card_note_bits.append("tight game — more fouls/cards likely")
-    proj = base_yc + uplift if base_yc else (3.5 + uplift)
-    if proj >= 4.0 or factors.get("is_derby") or gap < 0.10:
-        legs.append({
-            "market": "Total cards",
-            "selection": "Over 3.5" if proj < 4.8 else "Over 4.5",
-            "note": "; ".join(card_note_bits) or "Card model",
-        })
-    else:
-        legs.append({
-            "market": "Total cards",
-            "selection": "Under 4.5",
-            "note": "; ".join(card_note_bits) or "Lower card profile",
-        })
-
-    # Scoreline consistent with 1X2 + Over/Under 2.5 + BTTS
-    gap = factors["home_form"] - factors["away_form"]
-    high = over_sel == "Yes"  # need 3+ goals
-    btts_yes = btts_sel == "Yes"
-
-    if consensus_pick == "draw":
-        if high and btts_yes:
-            scoreline = "2-2"
-        elif high:
-            scoreline = "2-1"  # still 3 goals, slight lean home in scoreline only as illustration
-        elif btts_yes:
-            scoreline = "1-1"
-        else:
-            scoreline = "0-0"
-    elif consensus_pick == "home":
-        if high and btts_yes:
-            scoreline = "2-1"
-        elif high and not btts_yes:
-            scoreline = "3-0" if gap >= 0.12 else "2-0"
-        elif not high and btts_yes:
-            scoreline = "1-1"  # 2 goals — under 2.5 still; prefer tight home lean via 1X2
-            # under 2.5 + BTTS yes max is 1-1
-        else:
-            scoreline = "1-0" if gap < 0.12 else "2-0"
-            # if 2-0 and under 2.5 required: 2 goals is under 2.5 OK
-            if high is False and scoreline == "2-0":
-                pass  # 2 goals = under 2.5
-    else:  # away
-        if high and btts_yes:
-            scoreline = "1-2"
-        elif high and not btts_yes:
-            scoreline = "0-3" if gap <= -0.12 else "0-2"
-            if scoreline == "0-2" and high:
-                scoreline = "0-3"  # need 3+ for over
-        elif not high and btts_yes:
-            scoreline = "1-1"
-        else:
-            scoreline = "0-1" if gap > -0.12 else "0-2"
-
-    # Final safety: force scoreline total to match over_sel
-    def goals_in(sl: str) -> int:
-        try:
-            a, b = sl.split("-")
-            return int(a) + int(b)
-        except Exception:
-            return 0
-
-    tg = goals_in(scoreline)
-    if over_sel == "Yes" and tg < 3:
-        # bump to 3+ preserving winner
-        if consensus_pick == "home":
-            scoreline = "2-1" if btts_yes else "3-0"
-        elif consensus_pick == "away":
-            scoreline = "1-2" if btts_yes else "0-3"
-        else:
-            scoreline = "2-2" if btts_yes else "2-1"
-    if over_sel == "No" and tg >= 3:
-        if consensus_pick == "home":
-            scoreline = "1-1" if btts_yes else "1-0"
-        elif consensus_pick == "away":
-            scoreline = "1-1" if btts_yes else "0-1"
-        else:
-            scoreline = "1-1" if btts_yes else "0-0"
-
-    safer = None
-    if consensus_pick == "home":
-        safer = f"{home} win or draw (1X)"
-    elif consensus_pick == "away":
-        safer = f"{away} win or draw (X2)"
-    else:
-        safer = "Draw or under 3.5 goals"
-
-    return {
-        "legs": legs + ([{"market": "Scoreline", "selection": scoreline, "note": "Model scoreline"}] if scoreline else []),
-        "scoreline": scoreline,
-        "safer": safer,
-        "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice.",
-    }
-
-
-
-def match_stats(match: dict, factors: dict) -> dict:
-    """
-    Display:
-      Home: last 5 home form + stats, last 3 overall form + stats
-      Away: last 5 away form + stats, last 3 overall form + stats
-      Season W-D-L + win %, optional league position, streak flags
-    """
-    hr, ar = factors["home_rec"], factors["away_rec"]
-    home, away = match["home"], match["away"]
-    hh = factors.get("home_hist")
-    ah = factors.get("away_hist")
-    league = match.get("league") or ""
-
-    def pack(team, rec, hist, espn_form, side: str):
-        base = {
-            "name": team.get("name"),
-            "side": side,
-            "record": team.get("record") or f"{rec.get('w',0)}-{rec.get('d',0)}-{rec.get('l',0)}",
-            "wins": rec.get("w", 0), "draws": rec.get("d", 0), "losses": rec.get("l", 0),
-            "win_pct": round(100 * rec.get("win_pct", 0), 1),
-            "overall_form_last3": "—", "overall_form_last3_record": "—",
-            "venue_form_last5": "—", "venue_form_record": "—",
-            "venue_form_label": "Last 5 at home" if side == "home" else "Last 5 away",
-            "l3_gf": None, "l3_ga": None, "l3_cs": None,
-            "venue_l5_gf": None, "venue_l5_ga": None, "venue_l5_cs": None,
-            "overall3_matches": [], "venue_matches": [],
-            "position": None, "position_label": None,
-            "streaks": {}, "streaks_venue": {}, "flags": [],
-            "btts_last3": None, "btts_last5": None, "btts_last10": None,
-            "btts_venue_last5": None,
-            "yellow_l5_avg": None,
-            "yellow_venue_l5_avg": None,
-            "note": "",
-        }
-        if not hist or hist.get("played", 0) <= 0:
-            l5 = parse_form_last5(espn_form or team.get("form") or "")
-            base["overall_form_last3"] = (l5.get("chars") or "—")[-3:] if l5.get("chars") else "—"
-            return base
-
-        o3 = hist.get("overall3") or {}
-        venue_key = "home" if side == "home" else "away"
-        v = hist.get(venue_key) or {}
-        g3 = hist.get("goals_last3") or {}
-        vg5 = hist.get("goals_home_last5" if side == "home" else "goals_away_last5") or {}
-        base.update({
-            "overall_form_last3": o3.get("chars") or "—",
-            "overall_form_last3_record": o3.get("record") or "—",
-            "venue_form_last5": v.get("chars") or "—",
-            "venue_form_record": v.get("record") or "—",
-            "overall3_matches": o3.get("matches") or [],
-            "overall5_matches": (hist.get("overall") or {}).get("matches") or [],
-            "venue_matches": v.get("matches") or [],
-            "l3_gf": g3.get("gf"), "l3_ga": g3.get("ga"), "l3_cs": g3.get("clean_sheets"),
-            "venue_l5_gf": vg5.get("gf"), "venue_l5_ga": vg5.get("ga"), "venue_l5_cs": vg5.get("clean_sheets"),
-            "streaks": hist.get("streaks") or {},
-            "streaks_venue": hist.get("streaks_home" if side == "home" else "streaks_away") or {},
-            "flags": hist.get("flags") or [],
-            "btts_last3": hist.get("btts_last3"),
-            "btts_last5": hist.get("btts_last5"),
-            "btts_last10": hist.get("btts_last10"),
-            "btts_venue_last5": hist.get("btts_home_last5" if side == "home" else "btts_away_last5"),
-            "yellow_l5_avg": (hist.get("yellow_last5") or {}).get("avg"),
-            "yellow_venue_l5_avg": (hist.get("yellow_home_last5" if side == "home" else "yellow_away_last5") or {}).get("avg"),
-        })
-        # position from history if available
-        if history_store and factors.get("_hist_matches") is not None:
+    return miles * 8.0  # furlongs
+
+
+def trip_label(dist: str) -> str:
+    f = distance_furlongs(dist)
+    if f is None:
+        return (dist or "").strip()
+    if f < 6.5:
+        return f"sprint ({dist.strip()})"
+    if f < 9.5:
+        return f"mile trip ({dist.strip()})"
+    if f < 12.5:
+        return f"middle distance ({dist.strip()})"
+    if f < 16:
+        return f"staying trip ({dist.strip()})"
+    return f"marathon trip ({dist.strip()})"
+
+
+
+def race_code_from_name(race_name: str) -> str:
+    n = (race_name or "").lower()
+    if re.search(r"\bchase\b|\bsteeplechase\b", n):
+        return "chase"
+    if re.search(r"\bhurdle\b|\bhurdles\b", n):
+        return "hurdle"
+    if re.search(r"\bbumper\b|\bn\.?h\.?\s*flat\b|\bnational hunt flat\b", n):
+        return "nh_flat"
+    if re.search(r"\b(nursery|group\s*[123]|listed stake)\b", n):
+        return "flat"
+    return "unknown"
+
+
+def surface_from(course: str, going: str) -> str:
+    g = (going or "").lower()
+    c = (course or "").lower().strip()
+    if any(x in g for x in ("standard", "polytrack", "tapeta", "fibresand", "dirt", "all weather", "all-weather")):
+        return "AW"
+    if c in AW_COURSES:
+        # Kempton/Lingfield can be turf jumps; prefer going when present
+        if g and any(x in g for x in ("good", "soft", "firm", "heavy", "yielding", "yielding")):
+            if "standard" not in g:
+                return "turf"
+        return "AW"
+    if g:
+        return "turf"
+    return "unknown"
+
+
+def going_family(going: str) -> str:
+    g = (going or "").lower()
+    if not g:
+        return ""
+    if "heavy" in g or "soft" in g or "yielding" in g:
+        return "softish"
+    if "firm" in g or "hard" in g:
+        return "quick"
+    if "standard" in g or "poly" in g or "tapeta" in g:
+        return "AW"
+    if "good" in g:
+        return "good"
+    return g[:20]
+
+
+def norm_name(s: str) -> str:
+    return re.sub(r"\s+", " ", (s or "").strip().lower())
+
+
+def build_day_books(flat_races: list[dict]) -> dict:
+    """Aggregate today's card: trainer/jockey volume and mean odds."""
+    trainers = defaultdict(lambda: {"n": 0, "odds": [], "courses": set()})
+    jockeys = defaultdict(lambda: {"n": 0, "odds": [], "courses": set()})
+    combos = defaultdict(lambda: {"n": 0, "odds": []})
+
+    for race in flat_races:
+        course = race.get("course") or ""
+        for r in race.get("runners") or []:
+            t = norm_name(r.get("trainer") or "")
+            j = norm_name(r.get("jockey") or "")
             try:
-                pos = history_store.league_position_estimate(
-                    factors["_hist_matches"], team.get("name") or "", league
-                )
-                if pos:
-                    base["position"] = pos.get("position")
-                    base["position_label"] = pos.get("label")
-                    base["position_band"] = pos.get("band")
+                o = float(r.get("odds") or 0) or 0
             except Exception:
-                pass
-        return base
+                o = 0
+            if t:
+                trainers[t]["n"] += 1
+                if o:
+                    trainers[t]["odds"].append(o)
+                trainers[t]["courses"].add(course)
+            if j:
+                jockeys[j]["n"] += 1
+                if o:
+                    jockeys[j]["odds"].append(o)
+                jockeys[j]["courses"].add(course)
+            if t and j:
+                combos[(j, t)]["n"] += 1
+                if o:
+                    combos[(j, t)]["odds"].append(o)
 
-    h2h = factors.get("h2h") or {"n": 0, "matches": [], "record": "—", "chars": ""}
+    def pack(d):
+        out = {}
+        for k, v in d.items():
+            odds = v["odds"]
+            out[k] = {
+                "n": v["n"],
+                "avg_odds": round(sum(odds) / len(odds), 2) if odds else None,
+                "courses": len(v.get("courses") or []),
+            }
+        return out
+
     return {
-        "home": pack(home, hr, hh, home.get("form"), "home"),
-        "away": pack(away, ar, ah, away.get("form"), "away"),
-        "h2h": {
-            "n": h2h.get("n", 0),
-            "record": h2h.get("record") or "—",
-            "chars": h2h.get("chars") or "",
-            "label": f"H2H (from {home.get('name')} view)",
-            "matches": h2h.get("matches") or [],
+        "trainers": pack(trainers),
+        "jockeys": pack(jockeys),
+        "combos": {
+            f"{j}|{t}": {"n": v["n"], "avg_odds": round(sum(v["odds"]) / len(v["odds"]), 2) if v["odds"] else None}
+            for (j, t), v in combos.items()
         },
-        "is_derby": bool(factors.get("is_derby")),
-        "card_flags": (
-            (["DERBY — expect more cards"] if factors.get("is_derby") else [])
-            + ([f"Home ~{(factors.get('yellow_home_avg') or factors.get('yellow_home_overall') or 0):.1f} yellows/game L5"]
-               if (factors.get("yellow_home_avg") or factors.get("yellow_home_overall")) else [])
-            + ([f"Away ~{(factors.get('yellow_away_avg') or factors.get('yellow_away_overall') or 0):.1f} yellows/game L5"]
-               if (factors.get("yellow_away_avg") or factors.get("yellow_away_overall")) else [])
-            + (["Tight matchup — cards often rise"] if abs(factors.get("home_form",0.5)-factors.get("away_form",0.5)) < 0.10 else [])
-        ),
     }
 
 
-
-def build_tips(d: date, fixtures: dict) -> dict:
-    leagues_out = []
-    hot = []
-    hist_matches = []
-    if history_store:
+def enrich(runner, field_size, all_odds, going, distance, course, day_books):
+    r = dict(runner)
+    odds = max(1.15, float(r.get("odds") or 10.0))
+    r["odds"] = odds
+    form = str(r.get("form") or "").strip()
+    fscore, trend = form_metrics(form)
+    if r.get("form_score"):
         try:
-            hist_matches = history_store.load_matches()
-            print(f"  history: {len(hist_matches)} past matches")
-        except Exception as e:
-            print(f"  history load failed: {e}")
-    for lg in fixtures.get("leagues") or []:
-        matches_out = []
-        for match in lg.get("matches") or []:
-            # skip finished if you only want previews — still tip pre-match
-            if (match.get("status") or "").lower() in ("post", "final"):
-                # still show but flag
-                pass
-            dec = normalise_odds(match.get("odds"))
-            factors = score_match_sides(match, hist_matches)
-            rng = random.Random(f"{d}|{match.get('id')}|{match.get('name')}")
-            tips = []
-            tips_1x2 = []
-            for bot in BOT_NAMES_1X2:
-                res = bot_pick(bot, match, factors, dec, rng)
-                tips_1x2.append({
-                    "bot": bot,
-                    "pick": res["pick"],
-                    "pick_label": outcome_label(res["pick"], match),
-                    "conf": res["conf"],
-                    "odds": dec.get(res["pick"]),
-                    "probs": {k: round(v, 3) for k, v in res["probs"].items()},
-                    "reason": reason_for(bot, match, factors, res["pick"], res["conf"], dec),
-                    "kind": "1x2",
-                })
-            # Blend 1X2 bot probs for value model
-            blend = {"home": 0.0, "draw": 0.0, "away": 0.0}
-            for t in tips_1x2:
-                for k in blend:
-                    blend[k] += float((t.get("probs") or {}).get(k) or 0)
-            n_bots = max(1, len(tips_1x2))
-            blend = {k: v / n_bots for k, v in blend.items()}
-            value_flags = value_scan(blend, dec, match)
-            goals = goals_tip(match, factors, dec, blend, rng)
-            tips = tips_1x2 + ([goals] if goals else [])
-            counts = Counter(t["pick"] for t in tips_1x2)
-            top_pick, n = counts.most_common(1)[0]
-            avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
-            strength = "strong" if n >= 4 else ("solid" if n >= 3 and avg_conf >= 62 else ("lean" if n >= 3 else "split"))
-            # Horse-style selectivity: skip thin edges / short prices as singles
-            top_odds = float(dec.get(top_pick) or 99)
-            skip_reason = None
-            if n < 3 or strength == "split":
-                skip_reason = "bots split — no forced tip"
-            elif avg_conf < 58:
-                skip_reason = "confidence too low — skip"
-            # short odds intentionally NOT skipped — user decides
-            tippable = skip_reason is None
-            odds_raw = match.get("odds")
-            odds_est = not odds_raw or not any(
-                (odds_raw or {}).get(k) for k in ("home", "draw", "away")
-            ) if isinstance(odds_raw, dict) else not odds_raw
-            consensus = {
-                "pick": top_pick if tippable else None,
-                "pick_label": outcome_label(top_pick, match) if tippable else (skip_reason or "No tip — too tight"),
-                "bot_count": n,
-                "avg_conf": round(avg_conf, 1),
-                "strength": strength if tippable else "skip",
-                "odds_est": bool(odds_est),
-                "bots": [t["bot"] for t in tips if t["pick"] == top_pick] if tippable else [],
-                "odds": dec.get(top_pick) if tippable else None,
-                "tippable": tippable,
-            }
-            bb = bet_builder(match, factors, top_pick, dec, avg_conf, goals=goals or {}) if tippable else {
-                "legs": [],
-                "scoreline": None,
-                "safer_alternative": None,
-                "disclaimer": "No builder — match skipped as too tight for a tip.",
-            }
-            stats = match_stats(match, factors)
-            for t in tips:
-                t["stars"] = counts[t["pick"]]
-            matches_out.append({
-                "id": match.get("id"),
-                "name": match.get("name"),
-                "kickoff": match.get("kickoff"),
-                "kickoff_iso": match.get("kickoff_iso"),
-                "status": match.get("status"),
-                "venue": match.get("venue"),
-                "home": match["home"],
-                "away": match["away"],
-                "odds": dec,
-                "consensus": consensus,
-                "bet_builder": bb,
-                "stats": stats,
-                "tippable": tippable,
-                "value_flags": value_flags,
-                "tips": tips if tippable else [],
-            })
-            if tippable:
-                hot.append({
-                    "league": lg["name"],
-                    "category": LEAGUE_CATEGORY.get(lg["name"], "europe"),
-                    "match": match["name"],
-                    "kickoff": match.get("kickoff"),
-                    "pick": top_pick,
-                    "pick_label": consensus["pick_label"],
-                    "bot_count": n,
-                    "avg_conf": consensus["avg_conf"],
-                    "odds": consensus["odds"],
-                    "strength": strength,
-                    "scoreline": bb.get("scoreline"),
-                })
-        if matches_out:
-            leagues_out.append({
-                "name": lg["name"],
-                "code": lg.get("code"),
-                "region": lg.get("region"),
-                "category": LEAGUE_CATEGORY.get(lg["name"], "europe"),
-                "priority": lg.get("priority", 99),
-                "matches": matches_out,
-                "tipped_count": sum(1 for m in matches_out if m.get("tippable")),
-            })
-    hot.sort(key=lambda x: (-x["bot_count"], -x["avg_conf"]))
-    ranked = hot[:]  # consensus list, best-first
+            fscore = max(fscore, float(r["form_score"]) * 0.75)
+        except Exception:
+            pass
+    r["_form"] = fscore
+    r["_trend"] = trend
+    r["_form_raw"] = form
 
-    def _leg(h, default_odds=2.2):
-        o = float(h.get("odds") or 0)
-        if o <= 1:
-            o = default_odds
-        return {
-            "match": h.get("match"),
-            "league": h.get("league"),
-            "kickoff": h.get("kickoff"),
-            "pick_label": h.get("pick_label"),
-            "odds": h.get("odds") or o,
-            "avg_conf": h.get("avg_conf"),
-            "bot_count": h.get("bot_count"),
-        }
+    # Weight (today vs last win when available)
+    r["_weight"] = str(r.get("weight") or "").strip()
+    try:
+        r["_weight_lbs"] = float(r["weight_lbs"]) if r.get("weight_lbs") is not None else None
+    except Exception:
+        r["_weight_lbs"] = None
+    try:
+        r["_last_win_weight_lbs"] = float(r["last_win_weight_lbs"]) if r.get("last_win_weight_lbs") is not None else None
+    except Exception:
+        r["_last_win_weight_lbs"] = None
+    try:
+        r["_weight_delta_lbs"] = float(r["weight_delta_lbs"]) if r.get("weight_delta_lbs") is not None else None
+    except Exception:
+        r["_weight_delta_lbs"] = None
+    r["_previous_results"] = r.get("previous_results") or []
+    r["_headgear"] = str(r.get("headgear") or "").strip()
+    try:
+        r["_days_off"] = int(r["days_off"]) if r.get("days_off") is not None else None
+    except Exception:
+        r["_days_off"] = None
+    try:
+        r["_age"] = int(r["age"]) if r.get("age") is not None else None
+    except Exception:
+        r["_age"] = None
+    try:
+        r["_or"] = int(r["official_rating"]) if r.get("official_rating") is not None else None
+    except Exception:
+        r["_or"] = None
 
-    def _combined(legs):
-        p = 1.0
-        for leg in legs:
-            o = float(leg.get("odds") or 0)
-            if o <= 1:
-                o = 2.2
-            p *= o
-        confs = [float(x.get("avg_conf") or 0) for x in legs]
-        return round(p, 2), round(sum(confs) / max(1, len(confs)), 1)
+    # Race class today vs recent runs (1 = top, 7 = bottom)
+    today_class = r.get("_race_class")
+    if today_class is None:
+        today_class = parse_race_class(r.get("race_class"), str(r.get("_race_name") or ""))
+    try:
+        today_class = int(today_class) if today_class is not None else None
+    except (TypeError, ValueError):
+        today_class = None
+    tc, recent_c, move = class_move(today_class, r.get("_previous_results") or [])
+    r["_race_class"] = tc
+    r["_recent_class"] = recent_c
+    r["_class_move"] = move  # up | down | similar | ""
 
-    hot_picks = ranked[:1]
+    # Carrying more than last winning weight is a real negative, especially over longer trips
+    delta = r["_weight_delta_lbs"]
+    furlongs = r.get("_furlongs")  # may not be set yet
 
-    # --- 1 single, 1 double, 1 treble ---
-    singles, doubles, trebles = [], [], []
-    if ranked:
-        singles = [{**ranked[0], "stake_label": "£1 win", "kind": "single"}]
+    trainer = (r.get("trainer") or "").strip()
+    jockey = (r.get("jockey") or "").strip()
+    tn, jn = norm_name(trainer), norm_name(jockey)
 
-    if len(ranked) >= 2:
-        a, b = ranked[0], ranked[1]
-        legs = [_leg(a), _leg(b)]
-        comb, avg_c = _combined(legs)
-        doubles = [{
-            "kind": "double",
-            "legs": legs,
-            "combined_odds": comb,
-            "avg_conf": avg_c,
-            "bot_agree": min(int(a.get("bot_count") or 0), int(b.get("bot_count") or 0)),
-        }]
-        double_matches = {a.get("match"), b.get("match")}
+    # Base connection scores from card fields + day book strength
+    t_base = float(r.get("trainer_score") or (0.52 if trainer else 0.4))
+    j_base = float(r.get("jockey_score") or (0.52 if jockey else 0.4))
+    t_day = day_books.get("trainers", {}).get(tn) or {}
+    j_day = day_books.get("jockeys", {}).get(jn) or {}
+    c_day = day_books.get("combos", {}).get(f"{jn}|{tn}") or {}
+
+    # Busy credible books on the day nudge scores up slightly
+    if t_day.get("n", 0) >= 3:
+        t_base = min(0.82, t_base + 0.06)
+    if j_day.get("n", 0) >= 3:
+        j_base = min(0.82, j_base + 0.05)
+    if c_day.get("n", 0) >= 2:
+        combo = min(0.85, (t_base + j_base) / 2 + 0.12)
     else:
-        double_matches = set()
+        combo = min(0.8, (t_base + j_base) / 2 + (0.06 if (trainer and jockey) else 0.0))
 
-    if len(ranked) >= 3:
-        # Treble: 3 legs that do NOT include both double legs.
-        # Prefer top tip + next two that aren't the double's second leg,
-        # or three legs avoiding the double pair entirely when possible.
-        treble_pick = None
-        # Strategy: take best available 3 where not both double matches appear
-        from itertools import combinations
-        for combo in combinations(ranked[:12], 3):
-            names = {x.get("match") for x in combo}
-            if double_matches and double_matches.issubset(names):
-                continue  # would reuse entire double
-            treble_pick = combo
-            break
-        if treble_pick is None and len(ranked) >= 3:
-            # fallback: top + 3rd + 4th (skip 2nd if that was double partner)
-            pool = [ranked[0]] + ranked[2:5]
-            if len(pool) >= 3:
-                treble_pick = tuple(pool[:3])
-        if treble_pick:
-            legs = [_leg(x) for x in treble_pick]
-            comb, avg_c = _combined(legs)
-            trebles = [{
-                "kind": "treble",
-                "legs": legs,
-                "combined_odds": comb,
-                "avg_conf": avg_c,
-                "bot_agree": min(int(x.get("bot_count") or 0) for x in treble_pick),
-                "note": "Does not use both legs from today's double",
-            }]
+    r["_trainer"] = t_base
+    r["_jockey"] = j_base
+    r["_combo"] = combo
+    r["_t_day_n"] = int(t_day.get("n") or 0)
+    r["_j_day_n"] = int(j_day.get("n") or 0)
+    r["_c_day_n"] = int(c_day.get("n") or 0)
 
-    multi = {
-        "single": singles[0] if singles else None,
-        "double": doubles[0] if doubles else None,
-        "treble": trebles[0] if trebles else None,
-    }
+    implied = 1.0 / odds
+    edge = r["_form"] - implied
+    r["_value"] = max(0.08, min(0.85, 0.42 + edge * 0.85))
+    if odds >= 15:
+        r["_value"] *= 0.55 if r["_form"] < 0.55 else 0.85
+    if odds >= 25:
+        r["_value"] *= 0.5 if r["_form"] < 0.6 else 0.75
 
-    return {
-        "date": d.isoformat(),
-        "generated_at": datetime.now(timezone.utc).isoformat(),
-        "frozen": True,
-        "leagues": leagues_out,
-        "hot_picks": hot_picks,
-        "singles": singles,
-        "doubles": doubles,
-        "trebles": trebles,
-        "multi": multi,
-        "meta": {
-            "bots": BOT_NAMES,
-            "freeze_policy": "first_write_wins",
-            "note": "4×1X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice.",
-        },
-    }
+    if field_size >= 11 and 4.5 <= odds <= 12:
+        r["_field"] = 0.62
+    elif field_size <= 4:
+        r["_field"] = 0.58 if r["_form"] >= 0.5 else 0.34
+    else:
+        r["_field"] = 0.5
+
+    surface = surface_from(course, going)
+    gf = going_family(going)
+    # Soft preference signals from surface match — free proxy only
+    r["_surface"] = surface
+    r["_code"] = "unknown"
+    r["_going_family"] = gf
+    r["_going"] = 0.56 if gf in ("good", "AW") else (0.53 if gf else 0.5)
+    r["_trip"] = 0.54 if distance else 0.5
+    r["_going_txt"] = going or ""
+    r["_trip_txt"] = distance or ""
+    r["_trip_label"] = trip_label(distance) if distance else ""
+    r["_course"] = course or ""
+    r["_furlongs"] = distance_furlongs(distance)
+
+    # Apply weight penalty/bonus once we know trip length
+    delta = r.get("_weight_delta_lbs")
+    fur = r.get("_furlongs")
+    if delta is not None:
+        # +7lb over a staying trip hurts more than over a sprint
+        scale = 0.012
+        if fur and fur >= 16:
+            scale = 0.02
+        elif fur and fur >= 12:
+            scale = 0.016
+        elif fur and fur < 8:
+            scale = 0.008
+        # delta positive = carries more than last win
+        r["_form"] = max(0.12, min(0.92, r["_form"] - delta * scale))
+        if delta <= -3:
+            r["_form"] = min(0.92, r["_form"] + 0.03)  # nice drop in weight
+
+    # Past runs surface/code hints from previous_results on the card
+    prev = r.get("_previous_results") or []
+    aw_runs = sum(1 for p in prev if any(x in str(p.get("going") or "").lower() for x in ("st", "standard", "aw"))
+                  or "aw" in str(p.get("course") or "").lower())
+    turf_runs = sum(1 for p in prev if p.get("going") and not any(
+        x in str(p.get("going") or "").lower() for x in ("st", "standard", "aw")))
+    r["_prev_aw_runs"] = aw_runs
+    r["_prev_turf_runs"] = turf_runs
+
+    # Freshness / absence
+    days = r.get("_days_off")
+    if days is not None:
+        if 14 <= days <= 45:
+            r["_form"] = min(0.92, r["_form"] + 0.02)  # typical spacing
+        elif days > 180:
+            r["_form"] = max(0.12, r["_form"] - 0.06)  # long absence caution
+        elif days > 100:
+            r["_form"] = max(0.12, r["_form"] - 0.03)
+        elif days < 7:
+            r["_form"] = max(0.12, r["_form"] - 0.02)  # very quick reappearance
+
+    # First-time headgear is information, not automatically good
+    hg = (r.get("_headgear") or "").lower()
+    if hg and any(x in hg for x in ("blinker", "hood", "visor", "tongue", "cheek")):
+        r["_has_headgear"] = True
+    else:
+        r["_has_headgear"] = False
+
+    sorted_odds = sorted(all_odds)
+    try:
+        r["_rank"] = sorted_odds.index(odds) + 1
+    except ValueError:
+        r["_rank"] = max(1, len(sorted_odds) // 2)
+    return r
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--date", default="today")
-    ap.add_argument("--force", action="store_true")
-    ap.add_argument("--weekly", action="store_true", help="Weekly provisional tips (not settled to leaderboard)")
-    args = ap.parse_args()
-    d = parse_date(args.date)
-    out = ROOT / f"tips-{d.isoformat()}.json"
-    if out.exists() and not args.force:
+
+def parse_race_class(value, race_name: str = "") -> int | None:
+    """UK/IRE class 1 (top) .. 7 (bottom). Group/Listed -> 1."""
+    if value is not None and str(value).strip() != "":
+        s = str(value).strip()
         try:
-            existing = json.loads(out.read_text(encoding="utf-8"))
-            n = sum(len(lg.get("matches") or []) for lg in existing.get("leagues") or [])
-            if n > 0:
-                print(f"SKIP: {out.name} already has {n} matches — frozen. Use --force to overwrite.")
-                return
+            n = int(re.sub(r"[^0-9]", "", str(s)) or 0)
+            if 1 <= n <= 7:
+                return n
+        except ValueError:
+            pass
+        low = s.lower()
+        if any(x in low for x in ("group 1", "group 2", "group 3", "grade 1", "grade 2", "grade 3", "listed")):
+            return 1
+    n = race_name or ""
+    m = re.search(r"\bclass\s*([1-7])\b", n, re.I)
+    if m:
+        return int(m.group(1))
+    low = n.lower()
+    if re.search(r"\b(group|grade)\s*[123]\b|\blisted\b", low):
+        return 1
+    return None
+
+
+def class_move(today: int | None, previous: list) -> tuple:
+    """(today_class, typical_recent_class, label) label in up|down|similar|''."""
+    if today is None:
+        return None, None, ""
+    recent = []
+    for p in previous or []:
+        if not isinstance(p, dict):
+            continue
+        c = p.get("race_class")
+        if c is None:
+            c = parse_race_class(None, str(p.get("race_name") or ""))
+        try:
+            c = int(c) if c is not None else None
+        except (TypeError, ValueError):
+            c = None
+        if c is not None and 1 <= c <= 7:
+            recent.append(c)
+    if not recent:
+        return today, None, ""
+    sample = recent[:4]
+    mid = sorted(sample)[len(sample) // 2]
+    delta = mid - today  # +ve => tougher today
+    if delta >= 2:
+        return today, mid, "up"
+    if delta <= -2:
+        return today, mid, "down"
+    return today, mid, "similar"
+
+
+def score_bot(bot, r, rng):
+    w = WEIGHTS[bot]
+    s = (
+        w["form"] * r["_form"]
+        + w["trend"] * r["_trend"]
+        + w["trainer"] * r["_trainer"]
+        + w["jockey"] * r["_jockey"]
+        + w["combo"] * r["_combo"]
+        + w["value"] * r["_value"]
+        + w["field"] * r["_field"]
+        + w["going"] * r["_going"]
+        + w["trip"] * r["_trip"]
+    )
+    if r["_rank"] <= 2 and r["_form"] >= 0.55:
+        s += 0.035
+    if r.get("_rank") == 1 and r["_form"] >= 0.60:
+        s += 0.02
+    # Punish short prices with soft form (market fav we don't trust)
+    if r.get("_rank") == 1 and r["_form"] < 0.48:
+        s -= 0.06
+    if r.get("_rank") == 1 and float(r.get("odds") or 99) <= 2.5 and r["_form"] < 0.55:
+        s -= 0.04
+    # Longshot tax unless form is strong
+    if float(r.get("odds") or 99) >= 12 and r["_form"] < 0.60:
+        s -= 0.05
+
+    # --- History rates (hard factors when samples exist) ---
+    # enrich may set _hist_trainer_course, _hist_combo, _hist_going, _hist_trip, _hist_n_*
+    def _hr(key, nkey, weight=0.08, min_n=4):
+        nonlocal s
+        n = int(r.get(nkey) or 0)
+        rate = r.get(key)
+        if rate is None or n < min_n:
+            return
+        # rate is win rate ~0.05-0.35; centre around 0.12
+        s += weight * (float(rate) - 0.12)
+
+    _hr("_hist_tc_rate", "_hist_tc_n", weight=0.10, min_n=4)
+    _hr("_hist_combo_rate", "_hist_combo_n", weight=0.08, min_n=4)
+    _hr("_hist_going_rate", "_hist_going_n", weight=0.07, min_n=3)
+    _hr("_hist_trip_rate", "_hist_trip_n", weight=0.06, min_n=3)
+    _hr("_hist_course_rate", "_hist_course_n", weight=0.08, min_n=2)
+
+    # --- Class move + OR interaction ---
+    move = r.get("_class_move") or ""
+    if move == "up":
+        s -= 0.06
+        if r.get("_race_class") is not None and r.get("_recent_class") is not None:
+            gap = int(r["_recent_class"]) - int(r["_race_class"])
+            if gap >= 3:
+                s -= 0.05
+        if r["_form"] < 0.5:
+            s -= 0.03
+        # up in class AND carrying more weight vs last win
+        if r.get("_weight_delta_lbs") is not None and float(r["_weight_delta_lbs"]) >= 3:
+            s -= 0.03
+    elif move == "down":
+        s += 0.04
+        if r["_form"] >= 0.55:
+            s += 0.02
+        if r.get("_weight_delta_lbs") is not None and float(r["_weight_delta_lbs"]) <= -2:
+            s += 0.02  # class drop + weight drop
+
+    # --- Last-run fail ---
+    last = (r.get("_form_raw") or r.get("form") or "")[:1]
+    if last == "P":
+        s -= 0.08
+    elif last in ("F", "U", "R", "B"):
+        s -= 0.07
+
+    # --- Debut / blank form: tip rarely ---
+    form = (r.get("_form_raw") or r.get("form") or "").strip()
+    if not form:
+        s -= 0.12  # strong caution unless connections rescue it
+        if int(r.get("_t_day_n") or 0) >= 3 or int(r.get("_j_day_n") or 0) >= 3:
+            s += 0.04  # busy yard/jockey can offset a little
+
+    # --- Race shape ---
+    fs = int(r.get("_field_size") or r.get("field_size") or 0)
+    if fs >= 12:
+        s -= 0.015  # luck in running
+        if r["_rank"] <= 2:
+            s += 0.01
+    elif 0 < fs <= 6:
+        s += 0.02 if r["_form"] >= 0.5 else 0.0
+
+    # --- Market vs model (value edge) ---
+    # implied win prob from decimal odds; compare to soft model score
+    odds = float(r.get("odds") or 10)
+    implied = 1.0 / odds if odds > 1 else 0.1
+    # map s roughly to 0.05-0.45 chance
+    model_p = max(0.04, min(0.45, s * 0.42))
+    edge = model_p - implied
+    r["_edge"] = round(edge, 4)
+    if bot == "DevilAdvocate":
+        # Mild price sensitivity + fade weak favourites
+        s += max(-0.03, min(0.06, edge * 0.35))
+        if r["_rank"] == 1 and r["_form"] < 0.55:
+            s += 0.03
+
+    # Long absence with form evidence only
+    days = r.get("_days_off")
+    try:
+        days = int(days) if days is not None else None
+    except (TypeError, ValueError):
+        days = None
+    if days is not None and days > 180:
+        s -= 0.04
+    elif days is not None and days > 100:
+        s -= 0.02
+
+    s += rng.uniform(-0.02, 0.02)
+    return max(0.05, min(0.93, s))
+
+
+
+
+def choose_type(bot, r, field_size, prob):
+    """EW only when place terms are realistic and form supports a place angle."""
+    odds = float(r.get("odds") or 99)
+    form = float(r.get("_form") or 0)
+    # PlaceHunter is EW-only by design (caller already filtered odds/field)
+    if bot == "PlaceHunter":
+        return "ew"
+    if field_size < 7 or odds < 6.0:
+        return "win"
+    if form < 0.48 or odds > 16:
+        return "win"
+    if field_size >= 8 and 6.5 <= odds <= 14 and prob >= 0.34 and form >= 0.50:
+        return "ew"
+    return "win"
+
+
+def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True):
+    """
+    Pick for this bot. Prefer the best horse on its model.
+    Only diversify when the top choice is already taken AND a close second exists
+    (within 0.04) — otherwise consensus is allowed and desired for the user.
+    """
+    used_names = used_names or set()
+    candidates = []
+    for prob, r in ranked:
+        odds = float(r.get("odds") or 99)
+        form = float(r.get("_form") or 0)
+        rank = int(r.get("_rank") or 99)
+        if bot == "PlaceHunter":
+            # EW specialist: 8/1+, room for places, form must support a place angle
+            # Upper cap 100/1 — only if model still ranks them (rare)
+            if field_size < 7:
+                continue
+            if odds < 8.0:
+                continue
+            if odds > 100.0:
+                continue
+            if form < 0.44:
+                continue
+            if rank == 1 and odds < 8.5:
+                continue
+            # Prefer horses with some place shape in figures (not total blanks)
+            if not (r.get("_form_raw") or r.get("form") or "").strip() and form < 0.50:
+                continue
+            candidates.append((prob, r))
+            continue
+        if odds >= 14 and form < 0.58:
+            continue
+        if odds >= 18:
+            continue
+        if odds >= 12 and rank >= 5 and form < 0.62:
+            continue
+        if rank == 1 and form < 0.42:
+            continue
+        if not (r.get("_form_raw") or r.get("form") or "").strip() and prob < 0.50:
+            continue
+        if bot == "DevilAdvocate" and r.get("_edge") is not None and r["_edge"] < -0.03 and odds < 6:
+            continue
+        candidates.append((prob, r))
+    if not candidates:
+        if bot == "PlaceHunter":
+            return None, None, None  # signal: pass the race
+        candidates = [(p, r) for p, r in ranked[:5] if float(r.get("odds") or 99) <= 14] or list(ranked[:3])
+
+    best_p, best_r = candidates[0]
+    best_name = (best_r.get("name") or "").strip()
+
+    # Default: take the model best (consensus OK)
+    if not force_diversity or best_name not in used_names:
+        return best_p, best_r, choose_type(bot, best_r, field_size, best_p)
+
+    # Top already used: only switch if a near-equal alternative exists
+    for prob, r in candidates[1:]:
+        if best_p - prob > 0.04:
+            break  # drop-off too big — stick with consensus horse
+        name = (r.get("name") or "").strip()
+        if name not in used_names:
+            return prob, r, choose_type(bot, r, field_size, prob)
+
+    # No close alternative — allow duplicate (user sees agreement)
+    return best_p, best_r, choose_type(bot, best_r, field_size, best_p)
+
+
+
+
+
+
+
+
+def _h(seed: str, *opts: str) -> str:
+    opts = [o for o in opts if o]
+    if not opts:
+        return ""
+    return opts[sum(ord(c) for c in seed) % len(opts)]
+
+
+def _form_facts(form: str) -> list[str]:
+    tokens = parse_form_tokens(form)
+    if not tokens:
+        return []
+    facts = []
+    last = tokens[0]
+    last_map = {
+        "1": "won last time",
+        "2": "finished second last time",
+        "3": "finished third last time",
+        "0": "was out of the first three last time",
+        "F": "fell last time",
+        "P": "was pulled up last time",
+        "U": "unseated last time",
+        "R": "failed to complete last time",
+        "B": "failed to complete last time",
+    }
+    if last in last_map:
+        facts.append(last_map[last])
+    wins = sum(1 for t in tokens[:6] if t == "1")
+    places = sum(1 for t in tokens[:6] if t in ("1", "2", "3"))
+    if wins >= 2:
+        facts.append(f"has {wins} recent wins in the figures")
+    elif places >= 3:
+        facts.append(f"has been top-three {places} times recently")
+    elif wins == 1:
+        facts.append("has a win in the recent figures")
+    return facts
+
+
+def _wc(t: str) -> int:
+    return len(t.split())
+
+
+def tipster_reason(bot, r, tip_type, conf, field_size, rivals: list | None = None):
+    """
+    In-depth tip note (target 50+ words) using only card + history facts.
+    Always includes form figures when present, plus concrete race context.
+    """
+
+    if bot == "PlaceHunter":
+        name = r.get("name") or "This horse"
+        odds = float(r.get("odds") or 0)
+        form = str(r.get("form") or r.get("_form_raw") or "").strip()
+        trainer = (r.get("trainer") or "").strip()
+        jockey = (r.get("jockey") or "").strip()
+        going = (r.get("_going_txt") or "").strip()
+        trip = (r.get("_trip_txt") or "").strip()
+        bits = []
+        bits.append(
+            f"{name} is an each-way play at around {odds:.2f} — field supports place terms and the price is 8/1 or bigger."
+        )
+        if form:
+            bits.append(f"Form figures ({form}) are enough to make a place case, not a pure lottery ticket.")
+        if trainer and jockey:
+            bits.append(f"Connections: {trainer} / {jockey}.")
+        elif trainer:
+            bits.append(f"Trained by {trainer}.")
+        if trip or going:
+            bits.append("Conditions: " + ", ".join(x for x in (trip, going) if x) + ".")
+        bits.append(
+            f"Field of {field_size} supports the place part of the bet. This is each-way only — no win-only stance at this price."
+        )
+        bits.append(f"Confidence {conf}%.")
+        return " ".join(bits)
+
+    name = (r.get("name") or "This horse").strip()
+    odds = float(r.get("odds") or 10)
+    form = (r.get("_form_raw") or r.get("form") or "").strip()
+    trainer = (r.get("trainer") or "").strip()
+    jockey = (r.get("jockey") or "").strip()
+    course = (r.get("_course") or "").strip()
+    going = (r.get("_going_txt") or "").strip()
+    trip = (r.get("_trip_txt") or "").strip()
+    surface = r.get("_surface") or "unknown"
+    rank = int(r.get("_rank") or 0)
+    form_s = float(r.get("_form") or 0.4)
+    t_day = int(r.get("_t_day_n") or 0)
+    j_day = int(r.get("_j_day_n") or 0)
+    hist_facts = list(r.get("_hist_facts") or [])
+    hist_bits = list(r.get("_hist_bits") or [])
+    weight = (r.get("_weight") or r.get("weight") or "").strip()
+    wdelta = r.get("_weight_delta_lbs")
+    days = r.get("_days_off")
+    try:
+        days = int(days) if days is not None else None
+    except (TypeError, ValueError):
+        days = None
+    orating = r.get("_or") if r.get("_or") is not None else r.get("official_rating")
+    try:
+        orating = int(orating) if orating is not None else None
+    except (TypeError, ValueError):
+        orating = None
+    headgear = r.get("_headgear") or r.get("headgear") or ""
+    first_time_hg = bool(r.get("headgear_first_time") or r.get("_headgear_first_time"))
+    if isinstance(headgear, dict):
+        hg_name = str(headgear.get("name") or headgear.get("symbol") or "").strip()
+        try:
+            if int(headgear.get("count") or 0) == 1:
+                first_time_hg = True
+        except (TypeError, ValueError):
+            pass
+        headgear = hg_name
+    else:
+        headgear = str(headgear).strip()
+
+    last_code = (form[:1] if form else "") or str(r.get("last_run_code") or "")
+    last_cas = str(r.get("last_run_casualty") or "").strip()
+    prev = r.get("_previous_results") or r.get("previous_results") or []
+    if not isinstance(prev, list):
+        prev = []
+    move = r.get("_class_move") or ""
+    tc = r.get("_race_class")
+    recent_c = r.get("_recent_class")
+    ff = _form_facts(form)
+    seed = f"{bot}|{name}|{course}|{rank}|{odds:.2f}"
+
+    # Favourite context
+    fav_name, fav_odds, fav_form = "", 0.0, ""
+    if rivals:
+        try:
+            ordered = sorted(rivals, key=lambda x: float(x.get("odds") or 99))
+            if ordered:
+                fav = ordered[0]
+                fav_name = (fav.get("name") or "").strip()
+                fav_odds = float(fav.get("odds") or 0)
+                fav_form = (fav.get("_form_raw") or fav.get("form") or "").strip()
         except Exception:
             pass
 
-    fx_path = ROOT / f"fixtures-{d.isoformat()}.json"
-    if not fx_path.exists():
-        print(f"No fixtures file {fx_path} — run scrape_fixtures.py first")
+    # Course form from previous_results
+    course_bits = []
+    for p in prev:
+        if not isinstance(p, dict):
+            continue
+        pc = str(p.get("course") or "")
+        if course and pc and course.lower() in pc.lower():
+            pos = p.get("position")
+            try:
+                pi = int(pos)
+            except (TypeError, ValueError):
+                pi = None
+            dist = str(p.get("distance") or "")
+            when = str(p.get("date") or "")
+            if pi is not None:
+                place = f"{pi}{'st' if pi==1 else 'nd' if pi==2 else 'rd' if pi==3 else 'th'}"
+                course_bits.append(f"{place} over {dist} on {when}" if dist else f"{place} ({when})")
+
+    sentences = []
+
+    # Opening — bot voice + horse
+    openers = {
+        "FormFox": f"{name} is the form pick on this card.",
+        "HotTrainer": f"Connections angle points me at {name}.",
+        "DevilAdvocate": f"I prefer {name} to the more obvious names in the market.",
+        "BloodlineBetty": f"{name} fits this trip and ground better than a cold reading of the headlines suggests.",
+    }
+    sentences.append(openers.get(bot, f"{name} is the selection."))
+
+    # FORM — always spell out figures when we have them
+    if form:
+        detail = "; ".join(ff[:3]) if ff else "mixed recent efforts"
+        sentences.append(
+            f"The form figures on the card are {form} — {detail}."
+        )
+        if last_code == "P":
+            sentences.append(
+                f"That includes a pull-up last time"
+                + (f" ({last_cas})" if last_cas else "")
+                + ", which is a serious flag and keeps confidence honest."
+            )
+        elif last_code in ("F", "U", "R", "B"):
+            sentences.append(
+                f"Last time out the horse failed to complete (recorded as '{last_code}'), so any case has to allow for that risk."
+            )
+        elif form_s >= 0.55 and ff:
+            sentences.append(
+                "Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet."
+            )
+        elif form_s < 0.45:
+            sentences.append(
+                "The figures are only ordinary, so this is not a pure napkin selection — price and setup have to do more of the work."
+            )
+    else:
+        sentences.append(
+            "There is little or no form string on the card (debut or sparsely raced), so this rests on connections and the race conditions rather than a proven sequence of runs."
+        )
+
+    # Last run detail from previous_results
+    if prev and isinstance(prev[0], dict):
+        p0 = prev[0]
+        pos, c0, d0, g0, dt = p0.get("position"), p0.get("course"), p0.get("distance"), p0.get("going"), p0.get("date")
+        try:
+            pi = int(pos)
+            place = f"{pi}{'st' if pi==1 else 'nd' if pi==2 else 'rd' if pi==3 else 'th'}"
+        except (TypeError, ValueError):
+            place = last_cas or "unplaced/incomplete"
+        bit = f"Latest recorded start: {place}"
+        if c0:
+            bit += f" at {c0}"
+        if d0:
+            bit += f" over {d0}"
+        if g0:
+            bit += f" ({g0})"
+        if dt:
+            bit += f" on {dt}"
+        bit += "."
+        sentences.append(bit)
+
+    # Course form
+    if course_bits:
+        sentences.append(
+            f"Course evidence at {course}: " + "; ".join(course_bits[:2]) + "."
+        )
+
+    # Race setup
+    setup = []
+    if course:
+        setup.append(course)
+    if trip:
+        setup.append(trip)
+    if going:
+        setup.append(f"going {going}")
+    if tc is not None:
+        setup.append(f"Class {tc}")
+    elif surface and surface != "unknown":
+        setup.append(surface)
+    if setup:
+        sentences.append("Today's race: " + ", ".join(setup) + f", field of {field_size}." if field_size else "Today's race: " + ", ".join(setup) + ".")
+    elif field_size:
+        sentences.append(f"Field size today: {field_size}.")
+
+    # Class move
+    if move == "up" and tc is not None and recent_c is not None:
+        sentences.append(
+            f"This is a step up in grade (Class {tc} today versus recent Class {recent_c} form), so improvement is required rather than assumed."
+        )
+    elif move == "down" and tc is not None and recent_c is not None:
+        sentences.append(
+            f"Eased in class (Class {tc} today vs recent Class {recent_c}), which can help if the ability is still there."
+        )
+
+    # OR, weight, headgear, days
+    extras = []
+    if orating is not None:
+        extras.append(f"official rating {orating}")
+    if weight:
+        extras.append(f"carries {weight}")
+    if wdelta is not None and abs(float(wdelta)) <= 12 and abs(float(wdelta)) >= 3:
+        if float(wdelta) <= -3:
+            extras.append(f"about {abs(float(wdelta)):.0f}lb lower than a comparable winning weight on the card")
+        else:
+            extras.append(f"about {float(wdelta):.0f}lb higher than a comparable winning weight on the card")
+    if headgear:
+        extras.append(("first-time " if first_time_hg else "") + headgear.lower())
+    if days is not None and days > 100:
+        extras.append(f"off {days} days since last run on the card")
+    if extras:
+        sentences.append("Also on the card: " + "; ".join(extras) + ".")
+
+    # Connections
+    conn = []
+    if trainer:
+        conn.append(f"trained by {trainer}" + (f" ({t_day} on the card today)" if t_day >= 2 else ""))
+    if jockey:
+        conn.append(
+            f"{jockey} rides"
+            + (f" and has {j_day} booked today" if j_day >= 2 else "")
+        )
+    if conn:
+        sentences.append("Connections: " + "; ".join(conn) + ".")
+
+    # History
+    for h in (hist_facts or hist_bits)[:2]:
+        h = h.strip()
+        if h and not h.endswith("."):
+            h += "."
+        if h:
+            sentences.append(h)
+
+    # Market
+    if fav_name and fav_name != name and fav_odds and rank > 1:
+        sentences.append(
+            f"The market is led by {fav_name} around {fav_odds:.2f}"
+            + (f" (form {fav_form})" if fav_form else "")
+            + f"; {name} is available at about {odds:.2f}, which is the price this case is built on."
+        )
+    elif rank == 1:
+        sentences.append(
+            f"{name} is at the head of the market around {odds:.2f} on our prices."
+        )
+
+    # Close
+    if tip_type == "ew":
+        sentences.append(
+            f"Each-way at around {odds:.2f} is the sensible way to use the case in a {field_size}-runner field."
+            if field_size >= 7 else
+            f"Each-way at around {odds:.2f} looks the practical play."
+        )
+    else:
+        sentences.append(f"Worth a win bet at around {odds:.2f} on the evidence above.")
+
+    text = " ".join(sentences)
+    text = " ".join(text.split())
+
+    # Enforce ~50 words using only leftover real facts (no filler fluff about "algorithms")
+    def wc(s):
+        return len(s.split())
+
+    if wc(text) < 50:
+        pad = []
+        if form and form not in text:
+            pad.append(f"Form line again for clarity: {form}.")
+        if course and trip and course not in text:
+            pad.append(f"The trip is {trip} at {course}.")
+        if trainer and trainer not in text:
+            pad.append(f"Yard: {trainer}.")
+        if jockey and jockey not in text:
+            pad.append(f"Jockey: {jockey}.")
+        if field_size and "field" not in text.lower():
+            pad.append(f"There are {field_size} runners.")
+        if orating is not None and "rating" not in text.lower():
+            pad.append(f"OR {orating} is on the card.")
+        pad.append(
+            "All of the above is taken from today's racecard fields and any saved results history we have — nothing beyond that is invented."
+        )
+        text = " ".join([text] + pad)
+        text = " ".join(text.split())
+
+    return text
+
+
+
+def build_tips_for_races(d, flat_races):
+    races_out = []
+    meetings = sorted({r.get("course") or "Unknown" for r in flat_races})
+    day_books = build_day_books(flat_races)
+    hist_index = load_index()
+    print(f"History index: {int(hist_index.get('runs') or 0)} past runs")
+
+    for idx, race in enumerate(flat_races):
+        raw = [x for x in (race.get("runners") or []) if x.get("name")]
+        if not raw:
+            continue
+        field_size = len(raw)
+        all_odds = [max(1.15, float(x.get("odds") or 10)) for x in raw]
+        going = race.get("going") or ""
+        distance = race.get("distance") or ""
+        course = race.get("course") or ""
+        race_surface = race.get("surface") or ""
+        race_code = race.get("code") or race_code_from_name(race.get("name") or "")
+        runners = []
+        for x in raw:
+            er = enrich(x, field_size, all_odds, going, distance, course, day_books)
+            if race_surface:
+                er["_surface"] = race_surface
+            if race_code:
+                er["_code"] = race_code
+            else:
+                er["_code"] = er.get("_code") or "unknown"
+            # Attach today's race class (from meeting list / race name)
+            rc_today = race.get("race_class")
+            if rc_today is None:
+                rc_today = parse_race_class(None, race.get("name") or "")
+            er["_race_class"] = rc_today
+            er["_race_name"] = race.get("name") or ""
+            # Recompute class move now that today class is known
+            tc, recent_c, move = class_move(rc_today, er.get("_previous_results") or [])
+            er["_race_class"] = tc
+            er["_recent_class"] = recent_c
+            er["_class_move"] = move
+            # History pattern hints (neutral when empty)
+            er["_hist_bits"] = []
+            er["_hist_used"] = False
+            if HAS_HISTORY and int(hist_index.get("runs") or 0) > 0:
+                er["_hist_bits"] = horse_history_bits(
+                    hist_index,
+                    er.get("name") or "",
+                    course,
+                    er.get("_surface") or "",
+                    er.get("_code") or "",
+                    going,
+                    distance,
+                )
+                hs = hist_index.get("horse_surface") or {}
+                hc = hist_index.get("horse_code") or {}
+                hg = hist_index.get("horse_going") or {}
+                hd = hist_index.get("horse_distance") or {}
+                hcourse = hist_index.get("horse_course") or {}
+                tcourse = hist_index.get("trainer_course") or {}
+                jtrain = hist_index.get("jockey_trainer") or {}
+
+                rate_s, n_s = lookup(hs, er.get("name") or "", er.get("_surface") or "unknown")
+                rate_c, n_c = lookup(hc, er.get("name") or "", er.get("_code") or "unknown")
+                if n_s >= 3:
+                    er["_form"] = min(0.9, er["_form"] + (rate_s - 0.12) * 0.18)
+                    er["_hist_used"] = True
+                if n_c >= 3:
+                    er["_form"] = min(0.9, er["_form"] + (rate_c - 0.12) * 0.14)
+                    er["_hist_used"] = True
+
+                # Align buckets with history_store.going_bucket / distance_bucket
+                gf = going_family(going)
+                if gf == "softish":
+                    gb = "soft"
+                elif gf == "quick":
+                    gb = "firm"
+                elif gf == "AW":
+                    gb = "aw"
+                elif gf == "good":
+                    gb = "good"
+                else:
+                    gb = "unknown"
+                fur = distance_furlongs(distance)
+                if fur is None:
+                    db = "unknown"
+                elif fur < 8.8:   # ~1.1m
+                    db = "sprint"
+                elif fur < 12.8:  # ~1.6m
+                    db = "mile"
+                elif fur < 17.6:  # ~2.2m
+                    db = "middle"
+                elif fur < 22.4:  # ~2.8m
+                    db = "staying"
+                else:
+                    db = "extreme"
+
+                rate_g, n_g = lookup(hg, er.get("name") or "", gb)
+                rate_d, n_d = lookup(hd, er.get("name") or "", db)
+                rate_hc, n_hc = lookup(hcourse, er.get("name") or "", course)
+                if n_g >= 3:
+                    er["_going"] = min(0.85, max(0.2, er.get("_going", 0.5) + (rate_g - 0.12) * 0.35))
+                    er["_hist_used"] = True
+                if n_d >= 3:
+                    er["_trip"] = min(0.85, max(0.2, er.get("_trip", 0.5) + (rate_d - 0.12) * 0.35))
+                    er["_hist_used"] = True
+                if n_hc >= 2:
+                    er["_form"] = min(0.9, er["_form"] + (rate_hc - 0.12) * 0.2)
+                    er["_hist_used"] = True
+
+                tn = norm_name(er.get("trainer") or "")
+                jn = norm_name(er.get("jockey") or "")
+                rate_tc, n_tc = lookup(tcourse, tn, course)
+                rate_jt, n_jt = lookup(jtrain, jn, tn)
+                if n_tc >= 4:
+                    er["_trainer"] = min(0.88, max(0.2, er.get("_trainer", 0.5) + (rate_tc - 0.12) * 0.4))
+                    er["_hist_used"] = True
+                if n_jt >= 4:
+                    er["_combo"] = min(0.88, max(0.2, er.get("_combo", 0.5) + (rate_jt - 0.12) * 0.4))
+                    er["_hist_used"] = True
+
+                er["_hist_tc_rate"] = rate_tc if n_tc else None
+                er["_hist_tc_n"] = n_tc
+                er["_hist_combo_rate"] = rate_jt if n_jt else None
+                er["_hist_combo_n"] = n_jt
+                er["_hist_course_rate"] = rate_hc if n_hc else None
+                er["_hist_course_n"] = n_hc
+                er["_hist_going_rate"] = rate_g if n_g else None
+                er["_hist_going_n"] = n_g
+                er["_hist_trip_rate"] = rate_d if n_d else None
+                er["_hist_trip_n"] = n_d
+
+                # Plain-English history facts for the tip write-up
+                hf = []
+                if n_tc >= 4:
+                    hf.append(f"{er.get('trainer') or 'This trainer'} is {rate_tc*100:.0f}% (n={n_tc}) at {course} in our results store.")
+                if n_jt >= 4:
+                    hf.append(f"Jockey–trainer combo {rate_jt*100:.0f}% together from {n_jt} runs we have logged.")
+                if n_hc >= 2:
+                    hf.append(f"{er.get('name') or 'This horse'} is {rate_hc*100:.0f}% at {course} from {n_hc} runs on file.")
+                if n_g >= 3:
+                    hf.append(f"On this going band, {rate_g*100:.0f}% from {n_g} runs in our history.")
+                if n_d >= 3:
+                    hf.append(f"At this sort of trip, {rate_d*100:.0f}% from {n_d} recorded runs.")
+                if n_s >= 3:
+                    hf.append(f"Surface record in our data: {rate_s*100:.0f}% from {n_s} runs.")
+                er["_hist_facts"] = hf
+            else:
+                er["_hist_facts"] = []
+            runners.append(er)
+        rng = random.Random(f"{d.isoformat()}|{course}|{race.get('time')}|{idx}")
+
+        tips = []
+        used = set()
+        for bot in BOT_NAMES:
+            ranked = sorted(((score_bot(bot, r, rng), r) for r in runners), key=lambda x: -x[0])
+            # recompute edges for value after ranking list built
+            for prob, r in ranked:
+                if r.get("_edge") is None:
+                    odds = float(r.get("odds") or 10)
+                    implied = 1.0 / odds if odds > 1 else 0.1
+                    model_p = max(0.04, min(0.45, prob * 0.42))
+                    r["_edge"] = round(model_p - implied, 4)
+            picked = pick_for_bot(bot, ranked, field_size, used_names=used, force_diversity=True)
+            if picked[0] is None:
+                continue  # PlaceHunter (or empty) pass
+            prob, best, tip_type = picked
+            second = 0.0
+            for p2, r2 in ranked:
+                if (r2.get("name") or "") != (best.get("name") or ""):
+                    second = p2
+                    break
+            margin = max(0.0, float(prob) - float(second))
+            conf = int(round(48 + margin * 220 + max(0, float(prob) - 0.35) * 40))
+            if float(best.get("odds") or 99) >= 10:
+                conf = min(conf, 62)
+            if float(best.get("_form") or 0) < 0.50:
+                conf = min(conf, 58)
+            conf = max(42, min(78, conf))
+            odds_f = float(best.get("odds") or 99)
+            form_f = float(best.get("_form") or 0)
+            edge = best.get("_edge")
+            # --- Selective: each bot may PASS this race ---
+            pass_reason = None
+            if bot == "PlaceHunter":
+                # EW book: 8/1+ up to 100/1, field must support places
+                if field_size < 7:
+                    pass_reason = "field too small for EW place terms"
+                elif odds_f < 8.0:
+                    pass_reason = "price under 8/1 — not an EW target"
+                elif odds_f > 100.0:
+                    pass_reason = "price over 100/1 — no tip"
+                elif form_f < 0.44:
+                    pass_reason = "form too soft for EW at the price"
+                elif conf < 50:
+                    pass_reason = "confidence below PlaceHunter bar"
+                else:
+                    tip_type = "ew"  # force
+            elif conf < 55:
+                pass_reason = "confidence below threshold"
+            elif form_f < 0.48:
+                pass_reason = "form too soft"
+            elif odds_f < 2.4:
+                pass_reason = "odds-on / very short — poor long-run ROI on this model"
+            elif odds_f > 12 and tip_type == "win":
+                pass_reason = "win tip too long for model edge"
+            elif tip_type == "ew" and (odds_f < 6.5 or odds_f > 12 or field_size < 8):
+                pass_reason = "EW terms not acceptable"
+            elif edge is not None and float(edge) < -0.02 and odds_f < 5:
+                pass_reason = "no price edge vs implied odds"
+            if pass_reason is None and bot != "PlaceHunter" and conf < 58 and odds_f > 8:
+                pass_reason = "longish price needs higher confidence"
+
+            if pass_reason:
+                continue  # this bot has no tip in this race
+
+            tips.append({
+                "bot": bot,
+                "horse": best["name"],
+                "odds": round(best["odds"], 2),
+                "conf": conf,
+                "type": tip_type,
+                "edge": best.get("_edge"),
+                "class_move": best.get("_class_move") or "",
+                "reason": tipster_reason(bot, best, tip_type, conf, field_size, rivals=runners),
+            })
+            used.add((best.get("name") or "").strip())
+
+        # Stars = how many bots independently chose this horse
+        counts = Counter(t["horse"] for t in tips)
+        for t in tips:
+            t["stars"] = counts[t["horse"]]
+
+        # Win tips = BloodlineBetty only; PlaceHunter may still post EW alone
+        ph_tips = [x for x in tips if x.get("bot") == "PlaceHunter"]
+        betty_tips = [x for x in tips if x.get("bot") == "BloodlineBetty"]
+        no_bet = len(betty_tips) == 0 and len(ph_tips) == 0
+        no_bet_reason = None
+        if len(betty_tips) == 0 and len(ph_tips) > 0:
+            no_bet_reason = None  # EW-only race card line is fine
+        elif no_bet:
+            no_bet_reason = "No tip — Betty passed and PlaceHunter saw no EW value."
+
+        # Consensus = BloodlineBetty's tip when she speaks (sole win voice)
+        consensus = None
+        if betty_tips:
+            t0 = max(betty_tips, key=lambda x: int(x.get("conf") or 0))
+            consensus = {
+                "horse": t0.get("horse"),
+                "odds": t0.get("odds"),
+                "bot_count": 1,
+                "avg_conf": t0.get("conf"),
+                "bots": ["BloodlineBetty"],
+                "type": t0.get("type") or "win",
+                "strength": "betty",
+            }
+
+        races_out.append({
+            "course": course or "Unknown",
+            "time": race.get("time") or "",
+            "name": race.get("name") or "",
+            "going": going,
+            "distance": distance,
+            "surface": race.get("surface") or surface_from(course, going),
+            "code": race.get("code") or "unknown",
+            "race_class": race.get("race_class"),
+            "no_bet": no_bet,
+            "no_bet_reason": no_bet_reason,
+            "consensus": consensus,
+            "tips": tips,
+        })
+
+    # --- ONE Hot Pick of the day = BloodlineBetty's highest-confidence win tip ---
+    betty_day = []
+    for race in races_out:
+        for t in race.get("tips") or []:
+            if t.get("bot") != "BloodlineBetty":
+                continue
+            if (t.get("type") or "win") == "ew":
+                continue
+            odds = float(t.get("odds") or 99)
+            if odds < 2.2 or odds > 16:
+                continue
+            betty_day.append({
+                "course": race.get("course"),
+                "time": race.get("time"),
+                "name": race.get("name"),
+                "horse": t.get("horse"),
+                "odds": t.get("odds"),
+                "bots": ["BloodlineBetty"],
+                "bot_count": 1,
+                "avg_conf": int(t.get("conf") or 0),
+                "type": "win",
+                "score": float(t.get("conf") or 0) + max(0, 8 - abs(odds - 5.0)),
+            })
+    betty_day.sort(key=lambda x: (-x["avg_conf"], -x["score"]))
+    hot = betty_day[:1]
+
+    return {
+        "date": d.isoformat(),
+        "meetings": meetings,
+        "races": races_out,
+        "hot_picks": hot,
+        "generated_at": datetime.utcnow().isoformat() + "Z",
+        "note": "Live tipsters: BloodlineBetty (wins) + PlaceHunter (EW, 8/1–100/1). Hot Pick = Betty's best of the day.",
+        "meta": {
+            "history_runs": int(hist_index.get("runs") or 0),
+            "active_bots": ["BloodlineBetty", "PlaceHunter"],
+            "hot_pick_rules": "BloodlineBetty single best win tip of the day",
+            "placehunter_rules": "EW only, odds 8.0–100, field 7+, form required",
+        },
+    }
+
+
+def load_scraped_races(d):
+    path = DATA_DIR / f"racecards-{d.isoformat()}.json"
+    if not path.exists():
+        print(f"No racecards file: {path}")
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    flat = []
+    for m in data.get("meetings") or []:
+        course = m.get("course") or "Unknown"
+        m_going = m.get("going") or ""
+        for r in m.get("races") or []:
+            if not r.get("runners"):
+                continue
+            going = r.get("going") or m_going
+            flat.append({
+                "course": course,
+                "time": r.get("time") or "",
+                "name": r.get("name") or "",
+                "going": going,
+                "distance": r.get("distance") or "",
+                "surface": r.get("surface") or "",
+                "code": r.get("code") or "",
+                "race_class": r.get("race_class"),
+                "runners": r["runners"],
+            })
+    return flat
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--date", default="today")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Overwrite existing tips file. Default: keep first tips of the day (frozen).",
+    )
+    args = parser.parse_args()
+    d = parse_date(args.date)
+    out = DATA_DIR / f"tips-{d.isoformat()}.json"
+
+    # --- FROZEN TIPS: first successful file for the day sticks ---
+    if out.exists() and not args.force:
+        try:
+            existing = json.loads(out.read_text(encoding="utf-8"))
+        except Exception:
+            existing = {}
+        n = len(existing.get("races") or [])
+        if n > 0:
+            print(
+                f"SKIP: {out.name} already has {n} races — tips are frozen for the day. "
+                f"Use --force only if you deliberately want to regenerate."
+            )
+            return
+        # Empty / unpublished placeholder may be overwritten once real card appears
+        if existing.get("published") is False or n == 0:
+            print(f"Existing {out.name} is empty/unpublished — will generate if card is ready.")
+
+    print(f"Generating tips for {d.isoformat()}")
+    scraped = load_scraped_races(d)
+    rc_path = DATA_DIR / f"racecards-{d.isoformat()}.json"
+    rc_note = None
+    rc_published = True
+    if rc_path.exists():
+        try:
+            rc = json.loads(rc_path.read_text(encoding="utf-8"))
+            rc_note = rc.get("note")
+            if rc.get("published") is False:
+                rc_published = False
+        except Exception:
+            pass
+
+    if not scraped or not rc_published:
         tips = {
             "date": d.isoformat(),
-            "leagues": [],
-            "hot_picks": [],
+            "meetings": [],
+            "races": [],
+            "generated_at": datetime.utcnow().isoformat() + "Z",
             "published": False,
-            "note": "No fixtures scraped yet.",
+            "frozen": False,
+            "note": rc_note or "No scraped racecards available — card may not be published yet.",
         }
     else:
-        fixtures = json.loads(fx_path.read_text(encoding="utf-8"))
-        tips = build_tips(d, fixtures)
-    if getattr(args, "weekly", False):
-        tips["weekly_provisional"] = True
-        tips.setdefault("meta", {})["weekly_provisional"] = True
-        tips["meta"]["source"] = "weekly"
-        print("Marked weekly_provisional — will not settle to leaderboard")
+        tips = build_tips_for_races(d, scraped)
         tips["published"] = True
+        tips["frozen"] = True
+        tips["note"] = (tips.get("note") or "") + " Tips frozen after first successful generation; re-runs will not overwrite unless --force."
+        meta = tips.setdefault("meta", {})
+        meta["frozen"] = True
+        meta["freeze_policy"] = "first_write_wins"
 
     out.write_text(json.dumps(tips, indent=2), encoding="utf-8")
-    n = sum(len(lg.get("matches") or []) for lg in tips.get("leagues") or [])
-    print(f"Wrote {out} matches={n} hot={len(tips.get('hot_picks') or [])}")
+    print(f"Wrote {out} races={len(tips.get('races') or [])} frozen={tips.get('frozen')}")
+    if tips.get("races"):
+        for race in tips["races"]:
+            if race.get("tips"):
+                t0 = race["tips"][0]
+                print("Sample reason:", t0["bot"], t0["horse"], "→", t0["reason"][:180])
+                break
 
 
 if __name__ == "__main__":

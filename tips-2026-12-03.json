@@ -1,893 +1,1128 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T09:04:47.878352+00:00",
-  "frozen": true,
-  "leagues": [
+  "meetings": [
+    "Chelmsford City",
+    "Leicester",
+    "Market Rasen",
+    "Southwell",
+    "Thurles",
+    "Wincanton"
+  ],
+  "races": [
     {
-      "name": "Premier League",
-      "code": "eng.1",
-      "region": "UK",
-      "category": "uk",
-      "priority": 1,
-      "matches": [
+      "course": "Market Rasen",
+      "time": "11:48",
+      "name": "Think Thoroughbred, Think Ireland Conditional Jockeys' Handicap Hurdle (Class 4)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Market Rasen",
+      "time": "12:23",
+      "name": "Visit Irish Bloodstock Sales With ITM Juvenile Hurdle (GBB Race) (Class 4)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Market Rasen",
+      "time": "12:58",
+      "name": "ITM Mares' Handicap Hurdle (Class 5)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Stylia",
+        "odds": 6.0,
+        "bot_count": 1,
+        "avg_conf": 61,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
         {
-          "id": "401878749",
-          "name": "Tottenham Hotspur vs Fulham",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "pre",
-          "venue": "Tottenham Hotspur Stadium",
-          "home": {
-            "name": "Tottenham Hotspur",
-            "short": "TOT",
-            "id": "367",
-            "record": "5-3-4",
-            "form": "WWLWW",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Fulham",
-            "short": "FUL",
-            "id": "370",
-            "record": "2-5-5",
-            "form": "LDDDL",
-            "score": "0",
-            "winner": false
-          },
-          "odds": {
-            "home": 1.77,
-            "draw": 3.8,
-            "away": 4.6,
-            "_est": false,
-            "_missing": false
-          },
-          "consensus": {
-            "pick": "home",
-            "pick_label": "Tottenham Hotspur win",
-            "bot_count": 4,
-            "avg_conf": 65.0,
-            "strength": "strong",
-            "odds_est": false,
-            "bots": [
-              "FormFox",
-              "HomeStrong",
-              "AwayHunter",
-              "TrendSpotter"
-            ],
-            "odds": 1.77,
-            "tippable": true
-          },
-          "bet_builder": {
-            "legs": [
-              {
-                "market": "Match result",
-                "selection": "Tottenham Hotspur to win",
-                "note": "Consensus 1X2"
-              },
-              {
-                "market": "Total goals",
-                "selection": "Over 2.5",
-                "note": "Form proxy"
-              },
-              {
-                "market": "Total corners",
-                "selection": "Over 9.5",
-                "note": "Proxy only \u2014 free feed has no corner averages yet"
-              },
-              {
-                "market": "Total cards",
-                "selection": "Under 4.5",
-                "note": "Lower card profile"
-              },
-              {
-                "market": "Scoreline",
-                "selection": "2-1",
-                "note": "Model scoreline"
-              }
-            ],
-            "scoreline": "2-1",
-            "safer": "Tottenham Hotspur win or draw (1X)",
-            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
-          },
-          "stats": {
-            "home": {
-              "name": "Tottenham Hotspur",
-              "side": "home",
-              "record": "5-3-4",
-              "wins": 5,
-              "draws": 3,
-              "losses": 4,
-              "win_pct": 41.7,
-              "overall_form_last3": "WWL",
-              "overall_form_last3_record": "2-0-1",
-              "venue_form_last5": "WWWLD",
-              "venue_form_record": "3-1-1",
-              "venue_form_label": "Last 5 at home",
-              "l3_gf": 4,
-              "l3_ga": 1,
-              "l3_cs": 2,
-              "venue_l5_gf": 9,
-              "venue_l5_ga": 4,
-              "venue_l5_cs": 3,
-              "overall3_matches": [
-                {
-                  "date": "2026-11-29",
-                  "venue": "A",
-                  "opponent": "Sunderland",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-11-21",
-                  "venue": "H",
-                  "opponent": "Ipswich",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 4,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-11-07",
-                  "venue": "A",
-                  "opponent": "Leeds",
-                  "gf": 0,
-                  "ga": 1,
-                  "ft": "0-1",
-                  "result": "L",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                }
-              ],
-              "venue_matches": [
-                {
-                  "date": "2026-11-21",
-                  "venue": "H",
-                  "opponent": "Ipswich",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 4,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-10-31",
-                  "venue": "H",
-                  "opponent": "Crystal Palace",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 1,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "bottom",
-                  "opp_label": "vs weaker side"
-                },
-                {
-                  "date": "2026-10-19",
-                  "venue": "H",
-                  "opponent": "Coventry",
-                  "gf": 3,
-                  "ga": 1,
-                  "ft": "3-1",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 1,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-09-19",
-                  "venue": "H",
-                  "opponent": "Aston Villa",
-                  "gf": 2,
-                  "ga": 3,
-                  "ft": "2-3",
-                  "result": "L",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 1,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-09-12",
-                  "venue": "H",
-                  "opponent": "Everton",
-                  "gf": 0,
-                  "ga": 0,
-                  "ft": "0-0",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 0,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                }
-              ],
-              "position": 8,
-              "position_label": "8/20",
-              "streaks": {
-                "unbeaten": 2,
-                "wins": 2,
-                "clean_sheets": 2,
-                "scoring": 2,
-                "winless": 0
-              },
-              "streaks_venue": {
-                "unbeaten": 3,
-                "wins": 3,
-                "clean_sheets": 2,
-                "scoring": 4,
-                "winless": 0
-              },
-              "flags": [],
-              "btts_last3": {
-                "n": 3,
-                "yes": 0,
-                "pct": 0,
-                "label": "0/3"
-              },
-              "btts_last5": {
-                "n": 5,
-                "yes": 0,
-                "pct": 0,
-                "label": "0/5"
-              },
-              "btts_last10": {
-                "n": 10,
-                "yes": 3,
-                "pct": 30,
-                "label": "3/10"
-              },
-              "btts_venue_last5": {
-                "n": 5,
-                "yes": 2,
-                "pct": 40,
-                "label": "2/5"
-              },
-              "yellow_l5_avg": 2.4,
-              "yellow_venue_l5_avg": 1.4,
-              "note": "",
-              "overall5_matches": [
-                {
-                  "date": "2026-11-29",
-                  "venue": "A",
-                  "opponent": "Sunderland",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-11-21",
-                  "venue": "H",
-                  "opponent": "Ipswich",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 4,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-11-07",
-                  "venue": "A",
-                  "opponent": "Leeds",
-                  "gf": 0,
-                  "ga": 1,
-                  "ft": "0-1",
-                  "result": "L",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-10-31",
-                  "venue": "H",
-                  "opponent": "Crystal Palace",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 1,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "bottom",
-                  "opp_label": "vs weaker side"
-                },
-                {
-                  "date": "2026-10-24",
-                  "venue": "A",
-                  "opponent": "Chelsea",
-                  "gf": 2,
-                  "ga": 0,
-                  "ft": "2-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 3,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                }
-              ],
-              "position_band": "mid"
-            },
-            "away": {
-              "name": "Fulham",
-              "side": "away",
-              "record": "2-5-5",
-              "wins": 2,
-              "draws": 5,
-              "losses": 5,
-              "win_pct": 16.7,
-              "overall_form_last3": "LDD",
-              "overall_form_last3_record": "0-2-1",
-              "venue_form_last5": "DDWLD",
-              "venue_form_record": "1-3-1",
-              "venue_form_label": "Last 5 away",
-              "l3_gf": 3,
-              "l3_ga": 4,
-              "l3_cs": 0,
-              "venue_l5_gf": 4,
-              "venue_l5_ga": 4,
-              "venue_l5_cs": 2,
-              "overall3_matches": [
-                {
-                  "date": "2026-11-29",
-                  "venue": "H",
-                  "opponent": "Bournemouth",
-                  "gf": 1,
-                  "ga": 2,
-                  "ft": "1-2",
-                  "result": "L",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-11-21",
-                  "venue": "A",
-                  "opponent": "Man City",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 3,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
-                },
-                {
-                  "date": "2026-11-07",
-                  "venue": "H",
-                  "opponent": "Newcastle",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 0,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                }
-              ],
-              "venue_matches": [
-                {
-                  "date": "2026-11-21",
-                  "venue": "A",
-                  "opponent": "Man City",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 3,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
-                },
-                {
-                  "date": "2026-10-31",
-                  "venue": "A",
-                  "opponent": "Aston Villa",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 3,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-10-24",
-                  "venue": "A",
-                  "opponent": "Coventry",
-                  "gf": 1,
-                  "ga": 0,
-                  "ft": "1-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-10-10",
-                  "venue": "A",
-                  "opponent": "Ipswich",
-                  "gf": 1,
-                  "ga": 2,
-                  "ft": "1-2",
-                  "result": "L",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 4,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-09-12",
-                  "venue": "A",
-                  "opponent": "Liverpool",
-                  "gf": 0,
-                  "ga": 0,
-                  "ft": "0-0",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 1,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                }
-              ],
-              "position": 17,
-              "position_label": "17/20",
-              "streaks": {
-                "unbeaten": 0,
-                "wins": 0,
-                "clean_sheets": 0,
-                "scoring": 8,
-                "winless": 4
-              },
-              "streaks_venue": {
-                "unbeaten": 3,
-                "wins": 0,
-                "clean_sheets": 0,
-                "scoring": 4,
-                "winless": 2
-              },
-              "flags": [],
-              "btts_last3": {
-                "n": 3,
-                "yes": 3,
-                "pct": 100,
-                "label": "3/3"
-              },
-              "btts_last5": {
-                "n": 5,
-                "yes": 4,
-                "pct": 80,
-                "label": "4/5"
-              },
-              "btts_last10": {
-                "n": 10,
-                "yes": 7,
-                "pct": 70,
-                "label": "7/10"
-              },
-              "btts_venue_last5": {
-                "n": 5,
-                "yes": 3,
-                "pct": 60,
-                "label": "3/5"
-              },
-              "yellow_l5_avg": 2.0,
-              "yellow_venue_l5_avg": 2.6,
-              "note": "",
-              "overall5_matches": [
-                {
-                  "date": "2026-11-29",
-                  "venue": "H",
-                  "opponent": "Bournemouth",
-                  "gf": 1,
-                  "ga": 2,
-                  "ft": "1-2",
-                  "result": "L",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-11-21",
-                  "venue": "A",
-                  "opponent": "Man City",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 3,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
-                },
-                {
-                  "date": "2026-11-07",
-                  "venue": "H",
-                  "opponent": "Newcastle",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 0,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-10-31",
-                  "venue": "A",
-                  "opponent": "Aston Villa",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 3,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                },
-                {
-                  "date": "2026-10-24",
-                  "venue": "A",
-                  "opponent": "Coventry",
-                  "gf": 1,
-                  "ga": 0,
-                  "ft": "1-0",
-                  "result": "W",
-                  "league": "Premier League",
-                  "red_cards": 0,
-                  "yellow_cards": 2,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "mid",
-                  "opp_label": "vs mid-table form"
-                }
-              ],
-              "position_band": "bottom"
-            },
-            "h2h": {
-              "n": 4,
-              "record": "0-1-3",
-              "chars": "LLLD",
-              "label": "H2H (from Tottenham Hotspur view)",
-              "matches": [
-                {
-                  "date": "2026-03-01",
-                  "venue": "A",
-                  "opponent": "Fulham",
-                  "gf": 1,
-                  "ga": 2,
-                  "ft": "1-2",
-                  "result": "L",
-                  "league": "Premier League",
-                  "home_name": "Fulham",
-                  "away_name": "Tottenham",
-                  "score_home": 2,
-                  "score_away": 1
-                },
-                {
-                  "date": "2025-11-29",
-                  "venue": "H",
-                  "opponent": "Fulham",
-                  "gf": 1,
-                  "ga": 2,
-                  "ft": "1-2",
-                  "result": "L",
-                  "league": "Premier League",
-                  "home_name": "Tottenham",
-                  "away_name": "Fulham",
-                  "score_home": 1,
-                  "score_away": 2
-                },
-                {
-                  "date": "2025-03-16",
-                  "venue": "A",
-                  "opponent": "Fulham",
-                  "gf": 0,
-                  "ga": 2,
-                  "ft": "0-2",
-                  "result": "L",
-                  "league": "Premier League",
-                  "home_name": "Fulham",
-                  "away_name": "Tottenham",
-                  "score_home": 2,
-                  "score_away": 0
-                },
-                {
-                  "date": "2024-12-01",
-                  "venue": "H",
-                  "opponent": "Fulham",
-                  "gf": 1,
-                  "ga": 1,
-                  "ft": "1-1",
-                  "result": "D",
-                  "league": "Premier League",
-                  "home_name": "Tottenham",
-                  "away_name": "Fulham",
-                  "score_home": 1,
-                  "score_away": 1
-                }
-              ]
-            },
-            "is_derby": false,
-            "card_flags": []
-          },
-          "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "away",
-              "label": "Fulham win",
-              "model_pct": 28,
-              "implied_pct": 21,
-              "odds": 4.6,
-              "edge": 0.069,
-              "note": "Fulham win at 4.60 looks overpriced vs model 28% (market ~21%)."
-            }
-          ],
-          "tips": [
-            {
-              "bot": "FormFox",
-              "pick": "home",
-              "pick_label": "Tottenham Hotspur win",
-              "conf": 66,
-              "odds": 1.77,
-              "probs": {
-                "home": 0.491,
-                "draw": 0.242,
-                "away": 0.267
-              },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Tottenham Hotspur win. Tottenham Hotspur last 5 overall: WWWLD (3-1-1 in that run). Fulham last 5 overall: DDWLD (1-3-1). Tottenham Hotspur season record is 5-3-4 (wins-draws-losses overall), 42% wins, 1.50 pts/game. Fulham season record is 2-5-5 (W-D-L overall), 17% wins, 0.92 pts/game. Recent form edges toward Tottenham Hotspur in Premier League (price about 1.77). H2H last 4 (mild factor only): LLLD from Tottenham Hotspur's view \u2014 form still leads. Confidence 66%.",
-              "kind": "1x2",
-              "stars": 4
-            },
-            {
-              "bot": "HomeStrong",
-              "pick": "home",
-              "pick_label": "Tottenham Hotspur win",
-              "conf": 67,
-              "odds": 1.77,
-              "probs": {
-                "home": 0.515,
-                "draw": 0.225,
-                "away": 0.26
-              },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Tottenham Hotspur. Selection: Tottenham Hotspur win. Tottenham Hotspur last 5 overall: WWWLD (3-1-1 in that run). Fulham last 5 overall: DDWLD (1-3-1). Tottenham Hotspur season record is 5-3-4 (wins-draws-losses overall), 42% wins, 1.50 pts/game. Fulham season record is 2-5-5 (W-D-L overall), 17% wins, 0.92 pts/game. Recent form edges toward Tottenham Hotspur in Premier League (price about 1.77). H2H last 4 (mild factor only): LLLD from Tottenham Hotspur's view \u2014 form still leads. Confidence 67%.",
-              "kind": "1x2",
-              "stars": 4
-            },
-            {
-              "bot": "AwayHunter",
-              "pick": "home",
-              "pick_label": "Tottenham Hotspur win",
-              "conf": 63,
-              "odds": 1.77,
-              "probs": {
-                "home": 0.436,
-                "draw": 0.255,
-                "away": 0.309
-              },
-              "reason": "AwayHunter asks whether Fulham travel with enough away-form punch. Selection: Tottenham Hotspur win. Tottenham Hotspur last 5 overall: WWWLD (3-1-1 in that run). Fulham last 5 overall: DDWLD (1-3-1). Tottenham Hotspur season record is 5-3-4 (wins-draws-losses overall), 42% wins, 1.50 pts/game. Fulham season record is 2-5-5 (W-D-L overall), 17% wins, 0.92 pts/game. Recent form edges toward Tottenham Hotspur in Premier League (price about 1.77). H2H last 4 (mild factor only): LLLD from Tottenham Hotspur's view \u2014 form still leads. Confidence 63%.",
-              "kind": "1x2",
-              "stars": 4
-            },
-            {
-              "bot": "TrendSpotter",
-              "pick": "home",
-              "pick_label": "Tottenham Hotspur win",
-              "conf": 64,
-              "odds": 1.77,
-              "probs": {
-                "home": 0.461,
-                "draw": 0.266,
-                "away": 0.273
-              },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Tottenham Hotspur win. Tottenham Hotspur last 5 overall: WWWLD (3-1-1 in that run). Fulham last 5 overall: DDWLD (1-3-1). Tottenham Hotspur season record is 5-3-4 (wins-draws-losses overall), 42% wins, 1.50 pts/game. Fulham season record is 2-5-5 (W-D-L overall), 17% wins, 0.92 pts/game. Recent form edges toward Tottenham Hotspur in Premier League (price about 1.77). H2H last 4 (mild factor only): LLLD from Tottenham Hotspur's view \u2014 form still leads. Confidence 64%.",
-              "kind": "1x2",
-              "stars": 4
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "away",
-              "pick_label": "Fulham win @ 4.60 (value)",
-              "market": "1X2 value",
-              "selection": "Fulham win",
-              "conf": 65,
-              "odds": 4.6,
-              "probs": {
-                "home": 0.476,
-                "draw": 0.247,
-                "away": 0.277
-              },
-              "value_flags": [
-                {
-                  "outcome": "away",
-                  "label": "Fulham win",
-                  "model_pct": 28,
-                  "implied_pct": 21,
-                  "odds": 4.6,
-                  "edge": 0.069,
-                  "note": "Fulham win at 4.60 looks overpriced vs model 28% (market ~21%)."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Fulham win at 4.60 looks overpriced vs model 28% (market ~21%). Model 28% vs market ~21% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs). Fulham are priced as outsiders; model still gives them a realistic shot.",
-              "kind": "value",
-              "edge": 0.069,
-              "model_pct": 28,
-              "implied_pct": 21,
-              "stars": 0
-            }
-          ]
+          "bot": "BloodlineBetty",
+          "horse": "Stylia",
+          "odds": 6.0,
+          "conf": 61,
+          "type": "win",
+          "edge": 0.0832,
+          "class_move": "similar",
+          "reason": "Stylia fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 223440 \u2014 finished second last time; has been top-three 3 times recently. Latest recorded start: 2nd at Market Rasen over 2m 4f 139y (Good to Soft (Good in places)) on 2026-11-12. Course evidence at Market Rasen: 2nd over 2m 4f 139y on 2026-11-12. Today's race: Market Rasen, 2m 125y, going Good to soft-soft in places, Class 5, field of 12. Also on the card: official rating 84; carries 11-0; cheek pieces. Connections: trained by O Murphy (9 on the card today); S Bowen rides and has 6 booked today. O Murphy is 23% (n=5) at Market Rasen in our results store. Jockey\u2013trainer combo 30% together from 22 runs we have logged. The market is led by Fireball Frenzy around 5.00 (form 252P); Stylia is available at about 6.00, which is the price this case is built on. Worth a win bet at around 6.00 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Apieceovfortune",
+          "odds": 10.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.15,
+          "class_move": "similar",
+          "reason": "Apieceovfortune is an each-way play at around 10.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (316102) are enough to make a place case, not a pure lottery ticket. Connections: Mrs P Sly / Jack Andrews. Conditions: 2m 125y, Good to soft-soft in places. Field of 12 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 57%.",
+          "stars": 1
         }
-      ],
-      "tipped_count": 1
+      ]
+    },
+    {
+      "course": "Market Rasen",
+      "time": "13:33",
+      "name": "Laver Leisure Sunshine All Round Handicap Hurdle (Class 5)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Dartmouth Rose",
+        "odds": 8.0,
+        "bot_count": 1,
+        "avg_conf": 78,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "ew",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Dartmouth Rose",
+          "odds": 8.0,
+          "conf": 78,
+          "type": "ew",
+          "edge": 0.1401,
+          "class_move": "similar",
+          "reason": "Dartmouth Rose fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 411143 \u2014 has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 4th at Southwell over 3m 60y (Good (Good to Soft in places)) on 2026-11-02. Today's race: Market Rasen, 2m 125y, going Good to soft-soft in places, Class 5, field of 8. Also on the card: official rating 96; carries 11-11; about 3lb lower than a comparable winning weight on the card; cheek pieces. Connections: trained by M Crawley (3 on the card today); J M Quinlan rides and has 3 booked today. The market is led by Lone Star around 3.00 (form 174647); Dartmouth Rose is available at about 8.00, which is the price this case is built on. Each-way at around 8.00 is the sensible way to use the case in a 8-runner field.",
+          "stars": 2
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Dartmouth Rose",
+          "odds": 8.0,
+          "conf": 78,
+          "type": "ew",
+          "edge": 0.1664,
+          "class_move": "similar",
+          "reason": "Dartmouth Rose is an each-way play at around 8.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (411143) are enough to make a place case, not a pure lottery ticket. Connections: M Crawley / J M Quinlan. Conditions: 2m 125y, Good to soft-soft in places. Field of 8 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 78%.",
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "course": "Market Rasen",
+      "time": "14:08",
+      "name": "Irish Thoroughbred Marketing Handicap Chase (Class 5)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Moor End",
+        "odds": 4.0,
+        "bot_count": 1,
+        "avg_conf": 72,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Moor End",
+          "odds": 4.0,
+          "conf": 72,
+          "type": "win",
+          "edge": 0.005,
+          "class_move": "similar",
+          "reason": "Moor End fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 31U223 \u2014 finished third last time; has been top-three 5 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Stratford over 2m 6f 125y (Good to Soft (Soft in places)) on 2026-10-29. Today's race: Market Rasen, 2m 125y, going Good to soft-soft in places, Class 5, field of 11. Also on the card: official rating 96; carries 11-8; about 4lb lower than a comparable winning weight on the card; tongue strap. Connections: trained by Mrs E Bishop; Lily Pinchin rides. Moor End is at the head of the market around 4.00 on our prices. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "The Kings Soldier",
+          "odds": 21.0,
+          "conf": 52,
+          "type": "ew",
+          "edge": 0.1315,
+          "class_move": "similar",
+          "reason": "The Kings Soldier is an each-way play at around 21.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (355533) are enough to make a place case, not a pure lottery ticket. Connections: P Winks / Conor Rabbitt. Conditions: 2m 125y, Good to soft-soft in places. Field of 11 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 52%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Market Rasen",
+      "time": "14:43",
+      "name": "It Pays To Buy Irish Handicap Chase (Class 5)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Noble Recall",
+        "odds": 4.0,
+        "bot_count": 1,
+        "avg_conf": 61,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Noble Recall",
+          "odds": 4.0,
+          "conf": 61,
+          "type": "win",
+          "edge": -0.0081,
+          "class_move": "similar",
+          "reason": "Noble Recall fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 12131P \u2014 won last time; has 3 recent wins in the figures. Latest recorded start: 1st at Market Rasen over 2m 5f 89y (Good to Soft (Good in places)) on 2026-11-12. Course evidence at Market Rasen: 1st over 2m 5f 89y on 2026-11-12; 2nd over 2m 3f 34y on 2026-10-25. Today's race: Market Rasen, 2m 125y, going Good to soft-soft in places, Class 5, field of 11. Also on the card: official rating 88; carries 11-2; about 7lb higher than a comparable winning weight on the card. Connections: trained by A Day; G Sheehan rides and has 2 booked today. The market is led by Ostrava Du Berlais around 3.50 (form 458P34); Noble Recall is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Henrysbrotherjack",
+          "odds": 23.0,
+          "conf": 55,
+          "type": "ew",
+          "edge": 0.1805,
+          "class_move": "similar",
+          "reason": "Henrysbrotherjack is an each-way play at around 23.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (491151) are enough to make a place case, not a pure lottery ticket. Connections: O Murphy / Jack Tudor. Conditions: 2m 125y, Good to soft-soft in places. Field of 11 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 55%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Market Rasen",
+      "time": "15:16",
+      "name": "Experience Irish Racing With ITM Open Maiden NH Flat Race (GBB Race) (Class 4)",
+      "going": "Good to soft-soft in places",
+      "distance": "2m 125y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Wincanton",
+      "time": "12:32",
+      "name": "CDS DS Mares' Novices' Hurdle (GBB Race) (Class 4)",
+      "going": "Good to firm",
+      "distance": "2m 5f 82y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Wincanton",
+      "time": "13:07",
+      "name": "McCreery Military Forces Amateur Jockeys' Handicap Hurdle (Class 4)",
+      "going": "Good to firm",
+      "distance": "2m 5f 82y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Wincanton",
+      "time": "13:42",
+      "name": "Team Forces EBF Junior 'National Hunt' Hurdle (GBB Race) (Class 4)",
+      "going": "Good to firm",
+      "distance": "2m 5f 82y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Wincanton",
+      "time": "14:17",
+      "name": "Weatherbys Stallion Book Handicap Hurdle (Class 4)",
+      "going": "Good to firm",
+      "distance": "2m 5f 82y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Wincanton",
+      "time": "14:52",
+      "name": "Nigel Phillips Memorial Novices' Handicap Hurdle (Class 5)",
+      "going": "Good to firm",
+      "distance": "2m 5f 82y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Wincanton",
+      "time": "15:23",
+      "name": "ServiceNow 'National Hunt' Novices' Handicap Hurdle (Class 5)",
+      "going": "Good to firm",
+      "distance": "2m 5f 82y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Leicester",
+      "time": "12:14",
+      "name": "Hegarty Solicitors Maiden Hurdle (GBB Race) (Class 4)",
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "distance": "1m 7f 113y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Leicester",
+      "time": "12:49",
+      "name": "Racecourse Live Streams On Racing TV Extra 'National Hunt' Maiden Hurdle (GBB Race) (Class 4)",
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "distance": "1m 7f 113y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Leicester",
+      "time": "13:24",
+      "name": "Join Racing TV Today Mares' Novices' Hurdle (GBB Race) (Class 3)",
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "distance": "1m 7f 113y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 3,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Leicester",
+      "time": "13:59",
+      "name": "Hi-Chrome Lift Services Handicap Hurdle (Class 4)",
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "distance": "1m 7f 113y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Aimeric",
+        "odds": 4.0,
+        "bot_count": 1,
+        "avg_conf": 71,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Aimeric",
+          "odds": 4.0,
+          "conf": 71,
+          "type": "win",
+          "edge": 0.0159,
+          "class_move": "similar",
+          "reason": "Aimeric fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 811244 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 8th at Cheltenham over 2m 7f 208y (Good (Good to Firm in places)) on 2026-11-14. Today's race: Leicester, 1m 7f 113y, going Home straight: good to soft-soft in places; remainder: good to firm-good in places, Class 4, field of 6. Also on the card: official rating 115; carries 11-10; about 3lb lower than a comparable winning weight on the card. Connections: trained by J Candlish (3 on the card today); William Shanahan rides. The market is led by Sioux Falls around 3.00 (form 577345); Aimeric is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Leicester",
+      "time": "14:34",
+      "name": "Leicester Christmas Meeting 28th December - Book Now Novices' Limited Handicap Hurdle (Class 5)",
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "distance": "1m 7f 113y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Leicester",
+      "time": "15:08",
+      "name": "Next Meeting At leicesterraces Wednesday 9th December Handicap Hurdle (Class 5)",
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "distance": "1m 7f 113y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Southwell",
+      "time": "16:30",
+      "name": "Midnite Built Different Handicap (Class 5)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "South Shore",
+        "odds": 5.0,
+        "bot_count": 1,
+        "avg_conf": 59,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "South Shore",
+          "odds": 5.0,
+          "conf": 59,
+          "type": "win",
+          "edge": 0.0425,
+          "class_move": "similar",
+          "reason": "South Shore fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 759212 \u2014 has been top-three 3 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 7th at Newcastle over 5f (Standard) on 2026-11-19. Course evidence at Southwell: 5th over 4f 214y on 2026-11-07. Today's race: Southwell, 4f 214y, going Standard, Class 5, field of 12. Also on the card: official rating 73; carries 9-7; about 5lb lower than a comparable winning weight on the card. Connections: trained by R M H Cowell (3 on the card today); K Shoemark rides and has 5 booked today. R M H Cowell is 8% (n=4) at Southwell in our results store. The market is led by Castan around 4.00 (form 129836); South Shore is available at about 5.00, which is the price this case is built on. Worth a win bet at around 5.00 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Popular Dream",
+          "odds": 11.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1584,
+          "class_move": "similar",
+          "reason": "Popular Dream is an each-way play at around 11.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (515498) are enough to make a place case, not a pure lottery ticket. Connections: D Shaw / Joanna Mason. Conditions: 4f 214y, Standard. Field of 12 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "time": "17:00",
+      "name": "All-Weather Championship Is Back Maiden Stakes (GBB Race) (Class 4)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Southwell",
+      "time": "17:30",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Golspie",
+        "odds": 4.5,
+        "bot_count": 1,
+        "avg_conf": 64,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Golspie",
+          "odds": 4.5,
+          "conf": 64,
+          "type": "win",
+          "edge": 0.0399,
+          "class_move": "similar",
+          "reason": "Golspie fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 212413 \u2014 finished second last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Newcastle over 1m 2f 42y (Standard) on 2026-11-23. Course evidence at Southwell: 2nd over 1m 3f 24y on 2026-10-22; 1st over 1m 3f 23y on 2026-09-17. Today's race: Southwell, 4f 214y, going Standard, Class 5, field of 10. Also on the card: official rating 66; carries 9-10; cheek pieces. Connections: trained by P Morris (2 on the card today); Dylan Hogan rides and has 2 booked today. The market is led by Brave Leader around 2.38 (form 213964); Golspie is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Meet Me In Meraki",
+          "odds": 15.0,
+          "conf": 59,
+          "type": "ew",
+          "edge": 0.1885,
+          "class_move": "similar",
+          "reason": "Meet Me In Meraki is an each-way play at around 15.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (711252) are enough to make a place case, not a pure lottery ticket. Connections: P D Evans / T Eaves. Conditions: 4f 214y, Standard. Field of 10 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 59%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "time": "18:00",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race) (Class 3)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 3,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Southwell",
+      "time": "18:30",
+      "name": "AWC Season 14 Has Begun Handicap (Div 1) (Class 6)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 6,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Burford Beauty",
+          "odds": 9.0,
+          "conf": 56,
+          "type": "ew",
+          "edge": 0.1219,
+          "class_move": "similar",
+          "reason": "Burford Beauty is an each-way play at around 9.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (831803) are enough to make a place case, not a pure lottery ticket. Connections: Charlie Clover / Cieren Fallon. Conditions: 4f 214y, Standard. Field of 10 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 56%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "time": "19:00",
+      "name": "AWC Season 14 Has Begun Handicap (Div 2) (Class 6)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 6,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Keats House",
+        "odds": 6.5,
+        "bot_count": 1,
+        "avg_conf": 58,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "ew",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Keats House",
+          "odds": 6.5,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.0801,
+          "class_move": "similar",
+          "reason": "Keats House fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 322455 \u2014 finished third last time; has been top-three 3 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Southwell over 1m 13y (Standard) on 2026-11-07. Course evidence at Southwell: 3rd over 1m 13y on 2026-11-07. Today's race: Southwell, 4f 214y, going Standard, Class 6, field of 10. Also on the card: official rating 58; carries 9-7; blinkers. Connections: trained by M & D Easterby; Joanna Mason rides and has 4 booked today. Jockey\u2013trainer combo 16% together from 4 runs we have logged. The market is led by Under The Sun around 2.88 (form 555341); Keats House is available at about 6.50, which is the price this case is built on. Each-way at around 6.50 is the sensible way to use the case in a 10-runner field.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "time": "19:30",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Novice Stakes (GBB Race) (Class 4)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Southwell",
+      "time": "20:00",
+      "name": "Midnite:Built For 2026 Not 2006 Handicap (Class 6)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 6,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "My Mate Mackley",
+        "odds": 7.5,
+        "bot_count": 1,
+        "avg_conf": 57,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "ew",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "My Mate Mackley",
+          "odds": 7.5,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.101,
+          "class_move": "similar",
+          "reason": "My Mate Mackley fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 661144 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 6th at Wolverhampton over 6f 20y (Standard) on 2026-11-20. Course evidence at Southwell: 4th over 6f 16y on 2026-09-22. Today's race: Southwell, 4f 214y, going Standard, Class 6, field of 14. Also on the card: official rating 54; carries 9-3; about 4lb lower than a comparable winning weight on the card; eye shield. Connections: trained by Adam Kirby; Taryn Langley rides and has 2 booked today. Adam Kirby is 7% (n=5) at Southwell in our results store. The market is led by Orange Emperor around 3.00 (form 235325); My Mate Mackley is available at about 7.50, which is the price this case is built on. Each-way at around 7.50 is the sensible way to use the case in a 14-runner field.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Cosmic Clarets",
+          "odds": 10.0,
+          "conf": 56,
+          "type": "ew",
+          "edge": 0.1328,
+          "class_move": "similar",
+          "reason": "Cosmic Clarets is an each-way play at around 10.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (752662) are enough to make a place case, not a pure lottery ticket. Connections: S Dixon / K T O'Neill. Conditions: 4f 214y, Standard. Field of 14 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 56%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "time": "20:30",
+      "name": "Midnite Its Actually Pretty Good Handicap (Class 6)",
+      "going": "Standard",
+      "distance": "4f 214y",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 6,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "16:45",
+      "name": "Midnite A Next Generation Betting App Apprentice Handicap (Class 5)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Merrimack",
+        "odds": 5.0,
+        "bot_count": 1,
+        "avg_conf": 57,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Merrimack",
+          "odds": 5.0,
+          "conf": 57,
+          "type": "win",
+          "edge": 0.0207,
+          "class_move": "similar",
+          "reason": "Merrimack fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 764413 \u2014 has a win in the recent figures. Latest recorded start: 7th at Kempton over 6f (Standard / Slow) on 2026-10-05. Today's race: Chelmsford City, 6f, going Standard, Class 5, field of 6. Also on the card: official rating 71; carries 9-8; about 5lb lower than a comparable winning weight on the card; tongue strap. Connections: trained by S C Williams (3 on the card today); C R Lyons rides. The market is led by Intervention around 2.50 (form 721030); Merrimack is available at about 5.00, which is the price this case is built on. Worth a win bet at around 5.00 on the evidence above.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "17:15",
+      "name": "All-Weather Championship Is Back EBF 'Confined' Fillies' Restricted Novice Stakes (GBB Race) (Class 4)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "17:45",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery (Class 6)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 6,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Invincible Isaac",
+        "odds": 5.5,
+        "bot_count": 1,
+        "avg_conf": 58,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Invincible Isaac",
+          "odds": 5.5,
+          "conf": 58,
+          "type": "win",
+          "edge": 0.0493,
+          "class_move": "similar",
+          "reason": "Invincible Isaac fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 343165 \u2014 finished third last time; has been top-three 3 times recently. Latest recorded start: 3rd at Chelmsford City over 6f (Standard) on 2026-11-02. Course evidence at Chelmsford City: 3rd over 6f on 2026-11-02. Today's race: Chelmsford City, 6f, going Standard, Class 6, field of 11. Also on the card: official rating 65; carries 9-9; about 4lb higher than a comparable winning weight on the card; visor. Connections: trained by Lemos Souza (3 on the card today); Warren Fentiman rides and has 2 booked today. The market is led by Zambezi Shark around 3.50 (form 20805); Invincible Isaac is available at about 5.50, which is the price this case is built on. Worth a win bet at around 5.50 on the evidence above.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "18:15",
+      "name": "British Stallion Studs EBF Fillies' Novice Stakes (GBB Race) (Class 2)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 2,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "18:45",
+      "name": "Midnite Built Different Handicap (Class 4)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Startling",
+        "odds": 8.5,
+        "bot_count": 1,
+        "avg_conf": 71,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Startling",
+          "odds": 8.5,
+          "conf": 71,
+          "type": "win",
+          "edge": 0.1318,
+          "class_move": "similar",
+          "reason": "Startling fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 318011 \u2014 finished third last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Lingfield over 6f 1y (Standard) on 2026-11-19. Course evidence at Chelmsford City: 1st over 5f on 2026-11-02. Today's race: Chelmsford City, 6f, going Standard, Class 4, field of 6. Also on the card: official rating 78; carries 9-3; about 5lb lower than a comparable winning weight on the card; blinkers. Connections: trained by J S Wainwright; Jason Watson rides and has 3 booked today. The market is led by Baldomero around 2.88 (form 265244); Startling is available at about 8.50, which is the price this case is built on. Worth a win bet at around 8.50 on the evidence above.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "19:15",
+      "name": "AWC Season 14 Has Begun Handicap (Class 4)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "19:45",
+      "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap (Class 5)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 5,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Chelmsford City",
+      "time": "20:15",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race) (Class 4)",
+      "going": "Standard",
+      "distance": "6f",
+      "surface": "AW",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Royal Bodyguard",
+        "odds": 4.5,
+        "bot_count": 1,
+        "avg_conf": 62,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Royal Bodyguard",
+          "odds": 4.5,
+          "conf": 62,
+          "type": "win",
+          "edge": 0.0125,
+          "class_move": "similar",
+          "reason": "Royal Bodyguard fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 501246 \u2014 has a win in the recent figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 5th at Lingfield over 1m 2f (Standard) on 2026-11-21. Today's race: Chelmsford City, 6f, going Standard, Class 4, field of 5. Also on the card: official rating 71; carries 8-9; about 12lb lower than a comparable winning weight on the card. Connections: trained by M L W Bell; Callum Shepherd rides and has 4 booked today. The market is led by Assail around 3.00 (form 582346); Royal Bodyguard is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Thurles",
+      "time": "11:30",
+      "name": "Thurles Racecourse Beginners Chase",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Mode Avion",
+          "odds": 13.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1369,
+          "class_move": "",
+          "reason": "Mode Avion is an each-way play at around 13.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (326062) are enough to make a place case, not a pure lottery ticket. Connections: G Elliott / Jack Kennedy. Conditions: 2m 2f 65y, Hurdle: good to yielding-good in places; chase: good-good to yielding in places. Field of 11 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Thurles",
+      "time": "12:05",
+      "name": "Racing Again December 19th Handicap Chase (0-100)",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Depalma",
+          "odds": 8.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1239,
+          "class_move": "",
+          "reason": "Depalma is an each-way play at around 8.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (232124) are enough to make a place case, not a pure lottery ticket. Connections: M K Flannery / Kevin A Murphy. Conditions: 2m 2f 65y, Hurdle: good to yielding-good in places; chase: good-good to yielding in places. Field of 19 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Thurles",
+      "time": "12:40",
+      "name": "Irish Stallion Farms EBF Academy Hurdle",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Thurles",
+      "time": "13:15",
+      "name": "Thurles Maiden Hurdle",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Khormor Syd",
+          "odds": 31.0,
+          "conf": 50,
+          "type": "ew",
+          "edge": 0.1425,
+          "class_move": "",
+          "reason": "Khormor Syd is an each-way play at around 31.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (971226) are enough to make a place case, not a pure lottery ticket. Connections: G Scott / Alan O'Sullivan. Conditions: 2m 2f 65y, Hurdle: good to yielding-good in places; chase: good-good to yielding in places. Field of 19 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 50%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Thurles",
+      "time": "13:50",
+      "name": "Book Your Christmas Party Here On December 19th Rated Novice Hurdle",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Rokanako",
+        "odds": 4.5,
+        "bot_count": 1,
+        "avg_conf": 78,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Rokanako",
+          "odds": 4.5,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0567,
+          "class_move": "",
+          "reason": "Rokanako fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 132522 \u2014 won last time; has been top-three 5 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Clonmel over 2m 157y (Good (Good to Yielding in places )) on 2026-11-05. Today's race: Thurles, 2m 2f 65y, going Hurdle: good to yielding-good in places; chase: good-good to yielding in places, turf, field of 10. Also on the card: official rating 111; carries 11-5; about 7lb lower than a comparable winning weight on the card; hood. Connections: trained by Edward F Power (2 on the card today); Cian Quirke rides and has 2 booked today. Rokanako is at the head of the market around 4.50 on our prices. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Louiescall",
+          "odds": 12.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1672,
+          "class_move": "",
+          "reason": "Louiescall is an each-way play at around 12.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (623106) are enough to make a place case, not a pure lottery ticket. Connections: D H Kelly / Danny Gilligan. Conditions: 2m 2f 65y, Hurdle: good to yielding-good in places; chase: good-good to yielding in places. Field of 10 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 57%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Thurles",
+      "time": "14:25",
+      "name": "Thurles Novice Handicap Hurdle (0-100)",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Calm Flight Ahead",
+          "odds": 8.5,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1286,
+          "class_move": "",
+          "reason": "Calm Flight Ahead is an each-way play at around 8.50 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (411P00) are enough to make a place case, not a pure lottery ticket. Connections: P J Rothwell / Miss P Elvin. Conditions: 2m 2f 65y, Hurdle: good to yielding-good in places; chase: good-good to yielding in places. Field of 18 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Thurles",
+      "time": "15:00",
+      "name": "www.thurlesraces.ie Maiden Hurdle",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Thurles",
+      "time": "15:33",
+      "name": "Premier County Mares Handicap Hurdle (0-100)",
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "distance": "2m 2f 65y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Tudorista",
+          "odds": 8.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1062,
+          "class_move": "",
+          "reason": "Tudorista is an each-way play at around 8.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (733250) are enough to make a place case, not a pure lottery ticket. Connections: Edward F Power / Cian Quirke. Conditions: 2m 2f 65y, Hurdle: good to yielding-good in places; chase: good-good to yielding in places. Field of 19 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 57%.",
+          "stars": 1
+        }
+      ]
     }
   ],
   "hot_picks": [
     {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Tottenham Hotspur vs Fulham",
-      "kickoff": "20:00",
-      "pick": "home",
-      "pick_label": "Tottenham Hotspur win",
-      "bot_count": 4,
-      "avg_conf": 65.0,
-      "odds": 1.77,
-      "strength": "strong",
-      "scoreline": "2-1"
+      "course": "Thurles",
+      "time": "13:50",
+      "name": "Book Your Christmas Party Here On December 19th Rated Novice Hurdle",
+      "horse": "Rokanako",
+      "odds": 4.5,
+      "bots": [
+        "BloodlineBetty"
+      ],
+      "bot_count": 1,
+      "avg_conf": 78,
+      "type": "win",
+      "score": 85.5
     }
   ],
-  "singles": [
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Tottenham Hotspur vs Fulham",
-      "kickoff": "20:00",
-      "pick": "home",
-      "pick_label": "Tottenham Hotspur win",
-      "bot_count": 4,
-      "avg_conf": 65.0,
-      "odds": 1.77,
-      "strength": "strong",
-      "scoreline": "2-1",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    }
-  ],
-  "doubles": [],
-  "trebles": [],
-  "multi": {
-    "single": {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Tottenham Hotspur vs Fulham",
-      "kickoff": "20:00",
-      "pick": "home",
-      "pick_label": "Tottenham Hotspur win",
-      "bot_count": 4,
-      "avg_conf": 65.0,
-      "odds": 1.77,
-      "strength": "strong",
-      "scoreline": "2-1",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    "double": null,
-    "treble": null
-  },
+  "generated_at": "2026-12-03T06:55:31.587075Z",
+  "note": "Live tipsters: BloodlineBetty (wins) + PlaceHunter (EW, 8/1\u2013100/1). Hot Pick = Betty's best of the day. Tips frozen after first successful generation; re-runs will not overwrite unless --force.",
   "meta": {
-    "bots": [
-      "FormFox",
-      "HomeStrong",
-      "AwayHunter",
-      "TrendSpotter",
-      "GoalsGuru"
+    "history_runs": 3352,
+    "active_bots": [
+      "BloodlineBetty",
+      "PlaceHunter"
     ],
-    "freeze_policy": "first_write_wins",
-    "note": "4\u00d71X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice."
-  }
+    "hot_pick_rules": "BloodlineBetty single best win tip of the day",
+    "placehunter_rules": "EW only, odds 8.0\u2013100, field 7+, form required",
+    "frozen": true,
+    "freeze_policy": "first_write_wins"
+  },
+  "published": true,
+  "frozen": true
 }
