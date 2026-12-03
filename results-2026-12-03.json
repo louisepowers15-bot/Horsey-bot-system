@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "source": "sportinglife",
-  "scraped_at": "2026-12-03T19:10:54.435816Z",
+  "scraped_at": "2026-12-03T21:00:22.948615Z",
   "meetings": [
     {
       "course": "Market Rasen",
@@ -1392,6 +1392,210 @@
               "sp": 101.0
             }
           ]
+        },
+        {
+          "time": "19:30",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Novice Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 6,
+          "runners": [
+            {
+              "name": "El Presidente",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.75
+            },
+            {
+              "name": "Noozhaa",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 1.53
+            },
+            {
+              "name": "Veronique",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Annie Sioux",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Ardangel",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Savernake",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "20:00",
+          "name": "Midnite:Built For 2026 Not 2006 Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 14,
+          "runners": [
+            {
+              "name": "Head For Freedom",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.38
+            },
+            {
+              "name": "Triple P",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Cosmic Clarets",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "March Of Time",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Sprinting Speed",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 10.0
+            },
+            {
+              "name": "Arc La Shari",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Cool Doc Boy",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Lavender Bloom",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Jenny Jerome",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "My Mate Mackley",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Sunday River",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Orange Emperor",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Navona Grey",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Cosmic Bond",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "20:30",
+          "name": "Midnite Its Actually Pretty Good Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 9,
+          "runners": [
+            {
+              "name": "Willolarupi",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Delagate This Lord",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "Jesse Luc",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Harry Whodeanie",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Hk Fourteen",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Blue Force",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Our Planet",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Fantasy Obsessor",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 3.5
+            },
+            {
+              "name": "Starsong",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 3.5
+            }
+          ]
         }
       ]
     },
@@ -1691,6 +1895,180 @@
               "position": 0,
               "status": "NONRUNNER",
               "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "course": "Chelmsford City",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 13,
+          "runners": [
+            {
+              "name": "Lexington Jet",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Commander Of Life",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Port Road",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Tina's Indian",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Missmisfortune",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Dapper Guest",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Stellar Vision",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Daring Legend",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Bell Shot",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Rock Iguana",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 201.0
+            },
+            {
+              "name": "Rogue Messiah",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "Archer Royal",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Blue Prince",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "19:45",
+          "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+          "course": "Chelmsford City",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 6,
+          "runners": [
+            {
+              "name": "Bear Right",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.1
+            },
+            {
+              "name": "Blue Samuna",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.25
+            },
+            {
+              "name": "Raider",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Pipily",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Liberate",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Malika",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "20:15",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "course": "Chelmsford City",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 5,
+          "runners": [
+            {
+              "name": "Wyld Bill",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Parlando",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.5
+            },
+            {
+              "name": "Assail",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Oppenheimer",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Royal Bodyguard",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 6.5
             }
           ]
         }
