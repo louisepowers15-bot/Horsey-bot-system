@@ -1,12 +1,768 @@
 {
   "date": "2026-12-04",
-  "settled_at": "2026-12-04T10:39:37.423163Z",
+  "settled_at": "2026-12-04T11:21:51.605098Z",
   "summary": {
     "date": "2026-12-04",
-    "tips": 0,
+    "tips": 27,
     "settled": 0,
-    "unknown": 0,
+    "unknown": 27,
     "pnl": 0.0
   },
-  "races": []
+  "races": [
+    {
+      "course": "Sandown",
+      "time": "12:40",
+      "name": "Daily Tips On Betting.Betfair 'Introductory' Juvenile Hurdle (GBB Race) (Class 2)",
+      "tips": []
+    },
+    {
+      "course": "Sandown",
+      "time": "13:10",
+      "name": "Best Odds On The Betfair Exchange Handicap Chase (GBB Race) (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Smoke Trail",
+          "odds": 4.0,
+          "conf": 72,
+          "type": "win",
+          "edge": 0.0093,
+          "class_move": "similar",
+          "reason": "Smoke Trail fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 214331 \u2014 finished second last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Kelso over 2m 1f 14y (Good) on 2026-10-24. Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-good in places; hurdle: soft-heavy in places, Class 3, field of 9. Also on the card: official rating 122; carries 11-11. Connections: trained by L Russell & M Scudamore (2 on the card today); D R Fox rides. Jockey\u2013trainer combo 5% together from 10 runs we have logged. Smoke Trail is at the head of the market around 4.00 on our prices. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "13:10",
+          "race": "Best Odds On The Betfair Exchange Handicap Chase (GBB Race) (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Rumoursareflying",
+          "odds": 11.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1624,
+          "class_move": "similar",
+          "reason": "Rumoursareflying is an each-way play at around 11.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (241415) are enough to make a place case, not a pure lottery ticket. Connections: Mrs P Sly / Paul O'Brien. Conditions: 1m 7f 216y, Chase: good to soft-good in places; hurdle: soft-heavy in places. Field of 9 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "13:10",
+          "race": "Best Odds On The Betfair Exchange Handicap Chase (GBB Race) (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "13:40",
+      "name": "Betfair Winter Novices' Hurdle (Grade 2) (GBB Race) (Class 1)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Nimba",
+          "odds": 21.0,
+          "conf": 54,
+          "type": "ew",
+          "edge": 0.1605,
+          "class_move": "up",
+          "reason": "Nimba is an each-way play at around 21.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (1321) are enough to make a place case, not a pure lottery ticket. Connections: M Bowen / Paul O'Brien. Conditions: 1m 7f 216y, Chase: good to soft-good in places; hurdle: soft-heavy in places. Field of 7 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 54%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "13:40",
+          "race": "Betfair Winter Novices' Hurdle (Grade 2) (GBB Race) (Class 1)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "14:15",
+      "name": "Betfair Esher Novices' Chase (Grade 2) (GBB Race) (Class 1)",
+      "tips": []
+    },
+    {
+      "course": "Sandown",
+      "time": "14:50",
+      "name": "Bet At Your Best With Betfair Handicap Chase (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Sandown",
+      "time": "15:25",
+      "name": "Betfair Exchange 'Four Years Old' Handicap Hurdle (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Sytadel",
+          "odds": 4.5,
+          "conf": 70,
+          "type": "win",
+          "edge": 0.0428,
+          "class_move": "similar",
+          "reason": "Sytadel fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 2321 \u2014 finished second last time; has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Carlisle over 2m 1f 33y (Good) on 2026-10-22. Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-good in places; hurdle: soft-heavy in places, Class 3, field of 11. Also on the card: official rating 118; carries 11-12; tongue strap. Connections: trained by D Skelton (8 on the card today); Harry Skelton rides and has 4 booked today. Jockey\u2013trainer combo 31% together from 40 runs we have logged. The market is led by Thewoodcorner around 4.33 (form P13216); Sytadel is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "15:25",
+          "race": "Betfair Exchange 'Four Years Old' Handicap Hurdle (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Gallivanted",
+          "odds": 8.5,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1285,
+          "class_move": "similar",
+          "reason": "Gallivanted is an each-way play at around 8.50 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (327813) are enough to make a place case, not a pure lottery ticket. Connections: Harry Derham / Paul O'Brien. Conditions: 1m 7f 216y, Chase: good to soft-good in places; hurdle: soft-heavy in places. Field of 11 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 57%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "15:25",
+          "race": "Betfair Exchange 'Four Years Old' Handicap Hurdle (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "12:00",
+      "name": "Happy Retirement Paul Kirby Conditional Jockeys' Handicap Hurdle (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "12:30",
+      "name": "Happy 70th Birthday To Nigel Titterton Of The Voice Maiden Hurdle (GBB Race) (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "13:00",
+      "name": "QuinnBet Daily Free Bet 'Chasing Excellence' Beginners' Chase (GBB Race) (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Scorpio Rising",
+          "odds": 6.0,
+          "conf": 77,
+          "type": "win",
+          "edge": 0.1169,
+          "class_move": "similar",
+          "reason": "Scorpio Rising fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 671111 \u2014 has 4 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 6th at Worcester over 2m 4f (Good to Soft) on 2026-10-21. Today's race: Uttoxeter, 2m 7f 70y, going Good to soft-good in places, Class 3, field of 8. Also on the card: official rating 134; carries 11-5; about 6lb lower than a comparable winning weight on the card. Connections: trained by O Murphy (6 on the card today); S Bowen rides and has 6 booked today. Jockey\u2013trainer combo 28% together from 27 runs we have logged. The market is led by Kalkbrenner around 1.80 (form 26214); Scorpio Rising is available at about 6.00, which is the price this case is built on. Worth a win bet at around 6.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Uttoxeter",
+          "time": "13:00",
+          "race": "QuinnBet Daily Free Bet 'Chasing Excellence' Beginners' Chase (GBB Race) (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Vol Royale",
+          "odds": 13.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.2192,
+          "class_move": "similar",
+          "reason": "Vol Royale is an each-way play at around 13.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (217115) are enough to make a place case, not a pure lottery ticket. Connections: K Woollacott / Jack Tudor. Conditions: 2m 7f 70y, Good to soft-good in places. Field of 8 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 62%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Uttoxeter",
+          "time": "13:00",
+          "race": "QuinnBet Daily Free Bet 'Chasing Excellence' Beginners' Chase (GBB Race) (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "13:30",
+      "name": "Signs 2000 Handicap Chase (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Bo Cruz",
+          "odds": 6.0,
+          "conf": 76,
+          "type": "win",
+          "edge": 0.104,
+          "class_move": "similar",
+          "reason": "Bo Cruz fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 221134 \u2014 finished second last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Carlisle over 2m 3f 218y (Good to Soft) on 2026-11-09. Today's race: Uttoxeter, 2m 7f 70y, going Good to soft-good in places, Class 4, field of 10. Also on the card: official rating 112; carries 11-6; about 8lb lower than a comparable winning weight on the card. Connections: trained by D McCain Jnr (3 on the card today); B S Hughes rides and has 3 booked today. The market is led by Warriors Destiny around 3.25 (form 201345); Bo Cruz is available at about 6.00, which is the price this case is built on. Worth a win bet at around 6.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Uttoxeter",
+          "time": "13:30",
+          "race": "Signs 2000 Handicap Chase (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "14:03",
+      "name": "Pektron Mares' Handicap Hurdle (Class 5)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Little Venice",
+          "odds": 9.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1406,
+          "class_move": "similar",
+          "reason": "Little Venice is an each-way play at around 9.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (317322) are enough to make a place case, not a pure lottery ticket. Connections: N P Mulholland / C O'Farrell. Conditions: 2m 7f 70y, Good to soft-good in places. Field of 13 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 57%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Uttoxeter",
+          "time": "14:03",
+          "race": "Pektron Mares' Handicap Hurdle (Class 5)"
+        }
+      ]
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "14:38",
+      "name": "Support The Injured Jockeys Fund Novices' Handicap Chase (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Plains Drifter",
+          "odds": 23.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1678,
+          "class_move": "similar",
+          "reason": "Plains Drifter is an each-way play at around 23.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (812325) are enough to make a place case, not a pure lottery ticket. Connections: F O'Brien / Liam Harrison. Conditions: 2m 7f 70y, Good to soft-good in places. Field of 10 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 57%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Uttoxeter",
+          "time": "14:38",
+          "race": "Support The Injured Jockeys Fund Novices' Handicap Chase (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Uttoxeter",
+      "time": "15:08",
+      "name": "Moorland Contract Group Novices' Handicap Hurdle (Class 5)",
+      "tips": []
+    },
+    {
+      "course": "Exeter",
+      "time": "12:20",
+      "name": "Jodie Standing's Point-To-Point Recruits Pony Racing Authority Graduates Handicap Hurdle (Conditionals/Amateurs) (Class 5)",
+      "tips": []
+    },
+    {
+      "course": "Exeter",
+      "time": "12:50",
+      "name": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Clonagoose",
+          "odds": 81.0,
+          "conf": 56,
+          "type": "ew",
+          "edge": 0.2178,
+          "class_move": "similar",
+          "reason": "Clonagoose is an each-way play at around 81.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (071111) are enough to make a place case, not a pure lottery ticket. Connections: D Summersby / Bryan Carver. Conditions: 2m 7f 25y, Good-good to firm in places. Field of 16 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 56%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Exeter",
+          "time": "12:50",
+          "race": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Exeter",
+      "time": "13:20",
+      "name": "Weatherbys nhstallions.co.uk 'Chasing Excellence' Beginners' Chase (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Exeter",
+      "time": "13:50",
+      "name": "Weatherbys Racing Bank Handicap Chase (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Exeter",
+      "time": "14:26",
+      "name": "Weatherbys & Birdie Calendars Handicap Hurdle (Class 5)",
+      "tips": []
+    },
+    {
+      "course": "Exeter",
+      "time": "15:01",
+      "name": "execontainers.com Handicap Chase (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Daring Plan",
+          "odds": 4.33,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0387,
+          "class_move": "similar",
+          "reason": "Daring Plan fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 1211U2 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Plumpton over 3m 1f 157y (Good (Good to Soft in places)) on 2026-11-16. Today's race: Exeter, 2m 7f 25y, going Good-good to firm in places, Class 4, field of 6. Also on the card: official rating 92; carries 10-10; cheek pieces. Connections: trained by Mrs S Gardner (2 on the card today); Lucy Gardner rides. The market is led by Carrigmoorna Rowan around 3.25 (form 642255); Daring Plan is available at about 4.33, which is the price this case is built on. Worth a win bet at around 4.33 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Exeter",
+          "time": "15:01",
+          "race": "execontainers.com Handicap Chase (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Exeter",
+      "time": "15:36",
+      "name": "Thanks For Everything Dr Tim Tilsley Open NH Flat Race (GBB Race) (Class 5)",
+      "tips": []
+    },
+    {
+      "course": "Newcastle",
+      "time": "14:45",
+      "name": "Midnite It's Actually Pretty Good Handicap (Class 5)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Free World",
+          "odds": 12.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1737,
+          "class_move": "similar",
+          "reason": "Free World is an each-way play at around 12.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (284149) are enough to make a place case, not a pure lottery ticket. Connections: Micky Hammond / Cieren Fallon. Conditions: 2m 56y, Standard. Field of 10 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "14:45",
+          "race": "Midnite It's Actually Pretty Good Handicap (Class 5)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "15:15",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap (Class 6)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Kartini",
+          "odds": 9.5,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.139,
+          "class_move": "similar",
+          "reason": "Kartini is an each-way play at around 9.50 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (621745) are enough to make a place case, not a pure lottery ticket. Connections: S Whitaker / P Mulrennan. Conditions: 2m 56y, Standard. Field of 14 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "15:15",
+          "race": "Midnite: Built For 2026 Not 2006 Handicap (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "15:45",
+      "name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (GBB Race) (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Newcastle",
+      "time": "16:15",
+      "name": "AWC Finals Day At Newcastle 26th March Handicap (Class 5)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Keogie",
+          "odds": 13.0,
+          "conf": 53,
+          "type": "ew",
+          "edge": 0.1263,
+          "class_move": "similar",
+          "reason": "Keogie is an each-way play at around 13.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (542683) are enough to make a place case, not a pure lottery ticket. Connections: G A Harker / P J McDonald. Conditions: 2m 56y, Standard. Field of 7 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 53%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "16:15",
+          "race": "AWC Finals Day At Newcastle 26th March Handicap (Class 5)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "16:45",
+      "name": "Make The Move To Midnite Handicap (Class 4)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Beaumadier",
+          "odds": 11.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1418,
+          "class_move": "similar",
+          "reason": "Beaumadier is an each-way play at around 11.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (401855) are enough to make a place case, not a pure lottery ticket. Connections: D M Loughnane / Hope Regan. Conditions: 2m 56y, Standard. Field of 10 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "16:45",
+          "race": "Make The Move To Midnite Handicap (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "17:15",
+      "name": "AWC Season 14 Has Begun Handicap (Div 1) (Class 6)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Mercurius Power",
+          "odds": 9.5,
+          "conf": 55,
+          "type": "ew",
+          "edge": 0.1276,
+          "class_move": "similar",
+          "reason": "Mercurius Power is an each-way play at around 9.50 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (444525) are enough to make a place case, not a pure lottery ticket. Connections: Jessica Macey / Lewis Edmunds. Conditions: 2m 56y, Standard. Field of 14 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 55%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "17:15",
+          "race": "AWC Season 14 Has Begun Handicap (Div 1) (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "17:45",
+      "name": "AWC Season 14 Has Begun Handicap (Div 2) (Class 6)",
+      "tips": []
+    },
+    {
+      "course": "Newcastle",
+      "time": "18:15",
+      "name": "Midnite A Next Generation Betting App Handicap (Class 6)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "South Shore Island",
+          "odds": 7.0,
+          "conf": 56,
+          "type": "win",
+          "edge": 0.082,
+          "class_move": "similar",
+          "reason": "South Shore Island fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 335424 \u2014 finished third last time; has been top-three 3 times recently. Latest recorded start: 3rd at Newcastle over 5f (Standard) on 2026-11-25. Course evidence at Newcastle: 3rd over 5f on 2026-11-25; 3rd over 5f on 2026-09-19. Today's race: Newcastle, 2m 56y, going Standard, Class 6, field of 14. Also on the card: official rating 46; carries 8-9; cheek pieces, tongue strap. Connections: trained by Lizzie Quinlan (2 on the card today); A Mullen rides and has 3 booked today. The market is led by Showtime Mahomes around 4.50 (form 344025); South Shore Island is available at about 7.00, which is the price this case is built on. Worth a win bet at around 7.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "18:15",
+          "race": "Midnite A Next Generation Betting App Handicap (Class 6)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Wait For It",
+          "odds": 34.0,
+          "conf": 51,
+          "type": "ew",
+          "edge": 0.1528,
+          "class_move": "similar",
+          "reason": "Wait For It is an each-way play at around 34.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (710432) are enough to make a place case, not a pure lottery ticket. Connections: L Bailey / L Morris. Conditions: 2m 56y, Standard. Field of 14 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 51%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "18:15",
+          "race": "Midnite A Next Generation Betting App Handicap (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "18:45",
+      "name": "Midnite Built Different Handicap (Class 6)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Asadjumeirah",
+          "odds": 9.0,
+          "conf": 64,
+          "type": "ew",
+          "edge": 0.1447,
+          "class_move": "similar",
+          "reason": "Asadjumeirah fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 321619 \u2014 finished third last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Nottingham over 6f 18y (Good to Soft) on 2026-10-07. Course evidence at Newcastle: 2nd over 6f on 2026-09-19; 1st over 6f on 2026-09-03. Today's race: Newcastle, 2m 56y, going Standard, Class 6, field of 13. Also on the card: official rating 59; carries 9-3; about 5lb lower than a comparable winning weight on the card; cheek pieces, tongue strap. Connections: trained by A Brittain (3 on the card today); Ethan Tindall rides and has 2 booked today. A Brittain is 7% (n=5) at Newcastle in our results store. The market is led by Havanagreattime around 4.00 (form 299008); Asadjumeirah is available at about 9.00, which is the price this case is built on. Each-way at around 9.00 is the sensible way to use the case in a 13-runner field.",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "18:45",
+          "race": "Midnite Built Different Handicap (Class 6)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Asadjumeirah",
+          "odds": 9.0,
+          "conf": 78,
+          "type": "ew",
+          "edge": 0.1698,
+          "class_move": "similar",
+          "reason": "Asadjumeirah is an each-way play at around 9.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (321619) are enough to make a place case, not a pure lottery ticket. Connections: A Brittain / Ethan Tindall. Conditions: 2m 56y, Standard. Field of 13 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 78%.",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "18:45",
+          "race": "Midnite Built Different Handicap (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "time": "16:55",
+      "name": "Christmas Party Nights At Dundalk Stadium Handicap",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Surpass And Shine",
+          "odds": 5.0,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0682,
+          "class_move": "",
+          "reason": "Surpass And Shine fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 110000 \u2014 won last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Dundalk over 6f (Standard) on 2026-11-20. Course evidence at Dundalk: 1st over 6f on 2026-11-20; 1st over 6f on 2026-10-23. Today's race: Dundalk, 5f, going Standard, AW, field of 11. Also on the card: official rating 70; carries 9-4; about 12lb lower than a comparable winning weight on the card. Connections: trained by P J Flynn (5 on the card today); Robyn Donaghue-Leahy rides and has 2 booked today. P J Flynn is 15% (n=5) at Dundalk in our results store. Jockey\u2013trainer combo 8% together from 4 runs we have logged. The market is led by Lethimfly around 3.75 (form 217000); Surpass And Shine is available at about 5.00, which is the price this case is built on. Worth a win bet at around 5.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Dundalk",
+          "time": "16:55",
+          "race": "Christmas Party Nights At Dundalk Stadium Handicap"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Prairie Girl",
+          "odds": 8.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1164,
+          "class_move": "",
+          "reason": "Prairie Girl is an each-way play at around 8.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (640111) are enough to make a place case, not a pure lottery ticket. Connections: Daniel Murphy / Adam Caffrey. Conditions: 5f, Standard. Field of 11 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Dundalk",
+          "time": "16:55",
+          "race": "Christmas Party Nights At Dundalk Stadium Handicap"
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "time": "17:30",
+      "name": "Irishinjuredjockeys.com Maiden",
+      "tips": []
+    },
+    {
+      "course": "Dundalk",
+      "time": "18:00",
+      "name": "BAR 1 Betting 'Proud Sponsors Of Irish Racing' Handicap",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Son Of Beauty",
+          "odds": 4.5,
+          "conf": 65,
+          "type": "win",
+          "edge": 0.026,
+          "class_move": "",
+          "reason": "Son Of Beauty fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 153356 \u2014 won last time; has been top-three 3 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Dundalk over 1m (Standard) on 2026-10-30. Course evidence at Dundalk: 1st over 1m on 2026-10-30. Today's race: Dundalk, 5f, going Standard, AW, field of 11. Also on the card: official rating 83; carries 8-10. Connections: trained by Stephen Thorne (2 on the card today); Patrick McGettigan rides and has 6 booked today. Stephen Thorne is 8% (n=4) at Dundalk in our results store. The market is led by Carolina Jetstream around 4.00 (form 508286); Son Of Beauty is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Dundalk",
+          "time": "18:00",
+          "race": "BAR 1 Betting 'Proud Sponsors Of Irish Racing' Handicap"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Alfred Tennyson",
+          "odds": 26.0,
+          "conf": 51,
+          "type": "ew",
+          "edge": 0.1323,
+          "class_move": "",
+          "reason": "Alfred Tennyson is an each-way play at around 26.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (285130) are enough to make a place case, not a pure lottery ticket. Connections: D Hogan / Mel Sheridan. Conditions: 5f, Standard. Field of 11 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 51%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Dundalk",
+          "time": "18:00",
+          "race": "BAR 1 Betting 'Proud Sponsors Of Irish Racing' Handicap"
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "time": "18:30",
+      "name": "Caroline Coleman-McLernon Memorial Handicap (0-60) (Div 1)",
+      "tips": []
+    },
+    {
+      "course": "Dundalk",
+      "time": "19:00",
+      "name": "Caroline Coleman-McLernon Memorial Handicap (0-60) (Div 2)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Princess Chloe",
+          "odds": 12.0,
+          "conf": 55,
+          "type": "ew",
+          "edge": 0.1313,
+          "class_move": "",
+          "reason": "Princess Chloe is an each-way play at around 12.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (923554) are enough to make a place case, not a pure lottery ticket. Connections: J C McConnell / Siobhan Rutledge. Conditions: 5f, Standard. Field of 17 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 55%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Dundalk",
+          "time": "19:00",
+          "race": "Caroline Coleman-McLernon Memorial Handicap (0-60) (Div 2)"
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "time": "19:30",
+      "name": "Gorman Gearboxes Ltd. Maiden",
+      "tips": []
+    },
+    {
+      "course": "Dundalk",
+      "time": "20:00",
+      "name": "Now Racing Every Wednesday At Dundalk Apprentice Handicap (0-60)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Doctor Grace",
+          "odds": 10.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.146,
+          "class_move": "",
+          "reason": "Doctor Grace is an each-way play at around 10.00 \u2014 field supports place terms and the price is 8/1 or bigger. Form figures (314093) are enough to make a place case, not a pure lottery ticket. Connections: A McGuinness / Unknown Jockey. Conditions: 5f, Standard. Field of 17 supports the place part of the bet. This is each-way only \u2014 no win-only stance at this price. Confidence 58%.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Dundalk",
+          "time": "20:00",
+          "race": "Now Racing Every Wednesday At Dundalk Apprentice Handicap (0-60)"
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "time": "20:30",
+      "name": "Book Online At DundalkStadium.com Handicap",
+      "tips": []
+    }
+  ]
 }
