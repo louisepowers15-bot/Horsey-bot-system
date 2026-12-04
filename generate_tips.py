@@ -463,6 +463,72 @@ def class_move(today: int | None, previous: list) -> tuple:
     return today, mid, "similar"
 
 
+def _jockey_wins_on_horse(r) -> list[str]:
+    """Past wins with today's jockey from card previous_results (free data)."""
+    j = norm_name(r.get("jockey") or "")
+    if not j:
+        return []
+    bits = []
+    for p in (r.get("_previous_results") or r.get("previous_results") or []):
+        if not isinstance(p, dict):
+            continue
+        pj = norm_name(p.get("jockey") or "")
+        if not pj or pj != j:
+            continue
+        try:
+            pos = int(p.get("position"))
+        except (TypeError, ValueError):
+            continue
+        if pos != 1:
+            continue
+        course = (p.get("course") or "").strip()
+        dist = (p.get("distance") or "").strip()
+        when = (p.get("date") or "").strip()
+        bit = "won"
+        if course:
+            bit += f" at {course}"
+        if dist:
+            bit += f" over {dist}"
+        if when:
+            bit += f" ({when})"
+        bits.append(bit)
+    return bits[:3]
+
+
+def _course_distance_bits(r) -> tuple[list[str], list[str]]:
+    """Course and similar-trip place/win lines from previous_results."""
+    course = (r.get("_course") or "").strip()
+    fur = r.get("_furlongs")
+    course_bits, trip_bits = [], []
+    for p in (r.get("_previous_results") or r.get("previous_results") or []):
+        if not isinstance(p, dict):
+            continue
+        try:
+            pos = int(p.get("position"))
+        except (TypeError, ValueError):
+            pos = None
+        if pos is None or pos <= 0 or pos > 4:
+            continue
+        place = f"{pos}{'st' if pos==1 else 'nd' if pos==2 else 'rd' if pos==3 else 'th'}"
+        pc = (p.get("course") or "").strip()
+        dist = (p.get("distance") or "").strip()
+        when = (p.get("date") or "").strip()
+        line = place
+        if dist:
+            line += f" over {dist}"
+        if when:
+            line += f" ({when})"
+        if course and pc and course.lower() in pc.lower():
+            course_bits.append(line)
+        # similar trip: within ~2f if we can parse
+        if fur and dist:
+            pf = distance_furlongs(dist)
+            if pf and abs(pf - fur) <= 2.0:
+                trip_bits.append(f"{place} over {dist}" + (f" at {pc}" if pc else "") + (f" ({when})" if when else ""))
+    return course_bits[:3], trip_bits[:3]
+
+
+
 def score_bot(bot, r, rng):
     w = WEIGHTS[bot]
     s = (
@@ -500,11 +566,23 @@ def score_bot(bot, r, rng):
         # rate is win rate ~0.05-0.35; centre around 0.12
         s += weight * (float(rate) - 0.12)
 
-    _hr("_hist_tc_rate", "_hist_tc_n", weight=0.10, min_n=4)
-    _hr("_hist_combo_rate", "_hist_combo_n", weight=0.08, min_n=4)
-    _hr("_hist_going_rate", "_hist_going_n", weight=0.07, min_n=3)
-    _hr("_hist_trip_rate", "_hist_trip_n", weight=0.06, min_n=3)
-    _hr("_hist_course_rate", "_hist_course_n", weight=0.08, min_n=2)
+    _hr("_hist_tc_rate", "_hist_tc_n", weight=0.12, min_n=4)
+    _hr("_hist_combo_rate", "_hist_combo_n", weight=0.10, min_n=4)
+    _hr("_hist_going_rate", "_hist_going_n", weight=0.09, min_n=3)
+    _hr("_hist_trip_rate", "_hist_trip_n", weight=0.09, min_n=3)
+    _hr("_hist_course_rate", "_hist_course_n", weight=0.11, min_n=2)
+
+    # Card-level previous_results: jockey has won on this horse; course places
+    jwins = _jockey_wins_on_horse(r)
+    if jwins:
+        s += 0.05
+    cbits, tbits = _course_distance_bits(r)
+    if cbits:
+        s += 0.04
+        if any("1st" in x for x in cbits):
+            s += 0.03
+    if tbits:
+        s += 0.03
 
     # --- Class move + OR interaction ---
     move = r.get("_class_move") or ""
@@ -710,6 +788,7 @@ def _wc(t: str) -> int:
     return len(t.split())
 
 
+
 def tipster_reason(bot, r, tip_type, conf, field_size, rivals: list | None = None):
     """
     In-depth tip note (target 50+ words) using only card + history facts.
@@ -717,30 +796,62 @@ def tipster_reason(bot, r, tip_type, conf, field_size, rivals: list | None = Non
     """
 
     if bot == "PlaceHunter":
-        name = r.get("name") or "This horse"
+        name = (r.get("name") or "This horse").strip()
         odds = float(r.get("odds") or 0)
-        form = str(r.get("form") or r.get("_form_raw") or "").strip()
+        form = str(r.get("_form_raw") or r.get("form") or "").strip()
         trainer = (r.get("trainer") or "").strip()
         jockey = (r.get("jockey") or "").strip()
+        course = (r.get("_course") or "").strip()
         going = (r.get("_going_txt") or "").strip()
         trip = (r.get("_trip_txt") or "").strip()
-        bits = []
-        bits.append(
-            f"{name} is an each-way play at around {odds:.2f} — field supports place terms and the price is 8/1 or bigger."
+        hist_facts = list(r.get("_hist_facts") or [])
+        sentences = []
+        sentences.append(
+            f"{name} is the each-way pick at about {odds:.2f} because the place case is stronger than a blind stab at a big price."
         )
         if form:
-            bits.append(f"Form figures ({form}) are enough to make a place case, not a pure lottery ticket.")
-        if trainer and jockey:
-            bits.append(f"Connections: {trainer} / {jockey}.")
-        elif trainer:
-            bits.append(f"Trained by {trainer}.")
-        if trip or going:
-            bits.append("Conditions: " + ", ".join(x for x in (trip, going) if x) + ".")
-        bits.append(
-            f"Field of {field_size} supports the place part of the bet. This is each-way only — no win-only stance at this price."
-        )
-        bits.append(f"Confidence {conf}%.")
-        return " ".join(bits)
+            ff = _form_facts(form)
+            detail = "; ".join(ff[:3]) if ff else "enough recent solid runs to keep a place live"
+            sentences.append(f"Form on the card is {form} — {detail}.")
+        course_bits, trip_bits = _course_distance_bits(r)
+        if course_bits:
+            sentences.append(f"At {course or 'this course'}: " + "; ".join(course_bits[:2]) + " — that course form is a real reason to expect another place.")
+        if trip_bits:
+            sentences.append("At a similar trip: " + "; ".join(trip_bits[:2]) + ".")
+        jwins = _jockey_wins_on_horse(r)
+        if jwins and jockey:
+            sentences.append(f"{jockey} has already won on this horse (" + "; ".join(jwins[:2]) + ") — that partnership matters for a place shot.")
+        if trainer:
+            t_rate = r.get("_hist_tc_rate")
+            t_n = int(r.get("_hist_tc_n") or 0)
+            if t_rate is not None and t_n >= 4 and course:
+                sentences.append(f"Trainer {trainer} is {float(t_rate)*100:.0f}% at {course} from {t_n} runs in our results store — a positive yard signal here.")
+            else:
+                t_day = int(r.get("_t_day_n") or 0)
+                if t_day >= 2:
+                    sentences.append(f"Trained by {trainer} ({t_day} on the card today).")
+                else:
+                    sentences.append(f"Trained by {trainer}.")
+        if jockey and not jwins:
+            sentences.append(f"Ridden by {jockey}.")
+        for hf in hist_facts[:3]:
+            if hf and hf not in " ".join(sentences):
+                sentences.append(hf)
+        # Place-specific: why THIS horse, not generic field waffle
+        rank = int(r.get("_rank") or 0)
+        form_s = float(r.get("_form") or 0)
+        if form_s >= 0.52 and odds >= 8:
+            sentences.append("The figures support a place better than the double-figure price implies, which is the each-way edge.")
+        elif rank and rank <= 6 and odds >= 8:
+            sentences.append("Still close enough to the market frame that a place is realistic, while the odds pay for the risk.")
+        if going or trip:
+            sentences.append("Race conditions: " + ", ".join(x for x in (course, trip, going) if x) + f"; field {field_size}.")
+        sentences.append(f"Each-way only at this price (confidence {conf}%).")
+        text = " ".join(sentences)
+        # ensure length without filler about "big field alone"
+        if len(text.split()) < 50 and form:
+            text += f" Taken together, the form line and the price on {name} are why this is the EW selection rather than a random longshot in the field."
+        return text
 
     name = (r.get("name") or "This horse").strip()
     odds = float(r.get("odds") or 10)
@@ -888,7 +999,27 @@ def tipster_reason(bot, r, tip_type, conf, field_size, rivals: list | None = Non
     # Course form
     if course_bits:
         sentences.append(
-            f"Course evidence at {course}: " + "; ".join(course_bits[:2]) + "."
+            f"Course evidence at {course}: " + "; ".join(course_bits[:2]) + " — highlight this if you're weighing the tip."
+        )
+
+    # Similar trip form from card previous runs
+    _cb, trip_bits = _course_distance_bits(r)
+    if trip_bits:
+        sentences.append("Similar-trip evidence: " + "; ".join(trip_bits[:2]) + ".")
+
+    # Jockey has won on this horse before
+    jwins = _jockey_wins_on_horse(r)
+    if jwins and jockey:
+        sentences.append(
+            f"Key positive: {jockey} has won on {name} before (" + "; ".join(jwins[:2]) + ")."
+        )
+
+    # Strong trainer-at-course from our history store
+    t_rate = r.get("_hist_tc_rate")
+    t_n = int(r.get("_hist_tc_n") or 0)
+    if trainer and t_rate is not None and t_n >= 4:
+        sentences.append(
+            f"Trainer signal: {trainer} is {float(t_rate)*100:.0f}% at {course or 'this course'} from {t_n} runs we have logged — that is a genuine yard edge, not fluff."
         )
 
     # Race setup
