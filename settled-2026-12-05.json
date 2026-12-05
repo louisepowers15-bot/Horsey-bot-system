@@ -1,12 +1,1249 @@
 {
   "date": "2026-12-05",
-  "settled_at": "2026-12-05T00:21:59.822590Z",
+  "settled_at": "2026-12-05T02:54:18.200187Z",
   "summary": {
     "date": "2026-12-05",
-    "tips": 0,
+    "tips": 49,
     "settled": 0,
-    "unknown": 0,
+    "unknown": 49,
     "pnl": 0.0
   },
-  "races": []
+  "races": [
+    {
+      "course": "Sandown",
+      "time": "12:00",
+      "name": "Betfair Exchange Claremont Novices' Hurdle (Listed) (GBB Race) (Class 1)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Too Soon",
+          "odds": 9.0,
+          "conf": 59,
+          "type": "win",
+          "edge": 0.1458,
+          "class_move": "similar",
+          "reason": "Too Soon fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 261154 \u2014 finished second last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Doncaster over 1m 3f 197y (Good to Soft (Soft in places)) on 2026-11-07. Trainer signal: Jamie & Josh Moore is 20% at Sandown from 7 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-soft in places; hurdle: soft-heavy in places, Class 1, field of 7. Also on the card: carries 11-0. Connections: trained by Jamie & Josh Moore (4 on the card today); Caoilin Quinn rides and has 4 booked today. Jamie & Josh Moore is 20% (n=7) at Sandown in our results store. Jockey\u2013trainer combo 21% together from 16 runs we have logged. The market is led by St James's Finest around 2.10 (form 114); Too Soon is available at about 9.00, which is the price this case is built on. Worth a win bet at around 9.00 on the evidence above.",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "12:00",
+          "race": "Betfair Exchange Claremont Novices' Hurdle (Listed) (GBB Race) (Class 1)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Too Soon",
+          "odds": 9.0,
+          "conf": 61,
+          "type": "ew",
+          "edge": 0.1665,
+          "class_move": "similar",
+          "reason": "Too Soon is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 261154 \u2014 finished second last time; has 2 recent wins in the figures. Trainer Jamie & Josh Moore is 20% at Sandown from 7 runs in our results store \u2014 a positive yard signal here. Ridden by Caoilin Quinn. Jamie & Josh Moore is 20% (n=7) at Sandown in our results store. Jockey\u2013trainer combo 21% together from 16 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Sandown, 1m 7f 216y, Chase: good to soft-soft in places; hurdle: soft-heavy in places; field 7. Each-way only at this price (confidence 61%).",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "12:00",
+          "race": "Betfair Exchange Claremont Novices' Hurdle (Listed) (GBB Race) (Class 1)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "12:35",
+      "name": "Betfair Supports Racing With Pride Mares' Handicap Hurdle (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Ballymoreen",
+          "odds": 3.5,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0208,
+          "class_move": "similar",
+          "reason": "Ballymoreen fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 112461 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Warwick over 2m 5f 5y (Good) on 2026-11-03. Similar-trip evidence: 4th over 2m 53y at Hereford (2026-02-22); 1st over 2m at Wexford (2025-10-26). Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-soft in places; hurdle: soft-heavy in places, Class 3, field of 12. Also on the card: official rating 111; carries 11-0; about 7lb lower than a comparable winning weight on the card. Connections: trained by Miss E C Lavelle (4 on the card today); Ben Jones rides and has 2 booked today. Ballymoreen is at the head of the market around 3.50 on our prices. Worth a win bet at around 3.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "12:35",
+          "race": "Betfair Supports Racing With Pride Mares' Handicap Hurdle (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Lady Magic",
+          "odds": 8.5,
+          "conf": 63,
+          "type": "ew",
+          "edge": 0.1895,
+          "class_move": "similar",
+          "reason": "Lady Magic is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 335151 \u2014 finished third last time; has 2 recent wins in the figures. At Sandown: 3rd over 1m 7f 216y (2026-11-08) \u2014 that course form is a real reason to expect another place. At a similar trip: 3rd over 1m 7f 216y at Sandown (2026-11-08); 3rd over 2m at Warwick (2026-03-26). Trained by T Symonds (5 on the card today). Ridden by G Sheehan. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Sandown, 1m 7f 216y, Chase: good to soft-soft in places; hurdle: soft-heavy in places; field 12. Each-way only at this price (confidence 63%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "12:35",
+          "race": "Betfair Supports Racing With Pride Mares' Handicap Hurdle (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "13:10",
+      "name": "Pertemps Network Handicap Hurdle (GBB Race) (Class 2)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Our Guide",
+          "odds": 4.5,
+          "conf": 64,
+          "type": "win",
+          "edge": 0.0758,
+          "class_move": "similar",
+          "reason": "Our Guide fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 632111 \u2014 has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 6th at Aintree over 3m 149y (Good to Soft (Good in places)) on 2026-11-07. Similar-trip evidence: 1st over 2m 161y at Exeter (2026-04-17). Trainer signal: Jamie Snowden is 16% at Sandown from 4 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-soft in places; hurdle: soft-heavy in places, Class 2, field of 10. Also on the card: official rating 125; carries 10-7; about 9lb lower than a comparable winning weight on the card. Connections: trained by Jamie Snowden (3 on the card today); G Sheehan rides and has 4 booked today. Jamie Snowden is 16% (n=4) at Sandown in our results store. Jockey\u2013trainer combo 32% together from 14 runs we have logged. The market is led by Port Station around 3.50 (form 123234); Our Guide is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "13:10",
+          "race": "Pertemps Network Handicap Hurdle (GBB Race) (Class 2)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Wonderful Eagle",
+          "odds": 8.5,
+          "conf": 60,
+          "type": "ew",
+          "edge": 0.1822,
+          "class_move": "similar",
+          "reason": "Wonderful Eagle is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 133311 \u2014 won last time; has 3 recent wins in the figures. At a similar trip: 3rd over 1m 7f 209y at Ascot (2024-10-04); 1st over 2m at Goodwood (2024-08-25). Trained by P Hobbs & J White (5 on the card today). Ridden by C Gethings. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Sandown, 1m 7f 216y, Chase: good to soft-soft in places; hurdle: soft-heavy in places; field 10. Each-way only at this price (confidence 60%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "13:10",
+          "race": "Pertemps Network Handicap Hurdle (GBB Race) (Class 2)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "13:45",
+      "name": "Betfair Henry VIII Novices' Chase (Grade 1) (GBB Race) (Class 1)",
+      "tips": []
+    },
+    {
+      "course": "Sandown",
+      "time": "14:20",
+      "name": "Betfair Tingle Creek Chase (Grade 1) (GBB Race) (Class 1)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Jonbon",
+          "odds": 4.0,
+          "conf": 72,
+          "type": "win",
+          "edge": 0.0607,
+          "class_move": "similar",
+          "reason": "Jonbon fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 121122 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Cheltenham over 1m 7f 199y (Good) on 2026-11-13. Course evidence at Sandown: 2nd over 1m 7f 99y on 2025-12-06 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 1m 7f 199y at Cheltenham (2026-11-13); 1st over 2m 172y at Ascot (2026-01-17). Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-soft in places; hurdle: soft-heavy in places, Class 1, field of 6. Also on the card: official rating 165; carries 11-10; cheek pieces. Connections: trained by N J Henderson (9 on the card today); Harry Cobden rides and has 5 booked today. The market is led by Il Etait Temps around 1.44 (form 11F111); Jonbon is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "14:20",
+          "race": "Betfair Tingle Creek Chase (Grade 1) (GBB Race) (Class 1)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "15:00",
+      "name": "Betfair Backs Opinions Handicap Hurdle (GBB Race) (Class 2)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Macktoad",
+          "odds": 4.0,
+          "conf": 75,
+          "type": "win",
+          "edge": 0.059,
+          "class_move": "similar",
+          "reason": "Macktoad fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 105411 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Sandown over 1m 7f 216y (Good to Soft) on 2026-11-08. Course evidence at Sandown: 1st over 1m 7f 216y on 2026-11-08; 1st over 1m 7f 216y on 2025-12-05 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 1m 7f 216y at Sandown (2026-11-08); 4th over 2m 16y at Chepstow (2025-12-27). Trainer signal: Jamie & Josh Moore is 20% at Sandown from 7 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-soft in places; hurdle: soft-heavy in places, Class 2, field of 12. Also on the card: official rating 130; carries 10-8. Connections: trained by Jamie & Josh Moore (4 on the card today); Caoilin Quinn rides and has 4 booked today. Jamie & Josh Moore is 20% (n=7) at Sandown in our results store. Jockey\u2013trainer combo 21% together from 16 runs we have logged. Macktoad is at the head of the market around 4.00 on our prices. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "15:00",
+          "race": "Betfair Backs Opinions Handicap Hurdle (GBB Race) (Class 2)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Just A Glance",
+          "odds": 9.0,
+          "conf": 63,
+          "type": "ew",
+          "edge": 0.1947,
+          "class_move": "similar",
+          "reason": "Just A Glance is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 223112 \u2014 finished second last time; has 2 recent wins in the figures. At Sandown: 2nd over 2m 3f 178y (2026-11-08) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 2m 16y at Chepstow (2026-03-26); 1st over 2m 53y at Hereford (2026-02-22). Trained by I Chanin. Ridden by C Gethings. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Sandown, 1m 7f 216y, Chase: good to soft-soft in places; hurdle: soft-heavy in places; field 12. Each-way only at this price (confidence 63%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "15:00",
+          "race": "Betfair Backs Opinions Handicap Hurdle (GBB Race) (Class 2)"
+        }
+      ]
+    },
+    {
+      "course": "Sandown",
+      "time": "15:33",
+      "name": "Betfair Exchange London National Handicap Chase (GBB Race) (Class 2)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Rivers Corner",
+          "odds": 4.5,
+          "conf": 70,
+          "type": "win",
+          "edge": 0.0465,
+          "class_move": "similar",
+          "reason": "Rivers Corner fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 481P13 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 4th at Market Rasen over 3m 3f 123y (Good to Soft (Soft in places)) on 2026-10-25. Today's race: Sandown, 1m 7f 216y, going Chase: good to soft-soft in places; hurdle: soft-heavy in places, Class 2, field of 9. Also on the card: official rating 128; carries 10-12; about 8lb lower than a comparable winning weight on the card; blinkers, tongue strap. Connections: trained by J Tizzard (8 on the card today); Harry Cobden rides and has 5 booked today. Rivers Corner is at the head of the market around 4.50 on our prices. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "15:33",
+          "race": "Betfair Exchange London National Handicap Chase (GBB Race) (Class 2)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Transmission",
+          "odds": 12.0,
+          "conf": 54,
+          "type": "ew",
+          "edge": 0.1248,
+          "class_move": "similar",
+          "reason": "Transmission is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is 057318 \u2014 was out of the first three last time; has a win in the recent figures. Trained by N P Mulholland (10 on the card today). Ridden by C O'Farrell. Jockey\u2013trainer combo 7% together from 6 runs we have logged. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Sandown, 1m 7f 216y, Chase: good to soft-soft in places; hurdle: soft-heavy in places; field 9. Each-way only at this price (confidence 54%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Sandown",
+          "time": "15:33",
+          "race": "Betfair Exchange London National Handicap Chase (GBB Race) (Class 2)"
+        }
+      ]
+    },
+    {
+      "course": "Aintree",
+      "time": "11:50",
+      "name": "Congratulations Joe, William Hill's BSMOTY Winner Novices' Hurdle (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Aintree",
+      "time": "12:25",
+      "name": "Play Lucky Stable With William Hill Novices' Handicap Hurdle (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Simonsberg",
+          "odds": 4.0,
+          "conf": 59,
+          "type": "win",
+          "edge": 0.008,
+          "class_move": "similar",
+          "reason": "Simonsberg fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 2323/5 \u2014 finished second last time; has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Bangor-on-Dee over 2m 145y (Good (Good to Soft in places)) on 2026-10-27. Similar-trip evidence: 2nd over 2m 145y at Bangor-on-Dee (2026-10-27). Today's race: Aintree, 2m 209y, going Good-good to soft in places; grand national: good to soft-good in places, Class 4, field of 9. Also on the card: official rating 108; carries 11-12. Connections: trained by Christian Williams (5 on the card today); S Bowen rides and has 7 booked today. The market is led by Mooserwirt around 3.50 (form 134706); Simonsberg is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "12:25",
+          "race": "Play Lucky Stable With William Hill Novices' Handicap Hurdle (GBB Race) (Class 4)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Daaris",
+          "odds": 15.0,
+          "conf": 51,
+          "type": "ew",
+          "edge": 0.1127,
+          "class_move": "similar",
+          "reason": "Daaris is the each-way pick at about 15.00 because the place case is stronger than a blind stab at a big price. Form on the card is 426385 \u2014 enough recent solid runs to keep a place live. Trained by K Frost (2 on the card today). Ridden by David Noonan. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Aintree, 2m 209y, Good-good to soft in places; grand national: good to soft-good in places; field 9. Each-way only at this price (confidence 51%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "12:25",
+          "race": "Play Lucky Stable With William Hill Novices' Handicap Hurdle (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Aintree",
+      "time": "12:55",
+      "name": "William Hill Half A Mill Becher Handicap Chase (Premier Handicap) (National Course) (GBB Race) (Class 1)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Montregard",
+          "odds": 3.5,
+          "conf": 70,
+          "type": "win",
+          "edge": 0.0246,
+          "class_move": "similar",
+          "reason": "Montregard fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 1312P1 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Aintree over 3m 210y (Good to Soft (Good in places)) on 2026-11-06. Course evidence at Aintree: 1st over 3m 210y on 2026-11-06 \u2014 highlight this if you're weighing the tip. Today's race: Aintree, 2m 209y, going Good-good to soft in places; grand national: good to soft-good in places, Class 1, field of 11. Also on the card: official rating 142; carries 10-6; about 5lb lower than a comparable winning weight on the card; visor. Connections: trained by T Lacey (2 on the card today); R P McLernon rides and has 3 booked today. The market is led by Off The Jury around 3.25 (form 1112P2); Montregard is available at about 3.50, which is the price this case is built on. Worth a win bet at around 3.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "12:55",
+          "race": "William Hill Half A Mill Becher Handicap Chase (Premier Handicap) (National Course) (GBB Race) (Class 1)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Cruz Control",
+          "odds": 12.0,
+          "conf": 54,
+          "type": "ew",
+          "edge": 0.1195,
+          "class_move": "similar",
+          "reason": "Cruz Control is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is P55P61 \u2014 was pulled up last time; has a win in the recent figures. At Aintree: 1st over 3m 210y (2025-04-05) \u2014 that course form is a real reason to expect another place. Trained by T Lacey (2 on the card today). Ridden by Stan Sheppard. Jockey\u2013trainer combo 16% together from 4 runs we have logged. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Aintree, 2m 209y, Good-good to soft in places; grand national: good to soft-good in places; field 11. Each-way only at this price (confidence 54%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "12:55",
+          "race": "William Hill Half A Mill Becher Handicap Chase (Premier Handicap) (National Course) (GBB Race) (Class 1)"
+        }
+      ]
+    },
+    {
+      "course": "Aintree",
+      "time": "13:30",
+      "name": "William Hill Best Odds Guaranteed Novices' Limited Handicap Chase (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Aintree",
+      "time": "14:05",
+      "name": "William Hill Wirral Juvenile Hurdle (Listed) (GBB Race) (Class 1)",
+      "tips": []
+    },
+    {
+      "course": "Aintree",
+      "time": "14:40",
+      "name": "William Hill Grand Sefton Handicap Chase (National Course) (GBB Race) (Class 2)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Southoftheborder",
+          "odds": 15.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.2538,
+          "class_move": "similar",
+          "reason": "Southoftheborder is the each-way pick at about 15.00 because the place case is stronger than a blind stab at a big price. Form on the card is 621215 \u2014 has 2 recent wins in the figures. At Aintree: 1st over 2m 3f 200y (2026-05-15) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 2m 2f at Kempton (2026-03-23). Trained by Miss H C Knight (3 on the card today). Ridden by Tom Cannon. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Aintree, 2m 209y, Good-good to soft in places; grand national: good to soft-good in places; field 13. Each-way only at this price (confidence 62%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "14:40",
+          "race": "William Hill Grand Sefton Handicap Chase (National Course) (GBB Race) (Class 2)"
+        }
+      ]
+    },
+    {
+      "course": "Aintree",
+      "time": "15:15",
+      "name": "William Hill Extra Places Every Day Handicap Hurdle (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Secret Vino",
+          "odds": 4.5,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0773,
+          "class_move": "up",
+          "reason": "Secret Vino fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 151135 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Aintree over 2m 209y (Good to Soft (Good in places)) on 2026-11-06. Course evidence at Aintree: 1st over 2m 209y on 2026-11-06 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 2m 209y at Aintree (2026-11-06). Today's race: Aintree, 2m 209y, going Good-good to soft in places; grand national: good to soft-good in places, Class 3, field of 9. This is a step up in grade (Class 3 today versus recent Class 5 form), so improvement is required rather than assumed. Also on the card: official rating 118; carries 10-12; about 8lb lower than a comparable winning weight on the card. Connections: trained by T Ellis (3 on the card today); Jack Andrews rides and has 2 booked today. Jockey\u2013trainer combo 6% together from 9 runs we have logged. The market is led by Lirion around 3.75 (form 4422); Secret Vino is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "15:15",
+          "race": "William Hill Extra Places Every Day Handicap Hurdle (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Fouroneohfever",
+          "odds": 9.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1461,
+          "class_move": "similar",
+          "reason": "Fouroneohfever is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 44142F \u2014 has a win in the recent figures. At a similar trip: 4th over 2m 47y at Perth (2026-04-23); 1st over 1m 7f 169y at Ludlow (2026-03-19). Trained by B Pauling (4 on the card today). Ridden by Callum Pritchard. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Aintree, 2m 209y, Good-good to soft in places; grand national: good to soft-good in places; field 9. Each-way only at this price (confidence 58%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Aintree",
+          "time": "15:15",
+          "race": "William Hill Extra Places Every Day Handicap Hurdle (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Wetherby",
+      "time": "12:18",
+      "name": "racingtv.com Novices' Hurdle (GBB Race) (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Wetherby",
+      "time": "12:50",
+      "name": "Happy 18th Birthday Alex Cliffe Handicap Chase (Class 5)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Athair Mor",
+          "odds": 3.5,
+          "conf": 74,
+          "type": "win",
+          "edge": -0.0135,
+          "class_move": "similar",
+          "reason": "Athair Mor fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 322226 \u2014 finished third last time; has been top-three 5 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Hexham over 1m 7f 133y (Good) on 2026-10-10. Course evidence at Wetherby: 2nd over 2m 3f 85y on 2025-12-26; 2nd over 2m 3f 85y on 2025-12-06 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 3rd over 1m 7f 133y at Hexham (2026-10-10). Today's race: Wetherby, 2m, going Good-good to soft in places, Class 5, field of 7. Also on the card: official rating 93; carries 12-0; cheek pieces, tongue strap. Connections: trained by Ewan Whillans (2 on the card today); Sean Quinlan rides and has 3 booked today. The market is led by Empty Nest around 3.25 (form 323562); Athair Mor is available at about 3.50, which is the price this case is built on. Worth a win bet at around 3.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Wetherby",
+          "time": "12:50",
+          "race": "Happy 18th Birthday Alex Cliffe Handicap Chase (Class 5)"
+        }
+      ]
+    },
+    {
+      "course": "Wetherby",
+      "time": "13:25",
+      "name": "Join Racing TV This Christmas Handicap Chase (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Wetherby",
+      "time": "14:00",
+      "name": "Boyle Sports Christmas Meeting Up Next Handicap Hurdle (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Wetherby",
+      "time": "14:35",
+      "name": "Book Boyle Sports Christmas Meeting Online Handicap Chase (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Jeteye",
+          "odds": 4.0,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0608,
+          "class_move": "similar",
+          "reason": "Jeteye fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 111151 \u2014 won last time; has 5 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Wetherby over 3m 45y (Good) on 2026-11-25. Course evidence at Wetherby: 1st over 3m 45y on 2026-11-25 \u2014 highlight this if you're weighing the tip. Trainer signal: S England is 16% at Wetherby from 4 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Wetherby, 2m, going Good-good to soft in places, Class 4, field of 7. Also on the card: official rating 108; carries 11-12; about 4lb higher than a comparable winning weight on the card; blinkers, tongue strap. Connections: trained by S England (2 on the card today); Rebecca Hitchen rides. S England is 16% (n=4) at Wetherby in our results store. The market is led by In The Age around 3.75 (form 255421); Jeteye is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Wetherby",
+          "time": "14:35",
+          "race": "Book Boyle Sports Christmas Meeting Online Handicap Chase (GBB Race) (Class 4)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Joining Force",
+          "odds": 10.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1527,
+          "class_move": "similar",
+          "reason": "Joining Force is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 423263 \u2014 has been top-three 4 times recently. At a similar trip: 3rd over 2m 11y at Chepstow (2024-10-12). Trained by F O'Brien (9 on the card today). Ridden by Tom Broughton. Jockey\u2013trainer combo 8% together from 4 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wetherby, 2m, Good-good to soft in places; field 7. Each-way only at this price (confidence 58%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Wetherby",
+          "time": "14:35",
+          "race": "Book Boyle Sports Christmas Meeting Online Handicap Chase (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Wetherby",
+      "time": "15:10",
+      "name": "Watch Racing TV In Stunning HD 'Junior' NH Flat Race (GBB Race) (Class 5)",
+      "tips": []
+    },
+    {
+      "course": "Chepstow",
+      "time": "11:31",
+      "name": "Coral 'Daily Rewards Shaker' Novices' Hurdle (GBB Race) (Class 4)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Genietoile",
+          "odds": 4.0,
+          "conf": 58,
+          "type": "win",
+          "edge": 0.0085,
+          "class_move": "similar",
+          "reason": "Genietoile fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 1F2F32 \u2014 won last time; has been top-three 4 times recently. Latest recorded start: 1st at Ffos Las over 2m 4f (Soft) on 2026-11-08. Course evidence at Chepstow: 2nd over 2m 7f 136y on 2026-01-27; 3rd over 2m 3f 98y on 2025-11-21 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 2nd over 2m 7f 136y at Chepstow (2026-01-27). Today's race: Chepstow, 2m 7f 131y, going Hurdle: good; chase: good to soft-good in places, Class 4, field of 9. Also on the card: official rating 115; carries 11-7; about 3lb higher than a comparable winning weight on the card. Connections: trained by Miss R Curtis (7 on the card today); Jamie Brace rides and has 6 booked today. The market is led by Justalargewhisky around 3.25 (form 33); Genietoile is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "11:31",
+          "race": "Coral 'Daily Rewards Shaker' Novices' Hurdle (GBB Race) (Class 4)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Docket Man",
+          "odds": 23.0,
+          "conf": 55,
+          "type": "ew",
+          "edge": 0.1821,
+          "class_move": "similar",
+          "reason": "Docket Man is the each-way pick at about 23.00 because the place case is stronger than a blind stab at a big price. Form on the card is 5122 \u2014 has been top-three 3 times recently. Trained by K Woollacott (2 on the card today). Ridden by Rex Dingle. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Chepstow, 2m 7f 131y, Hurdle: good; chase: good to soft-good in places; field 9. Each-way only at this price (confidence 55%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "11:31",
+          "race": "Coral 'Daily Rewards Shaker' Novices' Hurdle (GBB Race) (Class 4)"
+        }
+      ]
+    },
+    {
+      "course": "Chepstow",
+      "time": "12:06",
+      "name": "DAGEM Power Novices' Limited Handicap Chase (GBB Race) (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Boultydoolin",
+          "odds": 5.5,
+          "conf": 64,
+          "type": "win",
+          "edge": 0.0929,
+          "class_move": "similar",
+          "reason": "Boultydoolin fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 612 \u2014 has a win in the recent figures. Latest recorded start: 6th at Ffos Las over 2m 7f 177y (Soft (Good to Soft in places)) on 2026-10-22. Course evidence at Chepstow: 1st over 2m 7f 131y on 2026-03-15 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 2m 7f 131y at Chepstow (2026-03-15). Today's race: Chepstow, 2m 7f 131y, going Hurdle: good; chase: good to soft-good in places, Class 3, field of 9. Also on the card: official rating 125; carries 11-5. Connections: trained by Miss R Curtis (7 on the card today); Jamie Brace rides and has 6 booked today. The market is led by Below The Radar around 4.00 (form 23332F); Boultydoolin is available at about 5.50, which is the price this case is built on. Worth a win bet at around 5.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "12:06",
+          "race": "DAGEM Power Novices' Limited Handicap Chase (GBB Race) (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Warriors Destiny",
+          "odds": 11.0,
+          "conf": 61,
+          "type": "ew",
+          "edge": 0.1884,
+          "class_move": "similar",
+          "reason": "Warriors Destiny is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 420134 \u2014 has been top-three 3 times recently. At a similar trip: 4th over 3m 10y at Uttoxeter (2026-12-04); 2nd over 3m 10y at Uttoxeter (2026-11-14). Trained by F O'Brien (9 on the card today). Ridden by Kielan Woods. Jockey\u2013trainer combo 11% together from 10 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Chepstow, 2m 7f 131y, Hurdle: good; chase: good to soft-good in places; field 9. Each-way only at this price (confidence 61%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "12:06",
+          "race": "DAGEM Power Novices' Limited Handicap Chase (GBB Race) (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Chepstow",
+      "time": "12:40",
+      "name": "DAGEM Power Novices' Hurdle (GBB Race) (Div 1) (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Chepstow",
+      "time": "13:15",
+      "name": "DAGEM Power Novices' Hurdle (GBB Race) (Div 2) (Class 4)",
+      "tips": []
+    },
+    {
+      "course": "Chepstow",
+      "time": "13:50",
+      "name": "Coral Welsh Grand National Trial Handicap Chase (GBB Race) (Class 2)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Henri The Second",
+          "odds": 7.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.13,
+          "class_move": "similar",
+          "reason": "Henri The Second fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 42123 \u2014 has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 4th at Worcester over 2m 7f (Good to Soft) on 2026-11-01. Similar-trip evidence: 4th over 2m 7f at Worcester (2026-11-01); 2nd over 3m 58y at Haydock (2026-02-14). Today's race: Chepstow, 2m 7f 131y, going Hurdle: good; chase: good to soft-good in places, Class 2, field of 8. Also on the card: official rating 130; carries 10-8; about 10lb lower than a comparable winning weight on the card. Connections: trained by P F Nicholls (10 on the card today); Freddie Gingell rides and has 4 booked today. The market is led by Newton Tornado around 3.00 (form P1P1F1); Henri The Second is available at about 7.00, which is the price this case is built on. Each-way at around 7.00 is the sensible way to use the case in a 8-runner field.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "13:50",
+          "race": "Coral Welsh Grand National Trial Handicap Chase (GBB Race) (Class 2)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Blue Las",
+          "odds": 9.0,
+          "conf": 61,
+          "type": "ew",
+          "edge": 0.1789,
+          "class_move": "similar",
+          "reason": "Blue Las is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 4112U1 \u2014 has 3 recent wins in the figures. At a similar trip: 4th over 3m 70y at Ayr (2026-10-31); 1st over 3m 54y at Exeter (2026-02-20). Trained by N P Mulholland (10 on the card today). Ridden by Dylan Johnston. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Chepstow, 2m 7f 131y, Hurdle: good; chase: good to soft-good in places; field 8. Each-way only at this price (confidence 61%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "13:50",
+          "race": "Coral Welsh Grand National Trial Handicap Chase (GBB Race) (Class 2)"
+        }
+      ]
+    },
+    {
+      "course": "Chepstow",
+      "time": "14:25",
+      "name": "LSL Racing Handicap Hurdle (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Tzarmix",
+          "odds": 10.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.1728,
+          "class_move": "similar",
+          "reason": "Tzarmix fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 014222 \u2014 was out of the first three last time; has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 11th at Windsor over 3m (Good (Good to Soft in places)) on 2026-11-14. Course evidence at Chepstow: 1st over 2m 7f 131y on 2026-10-10 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 2m 7f 131y at Chepstow (2026-10-10); 4th over 2m 7f 174y at Ludlow (2026-04-22). Today's race: Chepstow, 2m 7f 131y, going Hurdle: good; chase: good to soft-good in places, Class 3, field of 8. Also on the card: official rating 117; carries 11-5; cheek pieces. Connections: trained by A Ralph; Lorcan Williams rides and has 5 booked today. The market is led by Love Of Neymore around 4.00 (form 2534U4); Tzarmix is available at about 10.00, which is the price this case is built on. Each-way at around 10.00 is the sensible way to use the case in a 8-runner field.",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "14:25",
+          "race": "LSL Racing Handicap Hurdle (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Tzarmix",
+          "odds": 10.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.1918,
+          "class_move": "similar",
+          "reason": "Tzarmix is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 014222 \u2014 was out of the first three last time; has been top-three 4 times recently. At Chepstow: 1st over 2m 7f 131y (2026-10-10) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 2m 7f 131y at Chepstow (2026-10-10); 4th over 2m 7f 174y at Ludlow (2026-04-22). Trained by A Ralph. Ridden by Lorcan Williams. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Chepstow, 2m 7f 131y, Hurdle: good; chase: good to soft-good in places; field 8. Each-way only at this price (confidence 62%).",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "14:25",
+          "race": "LSL Racing Handicap Hurdle (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Chepstow",
+      "time": "14:55",
+      "name": "C&B Home Improvements Handicap Chase (GBB Race) (Class 3)",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Jasmin De Cotte",
+          "odds": 21.0,
+          "conf": 53,
+          "type": "ew",
+          "edge": 0.1496,
+          "class_move": "similar",
+          "reason": "Jasmin De Cotte is the each-way pick at about 21.00 because the place case is stronger than a blind stab at a big price. Form on the card is 564316 \u2014 has a win in the recent figures. At a similar trip: 4th over 2m 5f 89y at Market Rasen (2026-05-08); 3rd over 3m 10y at Uttoxeter (2026-03-28). Trained by T Symonds (5 on the card today). Ridden by Benjamin Poste. Race conditions: Chepstow, 2m 7f 131y, Hurdle: good; chase: good to soft-good in places; field 10. Each-way only at this price (confidence 53%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "14:55",
+          "race": "C&B Home Improvements Handicap Chase (GBB Race) (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Chepstow",
+      "time": "15:27",
+      "name": "Coral 'Pipped-At-The Post' And Win Open NH Flat Race (GBB Race) (Class 5)",
+      "tips": []
+    },
+    {
+      "course": "Chepstow",
+      "time": "15:30",
+      "name": "Coral'Pipped-At-The Post' And Win Open NH Flat Race (GBB Race) (Class 5)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Uncle Cc",
+          "odds": 8.0,
+          "conf": 78,
+          "type": "ew",
+          "edge": 0.1169,
+          "class_move": "similar",
+          "reason": "Uncle Cc fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 21 \u2014 finished second last time; has a win in the recent figures. Latest recorded start: 2nd at Chepstow over 2m 16y (Good to Soft (Soft in places)) on 2026-11-04. Course evidence at Chepstow: 2nd over 2m 16y on 2026-11-04 \u2014 highlight this if you're weighing the tip. Today's race: Chepstow, 2m 7f 131y, going Hurdle: good; chase: good to soft-good in places, Class 5, field of 28. Also on the card: carries 11-2. Connections: trained by J Tizzard (8 on the card today). Uncle Cc is at the head of the market around 8.00 on our prices. Each-way at around 8.00 is the sensible way to use the case in a 28-runner field.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Chepstow",
+          "time": "15:30",
+          "race": "Coral'Pipped-At-The Post' And Win Open NH Flat Race (GBB Race) (Class 5)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "15:20",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap (GBBPlus Race) (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Kilcrea Rock",
+          "odds": 8.5,
+          "conf": 67,
+          "type": "ew",
+          "edge": 0.1714,
+          "class_move": "down",
+          "reason": "Kilcrea Rock fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 616152 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 6th at Dundalk over 1m 2f 150y (Standard) on 2026-09-25. Similar-trip evidence: 1st over 1m 4f at Dundalk (2026-09-18); 1st over 1m 2f 150y at Dundalk (2026-05-26). Trainer signal: J Candlish is 25% at Newcastle from 4 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 1m 2f 42y, going Standard, Class 3, field of 11. Eased in class (Class 3 today vs recent Class 1), which can help if the ability is still there. Also on the card: official rating 89; carries 9-13. Connections: trained by J Candlish (4 on the card today); Jason Hart rides and has 5 booked today. J Candlish is 25% (n=4) at Newcastle in our results store. The market is led by Bragbor around 3.50 (form 170774); Kilcrea Rock is available at about 8.50, which is the price this case is built on. Each-way at around 8.50 is the sensible way to use the case in a 11-runner field.",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "15:20",
+          "race": "Midnite Ain't Your Grandad's Bookie Handicap (GBBPlus Race) (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Kilcrea Rock",
+          "odds": 8.5,
+          "conf": 63,
+          "type": "ew",
+          "edge": 0.191,
+          "class_move": "down",
+          "reason": "Kilcrea Rock is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 616152 \u2014 has 2 recent wins in the figures. At a similar trip: 1st over 1m 4f at Dundalk (2026-09-18); 1st over 1m 2f 150y at Dundalk (2026-05-26). Trainer J Candlish is 25% at Newcastle from 4 runs in our results store \u2014 a positive yard signal here. Ridden by Jason Hart. J Candlish is 25% (n=4) at Newcastle in our results store. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Newcastle, 1m 2f 42y, Standard; field 11. Each-way only at this price (confidence 63%).",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "15:20",
+          "race": "Midnite Ain't Your Grandad's Bookie Handicap (GBBPlus Race) (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "15:50",
+      "name": "AWC Season 14 Has Begun Novice Stakes (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Newcastle",
+      "time": "16:20",
+      "name": "All-Weather Championship Is Back Nursery (Class 6)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Eagle Storm",
+          "odds": 3.25,
+          "conf": 78,
+          "type": "win",
+          "edge": -0.0134,
+          "class_move": "similar",
+          "reason": "Eagle Storm fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 11638 \u2014 won last time; has 2 recent wins in the figures. Latest recorded start: 1st at Newcastle over 1m 5y (Standard) on 2026-11-21. Course evidence at Newcastle: 1st over 1m 5y on 2026-11-21; 1st over 7f 14y on 2026-11-06 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 1m 5y at Newcastle (2026-11-21). Trainer signal: J Candlish is 25% at Newcastle from 4 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 1m 2f 42y, going Standard, Class 6, field of 14. Also on the card: official rating 65; carries 9-9; about 4lb higher than a comparable winning weight on the card. Connections: trained by J Candlish (4 on the card today); Jason Hart rides and has 5 booked today. J Candlish is 25% (n=4) at Newcastle in our results store. Eagle Storm is at the head of the market around 3.25 on our prices. Worth a win bet at around 3.25 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "16:20",
+          "race": "All-Weather Championship Is Back Nursery (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "16:50",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Maiden Stakes (GBB Race) (Class 3)",
+      "tips": []
+    },
+    {
+      "course": "Newcastle",
+      "time": "17:20",
+      "name": "Make The Move To Midnite Handicap (Class 3)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Kinetic Force",
+          "odds": 4.5,
+          "conf": 66,
+          "type": "win",
+          "edge": 0.0721,
+          "class_move": "similar",
+          "reason": "Kinetic Force fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 134237 \u2014 won last time; has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Newcastle over 5f (Standard) on 2026-11-19. Course evidence at Newcastle: 1st over 5f on 2026-11-19; 2nd over 5f on 2026-10-16 \u2014 highlight this if you're weighing the tip. Trainer signal: Mrs R Carr is 11% at Newcastle from 10 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 1m 2f 42y, going Standard, Class 3, field of 9. Also on the card: official rating 84; carries 9-1; about 8lb lower than a comparable winning weight on the card. Connections: trained by Mrs R Carr (3 on the card today); Joanna Mason rides and has 3 booked today. Mrs R Carr is 11% (n=10) at Newcastle in our results store. Jockey\u2013trainer combo 14% together from 6 runs we have logged. The market is led by Starmade around 3.75 (form 238051); Kinetic Force is available at about 4.50, which is the price this case is built on. Worth a win bet at around 4.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "17:20",
+          "race": "Make The Move To Midnite Handicap (Class 3)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Marching Mac",
+          "odds": 21.0,
+          "conf": 56,
+          "type": "ew",
+          "edge": 0.1821,
+          "class_move": "similar",
+          "reason": "Marching Mac is the each-way pick at about 21.00 because the place case is stronger than a blind stab at a big price. Form on the card is 641185 \u2014 has 2 recent wins in the figures. Trained by P S McEntee. Ridden by Grace McEntee. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Newcastle, 1m 2f 42y, Standard; field 9. Each-way only at this price (confidence 56%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "17:20",
+          "race": "Make The Move To Midnite Handicap (Class 3)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "17:50",
+      "name": "Midnite It's Actually Pretty Good Handicap (Class 5)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Jimmy Knocker",
+          "odds": 6.0,
+          "conf": 62,
+          "type": "win",
+          "edge": 0.1171,
+          "class_move": "similar",
+          "reason": "Jimmy Knocker fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 128725 \u2014 won last time; has been top-three 3 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Newcastle over 6f (Standard) on 2026-11-21. Course evidence at Newcastle: 1st over 6f on 2026-11-21 \u2014 highlight this if you're weighing the tip. Today's race: Newcastle, 1m 2f 42y, going Standard, Class 5, field of 11. Also on the card: official rating 68; carries 9-7; tongue strap. Connections: trained by Andi Brown; L Morris rides and has 3 booked today. Jimmy Knocker is at the head of the market around 6.00 on our prices. Worth a win bet at around 6.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "17:50",
+          "race": "Midnite It's Actually Pretty Good Handicap (Class 5)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Woolridge",
+          "odds": 10.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.1932,
+          "class_move": "similar",
+          "reason": "Woolridge is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 140318 \u2014 won last time; has 2 recent wins in the figures. At Newcastle: 1st over 6f (2026-12-04); 4th over 5f (2026-11-25) \u2014 that course form is a real reason to expect another place. Trainer S Dixon is 12% at Newcastle from 9 runs in our results store \u2014 a positive yard signal here. Ridden by K T O'Neill. S Dixon is 12% (n=9) at Newcastle in our results store. Jockey\u2013trainer combo 13% together from 22 runs we have logged. Woolridge is 20% at Newcastle from 2 runs on file. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Newcastle, 1m 2f 42y, Standard; field 11. Each-way only at this price (confidence 62%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "17:50",
+          "race": "Midnite It's Actually Pretty Good Handicap (Class 5)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "18:20",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap (Class 6)",
+      "tips": []
+    },
+    {
+      "course": "Newcastle",
+      "time": "18:50",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 1) (Class 6)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Tomorrow Day",
+          "odds": 3.25,
+          "conf": 78,
+          "type": "win",
+          "edge": -0.002,
+          "class_move": "similar",
+          "reason": "Tomorrow Day fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 514312 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 5th at Southwell over 7f 14y (Standard) on 2026-12-02. Course evidence at Newcastle: 1st over 7f 14y on 2026-11-25; 4th over 6f on 2026-11-23 \u2014 highlight this if you're weighing the tip. Trainer signal: M D I Usher is 23% at Newcastle from 5 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 1m 2f 42y, going Standard, Class 6, field of 8. Also on the card: official rating 58; carries 10-9; tongue strap, visor. Connections: trained by M D I Usher (3 on the card today); Mr Fletcher Yarham rides and has 2 booked today. M D I Usher is 23% (n=5) at Newcastle in our results store. Tomorrow Day is 20% at Newcastle from 2 runs on file. Tomorrow Day is at the head of the market around 3.25 on our prices. Worth a win bet at around 3.25 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "18:50",
+          "race": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 1) (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "time": "19:20",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 2) (Class 6)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Victory Sound",
+          "odds": 3.75,
+          "conf": 63,
+          "type": "win",
+          "edge": 0.0052,
+          "class_move": "similar",
+          "reason": "Victory Sound fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 616235 \u2014 has been top-three 3 times recently. Latest recorded start: 6th at Newcastle over 7f 14y (Standard) on 2026-12-02. Course evidence at Newcastle: 6th over 7f 14y on 2026-12-02; 1st over 7f 14y on 2026-11-25 \u2014 highlight this if you're weighing the tip. Trainer signal: M D I Usher is 23% at Newcastle from 5 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 1m 2f 42y, going Standard, Class 6, field of 8. Also on the card: official rating 58; carries 10-12. Connections: trained by M D I Usher (3 on the card today); Mr Fletcher Yarham rides and has 2 booked today. M D I Usher is 23% (n=5) at Newcastle in our results store. Victory Sound is 18% at Newcastle from 3 runs on file. The market is led by Asian Journey around 3.00 (form 175832); Victory Sound is available at about 3.75, which is the price this case is built on. Worth a win bet at around 3.75 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Newcastle",
+          "time": "19:20",
+          "race": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 2) (Class 6)"
+        }
+      ]
+    },
+    {
+      "course": "Navan",
+      "time": "11:37",
+      "name": "Mervyn Gray Construction Maiden Hurdle (Div 1)",
+      "tips": []
+    },
+    {
+      "course": "Navan",
+      "time": "12:12",
+      "name": "Mervyn Gray Construction Maiden Hurdle (Div 2)",
+      "tips": []
+    },
+    {
+      "course": "Navan",
+      "time": "12:45",
+      "name": "Tote Download The Tote App Maiden Hurdle",
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Bonnie Gold",
+          "odds": 51.0,
+          "conf": 50,
+          "type": "ew",
+          "edge": 0.1521,
+          "class_move": "",
+          "reason": "Bonnie Gold is the each-way pick at about 51.00 because the place case is stronger than a blind stab at a big price. Form on the card is 7143/P \u2014 has a win in the recent figures. Trained by G Elliott (23 on the card today). Ridden by Kieren Buckley. Race conditions: Navan, 2m, Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places; field 29. Each-way only at this price (confidence 50%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "12:45",
+          "race": "Tote Download The Tote App Maiden Hurdle"
+        }
+      ]
+    },
+    {
+      "course": "Navan",
+      "time": "13:20",
+      "name": "Tote Guarantee, Never Beaten By SP Navan Novice Hurdle (Grade 2) (Class 1)",
+      "tips": []
+    },
+    {
+      "course": "Navan",
+      "time": "13:55",
+      "name": "Bective Stud, Tea Rooms & Apartments Handicap Hurdle (Listed) (Class 1)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Paddy's Milestone",
+          "odds": 7.0,
+          "conf": 78,
+          "type": "ew",
+          "edge": 0.1802,
+          "class_move": "similar",
+          "reason": "Paddy's Milestone fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 151104 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Navan over 2m 5f (Good to Yielding (Yielding in places)) on 2026-11-15. Course evidence at Navan: 1st over 2m 5f on 2026-11-15; 5th over 3m 1f 80y on 2025-12-06 \u2014 highlight this if you're weighing the tip. Today's race: Navan, 2m, going Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places, Class 1, field of 20. Also on the card: official rating 122; carries 10-3; about 7lb lower than a comparable winning weight on the card. Connections: trained by S R B Crawford (8 on the card today); Sam Ewing rides and has 7 booked today. Paddy's Milestone is at the head of the market around 7.00 on our prices. Each-way at around 7.00 is the sensible way to use the case in a 20-runner field.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "13:55",
+          "race": "Bective Stud, Tea Rooms & Apartments Handicap Hurdle (Listed) (Class 1)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Showurappreciation",
+          "odds": 9.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.1981,
+          "class_move": "similar",
+          "reason": "Showurappreciation is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 211138 \u2014 finished second last time; has 3 recent wins in the figures. At Navan: 1st over 2m 7f 150y (2026-03-21); 1st over 2m 4f (2026-02-28) \u2014 that course form is a real reason to expect another place. Trained by Jonathan Sweeney. Ridden by Mark Walsh. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Navan, 2m, Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places; field 20. Each-way only at this price (confidence 62%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "13:55",
+          "race": "Bective Stud, Tea Rooms & Apartments Handicap Hurdle (Listed) (Class 1)"
+        }
+      ]
+    },
+    {
+      "course": "Navan",
+      "time": "14:30",
+      "name": "Tote 20k Placepot Foxrock Handicap Chase (0-150) (Listed) (Class 1)",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Wingmen",
+          "odds": 3.5,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0316,
+          "class_move": "similar",
+          "reason": "Wingmen fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 102923 \u2014 won last time; has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Navan over 2m 1f (Yielding (Good to Yielding in places )) on 2026-11-14. Course evidence at Navan: 1st over 2m 1f on 2026-11-14; 3rd over 2m 4f 150y on 2025-12-06 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 2m 1f at Navan (2026-11-14); 2nd over 2m 1f 45y at Cork (2026-04-05). Today's race: Navan, 2m, going Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places, Class 1, field of 14. Also on the card: official rating 140; carries 11-4; about 8lb lower than a comparable winning weight on the card. Connections: trained by G Elliott (23 on the card today); Jack Kennedy rides and has 7 booked today. Jockey\u2013trainer combo 15% together from 25 runs we have logged. Wingmen is at the head of the market around 3.50 on our prices. Worth a win bet at around 3.50 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "14:30",
+          "race": "Tote 20k Placepot Foxrock Handicap Chase (0-150) (Listed) (Class 1)"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Thedevilscoachman",
+          "odds": 13.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1869,
+          "class_move": "similar",
+          "reason": "Thedevilscoachman is the each-way pick at about 13.00 because the place case is stronger than a blind stab at a big price. Form on the card is 122342 \u2014 won last time; has been top-three 5 times recently. At Navan: 2nd over 2m 5f 180y (2025-02-09) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 2m 2f 72y at Leopardstown (2025-03-02). Trained by N Meade (4 on the card today). Ridden by Donagh Meyler. Jockey\u2013trainer combo 8% together from 4 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Navan, 2m, Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places; field 14. Each-way only at this price (confidence 57%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "14:30",
+          "race": "Tote 20k Placepot Foxrock Handicap Chase (0-150) (Listed) (Class 1)"
+        }
+      ]
+    },
+    {
+      "course": "Navan",
+      "time": "15:05",
+      "name": "Bet With Tote.ie On Racing & Sports Beginners Chase",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Classical Creek",
+          "odds": 4.0,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.051,
+          "class_move": "",
+          "reason": "Classical Creek fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 27131 \u2014 finished second last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Navan over 2m 4f 150y (Yielding (Good to Yielding in places)) on 2026-11-15. Course evidence at Navan: 2nd over 2m 4f 150y on 2026-11-15; 1st over 2m 4f 50y on 2025-11-17 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 3rd over 2m at Navan (2024-12-15); 1st over 2m 190y at Down Royal (2024-11-02). Today's race: Navan, 2m, going Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places, turf, field of 15. Also on the card: carries 11-12. Connections: trained by G Elliott (23 on the card today); Jack Kennedy rides and has 7 booked today. Jockey\u2013trainer combo 15% together from 25 runs we have logged. The market is led by Proactif around 2.75 (form 1911); Classical Creek is available at about 4.00, which is the price this case is built on. Worth a win bet at around 4.00 on the evidence above.",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "15:05",
+          "race": "Bet With Tote.ie On Racing & Sports Beginners Chase"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "I Started A Joke",
+          "odds": 12.0,
+          "conf": 53,
+          "type": "ew",
+          "edge": 0.1083,
+          "class_move": "",
+          "reason": "I Started A Joke is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is P33214 \u2014 was pulled up last time; has been top-three 4 times recently. At a similar trip: 2nd over 2m at Leopardstown (2026-02-01); 1st over 2m 122y at Punchestown (2026-01-11). Trained by C Byrnes. Ridden by Philip Byrnes. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Navan, 2m, Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places; field 15. Each-way only at this price (confidence 53%).",
+          "stars": 1,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "15:05",
+          "race": "Bet With Tote.ie On Racing & Sports Beginners Chase"
+        }
+      ]
+    },
+    {
+      "course": "Navan",
+      "time": "15:38",
+      "name": "Tote Always SP Or Better Flat Race",
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Bellahill",
+          "odds": 10.0,
+          "conf": 58,
+          "type": "win",
+          "edge": 0.137,
+          "class_move": "",
+          "reason": "Bellahill fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 32/3 \u2014 finished third last time; has been top-three 3 times recently. Latest recorded start: 3rd at Fairyhouse over 2m (Good to Yielding (Good in places)) on 2026-11-10. Similar-trip evidence: 3rd over 2m at Fairyhouse (2026-11-10); 2nd over 2m at Kilbeggan (2026-08-21). Today's race: Navan, 2m, going Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places, turf, field of 13. Also on the card: carries 12-0. Connections: trained by S R B Crawford (8 on the card today); Mr D G Lavery rides. The market is led by Hernando De Soto around 2.10 (form 1/); Bellahill is available at about 10.00, which is the price this case is built on. Worth a win bet at around 10.00 on the evidence above.",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "15:38",
+          "race": "Tote Always SP Or Better Flat Race"
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Bellahill",
+          "odds": 10.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1514,
+          "class_move": "",
+          "reason": "Bellahill is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 32/3 \u2014 finished third last time; has been top-three 3 times recently. At a similar trip: 3rd over 2m at Fairyhouse (2026-11-10); 2nd over 2m at Kilbeggan (2026-08-21). Trained by S R B Crawford (8 on the card today). Ridden by Mr D G Lavery. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Navan, 2m, Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places; field 13. Each-way only at this price (confidence 58%).",
+          "stars": 2,
+          "outcome": "unknown",
+          "stake": 0.0,
+          "return": 0.0,
+          "pnl": 0.0,
+          "position": null,
+          "course": "Navan",
+          "time": "15:38",
+          "race": "Tote Always SP Or Better Flat Race"
+        }
+      ]
+    }
+  ]
 }
