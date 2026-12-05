@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:56:09.099579+00:00",
+  "updated_at": "2026-12-05T00:21:59.828750+00:00",
   "reset_from": "2026-12-02",
   "bots": {
     "BloodlineBetty": {
@@ -515,7 +515,14 @@
       "settled": 25,
       "unknown": 0,
       "pnl": 0.5
+    },
+    {
+      "date": "2026-12-05",
+      "tips": 0,
+      "settled": 0,
+      "unknown": 0,
+      "pnl": 0.0
     }
   ],
-  "last_settled": "2026-12-04"
+  "last_settled": "2026-12-05"
 }
