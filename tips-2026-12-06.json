@@ -1,9 +1,644 @@
 {
   "date": "2026-12-06",
-  "meetings": [],
-  "races": [],
-  "generated_at": "2026-12-05T19:08:41.360896Z",
-  "published": false,
-  "frozen": false,
-  "note": "Tomorrow's card is not on Sporting Life yet (still showing 2026-12-05's races). Betting sites sometimes list early markets before full racecards appear here. Tips will fill once the real card is published \u2014 usually late evening or early morning."
+  "meetings": [
+    "Cork",
+    "Huntingdon",
+    "Kelso"
+  ],
+  "races": [
+    {
+      "course": "Huntingdon",
+      "time": "12:15",
+      "name": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle (Class 4)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Huntingdon",
+      "time": "12:45",
+      "name": "Sky Bet Build A Bet Maiden Hurdle (GBB Race) (Class 4)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Coconut Man",
+          "odds": 8.5,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.126,
+          "class_move": "similar",
+          "reason": "Coconut Man is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 7821 \u2014 has a win in the recent figures. Trained by D Skelton (10 on the card today). Ridden by Harry Skelton. Jockey\u2013trainer combo 29% together from 50 runs we have logged. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Huntingdon, 2m 4f 145y, Good-good to soft in places; field 10. Each-way only at this price (confidence 57%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Huntingdon",
+      "time": "13:18",
+      "name": "Sky Bet Acca Freeze Novices' Hurdle (GBB Race) (Class 4)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Lightning Tiger",
+        "odds": 8.5,
+        "bot_count": 1,
+        "avg_conf": 59,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "ew",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Lightning Tiger",
+          "odds": 8.5,
+          "conf": 59,
+          "type": "ew",
+          "edge": 0.1362,
+          "class_move": "similar",
+          "reason": "Lightning Tiger fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 218444 \u2014 finished second last time; has a win in the recent figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Huntingdon over 1m 7f 171y (Good) on 2026-11-01. Course evidence at Huntingdon: 2nd over 1m 7f 171y on 2026-11-01 \u2014 highlight this if you're weighing the tip. Today's race: Huntingdon, 2m 4f 145y, going Good-good to soft in places, Class 4, field of 16. Also on the card: carries 11-2. Connections: trained by C Fellowes; Tom Cannon rides and has 3 booked today. The market is led by Forthfactor around 1.67 (form 11511); Lightning Tiger is available at about 8.50, which is the price this case is built on. Each-way at around 8.50 is the sensible way to use the case in a 16-runner field.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Emerald Quest",
+          "odds": 11.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.185,
+          "class_move": "similar",
+          "reason": "Emerald Quest is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 4413 \u2014 has a win in the recent figures. At Huntingdon: 1st over 1m 7f 171y (2026-01-22) \u2014 that course form is a real reason to expect another place. Trained by N P Mulholland (4 on the card today). Ridden by Dylan Johnston. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Huntingdon, 2m 4f 145y, Good-good to soft in places; field 16. Each-way only at this price (confidence 58%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Huntingdon",
+      "time": "13:48",
+      "name": "Sky Bet Extra Places Handicap Chase (GBB Race) (Class 4)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Fern Hill",
+        "odds": 7.5,
+        "bot_count": 1,
+        "avg_conf": 57,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "ew",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Fern Hill",
+          "odds": 7.5,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1089,
+          "class_move": "similar",
+          "reason": "Fern Hill fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 273245 \u2014 finished second last time; has been top-three 3 times recently. Latest recorded start: 2nd at Huntingdon over 2m 7f 129y (Good) on 2026-11-10. Course evidence at Huntingdon: 2nd over 2m 7f 129y on 2026-11-10; 4th over 2m 7f 129y on 2026-02-19 \u2014 highlight this if you're weighing the tip. Today's race: Huntingdon, 2m 4f 145y, going Good-good to soft in places, Class 4, field of 11. Also on the card: official rating 110; carries 11-10. Connections: trained by B I Case; C Gethings rides and has 3 booked today. The market is led by Grand Teton around 4.50 (form 865); Fern Hill is available at about 7.50, which is the price this case is built on. Each-way at around 7.50 is the sensible way to use the case in a 11-runner field.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Two To Tango",
+          "odds": 8.0,
+          "conf": 61,
+          "type": "ew",
+          "edge": 0.1444,
+          "class_move": "similar",
+          "reason": "Two To Tango is the each-way pick at about 8.00 because the place case is stronger than a blind stab at a big price. Form on the card is 223423 \u2014 finished second last time; has been top-three 5 times recently. At a similar trip: 2nd over 2m 3f 98y at Chepstow (2026-11-04); 2nd over 2m 6f 125y at Stratford (2026-10-05). Trained by Miss E C Lavelle. Ridden by C J Todd. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Huntingdon, 2m 4f 145y, Good-good to soft in places; field 11. Each-way only at this price (confidence 61%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Huntingdon",
+      "time": "14:20",
+      "name": "Sky Bet Extra Places Handicap Hurdle (Class 3)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 3,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Dark Tide Rising",
+          "odds": 21.0,
+          "conf": 55,
+          "type": "ew",
+          "edge": 0.181,
+          "class_move": "similar",
+          "reason": "Dark Tide Rising is the each-way pick at about 21.00 because the place case is stronger than a blind stab at a big price. Form on the card is 03213 \u2014 was out of the first three last time; has been top-three 4 times recently. Trained by S England. Ridden by G Sheehan. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Huntingdon, 2m 4f 145y, Good-good to soft in places; field 7. Each-way only at this price (confidence 55%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Huntingdon",
+      "time": "15:00",
+      "name": "Sky Bet Peterborough Chase (Grade 2) (GBB Race) (Class 1)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 1,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "JPR One",
+        "odds": 5.0,
+        "bot_count": 1,
+        "avg_conf": 71,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "JPR One",
+          "odds": 5.0,
+          "conf": 71,
+          "type": "win",
+          "edge": 0.0943,
+          "class_move": "similar",
+          "reason": "JPR One fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 212441 \u2014 finished second last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Aintree over 1m 7f 176y (Good to Soft (Good in places)) on 2026-11-06. Similar-trip evidence: 4th over 2m 3f 200y at Aintree (2026-04-10); 4th over 2m 4f 127y at Cheltenham (2026-03-12). Today's race: Huntingdon, 2m 4f 145y, going Good-good to soft in places, Class 1, field of 6. Also on the card: official rating 161; carries 11-4; about 10lb lower than a comparable winning weight on the card; cheek pieces, tongue strap. Connections: trained by J Tizzard; Jonjo O'Neill Jr. rides and has 4 booked today. The market is led by Lulamba around 1.67 (form U31111); JPR One is available at about 5.00, which is the price this case is built on. Worth a win bet at around 5.00 on the evidence above.",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Huntingdon",
+      "time": "15:30",
+      "name": "Sky Bet, For The Fans Henrietta Knight Mares' Open NH Flat Race (Listed) (GBB Race) (Class 1)",
+      "going": "Good-good to soft in places",
+      "distance": "2m 4f 145y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 1,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Stroke Of An Angel",
+          "odds": 9.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1234,
+          "class_move": "",
+          "reason": "Stroke Of An Angel is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 1 \u2014 won last time; has a win in the recent figures. Trained by S Thomas (2 on the card today). Ridden by Dylan Johnston. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Huntingdon, 2m 4f 145y, Good-good to soft in places; field 11. Each-way only at this price (confidence 58%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Kelso",
+      "time": "12:05",
+      "name": "Alan Clarkson Big Birthday Celebration 'National Hunt' Maiden Hurdle (GBB Race) (Class 4)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Close House",
+          "odds": 8.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1187,
+          "class_move": "similar",
+          "reason": "Close House is the each-way pick at about 8.00 because the place case is stronger than a blind stab at a big price. Form on the card is 333 \u2014 finished third last time; has been top-three 3 times recently. At a similar trip: 3rd over 2m 178y at Sedgefield (2026-11-13); 3rd over 2m 178y at Sedgefield (2026-09-29). Trained by C Grant (2 on the card today). Ridden by B S Hughes. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Kelso, 2m 51y, Good to soft-good in places (prec inspection 8am); field 14. Each-way only at this price (confidence 58%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Kelso",
+      "time": "12:35",
+      "name": "EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race) (Class 4)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Guts And Glory",
+          "odds": 8.5,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1448,
+          "class_move": "similar",
+          "reason": "Guts And Glory is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 21522 \u2014 finished second last time; has been top-three 4 times recently. At a similar trip: 1st over 2m 2f 148y at Stratford (2026-08-25); 2nd over 2m 125y at Market Rasen (2026-03-15). Trained by K Scott. Ridden by Ryan Mania. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Kelso, 2m 51y, Good to soft-good in places (prec inspection 8am); field 11. Each-way only at this price (confidence 58%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Kelso",
+      "time": "13:10",
+      "name": "CSY Architects Handicap Hurdle (Class 4)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 4,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Lets Mingle",
+          "odds": 13.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.2177,
+          "class_move": "similar",
+          "reason": "Lets Mingle is the each-way pick at about 13.00 because the place case is stronger than a blind stab at a big price. Form on the card is 217751 \u2014 finished second last time; has 2 recent wins in the figures. At Kelso: 1st over 2m 6f 151y (2026-10-24) \u2014 that course form is a real reason to expect another place. Trained by L Russell & M Scudamore (13 on the card today). Ridden by Gregor Walkingshaw. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kelso, 2m 51y, Good to soft-good in places (prec inspection 8am); field 16. Each-way only at this price (confidence 62%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Kelso",
+      "time": "13:40",
+      "name": "Bruce Farms Scottish Borders National Handicap Chase (GBB Race) (Class 3)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 3,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Golden Point",
+        "odds": 4.33,
+        "bot_count": 1,
+        "avg_conf": 78,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Golden Point",
+          "odds": 4.33,
+          "conf": 78,
+          "type": "win",
+          "edge": 0.0586,
+          "class_move": "similar",
+          "reason": "Golden Point fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 12P115 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Kelso over 3m 3f 189y (Good) on 2026-11-07. Course evidence at Kelso: 1st over 3m 3f 189y on 2026-11-07; 1st over 3m 2f 39y on 2025-12-29 \u2014 highlight this if you're weighing the tip. Today's race: Kelso, 2m 51y, going Good to soft-good in places (prec inspection 8am), Class 3, field of 10. Also on the card: official rating 123; carries 11-12. Connections: trained by L Russell & M Scudamore (13 on the card today); D R Fox rides and has 4 booked today. Jockey\u2013trainer combo 5% together from 13 runs we have logged. The market is led by Bridge Court around 3.75 (form 264152); Golden Point is available at about 4.33, which is the price this case is built on. Worth a win bet at around 4.33 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Planned Paradise",
+          "odds": 13.0,
+          "conf": 59,
+          "type": "ew",
+          "edge": 0.1895,
+          "class_move": "similar",
+          "reason": "Planned Paradise is the each-way pick at about 13.00 because the place case is stronger than a blind stab at a big price. Form on the card is 35P116 \u2014 finished third last time; has 2 recent wins in the figures. At Kelso: 3rd over 3m 3f 189y (2026-11-07) \u2014 that course form is a real reason to expect another place. Trained by Christian Williams. Ridden by Ellis Collier. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kelso, 2m 51y, Good to soft-good in places (prec inspection 8am); field 10. Each-way only at this price (confidence 59%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Kelso",
+      "time": "14:10",
+      "name": "Tradesmen's Plate Handicap Hurdle (Premier Handicap) (GBB Race) (Class 1)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 1,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Nells Son",
+        "odds": 12.0,
+        "bot_count": 1,
+        "avg_conf": 62,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "ew",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Nells Son",
+          "odds": 12.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.1905,
+          "class_move": "up",
+          "reason": "Nells Son fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 138P54 \u2014 won last time; has a win in the recent figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Kelso over 2m 4f 189y (Good) on 2026-11-07. Course evidence at Kelso: 1st over 2m 4f 189y on 2026-11-07; 4th over 2m 1f 14y on 2025-12-07 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 4th over 2m 1f 14y at Kelso (2025-12-07). Today's race: Kelso, 2m 51y, going Good to soft-good in places (prec inspection 8am), Class 1, field of 11. This is a step up in grade (Class 1 today versus recent Class 3 form), so improvement is required rather than assumed. Also on the card: official rating 129; carries 11-5; about 9lb lower than a comparable winning weight on the card. Connections: trained by N G Richards (4 on the card today); Danny McMenamin rides and has 6 booked today. Jockey\u2013trainer combo 16% together from 10 runs we have logged. The market is led by Norman Fletcher around 4.00 (form 11F223); Nells Son is available at about 12.00, which is the price this case is built on. Each-way at around 12.00 is the sensible way to use the case in a 11-runner field.",
+          "stars": 2
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Nells Son",
+          "odds": 12.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.2091,
+          "class_move": "up",
+          "reason": "Nells Son is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is 138P54 \u2014 won last time; has a win in the recent figures. At Kelso: 1st over 2m 4f 189y (2026-11-07); 4th over 2m 1f 14y (2025-12-07) \u2014 that course form is a real reason to expect another place. At a similar trip: 4th over 2m 1f 14y at Kelso (2025-12-07). Trained by N G Richards (4 on the card today). Ridden by Danny McMenamin. Jockey\u2013trainer combo 16% together from 10 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kelso, 2m 51y, Good to soft-good in places (prec inspection 8am); field 11. Each-way only at this price (confidence 62%).",
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "course": "Kelso",
+      "time": "14:45",
+      "name": "Paxtons Are No.1 For Kverneland Machinery Novices' Limited Handicap Chase (GBB Race) (Class 3)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 3,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Kelso",
+      "time": "15:15",
+      "name": "Tamdhu Richard Landale Handicap Chase (GBB Race) (Class 2)",
+      "going": "Good to soft-good in places (prec inspection 8am)",
+      "distance": "2m 51y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 2,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Marty Mcfly",
+          "odds": 21.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.2454,
+          "class_move": "similar",
+          "reason": "Marty Mcfly is the each-way pick at about 21.00 because the place case is stronger than a blind stab at a big price. Form on the card is 18P111 \u2014 won last time; has 4 recent wins in the figures. At a similar trip: 1st over 1m 7f 207y at Carlisle (2026-03-22); 1st over 1m 7f 145y at Catterick (2026-03-04). Trained by A M Thomson (5 on the card today). Ridden by B S Hughes. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kelso, 2m 51y, Good to soft-good in places (prec inspection 8am); field 8. Each-way only at this price (confidence 62%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Cork",
+      "time": "11:55",
+      "name": "Irish Stallion Farms EBF Fillies Academy Hurdle",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Cork",
+      "time": "12:25",
+      "name": "BAR 1 Betting Maiden Hurdle (Div 1)",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Cork",
+      "time": "12:55",
+      "name": "BAR 1 Betting Maiden Hurdle (Div 2)",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Cork",
+      "time": "13:25",
+      "name": "Joe Buckley Construction Stayers Novice Hurdle (Grade 3) (Class 1)",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 1,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": {
+        "horse": "Emerald Enigma",
+        "odds": 5.5,
+        "bot_count": 1,
+        "avg_conf": 68,
+        "bots": [
+          "BloodlineBetty"
+        ],
+        "type": "win",
+        "strength": "betty"
+      },
+      "tips": [
+        {
+          "bot": "BloodlineBetty",
+          "horse": "Emerald Enigma",
+          "odds": 5.5,
+          "conf": 68,
+          "type": "win",
+          "edge": 0.1449,
+          "class_move": "similar",
+          "reason": "Emerald Enigma fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 31311 \u2014 finished third last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Limerick over 2m 5f 70y (Good to Yielding (Yielding in places)) on 2026-10-17. Course evidence at Cork: 3rd over 2m 1f on 2026-08-03; 1st over 2m on 2026-03-19 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 3rd over 2m 1f at Cork (2026-08-03); 1st over 2m at Punchestown (2026-05-13). Today's race: Cork, 2m 1f 75y, going Yielding to soft-yielding in places, Class 1, field of 9. Also on the card: official rating 117; carries 10-7; about 12lb lower than a comparable winning weight on the card. Connections: trained by W P Mullins (7 on the card today); Paul Townend rides and has 4 booked today. Jockey\u2013trainer combo 28% together from 17 runs we have logged. The market is led by Theflyingking around 2.50 (form 1252F1); Emerald Enigma is available at about 5.50, which is the price this case is built on. Worth a win bet at around 5.50 on the evidence above.",
+          "stars": 1
+        },
+        {
+          "bot": "PlaceHunter",
+          "horse": "Zambezi Moon",
+          "odds": 21.0,
+          "conf": 62,
+          "type": "ew",
+          "edge": 0.2766,
+          "class_move": "",
+          "reason": "Zambezi Moon is the each-way pick at about 21.00 because the place case is stronger than a blind stab at a big price. Form on the card is 12651 \u2014 won last time; has 2 recent wins in the figures. At Cork: 1st over 2m 3f (2026-04-06) \u2014 that course form is a real reason to expect another place. At a similar trip: 2nd over 2m 2f 125y at Listowel (2026-09-25); 1st over 2m 3f at Cork (2026-04-06). Trained by David Barry. Ridden by J J Slevin. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Cork, 2m 1f 75y, Yielding to soft-yielding in places; field 9. Each-way only at this price (confidence 62%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Cork",
+      "time": "13:55",
+      "name": "Coolmore N.H. Sires Luxembourg Irish EBF Mares Novice Chase (Grade 2) (Class 1)",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 1,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Cork",
+      "time": "14:30",
+      "name": "BAR 1 Betting Hilly Way Chase (Grade 2) (Class 1)",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": 1,
+      "no_bet": true,
+      "no_bet_reason": "No tip \u2014 Betty passed and PlaceHunter saw no EW value.",
+      "consensus": null,
+      "tips": []
+    },
+    {
+      "course": "Cork",
+      "time": "15:08",
+      "name": "BAR 1 Betting Handicap Hurdle",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Airds Moss",
+          "odds": 13.0,
+          "conf": 57,
+          "type": "ew",
+          "edge": 0.1641,
+          "class_move": "",
+          "reason": "Airds Moss is the each-way pick at about 13.00 because the place case is stronger than a blind stab at a big price. Form on the card is 654412 \u2014 has a win in the recent figures. At Cork: 2nd over 2m 3f (2026-04-05) \u2014 that course form is a real reason to expect another place. At a similar trip: 4th over 2m 100y at Killarney (2026-08-22); 1st over 2m 1f at Killarney (2026-05-11). Trained by D H Kelly. Ridden by Cian Quirke. Race conditions: Cork, 2m 1f 75y, Yielding to soft-yielding in places; field 27. Each-way only at this price (confidence 57%).",
+          "stars": 1
+        }
+      ]
+    },
+    {
+      "course": "Cork",
+      "time": "15:38",
+      "name": "BAR 1 Betting Novice Handicap Hurdle (0-100)",
+      "going": "Yielding to soft-yielding in places",
+      "distance": "2m 1f 75y",
+      "surface": "turf",
+      "code": "unknown",
+      "race_class": null,
+      "no_bet": false,
+      "no_bet_reason": null,
+      "consensus": null,
+      "tips": [
+        {
+          "bot": "PlaceHunter",
+          "horse": "Lucky Valley",
+          "odds": 10.0,
+          "conf": 58,
+          "type": "ew",
+          "edge": 0.1464,
+          "class_move": "",
+          "reason": "Lucky Valley is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 2355 \u2014 finished second last time. At a similar trip: 3rd over 2m 100y at Wexford (2026-11-04). Trained by Michael Barry. Ridden by Alan O'Sullivan. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Cork, 2m 1f 75y, Yielding to soft-yielding in places; field 27. Each-way only at this price (confidence 58%).",
+          "stars": 1
+        }
+      ]
+    }
+  ],
+  "hot_picks": [
+    {
+      "course": "Kelso",
+      "time": "13:40",
+      "name": "Bruce Farms Scottish Borders National Handicap Chase (GBB Race) (Class 3)",
+      "horse": "Golden Point",
+      "odds": 4.33,
+      "bots": [
+        "BloodlineBetty"
+      ],
+      "bot_count": 1,
+      "avg_conf": 78,
+      "type": "win",
+      "score": 85.33
+    }
+  ],
+  "generated_at": "2026-12-06T11:30:24.534321Z",
+  "note": "Live tipsters: BloodlineBetty (wins) + PlaceHunter (EW, 8/1\u2013100/1). Hot Pick = Betty's best of the day. Tips frozen after first successful generation; re-runs will not overwrite unless --force.",
+  "meta": {
+    "history_runs": 4520,
+    "active_bots": [
+      "BloodlineBetty",
+      "PlaceHunter"
+    ],
+    "hot_pick_rules": "BloodlineBetty single best win tip of the day",
+    "placehunter_rules": "EW only, odds 8.0\u2013100, field 7+, form required",
+    "frozen": true,
+    "freeze_policy": "first_write_wins"
+  },
+  "published": true,
+  "frozen": true
 }
