@@ -42,6 +42,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: actions/setup-python@v5
         with:
@@ -174,33 +177,39 @@ jobs:
 
       - name: Commit and push
         run: |
+          set -x
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add racecards-*.json tips-*.json results-*.json settled-*.json leaderboard.json status.json history/ 2>/dev/null || true
-          # Also add any new history jsonl/index if present
-          git add -u history/ 2>/dev/null || true
+          git status
+          git add racecards-*.json tips-*.json results-*.json settled-*.json leaderboard.json status.json 2>/dev/null || true
+          if [ -d history ]; then
+            git add history/runs.jsonl history/stats_index.json 2>/dev/null || true
+          fi
           if git diff --staged --quiet; then
-            echo "No file changes"
+            echo "No file changes to commit"
             exit 0
           fi
-          git commit -m "Auto-update data $(date -u +%Y-%m-%dT%H:%MZ)" || {
-            echo "Commit failed (maybe empty)"
-            exit 0
-          }
-          # Retry pull --rebase + push (common failure when two runs overlap)
-          for i in 1 2 3 4 5; do
-            git fetch origin main
-            if git pull --rebase origin main; then
-              if git push origin main; then
-                echo "Push OK"
-                exit 0
-              fi
-            else
-              echo "Rebase conflict — abort and retry"
+          git commit -m "Auto-update data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git fetch origin main
+          # Prefer merge with ours on conflicts (data job should win for generated files)
+          if git rev-parse --verify origin/main >/dev/null 2>&1; then
+            if ! git pull --rebase origin main; then
+              echo "Rebase failed — abort and merge -X ours"
               git rebase --abort 2>/dev/null || true
+              git pull origin main --no-rebase -X ours --no-edit || true
             fi
-            echo "Push attempt $i failed — sleep and retry"
-            sleep $((i * 5))
+          fi
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "Push OK on attempt $i"
+              exit 0
+            fi
+            echo "Push failed attempt $i"
+            git fetch origin main
+            git pull origin main --no-rebase -X ours --no-edit || true
+            sleep $((i * 4))
           done
-          echo "ERROR: could not push after retries"
+          echo "Push failed after retries"
+          git status
+          git log --oneline -5
           exit 1
