@@ -32,6 +32,11 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-tips-main
+  cancel-in-progress: false
+
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
@@ -172,10 +177,30 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
           git add racecards-*.json tips-*.json results-*.json settled-*.json leaderboard.json status.json history/ 2>/dev/null || true
+          # Also add any new history jsonl/index if present
+          git add -u history/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No file changes"
             exit 0
           fi
-          git commit -m "Auto-update data $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase origin main
-          git push origin main
+          git commit -m "Auto-update data $(date -u +%Y-%m-%dT%H:%MZ)" || {
+            echo "Commit failed (maybe empty)"
+            exit 0
+          }
+          # Retry pull --rebase + push (common failure when two runs overlap)
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            if git pull --rebase origin main; then
+              if git push origin main; then
+                echo "Push OK"
+                exit 0
+              fi
+            else
+              echo "Rebase conflict — abort and retry"
+              git rebase --abort 2>/dev/null || true
+            fi
+            echo "Push attempt $i failed — sleep and retry"
+            sleep $((i * 5))
+          done
+          echo "ERROR: could not push after retries"
+          exit 1
