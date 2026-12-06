@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-06",
+  "source": "sportinglife",
+  "scraped_at": "2026-12-06T13:26:16.663728Z",
+  "meetings": [
+    {
+      "course": "Huntingdon",
+      "races": [
+        {
+          "time": "12:15",
+          "name": "Sky Bet For The Fans Conditional Jockeys' Handicap Hurdle",
+          "course": "Huntingdon",
+          "distance": "2m 4f 145y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 6,
+          "runners": [
+            {
+              "name": "Nobody Told Me",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 2.75
+            },
+            {
+              "name": "Molly's Lad",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Asta La Vista",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "A Good Yomp",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Easter Icon",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Greatness Awaits",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 81.0
+            }
+          ]
+        },
+        {
+          "time": "12:45",
+          "name": "Sky Bet Build A Bet Maiden Hurdle (GBB Race)",
+          "course": "Huntingdon",
+          "distance": "2m 4f 145y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 10,
+          "runners": [
+            {
+              "name": "Mister Realistic",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Red Acres Max",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 1.67
+            },
+            {
+              "name": "Moments Away",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 4.0
+            },
+            {
+              "name": "Arc Zoosve",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Potters Angeltiers",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Stagge Hyll",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Coconut Man",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "The Mad Poet",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Egor Flight",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Clondaw Buster",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "13:18",
+          "name": "Sky Bet Acca Freeze Novices' Hurdle (GBB Race)",
+          "course": "Huntingdon",
+          "distance": "1m 7f 171y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 16,
+          "runners": [
+            {
+              "name": "Forthfactor",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 1.67
+            },
+            {
+              "name": "Feel Gut",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.38
+            },
+            {
+              "name": "Lightning Tiger",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Fleu Du Glaye",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Weafers Cross",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Emerald Quest",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 11.0
+            },
+            {
+              "name": "Don De La Frontera",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Burk Flight",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Looking For Eight",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 201.0
+            },
+            {
+              "name": "Walk The Hall",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Old Court",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Hedgelayers Dream",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Just Adair",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Aquaman",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "College Road",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Port Isaac",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 34.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Cork",
+      "races": [
+        {
+          "time": "11:55",
+          "name": "Irish Stallion Farms EBF Fillies Academy Hurdle",
+          "course": "Cork",
+          "distance": "2m 1f 75y",
+          "going": "Yielding to Soft",
+          "field_size": 6,
+          "runners": [
+            {
+              "name": "Media Star",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Glenageary",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.75
+            },
+            {
+              "name": "Lupe Lamora",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 13.0
+            },
+            {
+              "name": "Try Once More",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Silk's Legacy",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 9.5
+            },
+            {
+              "name": "Zephyrus Power",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 2.38
+            }
+          ]
+        },
+        {
+          "time": "12:25",
+          "name": "BAR 1 Betting Maiden Hurdle (Div 1)",
+          "course": "Cork",
+          "distance": "2m 1f 75y",
+          "going": "Yielding to Soft",
+          "field_size": 23,
+          "runners": [
+            {
+              "name": "Straight Bourbon",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Bon Bon Fizz",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 2.38
+            },
+            {
+              "name": "Granite Bay",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 3.75
+            },
+            {
+              "name": "Carey's Road",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 3.75
+            },
+            {
+              "name": "Elusive Legend",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 34.0
+            },
+            {
+              "name": "Moonquake",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Racing Royalty",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Coral Sunset",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Ocean Warrior",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Tarasorder",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 126.0
+            },
+            {
+              "name": "Breac In The Box",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Well Eliot",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Raging Raptor",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 201.0
+            },
+            {
+              "name": "Midnight Reign",
+              "position": 14,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Ballydawley",
+              "position": 15,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Berkshire Echo",
+              "position": 16,
+              "status": "RUNNER",
+              "sp": 201.0
+            },
+            {
+              "name": "Sumdreamer",
+              "position": 17,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Miracle Mile",
+              "position": 18,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Watty Dobbin",
+              "position": 19,
+              "status": "RUNNER",
+              "sp": 15.0
+            },
+            {
+              "name": "She'stakingchances",
+              "position": 20,
+              "status": "RUNNER",
+              "sp": 201.0
+            },
+            {
+              "name": "Kheops Succes",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Onlyonecece",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Clounanna",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 21.0
+            }
+          ]
+        },
+        {
+          "time": "12:55",
+          "name": "BAR 1 Betting Maiden Hurdle (Div 2)",
+          "course": "Cork",
+          "distance": "2m 1f 75y",
+          "going": "Yielding to Soft",
+          "field_size": 23,
+          "runners": [
+            {
+              "name": "The Wager",
+              "position": 1,
+              "status": "RUNNER",
+              "sp": 1.83
+            },
+            {
+              "name": "D'mighty Porkchop",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Broadway Ted",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 3.5
+            },
+            {
+              "name": "Liberator",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 5.5
+            },
+            {
+              "name": "Lair Du Laube",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Flick Of The Wrist",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 8.5
+            },
+            {
+              "name": "Zagor",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Mineola Farloe",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Kildinan Lass",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Bridgie Browne",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Jimjohn Kittkath",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Tommie K",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Shannonwatersflow",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Darby Hill",
+              "position": 14,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Wungudi",
+              "position": 15,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Anunnaki",
+              "position": 16,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Saint Herblaine",
+              "position": 17,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "The Poitin Maker",
+              "position": 18,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Smithfield",
+              "position": 19,
+              "status": "RUNNER",
+              "sp": 251.0
+            },
+            {
+              "name": "Bresil Star",
+              "position": 20,
+              "status": "RUNNER",
+              "sp": 151.0
+            },
+            {
+              "name": "Toor Beag",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Two Tall",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Builtforglory",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 67.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
