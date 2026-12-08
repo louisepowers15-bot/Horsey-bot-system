@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "source": "sportinglife",
-  "scraped_at": "2026-12-08T05:56:04.303928Z",
+  "scraped_at": "2026-12-08T07:05:53.242919Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -12,13 +12,43 @@
           "course": "Lingfield",
           "distance": "6f 1y",
           "going": "Standard",
-          "field_size": 1,
+          "field_size": 6,
           "runners": [
             {
               "name": "Perola",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 1.62
+            },
+            {
+              "name": "Prosewriter",
+              "position": 2,
+              "status": "RUNNER",
+              "sp": 3.0
+            },
+            {
+              "name": "Albertilini",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Au Point",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 29.0
+            },
+            {
+              "name": "Easton Arrow",
+              "position": 0,
+              "status": "NON_RUNNER",
+              "sp": 6.0
+            },
+            {
+              "name": "Cici's Secret",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 21.0
             }
           ]
         },
@@ -28,19 +58,49 @@
           "course": "Lingfield",
           "distance": "1m 4f",
           "going": "Standard",
-          "field_size": 2,
+          "field_size": 7,
           "runners": [
             {
               "name": "Fahidi",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.0
             },
             {
               "name": "Educator",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 17.0
+            },
+            {
+              "name": "Charlie's Choice",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 8.0
+            },
+            {
+              "name": "Great Bedwyn",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Raintown",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 23.0
+            },
+            {
+              "name": "Thinthread",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 21.0
+            },
+            {
+              "name": "Joseph",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 8.0
             }
           ]
         },
@@ -334,25 +394,79 @@
           "course": "Lingfield",
           "distance": "6f 1y",
           "going": "Standard",
-          "field_size": 3,
+          "field_size": 12,
           "runners": [
             {
               "name": "Stock Market",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 7.5
             },
             {
               "name": "Roman Spring",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 12.0
             },
             {
               "name": "Sir Rodneyredblood",
               "position": 3,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 13.0
+            },
+            {
+              "name": "Nordic Glory",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Solid Bond",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 6.5
+            },
+            {
+              "name": "Walking On Clouds",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Lahina Bay",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 7.5
+            },
+            {
+              "name": "Twilight Madness",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "My Mate Mackley",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 4.33
+            },
+            {
+              "name": "Wild Act",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Faithful Dream",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Aleppo Pepper",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 11.0
             }
           ]
         },
@@ -362,19 +476,43 @@
           "course": "Lingfield",
           "distance": "5f 6y",
           "going": "Standard",
-          "field_size": 2,
+          "field_size": 6,
           "runners": [
             {
               "name": "Diomed Spirit",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 8.0
             },
             {
               "name": "Beaumadier",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.25
+            },
+            {
+              "name": "Brave Nation",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 2.62
+            },
+            {
+              "name": "Recon Mission",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Mick's Spirit",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 9.0
+            },
+            {
+              "name": "Sonic Si",
+              "position": 0,
+              "status": "NONRUNNER",
+              "sp": 7.0
             }
           ]
         }
@@ -389,25 +527,85 @@
           "course": "Wolverhampton",
           "distance": "1m 142y",
           "going": "Standard",
-          "field_size": 3,
+          "field_size": 13,
           "runners": [
             {
               "name": "Arkenforce",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 10.0
             },
             {
               "name": "Eagle Storm",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.2
             },
             {
               "name": "Sovereigns High",
               "position": 3,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 5.5
+            },
+            {
+              "name": "Lopefernza",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 4.5
+            },
+            {
+              "name": "Passerine",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 12.0
+            },
+            {
+              "name": "Storm Force Ten",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 19.0
+            },
+            {
+              "name": "Wild Mary's Rose",
+              "position": 7,
+              "status": "RUNNER",
+              "sp": 17.0
+            },
+            {
+              "name": "Stansfield Dream",
+              "position": 8,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Hey Dude",
+              "position": 9,
+              "status": "RUNNER",
+              "sp": 41.0
+            },
+            {
+              "name": "Agnes Hathaway",
+              "position": 10,
+              "status": "RUNNER",
+              "sp": 67.0
+            },
+            {
+              "name": "Alice Rocks",
+              "position": 11,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Cinq Coins",
+              "position": 12,
+              "status": "RUNNER",
+              "sp": 26.0
+            },
+            {
+              "name": "Aminaty",
+              "position": 13,
+              "status": "RUNNER",
+              "sp": 41.0
             }
           ]
         },
@@ -417,19 +615,49 @@
           "course": "Wolverhampton",
           "distance": "7f 36y",
           "going": "Standard",
-          "field_size": 2,
+          "field_size": 7,
           "runners": [
             {
               "name": "Rajiba",
               "position": 1,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.2
             },
             {
               "name": "Wedding",
               "position": 2,
-              "status": "FINISHED",
+              "status": "RUNNER",
               "sp": 2.75
+            },
+            {
+              "name": "Hasita",
+              "position": 3,
+              "status": "RUNNER",
+              "sp": 5.0
+            },
+            {
+              "name": "Du Val",
+              "position": 4,
+              "status": "RUNNER",
+              "sp": 51.0
+            },
+            {
+              "name": "Acclamique",
+              "position": 5,
+              "status": "RUNNER",
+              "sp": 101.0
+            },
+            {
+              "name": "Our Elaine",
+              "position": 6,
+              "status": "RUNNER",
+              "sp": 81.0
+            },
+            {
+              "name": "Selhurst",
+              "position": 0,
+              "status": "RUNNER",
+              "sp": 13.0
             }
           ]
         },
