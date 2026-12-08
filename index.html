@@ -792,8 +792,8 @@ function renderTipResultRow(t) {
       '<div class="meta">' + (t.date || "") + " · " + (t.course || "") + " " + (t.time || "") +
       ' · <span class="bot-badge" style="background:' + bot.colour + ';font-size:0.7rem">' + bot.name + "</span></div></div>" +
     '<div style="text-align:right">' + (t.odds != null ? Number(t.odds).toFixed(2) : "—") + "</div>" +
-    '<div class="pos" style="color:' + (unsettled ? "#fbbf24" : "inherit") + '">' + posTxt + "</div>" +
-    '<div class="' + pnlCls + '" style="text-align:right;color:' + (unsettled ? "#94a3b8" : "inherit") + '">' + pnlTxt + "</div>" +
+    '<div class="pos"' + (unsettled ? ' style="color:#fbbf24"' : '') + '>' + posTxt + "</div>" +
+    '<div class="' + pnlCls + '" style="text-align:right' + (unsettled ? ';color:#94a3b8' : '') + '">' + pnlTxt + "</div>" +
     "</div>";
 }
 
