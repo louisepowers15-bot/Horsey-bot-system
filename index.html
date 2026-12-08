@@ -259,6 +259,8 @@
     <div class="tabs" id="main-tabs">
       <button class="tab active" data-tab="today">📅 Today</button>
       <button class="tab" data-tab="hot">🔥 Hot Pick</button>
+      <button class="tab" data-tab="trainers">🏇 Trainers</button>
+      <button class="tab" data-tab="jockeys">🧭 Jockeys</button>
       <button class="tab" data-tab="big">🏆 Big Festivals</button>
       <button class="tab" data-tab="doubles">🎲 Doubles & Accas</button>
       <button class="tab" data-tab="leaderboard">🏅 Leaderboard</button>
@@ -764,20 +766,34 @@ function renderOpenTipRow(t) {
 }
 
 function renderTipResultRow(t) {
-
+  const outcome = (t.outcome || "unknown").toLowerCase();
+  const unsettled = !outcome || outcome === "unknown" || outcome === "pending" || outcome === "open";
   const cls = outcomeClass(t.outcome);
   const bot = BOTS[t.bot] || { name: t.bot, colour: "#64748b" };
-  const pnl = Number(t.pnl);
-  const pnlTxt = isNaN(pnl) ? "" : ((pnl >= 0 ? "+" : "") + pnl.toFixed(2));
-  const pnlCls = !isNaN(pnl) && pnl >= 0 ? "lb-roi-pos" : "lb-roi-neg";
+  let pnlTxt, pnlCls, posTxt;
+  if (unsettled) {
+    // Do NOT show +0.00 — that looks like a settled break-even
+    pnlTxt = "—";
+    pnlCls = "";
+    posTxt = "Unsettled";
+  } else if (outcome === "void" || outcome === "nr") {
+    pnlTxt = "0.00";
+    pnlCls = "";
+    posTxt = posLabel(t);
+  } else {
+    const pnl = Number(t.pnl);
+    pnlTxt = isNaN(pnl) ? "—" : ((pnl >= 0 ? "+" : "") + pnl.toFixed(2));
+    pnlCls = !isNaN(pnl) && pnl >= 0 ? "lb-roi-pos" : "lb-roi-neg";
+    posTxt = posLabel(t);
+  }
   return '<div class="tip-result-row ' + cls + '">' +
     '<div><div class="horse">' + (t.horse || "?") +
       (t.type === "ew" ? ' <span class="ew-flag">E/W</span>' : "") + "</div>" +
       '<div class="meta">' + (t.date || "") + " · " + (t.course || "") + " " + (t.time || "") +
       ' · <span class="bot-badge" style="background:' + bot.colour + ';font-size:0.7rem">' + bot.name + "</span></div></div>" +
     '<div style="text-align:right">' + (t.odds != null ? Number(t.odds).toFixed(2) : "—") + "</div>" +
-    '<div class="pos">' + posLabel(t) + "</div>" +
-    '<div class="' + pnlCls + '" style="text-align:right">' + (pnlTxt || "—") + "</div>" +
+    '<div class="pos" style="color:' + (unsettled ? "#fbbf24" : "inherit") + '">' + posTxt + "</div>" +
+    '<div class="' + pnlCls + '" style="text-align:right;color:' + (unsettled ? "#94a3b8" : "inherit") + '">' + pnlTxt + "</div>" +
     "</div>";
 }
 
@@ -1071,13 +1087,130 @@ async function fillLeaderboard(period) {
   }
 }
 
+
+let connectionsData = null;
+
+async function loadConnections() {
+  if (connectionsData) return connectionsData;
+  const ds = (todayData && todayData.date) || getDateOffset(0);
+  try {
+    const res = await fetch("./connections-" + ds + ".json?t=" + Date.now());
+    if (res.ok) {
+      connectionsData = await res.json();
+      return connectionsData;
+    }
+  } catch (e) {}
+  connectionsData = null;
+  return null;
+}
+
+function pct(rate) {
+  if (rate == null || isNaN(rate)) return "—";
+  return (Number(rate) * 100).toFixed(0) + "%";
+}
+
+function renderTrainerCard(t) {
+  const highs = (t.highlight_courses || []).slice(0, 4).map(c =>
+    '<span style="display:inline-block;background:#14532d;color:#86efac;border-radius:6px;padding:0.15rem 0.4rem;margin:0.15rem 0.2rem 0 0;font-size:0.75rem">' +
+    (c.course || "") + " " + c.wins + "/" + c.n + " (" + pct(c.rate) + ")</span>"
+  ).join("");
+  const runners = (t.runners_today || []).map(r => {
+    const th = r.trainer_course_hist;
+    const hbit = th && th.n ? (' · yard here ' + th.wins + "/" + th.n) : "";
+    return '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem;padding:0.35rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
+      '<span style="color:#94a3b8">' + (r.time || "") + "</span>" +
+      '<span><strong style="color:#e2e8f0">' + (r.horse || "") + "</strong> · " + (r.course || "") +
+      (r.distance ? " · " + r.distance : "") + hbit +
+      (r.jockey ? '<div style="color:#64748b;font-size:0.75rem">' + r.jockey + "</div>" : "") +
+      "</span>" +
+      '<span style="color:#fbbf24">' + (r.odds != null ? Number(r.odds).toFixed(2) : "—") + "</span></div>";
+  }).join("");
+  return '<div class="card" style="margin-bottom:0.85rem">' +
+    '<h3 style="margin:0 0 0.35rem;color:#f8fafc">' + (t.name || "") +
+    ' <span style="color:#94a3b8;font-size:0.8rem;font-weight:400">(' + (t.n_today || 0) + " today)</span></h3>" +
+    '<div style="color:#94a3b8;font-size:0.8rem;margin-bottom:0.4rem">Our history: ' +
+    (t.hist_wins || 0) + " wins from " + (t.hist_runs || 0) + " runs (" + pct(t.hist_rate) + ")" +
+    (t.codes && t.codes[0] ? " · best code " + t.codes[0].code + " " + t.codes[0].wins + "/" + t.codes[0].n : "") +
+    "</div>" +
+    (highs ? '<div style="margin:0.25rem 0 0.5rem"><span style="color:#86efac;font-size:0.75rem">Course highlights: </span>' + highs + "</div>" : "") +
+    '<div style="color:#e2e8f0;font-weight:600;font-size:0.8rem;margin:0.4rem 0 0.2rem">Runners today</div>' +
+    (runners || '<p style="color:#64748b">No runners listed.</p>') +
+    "</div>";
+}
+
+function renderJockeyCard(j) {
+  const combos = (j.top_trainer_combos || []).slice(0, 4).map(c =>
+    '<span style="display:inline-block;background:#1e3a5f;color:#7dd3fc;border-radius:6px;padding:0.15rem 0.4rem;margin:0.15rem 0.2rem 0 0;font-size:0.75rem">' +
+    (c.trainer || "") + " " + c.wins + "/" + c.n + "</span>"
+  ).join("");
+  const rides = (j.rides_today || []).map(r => {
+    const hc = r.horse_course_hist;
+    const jt = r.jockey_trainer_hist;
+    let extra = [];
+    if (hc && hc.n) extra.push("horse@course " + hc.wins + "/" + hc.n);
+    if (jt && jt.n) extra.push("combo " + jt.wins + "/" + jt.n);
+    return '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem;padding:0.35rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
+      '<span style="color:#94a3b8">' + (r.time || "") + "</span>" +
+      '<span><strong style="color:#e2e8f0">' + (r.horse || "") + "</strong> · " + (r.course || "") +
+      (r.distance ? " · " + r.distance : "") +
+      (r.trainer ? '<div style="color:#64748b;font-size:0.75rem">' + r.trainer + (extra.length ? " · " + extra.join(" · ") : "") + "</div>" : "") +
+      "</span>" +
+      '<span style="color:#fbbf24">' + (r.odds != null ? Number(r.odds).toFixed(2) : "—") + "</span></div>";
+  }).join("");
+  return '<div class="card" style="margin-bottom:0.85rem">' +
+    '<h3 style="margin:0 0 0.35rem;color:#f8fafc">' + (j.name || "") +
+    ' <span style="color:#94a3b8;font-size:0.8rem;font-weight:400">(' + (j.n_today || 0) + " rides)</span></h3>" +
+    (combos ? '<div style="margin:0.25rem 0 0.5rem"><span style="color:#7dd3fc;font-size:0.75rem">Known trainer combos: </span>' + combos + "</div>" : "") +
+    '<div style="color:#e2e8f0;font-weight:600;font-size:0.8rem;margin:0.4rem 0 0.2rem">Rides today</div>' +
+    (rides || '<p style="color:#64748b">No rides listed.</p>') +
+    "</div>";
+}
+
+async function renderConnections(kind) {
+  const data = await loadConnections();
+  if (!data) {
+    return '<p style="color:#94a3b8;text-align:center;padding:2rem">No connections file for today yet. It builds after the morning racecard scrape (build_connections.py).</p>';
+  }
+  const list = kind === "jockeys" ? (data.jockeys || []) : (data.trainers || []);
+  const title = kind === "jockeys" ? "Jockeys today" : "Trainers today";
+  let html = '<div class="section-title">' + title + "</div>";
+  html += '<p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 1rem">' +
+    (data.note || "From today's card + our stored results history.") +
+    " · History runs: " + (data.history_runs || 0) + "</p>";
+  if (!list.length) {
+    html += '<p style="color:#94a3b8;text-align:center">No ' + kind + " found on today's card.</p>";
+    return html;
+  }
+  // Top strip
+  const top = list.slice(0, 5);
+  html += '<div style="display:flex;flex-wrap:wrap;gap:0.4rem;justify-content:center;margin-bottom:1rem">' +
+    top.map((x, i) => '<span style="background:#1e293b;border:1px solid #334155;border-radius:999px;padding:0.25rem 0.65rem;font-size:0.8rem;color:#e2e8f0">' +
+      (i + 1) + ". " + (x.name || "") + " · " + (x.n_today || x.n_today === 0 ? (x.n_today + (kind === "jockeys" ? " rides" : " runners")) : "") +
+      "</span>").join("") + "</div>";
+  html += list.slice(0, 40).map(kind === "jockeys" ? renderJockeyCard : renderTrainerCard).join("");
+  if (list.length > 40) {
+    html += '<p style="color:#64748b;text-align:center">Showing top 40 of ' + list.length + "</p>";
+  }
+  return html;
+}
+
+
 function renderContent() {
   const el = document.getElementById("content");
   if (!el) return;
   if (currentTab === "today") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = renderRacecards(todayData);
+  } else if (currentTab === "trainers") {
+    updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
+    el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading trainers…</p>';
+    renderConnections("trainers").then(h => { el.innerHTML = h; });
+  } else if (currentTab === "jockeys") {
+    updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
+    el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading jockeys…</p>';
+    renderConnections("jockeys").then(h => { el.innerHTML = h; });
   } else if (currentTab === "hot") {
+
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = renderHotPick();
   } else if (currentTab === "big") {
