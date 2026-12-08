@@ -90,6 +90,7 @@ jobs:
           python scrape_racecards.py --date today
           # Empty/unpublished tips files are overwritten; non-empty stay frozen
           python generate_tips.py --date today
+          python build_connections.py --date today || true
           # If still empty (card late), one more scrape+generate pass
           python - <<'PY'
           import json, pathlib, subprocess, sys
@@ -129,6 +130,7 @@ jobs:
         run: |
           python scrape_racecards.py --date today
           python generate_tips.py --date today --force
+          python build_connections.py --date today || true
           echo "Forced tip overwrite complete"
 
       - name: Mid-morning – racecards only (tips untouched)
@@ -181,7 +183,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
           git status
-          git add racecards-*.json tips-*.json results-*.json settled-*.json leaderboard.json status.json 2>/dev/null || true
+          git add racecards-*.json tips-*.json results-*.json settled-*.json leaderboard.json status.json connections-*.json 2>/dev/null || true
           if [ -d history ]; then
             git add history/runs.jsonl history/stats_index.json 2>/dev/null || true
           fi
