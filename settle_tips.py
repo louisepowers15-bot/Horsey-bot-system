@@ -95,13 +95,17 @@ def result_index(results: dict):
     by_c_h = {}
     by_h = {}
     field_by_ct = {}
+    races_seen = set()  # (course.lower(), time) that have at least one result runner
     for m in results.get("meetings") or []:
         for race in m.get("races") or []:
             course = (race.get("course") or m.get("course") or "").strip()
             time = (race.get("time") or "").strip()
             field = race.get("field_size") or len(race.get("runners") or [])
             field_by_ct[(course.lower(), time)] = field
-            for ru in race.get("runners") or []:
+            runners = race.get("runners") or []
+            if runners:
+                races_seen.add((course.lower(), time))
+            for ru in runners:
                 h = norm(ru.get("name"))
                 pos = ru.get("position")
                 status = str(ru.get("status") or "").upper().replace(" ", "").replace("-", "").replace("_", "")
@@ -109,7 +113,6 @@ def result_index(results: dict):
                     pos_i = int(pos) if pos is not None else None
                 except (TypeError, ValueError):
                     pos_i = None
-                # Sporting Life uses NONRUNNER / NON_RUNNER / NR / WITHDRAWN etc.
                 is_nr = (
                     "NONRUNNER" in status
                     or status in ("NR", "WD", "WITHDRAWN", "VOID")
@@ -122,7 +125,7 @@ def result_index(results: dict):
                 by_ct_h[(course.lower(), time, h)] = pos_i
                 by_c_h[(course.lower(), h)] = pos_i
                 by_h[h] = pos_i
-    return by_ct_h, by_c_h, by_h, field_by_ct
+    return by_ct_h, by_c_h, by_h, field_by_ct, races_seen
 
 
 def settle_tip(tip, pos, field_size, race_name: str = "", enhanced: bool = True):
@@ -222,7 +225,7 @@ def settle_one_day(d: date) -> dict | None:
         print(f"No results file for {ds} — run scrape_results.py first")
         return None
 
-    by_ct_h, by_c_h, by_h, field_by_ct = result_index(results)
+    by_ct_h, by_c_h, by_h, field_by_ct, races_seen = result_index(results)
     settled_races = []
     day_summary = {"date": ds, "tips": 0, "settled": 0, "unknown": 0, "pnl": 0.0}
 
@@ -238,6 +241,9 @@ def settle_one_day(d: date) -> dict | None:
                 pos = by_c_h.get((course.lower(), h))
             if pos is None:
                 pos = by_h.get(h)
+            # Race has results but horse not listed (e.g. only top-3 on feed) → unplaced loss
+            if pos is None and (course.lower(), time) in races_seen:
+                pos = 99
             settlement = settle_tip(tip, pos, field, race_name=race.get("name") or "", enhanced=True)
             row = {**tip, **settlement, "course": course, "time": time, "race": race.get("name")}
             stips.append(row)

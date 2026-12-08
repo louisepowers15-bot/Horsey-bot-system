@@ -127,7 +127,50 @@ def fetch_race_result(date_str, course, race_id, race_name):
         return []
 
 
+# Common non-UK course name fragments to skip when country is missing on the feed
+FOREIGN_HINTS = (
+    "cagnes", "vincennes", "lyon", "croise", "mahoning", "mountaineer", "zia park",
+    "chaumont", "auteuil", "longchamp", "chantilly", "deauville", "meadowlands",
+    "gulfstream", "santa anita", "flemington", "moonee", "randwick", "happy valley",
+    "sha tin", "kenilworth", "durham", "philadelphia", "charles town", "penn national",
+)
+
+
+def is_uk_ire_course(course: str, country: str) -> bool:
+    ctry = (country or "").upper().strip()
+    if ctry in UK_IRE:
+        return True
+    if ctry and ctry not in UK_IRE and ctry not in ("", "NONE", "NULL"):
+        # explicit foreign country
+        if ctry in ("FRA", "FR", "USA", "US", "AUS", "HK", "SAF", "JPN", "GER", "ITY", "SPA"):
+            return False
+    name = (course or "").lower()
+    if any(h in name for h in FOREIGN_HINTS):
+        return False
+    # No country (common on SL results list) — keep unless foreign hint matched
+    return True
+
+
+def runners_from_top_horses(race: dict) -> list:
+    out = []
+    for th in race.get("top_horses") or []:
+        if not th.get("name"):
+            continue
+        out.append({
+            "name": th.get("name"),
+            "position": th.get("position"),
+            "status": "FINISHED",
+            "sp": parse_odds(th.get("odds")) or None,
+        })
+    return out
+
+
 def fetch_results(d: date) -> dict:
+    """Scrape all UK/IRE results for a date.
+
+    Prefer list-page top_horses (fast, reliable). Optionally enrich with full
+    result pages — but never drop a race just because the detail page failed.
+    """
     date_str = d.isoformat()
     url = f"https://www.sportinglife.com/racing/results/{date_str}"
     print(f"Fetching {url}")
@@ -144,39 +187,54 @@ def fetch_results(d: date) -> dict:
     for m in raw:
         summary = m.get("meeting_summary") or {}
         course_info = summary.get("course") or {}
-        country = (course_info.get("country") or {}).get("short_name") or course_info.get("country_code") or ""
-        course = course_info.get("name") or summary.get("course_name") or "Unknown"
-        if country and country.upper() not in UK_IRE:
-            # also allow by course list page country field on race
-            pass
+        if isinstance(course_info, dict):
+            country = (course_info.get("country") or {}).get("short_name") or course_info.get("country_code") or ""
+            course = course_info.get("name") or summary.get("course_name") or "Unknown"
+        else:
+            country = ""
+            course = str(course_info or summary.get("course_name") or "Unknown")
+
+        if not is_uk_ire_course(course, country):
+            print(f"  skip foreign meeting: {course} ({country})")
+            continue
+
         races_out = []
         for race in m.get("races") or []:
             stage = str(race.get("race_stage") or "").upper()
-            if stage and stage not in ("WEIGHEDIN", "RESULT", "FINISHED", "OFF"):
-                # still try if top_horses present
-                if not race.get("top_horses"):
+            top = runners_from_top_horses(race)
+            if stage and stage not in ("WEIGHEDIN", "RESULT", "FINISHED", "OFF", "FINAL"):
+                if not top:
                     continue
+
             country_r = (race.get("country_short_name") or country or "").upper()
-            if country_r and country_r not in UK_IRE and country_r not in ("",):
-                continue
             course_r = race.get("course_name") or course
+            if not is_uk_ire_course(course_r, country_r):
+                continue
+
             ref = race.get("race_summary_reference") or {}
-            race_id = str(ref.get("id") or "")
+            race_id = str(ref.get("id") or race.get("race_id") or "")
             race_name = race.get("name") or ""
             race_time = race.get("time") or race.get("off_time") or ""
-            runners = []
-            if race_id:
-                print(f"  {course_r} {race_time} …")
-                runners = fetch_race_result(date_str, course_r, race_id, race_name)
-                time.sleep(0.3)
-            if not runners and race.get("top_horses"):
-                for th in race["top_horses"]:
-                    runners.append({
-                        "name": th.get("name"),
-                        "position": th.get("position"),
-                        "status": "FINISHED",
-                        "sp": parse_odds(th.get("odds")) or None,
-                    })
+
+            # Start from top_horses so we never miss a finished race
+            runners = list(top)
+
+            # Optional full-field enrich (slow). Default off — top_horses covers
+            # win/place settlement for tipped horses that finished in the frame.
+            # Set FULL_RESULTS=1 in env to enable detail pages.
+            import os
+            if os.environ.get("FULL_RESULTS") == "1" and race_id and len(runners) < 4:
+                try:
+                    print(f"  {course_r} {race_time} …")
+                    full = fetch_race_result(date_str, course_r, race_id, race_name)
+                    if full and len(full) >= len(runners):
+                        runners = full
+                    time.sleep(0.2)
+                except Exception as e:
+                    print(f"  detail fail {course_r} {race_time}: {e}", file=sys.stderr)
+            else:
+                print(f"  {course_r} {race_time} top_horses={len(runners)}")
+
             if runners:
                 races_out.append({
                     "time": race_time,
@@ -184,11 +242,14 @@ def fetch_results(d: date) -> dict:
                     "course": course_r,
                     "distance": race.get("distance") or "",
                     "going": race.get("going") or summary.get("going") or "",
-                    "field_size": len(runners),
+                    "field_size": max(len(runners), int(race.get("field_size") or 0) or len(runners)),
                     "runners": runners,
                 })
+
         if races_out:
             meetings.append({"course": course, "races": races_out})
+            print(f"  kept {course}: {len(races_out)} races")
+
     return {
         "date": date_str,
         "source": "sportinglife",
