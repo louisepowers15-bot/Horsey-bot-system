@@ -1,6 +1,601 @@
 {
   "date": "2026-12-08",
   "source": "sportinglife",
-  "scraped_at": "2026-12-08T07:57:02.241725Z",
-  "meetings": []
+  "scraped_at": "2026-12-08T17:08:38.205786Z",
+  "meetings": [
+    {
+      "course": "Fontwell",
+      "races": [
+        {
+          "time": "12:45",
+          "name": "KSR Lighting, The Ultimate Lighting Solutions Conditional Jockeys' Handicap Chase (GBB Race)",
+          "course": "Fontwell",
+          "distance": "2m 3f 104y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Killarney",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Koenigsstern",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "name": "Mercedes-Benz Of Chichester Juvenile Hurdle (GBB Race)",
+          "course": "Fontwell",
+          "distance": "2m 1f 162y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Gypsy Beat",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Electrical",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Blue Bell Inn Stewards Racing Club Mares' Novices' Hurdle (GBB Race)",
+          "course": "Fontwell",
+          "distance": "2m 3f 29y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rosie Mahler",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Bansha Blue",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Well This Won't Do",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "14:17",
+          "name": "Last Drop Of Red - A Racing Thriller Handicap Hurdle",
+          "course": "Fontwell",
+          "distance": "2m 5f 164y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Shengai Enki",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Mutley Crew",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "County Champs",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "14:52",
+          "name": "KSR Lighting Novices' Handicap Chase",
+          "course": "Fontwell",
+          "distance": "2m 5f 135y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Hello Fortune",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "My Own Lovely Lee",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "15:27",
+          "name": "John And Maryanne Birch Memorial Handicap Hurdle",
+          "course": "Fontwell",
+          "distance": "2m 1f 162y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Exactly Right",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "This Sway",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "I'm Wide Awake",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "races": [
+        {
+          "time": "13:25",
+          "name": "All-Weather Championship Is Back Amateur Jockeys' Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mehmar",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "The Ormer Gatherer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Drish Samphire",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "13:55",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Southwell",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cayman Tai",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Managing Director",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Opal Storm",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "14:30",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Southwell",
+          "distance": "1m 3f 23y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cavalry Call",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Electric Bass",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Highfield Comrade",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:05",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Anthony Gover",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Stardancer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Suddenly I See",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "name": "AWC Season 14 Has Begun EBF Restricted Novice Stakes (GBB/GBBPlus Race) (Div 1)",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Good Magic Moment",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Carry You Home",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.62
+            }
+          ]
+        },
+        {
+          "time": "16:15",
+          "name": "AWC Season 14 Has Begun EBF Restricted Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ebury Street",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Askara",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Another Festival",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 101.0
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "name": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Wadi Gg",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Yatteem",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Paddy Cool",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 251.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "16:30",
+          "name": "Midnite Built Different Handicap (Div 1)",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cosmic Clarets",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "A Lott Of Kane",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Red Walls",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 67.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Punchestown",
+      "races": [
+        {
+          "time": "11:30",
+          "name": "Matchbook Betting Exchange Rated Novice Chase",
+          "course": "Punchestown",
+          "distance": "2m 75y",
+          "going": "Good to Yielding (Yielding in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Generous Risk",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            }
+          ]
+        },
+        {
+          "time": "12:00",
+          "name": "Irish Stallion Farms EBF Beginners Chase",
+          "course": "Punchestown",
+          "distance": "2m 7f 204y",
+          "going": "Good to Yielding (Yielding in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Apache Tribe",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Built By Ballymore",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "name": "Matchbook Betting Exchange Mares Novice Hurdle (Listed)",
+          "course": "Punchestown",
+          "distance": "2m 3f 35y",
+          "going": "Good to Yielding (Yielding in places )",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ash Hobbs",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Moonverrin",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Wicked Pleasure",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "Matchbook 50/50 Series Irish EBF Maiden Hurdle",
+          "course": "Punchestown",
+          "distance": "2m 3f 35y",
+          "going": "Good to Yielding (Yielding in places )",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cool Companion",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Jetanna",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Lultimatom",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.1
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Matchbook Betting Exchange Hurdle",
+          "course": "Punchestown",
+          "distance": "2m 156y",
+          "going": "Good to Yielding (Yielding in places )",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Majolique",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Ebony King",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "14:05",
+          "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+          "course": "Punchestown",
+          "distance": "2m 156y",
+          "going": "Good to Yielding (Yielding in places )",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "She Was The One",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Payslip",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "14:40",
+          "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 1)",
+          "course": "Punchestown",
+          "distance": "3m 23y",
+          "going": "Good to Yielding (Yielding in places )",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Lummi Island",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Welcome Aboard",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Jacenry",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Aine's Lad",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 2)",
+          "course": "Punchestown",
+          "distance": "3m 23y",
+          "going": "Yielding",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Ballinaboola Gold",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Toor Moon",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Smackwater Jack",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Wolfhill",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
