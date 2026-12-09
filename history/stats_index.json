@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T13:39:02.961971+00:00",
-  "runs": 5446,
+  "updated_at": "2026-12-09T14:53:18.457617+00:00",
+  "runs": 5512,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -929,8 +929,8 @@
     },
     "mptregoning|lingfield": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "swoods|lingfield": {
       "wins": 0,
@@ -1094,8 +1094,8 @@
     },
     "spearce|lingfield": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "mrsrgasson|southwell": {
       "wins": 0,
@@ -1259,8 +1259,8 @@
     },
     "scwilliams|lingfield": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "dylancunha|lingfield": {
       "wins": 0,
@@ -1449,8 +1449,8 @@
     },
     "prchamings|lingfield": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "awcarroll|lingfield": {
       "wins": 2,
@@ -1823,9 +1823,9 @@
       "rate": 0.1067
     },
     "gharris|lingfield": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "jtkiely|tramore": {
       "wins": 0,
@@ -7978,9 +7978,9 @@
       "rate": 0.1067
     },
     "dskelton|leicester": {
-      "wins": 3,
-      "n": 4,
-      "rate": 0.33
+      "wins": 4,
+      "n": 6,
+      "rate": 0.3543
     },
     "mkeighley|leicester": {
       "wins": 0,
@@ -8044,8 +8044,8 @@
     },
     "mrscwilliams|leicester": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "daviddennis|leicester": {
       "wins": 0,
@@ -10438,9 +10438,9 @@
       "rate": 0.1067
     },
     "ealdunlop|lingfield": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "rmbeckett|lingfield": {
       "wins": 1,
@@ -10859,8 +10859,8 @@
     },
     "sengland|hexham": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "jparkinsonssmith|hexham": {
       "wins": 0,
@@ -10896,13 +10896,53 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "celongsdon|leicester": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "mrsahamilton|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ghanmer|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "mwalford|hexham": {
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
+    },
+    "mrscwilliams|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "pmorris|hexham": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "gbewley|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "jamesmoffatt|hexham": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_code": {
     "celongsdon|hurdle": {
-      "wins": 3,
-      "n": 9,
-      "rate": 0.2329
+      "wins": 4,
+      "n": 10,
+      "rate": 0.2756
     },
     "tlacey|hurdle": {
       "wins": 2,
@@ -11175,9 +11215,9 @@
       "rate": 0.0533
     },
     "dskelton|hurdle": {
-      "wins": 23,
-      "n": 74,
-      "rate": 0.2922
+      "wins": 24,
+      "n": 76,
+      "rate": 0.2971
     },
     "misseclavelle|chase": {
       "wins": 1,
@@ -11251,8 +11291,8 @@
     },
     "mrscwilliams|chase": {
       "wins": 0,
-      "n": 7,
-      "rate": 0.064
+      "n": 8,
+      "rate": 0.06
     },
     "mrsrgasson|chase": {
       "wins": 0,
@@ -11845,9 +11885,9 @@
       "rate": 0.096
     },
     "jamesmoffatt|hurdle": {
-      "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "wins": 2,
+      "n": 4,
+      "rate": 0.2467
     },
     "williamharvey|hurdle": {
       "wins": 0,
@@ -11870,9 +11910,9 @@
       "rate": 0.1508
     },
     "mwalford|chase": {
-      "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "wins": 2,
+      "n": 4,
+      "rate": 0.2467
     },
     "aking|chase": {
       "wins": 0,
@@ -11886,8 +11926,8 @@
     },
     "sengland|chase": {
       "wins": 3,
-      "n": 7,
-      "rate": 0.264
+      "n": 8,
+      "rate": 0.2475
     },
     "jswainwright|chase": {
       "wins": 0,
@@ -11941,8 +11981,8 @@
     },
     "mwalford|hurdle": {
       "wins": 0,
-      "n": 9,
-      "rate": 0.0565
+      "n": 10,
+      "rate": 0.0533
     },
     "lrussellmscudamore|chase": {
       "wins": 0,
@@ -12261,8 +12301,8 @@
     },
     "mrscwilliams|hurdle": {
       "wins": 0,
-      "n": 6,
-      "rate": 0.0686
+      "n": 7,
+      "rate": 0.064
     },
     "mcomley|hurdle": {
       "wins": 0,
@@ -13126,8 +13166,8 @@
     },
     "mrsahamilton|chase": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "misslharrison|chase": {
       "wins": 0,
@@ -13671,8 +13711,8 @@
     },
     "gbewley|hurdle": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "missrcurtis|chase": {
       "wins": 0,
@@ -13781,8 +13821,8 @@
     },
     "ghanmer|chase": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "henryoliver|chase": {
       "wins": 0,
@@ -14593,13 +14633,18 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "pmorris|chase": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_surface": {
     "celongsdon|turf": {
-      "wins": 5,
-      "n": 12,
-      "rate": 0.298
+      "wins": 6,
+      "n": 13,
+      "rate": 0.3314
     },
     "tlacey|turf": {
       "wins": 3,
@@ -14847,9 +14892,9 @@
       "rate": 0.0436
     },
     "dskelton|turf": {
-      "wins": 28,
-      "n": 114,
-      "rate": 0.2374
+      "wins": 29,
+      "n": 116,
+      "rate": 0.2416
     },
     "nwtwistondavies|turf": {
       "wins": 3,
@@ -15247,14 +15292,14 @@
       "rate": 0.08
     },
     "ealdunlop|AW": {
-      "wins": 3,
-      "n": 10,
-      "rate": 0.22
+      "wins": 4,
+      "n": 11,
+      "rate": 0.2611
     },
     "mptregoning|AW": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "wgreatrex|AW": {
       "wins": 0,
@@ -15528,8 +15573,8 @@
     },
     "mrscwilliams|turf": {
       "wins": 1,
-      "n": 16,
-      "rate": 0.0817
+      "n": 18,
+      "rate": 0.0754
     },
     "callen|AW": {
       "wins": 0,
@@ -15553,8 +15598,8 @@
     },
     "spearce|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "mrsrgasson|turf": {
       "wins": 0,
@@ -15588,8 +15633,8 @@
     },
     "sengland|turf": {
       "wins": 6,
-      "n": 21,
-      "rate": 0.24
+      "n": 22,
+      "rate": 0.232
     },
     "rtphillips|turf": {
       "wins": 0,
@@ -15688,8 +15733,8 @@
     },
     "scwilliams|AW": {
       "wins": 1,
-      "n": 11,
-      "rate": 0.1032
+      "n": 12,
+      "rate": 0.098
     },
     "tlacey|AW": {
       "wins": 0,
@@ -15828,8 +15873,8 @@
     },
     "prchamings|AW": {
       "wins": 2,
-      "n": 5,
-      "rate": 0.2277
+      "n": 6,
+      "rate": 0.2114
     },
     "mpattinson|AW": {
       "wins": 0,
@@ -16107,9 +16152,9 @@
       "rate": 0.06
     },
     "gharris|AW": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "jtkiely|turf": {
       "wins": 0,
@@ -16252,9 +16297,9 @@
       "rate": 0.0738
     },
     "jamesmoffatt|turf": {
-      "wins": 2,
-      "n": 4,
-      "rate": 0.2467
+      "wins": 3,
+      "n": 5,
+      "rate": 0.3046
     },
     "williamharvey|turf": {
       "wins": 0,
@@ -16272,9 +16317,9 @@
       "rate": 0.0565
     },
     "mwalford|turf": {
-      "wins": 1,
-      "n": 15,
-      "rate": 0.0852
+      "wins": 2,
+      "n": 17,
+      "rate": 0.1184
     },
     "jswainwright|turf": {
       "wins": 1,
@@ -17558,8 +17603,8 @@
     },
     "mrsahamilton|turf": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "anicol|turf": {
       "wins": 1,
@@ -18193,8 +18238,8 @@
     },
     "gbewley|turf": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "missrcurtis|turf": {
       "wins": 0,
@@ -18203,8 +18248,8 @@
     },
     "ghanmer|turf": {
       "wins": 0,
-      "n": 7,
-      "rate": 0.064
+      "n": 8,
+      "rate": 0.06
     },
     "annabellesowray|turf": {
       "wins": 0,
@@ -18955,6 +19000,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "pmorris|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "jockey_trainer": {
@@ -20369,9 +20419,9 @@
       "rate": 0.048
     },
     "harryskelton|dskelton": {
-      "wins": 20,
-      "n": 59,
-      "rate": 0.3128
+      "wins": 21,
+      "n": 61,
+      "rate": 0.3183
     },
     "kielanwoods|fobrien": {
       "wins": 1,
@@ -20500,8 +20550,8 @@
     },
     "jackdace|scwilliams": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "marcoghiani|dylancunha": {
       "wins": 0,
@@ -20815,8 +20865,8 @@
     },
     "jackdoughty|mptregoning": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "marcoghiani|shodgson": {
       "wins": 1,
@@ -21669,9 +21719,9 @@
       "rate": 0.064
     },
     "jamiehamilton|mwalford": {
-      "wins": 1,
-      "n": 9,
-      "rate": 0.1153
+      "wins": 2,
+      "n": 11,
+      "rate": 0.1558
     },
     "jjburke|aking": {
       "wins": 0,
@@ -21734,9 +21784,9 @@
       "rate": 0.1067
     },
     "gsheehan|celongsdon": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "alicestevens|mickyhammond": {
       "wins": 0,
@@ -21935,8 +21985,8 @@
     },
     "adamwedge|mrscwilliams": {
       "wins": 1,
-      "n": 11,
-      "rate": 0.1032
+      "n": 12,
+      "rate": 0.098
     },
     "paulobrien|misshcknight": {
       "wins": 0,
@@ -22010,8 +22060,8 @@
     },
     "conorring|mrscwilliams": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "gregfairley|ijardine": {
       "wins": 0,
@@ -24180,8 +24230,8 @@
     },
     "rpmclernon|sengland": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "tobymccainmitchell|nwtwistondavies": {
       "wins": 0,
@@ -25120,8 +25170,8 @@
     },
     "dannymcmenamin|mrsahamilton": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "nonrunner|nwtwistondavies": {
       "wins": 0,
@@ -27680,8 +27730,8 @@
     },
     "jonathonbewley|gbewley": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "jamesbest|dthompson": {
       "wins": 1,
@@ -31290,13 +31340,43 @@
     },
     "kshoemark|prchamings": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "callumhutchinson|hmorrison": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "bshughes|ghanmer": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "bshughes|pmorris": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "dannymcmenamin|jamesmoffatt": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "kshoemark|ealdunlop": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "paddybradley|spearce": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ktoneill|gharris": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -33562,8 +33642,8 @@
     },
     "pimentel|lingfield": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "twoandtwo|lingfield": {
       "wins": 1,
@@ -48282,8 +48362,8 @@
     },
     "fortisetliber|leicester": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "retrorocket|leicester": {
       "wins": 0,
@@ -48416,9 +48496,9 @@
       "rate": 0.1067
     },
     "nobodytoldme|leicester": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "jaxedge|southwell": {
       "wins": 0,
@@ -55079,6 +55159,86 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "nateofspades|leicester": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "bossofthebus|leicester": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "partyinthepark|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "heeztheboy|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "dropkick|hexham": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "leech|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kingofcong|hexham": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "discoannie|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "raceviewroad|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "yorkshiremansam|hexham": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "secretsecret|hexham": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "chapmanspeak|lingfield": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "militzie|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "diamonddreamer|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "nuevoslovo|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "sheikyerbouti|lingfield": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_surface": {
@@ -56428,9 +56588,9 @@
       "rate": 0.2178
     },
     "chapmanspeak|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "monsieurpatat|AW": {
       "wins": 0,
@@ -57339,8 +57499,8 @@
     },
     "pimentel|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "twoandtwo|AW": {
       "wins": 1,
@@ -57468,9 +57628,9 @@
       "rate": 0.1067
     },
     "nobodytoldme|turf": {
-      "wins": 4,
-      "n": 4,
-      "rate": 0.4133
+      "wins": 5,
+      "n": 5,
+      "rate": 0.4585
     },
     "everest|turf": {
       "wins": 0,
@@ -61049,8 +61209,8 @@
     },
     "fortisetliber|turf": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "shesadriver|turf": {
       "wins": 0,
@@ -70114,8 +70274,8 @@
     },
     "discoannie|turf": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "myrighthandman|turf": {
       "wins": 0,
@@ -77721,6 +77881,76 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "nateofspades|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "bossofthebus|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "partyinthepark|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "heeztheboy|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "dropkick|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "leech|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kingofcong|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "raceviewroad|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "yorkshiremansam|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "secretsecret|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "militzie|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "diamonddreamer|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "nuevoslovo|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "sheikyerbouti|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_code": {
@@ -78660,9 +78890,9 @@
       "rate": 0.1067
     },
     "nobodytoldme|hurdle": {
-      "wins": 4,
-      "n": 4,
-      "rate": 0.4133
+      "wins": 5,
+      "n": 5,
+      "rate": 0.4585
     },
     "everest|hurdle": {
       "wins": 0,
@@ -80066,8 +80296,8 @@
     },
     "fortisetliber|hurdle": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "shesadriver|hurdle": {
       "wins": 0,
@@ -85511,8 +85741,8 @@
     },
     "discoannie|chase": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "myrighthandman|chase": {
       "wins": 0,
@@ -90128,6 +90358,56 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "nateofspades|hurdle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "bossofthebus|hurdle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "partyinthepark|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "heeztheboy|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "dropkick|chase": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "leech|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kingofcong|chase": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "raceviewroad|hurdle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "yorkshiremansam|hurdle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "secretsecret|hurdle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_going": {
@@ -91477,9 +91757,9 @@
       "rate": 0.2178
     },
     "chapmanspeak|aw": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "monsieurpatat|aw": {
       "wins": 0,
@@ -92388,8 +92668,8 @@
     },
     "pimentel|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "twoandtwo|aw": {
       "wins": 1,
@@ -106788,8 +107068,8 @@
     },
     "fortisetliber|soft": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "retrorocket|soft": {
       "wins": 0,
@@ -106912,9 +107192,9 @@
       "rate": 0.1067
     },
     "nobodytoldme|soft": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "jaxedge|aw": {
       "wins": 0,
@@ -112995,6 +113275,81 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "nateofspades|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "bossofthebus|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "partyinthepark|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "heeztheboy|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "dropkick|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "leech|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kingofcong|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "discoannie|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "raceviewroad|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "yorkshiremansam|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "secretsecret|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "militzie|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "diamonddreamer|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "nuevoslovo|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "sheikyerbouti|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_distance": {
@@ -114344,9 +114699,9 @@
       "rate": 0.2178
     },
     "chapmanspeak|sprint": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "monsieurpatat|sprint": {
       "wins": 0,
@@ -115255,8 +115610,8 @@
     },
     "pimentel|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "twoandtwo|sprint": {
       "wins": 1,
@@ -128090,8 +128445,8 @@
     },
     "discoannie|middle": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "myrighthandman|middle": {
       "wins": 0,
@@ -134269,9 +134624,9 @@
       "rate": 0.1067
     },
     "nobodytoldme|staying": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "redacresmax|staying": {
       "wins": 0,
@@ -135852,6 +136207,81 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "fortisetliber|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "nateofspades|staying": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "bossofthebus|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "partyinthepark|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "heeztheboy|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "dropkick|staying": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "leech|middle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kingofcong|middle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "raceviewroad|extreme": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "yorkshiremansam|extreme": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "secretsecret|extreme": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "militzie|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "diamonddreamer|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "nuevoslovo|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "sheikyerbouti|sprint": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_place_surface": {
@@ -137201,9 +137631,9 @@
       "rate": 0.3829
     },
     "chapmanspeak|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24
+      "places": 1,
+      "n": 2,
+      "rate": 0.335
     },
     "monsieurpatat|AW": {
       "places": 0,
@@ -138111,9 +138541,9 @@
       "rate": 0.24
     },
     "pimentel|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24
+      "places": 1,
+      "n": 2,
+      "rate": 0.335
     },
     "twoandtwo|AW": {
       "places": 1,
@@ -138241,9 +138671,9 @@
       "rate": 0.24
     },
     "nobodytoldme|turf": {
-      "places": 4,
-      "n": 4,
-      "rate": 0.568
+      "places": 5,
+      "n": 5,
+      "rate": 0.6073
     },
     "everest|turf": {
       "places": 0,
@@ -141821,9 +142251,9 @@
       "rate": 0.3829
     },
     "fortisetliber|turf": {
-      "places": 2,
-      "n": 2,
-      "rate": 0.46
+      "places": 3,
+      "n": 3,
+      "rate": 0.52
     },
     "shesadriver|turf": {
       "places": 0,
@@ -150886,9 +151316,9 @@
       "rate": 0.24
     },
     "discoannie|turf": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24
+      "places": 1,
+      "n": 2,
+      "rate": 0.335
     },
     "myrighthandman|turf": {
       "places": 1,
@@ -158494,6 +158924,76 @@
       "places": 1,
       "n": 1,
       "rate": 0.3829
+    },
+    "nateofspades|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "bossofthebus|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "partyinthepark|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "heeztheboy|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "dropkick|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "leech|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "kingofcong|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "raceviewroad|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "yorkshiremansam|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "secretsecret|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "militzie|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "diamonddreamer|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "nuevoslovo|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "sheikyerbouti|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
     }
   },
   "horse_place_code": {
@@ -159433,9 +159933,9 @@
       "rate": 0.24
     },
     "nobodytoldme|hurdle": {
-      "places": 4,
-      "n": 4,
-      "rate": 0.568
+      "places": 5,
+      "n": 5,
+      "rate": 0.6073
     },
     "everest|hurdle": {
       "places": 0,
@@ -160838,9 +161338,9 @@
       "rate": 0.3829
     },
     "fortisetliber|hurdle": {
-      "places": 2,
-      "n": 2,
-      "rate": 0.46
+      "places": 3,
+      "n": 3,
+      "rate": 0.52
     },
     "shesadriver|hurdle": {
       "places": 0,
@@ -166283,9 +166783,9 @@
       "rate": 0.24
     },
     "discoannie|chase": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24
+      "places": 1,
+      "n": 2,
+      "rate": 0.335
     },
     "myrighthandman|chase": {
       "places": 1,
@@ -170898,6 +171398,56 @@
       "rate": 0.3829
     },
     "pimmsoclock|hurdle": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "nateofspades|hurdle": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "bossofthebus|hurdle": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "partyinthepark|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "heeztheboy|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "dropkick|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "leech|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "kingofcong|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "raceviewroad|hurdle": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "yorkshiremansam|hurdle": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "secretsecret|hurdle": {
       "places": 1,
       "n": 1,
       "rate": 0.3829

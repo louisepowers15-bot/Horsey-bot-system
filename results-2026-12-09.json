@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "source": "sportinglife",
-  "scraped_at": "2026-12-09T13:39:02.367647Z",
+  "scraped_at": "2026-12-09T14:53:18.017670Z",
   "meetings": [
     {
       "course": "Leicester",
@@ -41,6 +41,50 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "13:42",
+          "name": "Tim Gautrey Memorial Novices' Hurdle (GBB Race)",
+          "course": "Leicester",
+          "distance": "2m 4f 110y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Nate Of Spades",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Fortis Et Liber",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "14:15",
+          "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+          "course": "Leicester",
+          "distance": "2m 4f 110y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Nobody Told Me",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.3
+            },
+            {
+              "name": "Bossofthebus",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 21.0
             }
           ]
         }
@@ -124,6 +168,90 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "13:31",
+          "name": "Ursa Major Racing - Home Of The Battenburg Silks Handicap Chase (GBB Race)",
+          "course": "Hexham",
+          "distance": "2m 4f 15y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Drop Kick",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Heeztheboy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Party In The Park",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "14:06",
+          "name": "Tant Pis Handicap Chase",
+          "course": "Hexham",
+          "distance": "1m 7f 133y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "King Of Cong",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Leech",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Disco Annie",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "14:36",
+          "name": "See You All In March 2027 Handicap Hurdle (Div 1)",
+          "course": "Hexham",
+          "distance": "2m 7f 63y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Secret Secret",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Raceview Road",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Yorkshire Man Sam",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
             }
           ]
         }
@@ -235,6 +363,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "13:54",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Chapman's Peak",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Militzie",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Pimentel",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "14:24",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Lingfield",
+          "distance": "5f 6y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sheik Yerbouti",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Diamond Dreamer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Nuevo Slovo",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.88
             }
           ]
         }
