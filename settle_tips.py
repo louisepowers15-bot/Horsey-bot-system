@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(".").resolve()
 
 # Leaderboard counts only settled days on/after this date (reset point)
-LEADERBOARD_FROM = date(2026, 12, 2)
+LEADERBOARD_FROM = date(2026, 12, 9)
 
 BOTS = ["BloodlineBetty", "PlaceHunter"]
 

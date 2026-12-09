@@ -1331,12 +1331,12 @@ def build_tips_for_races(d, flat_races):
                     pass_reason = "price over 100/1 — no tip"
                 elif form_f < 0.44:
                     pass_reason = "form too soft for EW at the price"
-                elif conf < 50:
-                    pass_reason = "confidence below PlaceHunter bar"
+                elif conf < 58:
+                    pass_reason = "confidence below PlaceHunter bar (need 58%+)"
                 else:
                     tip_type = "ew"  # force
-            elif conf < 55:
-                pass_reason = "confidence below threshold"
+            elif conf < 64:
+                pass_reason = "confidence below threshold (need 64%+)"
             elif form_f < 0.48:
                 pass_reason = "form too soft"
             elif odds_f < 2.4:
@@ -1347,7 +1347,7 @@ def build_tips_for_races(d, flat_races):
                 pass_reason = "EW terms not acceptable"
             elif edge is not None and float(edge) < -0.02 and odds_f < 5:
                 pass_reason = "no price edge vs implied odds"
-            if pass_reason is None and bot != "PlaceHunter" and conf < 58 and odds_f > 8:
+            if pass_reason is None and bot != "PlaceHunter" and conf < 68 and odds_f > 7:
                 pass_reason = "longish price needs higher confidence"
 
             if pass_reason:
