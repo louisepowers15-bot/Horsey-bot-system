@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "source": "sportinglife",
-  "scraped_at": "2026-12-08T17:08:38.205786Z",
+  "scraped_at": "2026-12-09T01:31:55.789357Z",
   "meetings": [
     {
       "course": "Fontwell",
@@ -350,6 +350,62 @@
               "sp": 251.0
             }
           ]
+        },
+        {
+          "time": "17:15",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bacha",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "True Charm",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Wedyan",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "17:45",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mayo County",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Big Apple Jack",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Staniel Cay",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
         }
       ]
     },
@@ -381,6 +437,224 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Midnite Built Different Handicap (Div 2)",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mister Moet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Luna Beaux",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Nad Alshiba Snow",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 EBF Fillies' Restricted Novice Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Clarice Starling",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Aintnostoppinusnow",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "On The Queue Tee",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.25
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "Make The Move To Midnite Nursery",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Undercover Affair",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Cornichon",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.83
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "All-Weather Championship Is Back Nursery",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Javelot",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Palms Oasis",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Diamond Blue Point",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Jamie Sommers",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Ridger",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Hallandale Beach",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Studious",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Kitaro Kich",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Newfangled",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "20:00",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sir Yoshi",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Ruby's Profit",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Sports Coach",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "20:30",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Dark Baron",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Currumbin",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Late Claim",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }
