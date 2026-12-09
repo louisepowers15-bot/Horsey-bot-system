@@ -1,6 +1,244 @@
 {
   "date": "2026-12-09",
   "source": "sportinglife",
-  "scraped_at": "2026-12-09T07:16:25.852407Z",
-  "meetings": []
+  "scraped_at": "2026-12-09T13:39:02.367647Z",
+  "meetings": [
+    {
+      "course": "Leicester",
+      "races": [
+        {
+          "time": "12:42",
+          "name": "Mark Richards 65th Birthday Celebration Conditional Jockeys' Training Series Handicap Hurdle",
+          "course": "Leicester",
+          "distance": "1m 7f 113y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Gordon Grey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            }
+          ]
+        },
+        {
+          "time": "13:12",
+          "name": "Weatherbys nhstallions.co.uk Maiden Hurdle (GBB Race)",
+          "course": "Leicester",
+          "distance": "1m 7f 113y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Teeshan",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.25
+            },
+            {
+              "name": "Let's Love",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Hexham",
+      "races": [
+        {
+          "time": "12:01",
+          "name": "Seasons Greetings From Hexham Bookmakers Mares' Novices' Hurdle (GBB Race)",
+          "course": "Hexham",
+          "distance": "2m 48y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Myfriendcooper",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Popton Point",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Lady Walk On Bye",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "12:31",
+          "name": "Paxtons Now Stocking Stihl Equipment Maiden Hurdle (GBB Race)",
+          "course": "Hexham",
+          "distance": "2m 4f 28y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lost Frequencies",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Get On Son",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Supreme Force",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "13:01",
+          "name": "Personal & Home Care Handicap Hurdle",
+          "course": "Hexham",
+          "distance": "2m 4f 28y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Pimmsoclock",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Pike Road",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "11:54",
+          "name": "AWC Season 14 EBF Maiden Stakes (GBB Race)",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Catch Canary",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Sunday Slew",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Sadeed",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "12:24",
+          "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Novice Stakes (GBB Race)",
+          "course": "Lingfield",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Public Affection",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Persian Coast",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Kahala Heat",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
+        },
+        {
+          "time": "12:54",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Lingfield",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Goldfinder",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Eighty Eight",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Alembic",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "13:24",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Lingfield",
+          "distance": "1m 7f 170y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Stitching Wheel",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Beggarman",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
