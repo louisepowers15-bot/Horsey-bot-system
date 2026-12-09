@@ -346,8 +346,36 @@ def fetch_race_detail(date_str, course_name, race_id, race_name):
             rides = find_rides(data) or []
             if not rides:
                 continue
-            distance = str(find_first(data, ["distance", "distance_text", "race_distance"]) or "")
-            going = str(find_first(data, ["going", "going_text"]) or "")
+            # Prefer race summary / pageProps fields for THIS racecard only.
+            distance = ""
+            going = ""
+            try:
+                pp = (data.get("props") or {}).get("pageProps") or {}
+                for key in ("race", "raceSummary", "race_summary", "racecard"):
+                    block = pp.get(key)
+                    if isinstance(block, dict):
+                        distance = str(
+                            block.get("distance")
+                            or block.get("distance_text")
+                            or (block.get("race_summary") or {}).get("distance")
+                            or ""
+                        )
+                        going = str(
+                            block.get("going")
+                            or block.get("going_text")
+                            or (block.get("race_summary") or {}).get("going")
+                            or ""
+                        )
+                        if distance:
+                            break
+                if not distance:
+                    # Last resort: do not scan entire tree (cross-race pollution)
+                    summary = pp.get("raceSummary") or pp.get("meeting") or {}
+                    if isinstance(summary, dict):
+                        distance = str(summary.get("distance") or "")
+                        going = going or str(summary.get("going") or "")
+            except Exception:
+                distance, going = "", ""
 
             runners = []
             for ride in rides:
@@ -649,7 +677,10 @@ def fetch_meetings(d: date) -> list:
             runners, dist, going_ov = fetch_race_detail(date_str, course_name, race_id, race_name)
             time.sleep(0.35)
 
-            dist_final = dist or list_distance or ""
+            # Prefer list-page distance — per-race and reliable on Sporting Life.
+            # Detail-page find_first() was often returning the *first* race's trip
+            # for every race at the meeting.
+            dist_final = (list_distance or dist or "").strip()
             going_final = going_ov or meeting_going or ""
             rc_today = parse_race_class(race_class, race_name)
             races.append({
