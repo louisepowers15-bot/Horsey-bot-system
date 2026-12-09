@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T19:56:48.160808+00:00",
-  "history_runs": 5733,
+  "generated_at": "2026-12-09T20:34:03.807466+00:00",
+  "history_runs": 5747,
   "trainers": [
     {
       "name": "D Skelton",
@@ -282,299 +282,6 @@
       "dream_team_count": 5,
       "course_flag_count": 6,
       "score": 197
-    },
-    {
-      "name": "A M Balding",
-      "runners_today": [
-        {
-          "horse": "Catch Canary",
-          "course": "Lingfield",
-          "time": "11:54",
-          "race": "AWC Season 14 EBF Maiden Stakes (GBB Race) (Class 3)",
-          "distance": "7f 1y",
-          "going": "Standard",
-          "odds": 2.75,
-          "jockey": "Callum Hutchinson",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 4,
-            "rate": 0.33
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Callum Hutchinson",
-            "wins": 5,
-            "n": 11,
-            "rate": 0.3137
-          },
-          "flags": [
-            "course_sharp",
-            "good_combo",
-            "hot_combo"
-          ]
-        },
-        {
-          "horse": "Moonlight Warrior",
-          "course": "Lingfield",
-          "time": "15:24",
-          "race": "Midnite: Built For 2026 Not 2006 Handicap (Class 5)",
-          "distance": "1m 2f",
-          "going": "Standard",
-          "odds": 23.0,
-          "jockey": "Callum Hutchinson",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 4,
-            "rate": 0.33
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Callum Hutchinson",
-            "wins": 5,
-            "n": 11,
-            "rate": 0.3137
-          },
-          "flags": [
-            "course_sharp",
-            "good_combo",
-            "hot_combo"
-          ]
-        },
-        {
-          "horse": "Goodison",
-          "course": "Kempton",
-          "time": "17:00",
-          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
-          "distance": "1m 2f 219y",
-          "going": "Standard / Slow",
-          "odds": 81.0,
-          "jockey": "William Carver",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": null,
-          "flags": [
-            "course_trainer"
-          ]
-        },
-        {
-          "horse": "Kronenhof",
-          "course": "Kempton",
-          "time": "17:00",
-          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
-          "distance": "1m 2f 219y",
-          "going": "Standard / Slow",
-          "odds": 17.0,
-          "jockey": "Jason Watson",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Jason Watson",
-            "wins": 1,
-            "n": 7,
-            "rate": 0.1307
-          },
-          "flags": [
-            "course_trainer"
-          ]
-        },
-        {
-          "horse": "Political Resident",
-          "course": "Kempton",
-          "time": "17:00",
-          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
-          "distance": "1m 2f 219y",
-          "going": "Standard / Slow",
-          "odds": 3.75,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Oisin Murphy",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Noble Archer",
-          "course": "Kempton",
-          "time": "18:00",
-          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 1) (Class 3)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 8.5,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Oisin Murphy",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Rough Guess",
-          "course": "Kempton",
-          "time": "18:30",
-          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2) (Class 3)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 5.5,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Oisin Murphy",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "The Lost King",
-          "course": "Kempton",
-          "time": "19:00",
-          "race": "Unibet Hyde Stakes (Listed) (Class 1)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 3.0,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Oisin Murphy",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Level Look",
-          "course": "Kempton",
-          "time": "19:30",
-          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
-          "distance": "1m 7f 218y",
-          "going": "Standard / Slow",
-          "odds": 6.0,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Oisin Murphy",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        }
-      ],
-      "n_today": 9,
-      "hist_wins": 8,
-      "hist_runs": 38,
-      "hist_rate": 0.2105,
-      "top_courses": [
-        {
-          "course": "lingfield",
-          "wins": 3,
-          "n": 4,
-          "rate": 0.33
-        },
-        {
-          "course": "kempton",
-          "wins": 3,
-          "n": 18,
-          "rate": 0.1523
-        },
-        {
-          "course": "wolverhampton",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "course": "southwell",
-          "wins": 1,
-          "n": 6,
-          "rate": 0.14
-        },
-        {
-          "course": "chelmsfordcity",
-          "wins": 0,
-          "n": 4,
-          "rate": 0.08
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Kempton",
-        "wins": 3,
-        "n": 18,
-        "rate": 0.1523
-      },
-      "highlight_courses": [
-        {
-          "course": "kempton",
-          "wins": 3,
-          "n": 18,
-          "rate": 0.1523
-        }
-      ],
-      "dream_team_count": 5,
-      "course_flag_count": 9,
-      "score": 152
     },
     {
       "name": "C Appleby",
@@ -1277,6 +984,278 @@
       "score": 58
     },
     {
+      "name": "A M Balding",
+      "runners_today": [
+        {
+          "horse": "Catch Canary",
+          "course": "Lingfield",
+          "time": "11:54",
+          "race": "AWC Season 14 EBF Maiden Stakes (GBB Race) (Class 3)",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "odds": 2.75,
+          "jockey": "Callum Hutchinson",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 4,
+            "rate": 0.33
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Callum Hutchinson",
+            "wins": 5,
+            "n": 11,
+            "rate": 0.3137
+          },
+          "flags": [
+            "course_sharp",
+            "good_combo",
+            "hot_combo"
+          ]
+        },
+        {
+          "horse": "Moonlight Warrior",
+          "course": "Lingfield",
+          "time": "15:24",
+          "race": "Midnite: Built For 2026 Not 2006 Handicap (Class 5)",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "odds": 23.0,
+          "jockey": "Callum Hutchinson",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 4,
+            "rate": 0.33
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Callum Hutchinson",
+            "wins": 5,
+            "n": 11,
+            "rate": 0.3137
+          },
+          "flags": [
+            "course_sharp",
+            "good_combo",
+            "hot_combo"
+          ]
+        },
+        {
+          "horse": "Goodison",
+          "course": "Kempton",
+          "time": "17:00",
+          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
+          "distance": "1m 2f 219y",
+          "going": "Standard / Slow",
+          "odds": 81.0,
+          "jockey": "William Carver",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Kronenhof",
+          "course": "Kempton",
+          "time": "17:00",
+          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
+          "distance": "1m 2f 219y",
+          "going": "Standard / Slow",
+          "odds": 17.0,
+          "jockey": "Jason Watson",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Jason Watson",
+            "wins": 1,
+            "n": 7,
+            "rate": 0.1307
+          },
+          "flags": []
+        },
+        {
+          "horse": "Political Resident",
+          "course": "Kempton",
+          "time": "17:00",
+          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
+          "distance": "1m 2f 219y",
+          "going": "Standard / Slow",
+          "odds": 3.75,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Oisin Murphy",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "Noble Archer",
+          "course": "Kempton",
+          "time": "18:00",
+          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 1) (Class 3)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 8.5,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Oisin Murphy",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "Rough Guess",
+          "course": "Kempton",
+          "time": "18:30",
+          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2) (Class 3)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 5.5,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Oisin Murphy",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "The Lost King",
+          "course": "Kempton",
+          "time": "19:00",
+          "race": "Unibet Hyde Stakes (Listed) (Class 1)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 3.0,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Oisin Murphy",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "Level Look",
+          "course": "Kempton",
+          "time": "19:30",
+          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
+          "distance": "1m 7f 218y",
+          "going": "Standard / Slow",
+          "odds": 6.0,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Oisin Murphy",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "flags": [
+            "good_combo"
+          ]
+        }
+      ],
+      "n_today": 9,
+      "hist_wins": 8,
+      "hist_runs": 39,
+      "hist_rate": 0.2051,
+      "top_courses": [
+        {
+          "course": "lingfield",
+          "wins": 3,
+          "n": 4,
+          "rate": 0.33
+        },
+        {
+          "course": "kempton",
+          "wins": 3,
+          "n": 19,
+          "rate": 0.1467
+        },
+        {
+          "course": "wolverhampton",
+          "wins": 1,
+          "n": 5,
+          "rate": 0.1508
+        },
+        {
+          "course": "southwell",
+          "wins": 1,
+          "n": 6,
+          "rate": 0.14
+        },
+        {
+          "course": "chelmsfordcity",
+          "wins": 0,
+          "n": 4,
+          "rate": 0.08
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Kempton",
+        "wins": 3,
+        "n": 19,
+        "rate": 0.1467
+      },
+      "highlight_courses": [],
+      "dream_team_count": 0,
+      "course_flag_count": 2,
+      "score": 54
+    },
+    {
       "name": "A W Carroll",
       "runners_today": [
         {
@@ -1426,7 +1405,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 21.0,
+          "odds": 23.0,
           "jockey": "William Carson",
           "trainer": "A W Carroll",
           "trainer_course_hist": {
@@ -2144,6 +2123,111 @@
       "score": 34
     },
     {
+      "name": "C Johnston",
+      "runners_today": [
+        {
+          "horse": "Champion Lawman",
+          "course": "Kempton",
+          "time": "16:30",
+          "race": "Try Unibet's New Smartview Racecards Apprentice Handicap (Class 5)",
+          "distance": "1m 3f 219y",
+          "going": "Standard / Slow",
+          "odds": 6.0,
+          "jockey": "Harry Vigors",
+          "trainer": "C Johnston",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 6,
+            "rate": 0.2114
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Harry Vigors",
+            "wins": 1,
+            "n": 1,
+            "rate": 0.2178
+          },
+          "flags": [
+            "course_trainer",
+            "course_sharp"
+          ]
+        },
+        {
+          "horse": "Align The Stars",
+          "course": "Kempton",
+          "time": "19:30",
+          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
+          "distance": "1m 7f 218y",
+          "going": "Standard / Slow",
+          "odds": 15.0,
+          "jockey": "Daniel Muscutt",
+          "trainer": "C Johnston",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 6,
+            "rate": 0.2114
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Daniel Muscutt",
+            "wins": 1,
+            "n": 1,
+            "rate": 0.2178
+          },
+          "flags": [
+            "course_trainer",
+            "course_sharp"
+          ]
+        }
+      ],
+      "n_today": 2,
+      "hist_wins": 3,
+      "hist_runs": 22,
+      "hist_rate": 0.1364,
+      "top_courses": [
+        {
+          "course": "kempton",
+          "wins": 2,
+          "n": 6,
+          "rate": 0.2114
+        },
+        {
+          "course": "wolverhampton",
+          "wins": 1,
+          "n": 4,
+          "rate": 0.1633
+        },
+        {
+          "course": "southwell",
+          "wins": 0,
+          "n": 4,
+          "rate": 0.08
+        },
+        {
+          "course": "newcastle",
+          "wins": 0,
+          "n": 5,
+          "rate": 0.0738
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Kempton",
+        "wins": 2,
+        "n": 6,
+        "rate": 0.2114
+      },
+      "highlight_courses": [
+        {
+          "course": "kempton",
+          "wins": 2,
+          "n": 6,
+          "rate": 0.2114
+        }
+      ],
+      "dream_team_count": 0,
+      "course_flag_count": 2,
+      "score": 33
+    },
+    {
       "name": "J P O'Brien",
       "runners_today": [
         {
@@ -2717,7 +2801,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 19.0,
+          "odds": 17.0,
           "jockey": "Joey Haynes",
           "trainer": "M D I Usher",
           "trainer_course_hist": {
@@ -4331,7 +4415,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 3.0,
+          "odds": 3.25,
           "jockey": "Marco Ghiani",
           "trainer": "Hayley Burton",
           "trainer_course_hist": {
@@ -5019,7 +5103,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 8.5,
+          "odds": 11.0,
           "jockey": "Daniel Muscutt",
           "trainer": "D M Loughnane",
           "trainer_course_hist": {
@@ -5340,7 +5424,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 3.5,
+          "odds": 4.5,
           "jockey": "H Crouch",
           "trainer": "Martin Dunne",
           "trainer_course_hist": {
@@ -6283,7 +6367,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 26.0,
+          "odds": 34.0,
           "jockey": "Oliver Hoodless",
           "trainer": "I Mohammed & J Santos",
           "trainer_course_hist": {
@@ -6578,7 +6662,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 81.0,
+          "odds": 67.0,
           "jockey": "S Donohoe",
           "trainer": "Ollie Sangster",
           "trainer_course_hist": {
@@ -6798,7 +6882,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 26.0,
+          "odds": 29.0,
           "jockey": "Joe Leavy",
           "trainer": "R Cook & J Bridger",
           "trainer_course_hist": null,
@@ -7026,7 +7110,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 34.0,
+          "odds": 41.0,
           "jockey": "Jonny Peate",
           "trainer": "I Furtado",
           "trainer_course_hist": {
@@ -7306,7 +7390,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 2.5,
+          "odds": 2.75,
           "jockey": "Joe Leavy",
           "trainer": "C G Cox",
           "trainer_course_hist": {
@@ -7433,93 +7517,6 @@
         "wins": 0,
         "n": 1,
         "rate": 0.1067
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 11
-    },
-    {
-      "name": "C Johnston",
-      "runners_today": [
-        {
-          "horse": "Champion Lawman",
-          "course": "Kempton",
-          "time": "16:30",
-          "race": "Try Unibet's New Smartview Racecards Apprentice Handicap (Class 5)",
-          "distance": "1m 3f 219y",
-          "going": "Standard / Slow",
-          "odds": 6.0,
-          "jockey": "Harry Vigors",
-          "trainer": "C Johnston",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 5,
-            "rate": 0.1508
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Harry Vigors",
-            "wins": 1,
-            "n": 1,
-            "rate": 0.2178
-          },
-          "flags": []
-        },
-        {
-          "horse": "Align The Stars",
-          "course": "Kempton",
-          "time": "19:30",
-          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
-          "distance": "1m 7f 218y",
-          "going": "Standard / Slow",
-          "odds": 15.0,
-          "jockey": "Daniel Muscutt",
-          "trainer": "C Johnston",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 5,
-            "rate": 0.1508
-          },
-          "jockey_trainer_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 2,
-      "hist_wins": 2,
-      "hist_runs": 21,
-      "hist_rate": 0.0952,
-      "top_courses": [
-        {
-          "course": "wolverhampton",
-          "wins": 1,
-          "n": 4,
-          "rate": 0.1633
-        },
-        {
-          "course": "kempton",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "course": "southwell",
-          "wins": 0,
-          "n": 4,
-          "rate": 0.08
-        },
-        {
-          "course": "newcastle",
-          "wins": 0,
-          "n": 5,
-          "rate": 0.0738
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Kempton",
-        "wins": 1,
-        "n": 5,
-        "rate": 0.1508
       },
       "highlight_courses": [],
       "dream_team_count": 0,
@@ -8363,7 +8360,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 4.0,
+          "odds": 3.75,
           "jockey": "S M Levey",
           "trainer": "S C Williams",
           "trainer_course_hist": {
@@ -9163,7 +9160,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 29.0,
+          "odds": 51.0,
           "jockey": "Finley Marsh",
           "trainer": "J & S Best",
           "trainer_course_hist": {
@@ -9186,7 +9183,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 36.0,
+          "odds": 51.0,
           "jockey": "Josephine Gordon",
           "trainer": "J & S Best",
           "trainer_course_hist": {
@@ -9318,17 +9315,22 @@
           "trainer": "A King",
           "trainer_course_hist": {
             "wins": 1,
-            "n": 6,
-            "rate": 0.14
+            "n": 7,
+            "rate": 0.1307
           },
-          "jockey_trainer_hist": null,
+          "jockey_trainer_hist": {
+            "jockey": "D Egan",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
           "flags": []
         }
       ],
       "n_today": 1,
       "hist_wins": 2,
-      "hist_runs": 26,
-      "hist_rate": 0.0769,
+      "hist_runs": 27,
+      "hist_rate": 0.0741,
       "top_courses": [
         {
           "course": "hereford",
@@ -9339,8 +9341,8 @@
         {
           "course": "kempton",
           "wins": 1,
-          "n": 6,
-          "rate": 0.14
+          "n": 7,
+          "rate": 0.1307
         },
         {
           "course": "marketrasen",
@@ -9366,8 +9368,8 @@
       "today_course_hist": {
         "course": "Kempton",
         "wins": 1,
-        "n": 6,
-        "rate": 0.14
+        "n": 7,
+        "rate": 0.1307
       },
       "highlight_courses": [],
       "dream_team_count": 0,
@@ -9949,7 +9951,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 34.0,
+          "odds": 51.0,
           "jockey": "Josephine Gordon",
           "trainer": "F Brennan",
           "trainer_course_hist": {
@@ -10634,7 +10636,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 12.0,
+          "odds": 13.0,
           "jockey": "Lewis Edmunds",
           "trainer": "W Muir & C Grassick",
           "trainer_course_hist": {
@@ -11304,7 +11306,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 51.0,
+          "odds": 101.0,
           "jockey": "Alfie Redman",
           "trainer": "M Comley",
           "trainer_course_hist": {
@@ -11979,8 +11981,8 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 7.0,
-          "jockey": "Billy Loughnane",
+          "odds": 8.0,
+          "jockey": "Daniel Muscutt",
           "trainer": "J Parr",
           "trainer_course_hist": {
             "wins": 0,
@@ -14085,7 +14087,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 3.5,
+          "odds": 2.75,
           "jockey": "H Crouch",
           "trainer": "J Insole",
           "trainer_course_hist": null,
@@ -14115,7 +14117,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 9.0,
+          "odds": 9.5,
           "jockey": "Harry Vigors",
           "trainer": "Brian Toomey",
           "trainer_course_hist": {
@@ -14154,7 +14156,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 7.5,
+          "odds": 8.5,
           "jockey": "S D Bowen",
           "trainer": "J Ryan",
           "trainer_course_hist": null,
@@ -14184,7 +14186,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 6.5,
+          "odds": 7.5,
           "jockey": "Luke Catton",
           "trainer": "M Murphy",
           "trainer_course_hist": {
@@ -15769,29 +15771,9 @@
             "course_trainer",
             "course_sharp"
           ]
-        },
-        {
-          "horse": "Midnight's Dream",
-          "course": "Kempton",
-          "time": "20:30",
-          "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
-          "distance": "7f",
-          "going": "Standard / Slow",
-          "odds": 7.0,
-          "jockey": "Billy Loughnane",
-          "trainer": "J Parr",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "J Parr",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.1067
-          },
-          "flags": []
         }
       ],
-      "n_today": 7,
+      "n_today": 6,
       "top_trainer_combos": [
         {
           "trainer": "cappleby",
@@ -15833,241 +15815,7 @@
       "hist_combo_wins": 19,
       "hist_combo_runs": 60,
       "dream_team_count": 3,
-      "score": 88
-    },
-    {
-      "name": "Oisin Murphy",
-      "rides_today": [
-        {
-          "horse": "Political Resident",
-          "course": "Kempton",
-          "time": "17:00",
-          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
-          "distance": "1m 2f 219y",
-          "going": "Standard / Slow",
-          "odds": 3.75,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "horse_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 0.2178
-          },
-          "jockey_trainer_hist": {
-            "trainer": "A M Balding",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "trainer_course_hist": {
-            "trainer": "A M Balding",
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Whiteley Way",
-          "course": "Kempton",
-          "time": "17:30",
-          "race": "Bet 20 Get 20 With Unibet Handicap (Class 6)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 12.0,
-          "jockey": "Oisin Murphy",
-          "trainer": "G Brown",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.1067
-          },
-          "jockey_trainer_hist": {
-            "trainer": "G Brown",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.1067
-          },
-          "trainer_course_hist": {
-            "trainer": "G Brown",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0873
-          },
-          "flags": []
-        },
-        {
-          "horse": "Noble Archer",
-          "course": "Kempton",
-          "time": "18:00",
-          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 1) (Class 3)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 8.5,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "A M Balding",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "trainer_course_hist": {
-            "trainer": "A M Balding",
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Rough Guess",
-          "course": "Kempton",
-          "time": "18:30",
-          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2) (Class 3)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 5.5,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.1067
-          },
-          "jockey_trainer_hist": {
-            "trainer": "A M Balding",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "trainer_course_hist": {
-            "trainer": "A M Balding",
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "The Lost King",
-          "course": "Kempton",
-          "time": "19:00",
-          "race": "Unibet Hyde Stakes (Listed) (Class 1)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 3.0,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "horse_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 0.2178
-          },
-          "jockey_trainer_hist": {
-            "trainer": "A M Balding",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "trainer_course_hist": {
-            "trainer": "A M Balding",
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Level Look",
-          "course": "Kempton",
-          "time": "19:30",
-          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
-          "distance": "1m 7f 218y",
-          "going": "Standard / Slow",
-          "odds": 6.0,
-          "jockey": "Oisin Murphy",
-          "trainer": "A M Balding",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "A M Balding",
-            "wins": 2,
-            "n": 8,
-            "rate": 0.185
-          },
-          "trainer_course_hist": {
-            "trainer": "A M Balding",
-            "wins": 3,
-            "n": 18,
-            "rate": 0.1523
-          },
-          "flags": [
-            "course_trainer",
-            "good_combo",
-            "dream_team"
-          ]
-        }
-      ],
-      "n_today": 6,
-      "top_trainer_combos": [
-        {
-          "trainer": "ambalding",
-          "wins": 2,
-          "n": 8,
-          "rate": 0.185
-        },
-        {
-          "trainer": "mbotti",
-          "wins": 1,
-          "n": 2,
-          "rate": 0.196
-        },
-        {
-          "trainer": "jtgosden",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "njhenderson",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "hmorrison",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "danhorsford",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        }
-      ],
-      "hist_combo_wins": 4,
-      "hist_combo_runs": 15,
-      "dream_team_count": 5,
-      "score": 80
+      "score": 86
     },
     {
       "name": "K Shoemark",
@@ -16950,7 +16698,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 3.0,
+          "odds": 3.25,
           "jockey": "Marco Ghiani",
           "trainer": "Hayley Burton",
           "horse_course_hist": null,
@@ -17357,6 +17105,234 @@
       "score": 20
     },
     {
+      "name": "Oisin Murphy",
+      "rides_today": [
+        {
+          "horse": "Political Resident",
+          "course": "Kempton",
+          "time": "17:00",
+          "race": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race) (Class 2)",
+          "distance": "1m 2f 219y",
+          "going": "Standard / Slow",
+          "odds": 3.75,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 0.2178
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A M Balding",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "trainer_course_hist": {
+            "trainer": "A M Balding",
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "Whiteley Way",
+          "course": "Kempton",
+          "time": "17:30",
+          "race": "Bet 20 Get 20 With Unibet Handicap (Class 6)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 12.0,
+          "jockey": "Oisin Murphy",
+          "trainer": "G Brown",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "jockey_trainer_hist": {
+            "trainer": "G Brown",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "trainer_course_hist": {
+            "trainer": "G Brown",
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0873
+          },
+          "flags": []
+        },
+        {
+          "horse": "Noble Archer",
+          "course": "Kempton",
+          "time": "18:00",
+          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 1) (Class 3)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 8.5,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "A M Balding",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "trainer_course_hist": {
+            "trainer": "A M Balding",
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "Rough Guess",
+          "course": "Kempton",
+          "time": "18:30",
+          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2) (Class 3)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 5.5,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A M Balding",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "trainer_course_hist": {
+            "trainer": "A M Balding",
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "The Lost King",
+          "course": "Kempton",
+          "time": "19:00",
+          "race": "Unibet Hyde Stakes (Listed) (Class 1)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 3.0,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 0.2178
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A M Balding",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "trainer_course_hist": {
+            "trainer": "A M Balding",
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "flags": [
+            "good_combo"
+          ]
+        },
+        {
+          "horse": "Level Look",
+          "course": "Kempton",
+          "time": "19:30",
+          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
+          "distance": "1m 7f 218y",
+          "going": "Standard / Slow",
+          "odds": 6.0,
+          "jockey": "Oisin Murphy",
+          "trainer": "A M Balding",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A M Balding",
+            "wins": 2,
+            "n": 9,
+            "rate": 0.1741
+          },
+          "trainer_course_hist": {
+            "trainer": "A M Balding",
+            "wins": 3,
+            "n": 19,
+            "rate": 0.1467
+          },
+          "flags": [
+            "good_combo"
+          ]
+        }
+      ],
+      "n_today": 6,
+      "top_trainer_combos": [
+        {
+          "trainer": "ambalding",
+          "wins": 2,
+          "n": 9,
+          "rate": 0.1741
+        },
+        {
+          "trainer": "mbotti",
+          "wins": 1,
+          "n": 2,
+          "rate": 0.196
+        },
+        {
+          "trainer": "jtgosden",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "njhenderson",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "hmorrison",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "danhorsford",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
+      "hist_combo_wins": 4,
+      "hist_combo_runs": 16,
+      "dream_team_count": 0,
+      "score": 20
+    },
+    {
       "name": "B S Hughes",
       "rides_today": [
         {
@@ -17599,7 +17575,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 3.5,
+          "odds": 2.75,
           "jockey": "H Crouch",
           "trainer": "J Insole",
           "horse_course_hist": null,
@@ -17614,7 +17590,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 3.5,
+          "odds": 4.5,
           "jockey": "H Crouch",
           "trainer": "Martin Dunne",
           "horse_course_hist": {
@@ -18327,6 +18303,166 @@
       ],
       "hist_combo_wins": 4,
       "hist_combo_runs": 22,
+      "dream_team_count": 0,
+      "score": 18
+    },
+    {
+      "name": "Daniel Muscutt",
+      "rides_today": [
+        {
+          "horse": "Tymber",
+          "course": "Kempton",
+          "time": "18:30",
+          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2) (Class 3)",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "odds": 12.0,
+          "jockey": "Daniel Muscutt",
+          "trainer": "Owen Burrows",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": null,
+          "trainer_course_hist": {
+            "trainer": "Owen Burrows",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "flags": []
+        },
+        {
+          "horse": "Align The Stars",
+          "course": "Kempton",
+          "time": "19:30",
+          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
+          "distance": "1m 7f 218y",
+          "going": "Standard / Slow",
+          "odds": 15.0,
+          "jockey": "Daniel Muscutt",
+          "trainer": "C Johnston",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 0.2178
+          },
+          "jockey_trainer_hist": {
+            "trainer": "C Johnston",
+            "wins": 1,
+            "n": 1,
+            "rate": 0.2178
+          },
+          "trainer_course_hist": {
+            "trainer": "C Johnston",
+            "wins": 2,
+            "n": 6,
+            "rate": 0.2114
+          },
+          "flags": [
+            "course_trainer",
+            "course_sharp"
+          ]
+        },
+        {
+          "horse": "Invincible Speed",
+          "course": "Kempton",
+          "time": "20:00",
+          "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
+          "distance": "6f",
+          "going": "Standard / Slow",
+          "odds": 11.0,
+          "jockey": "Daniel Muscutt",
+          "trainer": "D M Loughnane",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "D M Loughnane",
+            "wins": 1,
+            "n": 2,
+            "rate": 0.196
+          },
+          "trainer_course_hist": {
+            "trainer": "D M Loughnane",
+            "wins": 0,
+            "n": 4,
+            "rate": 0.08
+          },
+          "flags": []
+        },
+        {
+          "horse": "Midnight's Dream",
+          "course": "Kempton",
+          "time": "20:30",
+          "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
+          "distance": "7f",
+          "going": "Standard / Slow",
+          "odds": 8.0,
+          "jockey": "Daniel Muscutt",
+          "trainer": "J Parr",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": null,
+          "trainer_course_hist": {
+            "trainer": "J Parr",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "flags": []
+        },
+        {
+          "horse": "Toralou",
+          "course": "Kempton",
+          "time": "20:30",
+          "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
+          "distance": "7f",
+          "going": "Standard / Slow",
+          "odds": 21.0,
+          "jockey": "Daniel Muscutt",
+          "trainer": "M Pattinson",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": null,
+          "trainer_course_hist": null,
+          "flags": []
+        }
+      ],
+      "n_today": 5,
+      "top_trainer_combos": [
+        {
+          "trainer": "dmloughnane",
+          "wins": 1,
+          "n": 2,
+          "rate": 0.196
+        },
+        {
+          "trainer": "mappleby",
+          "wins": 1,
+          "n": 2,
+          "rate": 0.196
+        },
+        {
+          "trainer": "jtgosden",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "cjohnston",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "jameshorton",
+          "wins": 0,
+          "n": 5,
+          "rate": 0.0738
+        },
+        {
+          "trainer": "jrfanshawe",
+          "wins": 0,
+          "n": 4,
+          "rate": 0.08
+        }
+      ],
+      "hist_combo_wins": 4,
+      "hist_combo_runs": 19,
       "dream_team_count": 0,
       "score": 18
     },
@@ -19351,7 +19487,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 7.5,
+          "odds": 8.5,
           "jockey": "S D Bowen",
           "trainer": "J Ryan",
           "horse_course_hist": null,
@@ -19662,7 +19798,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 4.0,
+          "odds": 3.75,
           "jockey": "S M Levey",
           "trainer": "S C Williams",
           "horse_course_hist": null,
@@ -19784,7 +19920,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 2.5,
+          "odds": 2.75,
           "jockey": "Joe Leavy",
           "trainer": "C G Cox",
           "horse_course_hist": null,
@@ -19809,7 +19945,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 26.0,
+          "odds": 29.0,
           "jockey": "Joe Leavy",
           "trainer": "R Cook & J Bridger",
           "horse_course_hist": null,
@@ -19859,134 +19995,6 @@
       ],
       "hist_combo_wins": 3,
       "hist_combo_runs": 20,
-      "dream_team_count": 0,
-      "score": 14
-    },
-    {
-      "name": "Daniel Muscutt",
-      "rides_today": [
-        {
-          "horse": "Tymber",
-          "course": "Kempton",
-          "time": "18:30",
-          "race": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2) (Class 3)",
-          "distance": "1m",
-          "going": "Standard / Slow",
-          "odds": 12.0,
-          "jockey": "Daniel Muscutt",
-          "trainer": "Owen Burrows",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "Owen Burrows",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.1067
-          },
-          "flags": []
-        },
-        {
-          "horse": "Align The Stars",
-          "course": "Kempton",
-          "time": "19:30",
-          "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)",
-          "distance": "1m 7f 218y",
-          "going": "Standard / Slow",
-          "odds": 15.0,
-          "jockey": "Daniel Muscutt",
-          "trainer": "C Johnston",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "C Johnston",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.1508
-          },
-          "flags": []
-        },
-        {
-          "horse": "Invincible Speed",
-          "course": "Kempton",
-          "time": "20:00",
-          "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
-          "distance": "6f",
-          "going": "Standard / Slow",
-          "odds": 8.5,
-          "jockey": "Daniel Muscutt",
-          "trainer": "D M Loughnane",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "D M Loughnane",
-            "wins": 1,
-            "n": 2,
-            "rate": 0.196
-          },
-          "trainer_course_hist": {
-            "trainer": "D M Loughnane",
-            "wins": 0,
-            "n": 4,
-            "rate": 0.08
-          },
-          "flags": []
-        },
-        {
-          "horse": "Toralou",
-          "course": "Kempton",
-          "time": "20:30",
-          "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
-          "distance": "7f",
-          "going": "Standard / Slow",
-          "odds": 21.0,
-          "jockey": "Daniel Muscutt",
-          "trainer": "M Pattinson",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 4,
-      "top_trainer_combos": [
-        {
-          "trainer": "dmloughnane",
-          "wins": 1,
-          "n": 2,
-          "rate": 0.196
-        },
-        {
-          "trainer": "mappleby",
-          "wins": 1,
-          "n": 2,
-          "rate": 0.196
-        },
-        {
-          "trainer": "jtgosden",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "jameshorton",
-          "wins": 0,
-          "n": 5,
-          "rate": 0.0738
-        },
-        {
-          "trainer": "jrfanshawe",
-          "wins": 0,
-          "n": 4,
-          "rate": 0.08
-        },
-        {
-          "trainer": "olliesangster",
-          "wins": 0,
-          "n": 2,
-          "rate": 0.096
-        }
-      ],
-      "hist_combo_wins": 3,
-      "hist_combo_runs": 18,
       "dream_team_count": 0,
       "score": 14
     },
@@ -21003,11 +21011,14 @@
           },
           "trainer_course_hist": {
             "trainer": "C Johnston",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.1508
+            "wins": 2,
+            "n": 6,
+            "rate": 0.2114
           },
-          "flags": []
+          "flags": [
+            "course_trainer",
+            "course_sharp"
+          ]
         },
         {
           "horse": "Miss Chester",
@@ -21036,7 +21047,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 9.0,
+          "odds": 9.5,
           "jockey": "Harry Vigors",
           "trainer": "Brian Toomey",
           "horse_course_hist": null,
@@ -22217,7 +22228,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 29.0,
+          "odds": 51.0,
           "jockey": "Finley Marsh",
           "trainer": "J & S Best",
           "horse_course_hist": {
@@ -24241,13 +24252,22 @@
           "odds": 10.0,
           "jockey": "D Egan",
           "trainer": "A King",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A King",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.1067
+          },
           "trainer_course_hist": {
             "trainer": "A King",
             "wins": 1,
-            "n": 6,
-            "rate": 0.14
+            "n": 7,
+            "rate": 0.1307
           },
           "flags": []
         }
@@ -24292,7 +24312,7 @@
         }
       ],
       "hist_combo_wins": 1,
-      "hist_combo_runs": 32,
+      "hist_combo_runs": 33,
       "dream_team_count": 0,
       "score": 8
     },
@@ -24734,12 +24754,10 @@
           "trainer_course_hist": {
             "trainer": "A M Balding",
             "wins": 3,
-            "n": 18,
-            "rate": 0.1523
+            "n": 19,
+            "rate": 0.1467
           },
-          "flags": [
-            "course_trainer"
-          ]
+          "flags": []
         },
         {
           "horse": "Changing Times",
@@ -24850,7 +24868,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 34.0,
+          "odds": 41.0,
           "jockey": "Jonny Peate",
           "trainer": "I Furtado",
           "horse_course_hist": null,
@@ -25919,7 +25937,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 34.0,
+          "odds": 51.0,
           "jockey": "Josephine Gordon",
           "trainer": "F Brennan",
           "horse_course_hist": null,
@@ -25939,7 +25957,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 36.0,
+          "odds": 51.0,
           "jockey": "Josephine Gordon",
           "trainer": "J & S Best",
           "horse_course_hist": {
@@ -26937,7 +26955,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 21.0,
+          "odds": 23.0,
           "jockey": "William Carson",
           "trainer": "A W Carroll",
           "horse_course_hist": null,
@@ -27034,7 +27052,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 6.5,
+          "odds": 7.5,
           "jockey": "Luke Catton",
           "trainer": "M Murphy",
           "horse_course_hist": null,
@@ -27107,7 +27125,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 12.0,
+          "odds": 13.0,
           "jockey": "Lewis Edmunds",
           "trainer": "W Muir & C Grassick",
           "horse_course_hist": null,
@@ -28789,7 +28807,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 51.0,
+          "odds": 101.0,
           "jockey": "Alfie Redman",
           "trainer": "M Comley",
           "horse_course_hist": null,
@@ -28864,12 +28882,10 @@
           "trainer_course_hist": {
             "trainer": "A M Balding",
             "wins": 3,
-            "n": 18,
-            "rate": 0.1523
+            "n": 19,
+            "rate": 0.1467
           },
-          "flags": [
-            "course_trainer"
-          ]
+          "flags": []
         },
         {
           "horse": "Room Service",
@@ -30949,7 +30965,7 @@
           "race": "Try Unibet's New Racing Bet Builder Handicap (Class 5)",
           "distance": "6f",
           "going": "Standard / Slow",
-          "odds": 26.0,
+          "odds": 34.0,
           "jockey": "Oliver Hoodless",
           "trainer": "I Mohammed & J Santos",
           "horse_course_hist": null,
@@ -30987,7 +31003,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 19.0,
+          "odds": 17.0,
           "jockey": "Joey Haynes",
           "trainer": "M D I Usher",
           "horse_course_hist": {
@@ -31040,7 +31056,7 @@
           "race": "Try Unibet's New Improved Acca Boosts Handicap (Class 6)",
           "distance": "7f",
           "going": "Standard / Slow",
-          "odds": 81.0,
+          "odds": 67.0,
           "jockey": "S Donohoe",
           "trainer": "Ollie Sangster",
           "horse_course_hist": null,
