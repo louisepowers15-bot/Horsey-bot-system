@@ -1,1054 +1,484 @@
 #!/usr/bin/env python3
 """
-Football match history from settled results.
+Long-term racing history for bot pattern use + repo tidy.
 
-Each finished match is stored once. Used for:
-  - last 5 overall / home / away form with opponents + scorelines
-  - simple strength-of-schedule tags (opponent win-rate in our store)
-  - unbeaten home/away/overall flags
+After results are scraped:
+  1. Merge results + racecards into history/runs.jsonl
+     (horse, date, course, distance, surface, code, going, position, trainer, jockey, odds)
+  2. Rebuild history/stats_index.json for fast lookups
+  3. Move day files older than KEEP_DAYS into history/archive/
+     so the repo root only keeps recent racecards/tips/results
 
-Optional: FOOTBALL_DATA_TOKEN env for football-data.org standings
-(top/bottom half tags when available).
+Usage:
+  python history_store.py --rebuild-day 2026-11-23
+  python history_store.py --rebuild-day yesterday
+  python history_store.py --archive
+  python history_store.py --all-pending   # rebuild from any results-* not yet fully archived
 """
+
 from __future__ import annotations
 
 import argparse
 import json
-import os
 import re
-import urllib.request
+import shutil
 from collections import defaultdict
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-HISTORY_DIR = ROOT / "history"
-HISTORY_DIR.mkdir(exist_ok=True)
-MATCHES_PATH = HISTORY_DIR / "matches.json"
-INDEX_PATH = HISTORY_DIR / "index.json"
-
-# football-data.org competition codes we care about (free tier)
-FD_COMPS = {
-    "Premier League": "PL",
-    "Championship": "ELC",
-    "La Liga": "PD",
-    "Serie A": "SA",
-    "Bundesliga": "BL1",
-    "Ligue 1": "FL1",
-    "Eredivisie": "DED",
-    "Primeira Liga": "PPL",
-    "Champions League": "CL",
-}
+HIST = ROOT / "history"
+ARCHIVE = HIST / "archive"
+RUNS = HIST / "runs.jsonl"
+INDEX = HIST / "stats_index.json"
+KEEP_DAYS = 3  # keep this many days of day-files in repo root
 
 
-# Common short names from football-data.co.uk → expand before norm
-ALIASES = {
-    # ESPN long form -> football-data short
-    "blackburn rovers": "blackburn",
-    "blackburn": "blackburn",
-    "bolton wanderers": "bolton",
-    "bolton": "bolton",
-    "charlton athletic": "charlton",
-    "charlton": "charlton",
-    "wigan athletic": "wigan",
-    "oldham athletic": "oldham",
-    "crewe alexandra": "crewe",
-    "plymouth argyle": "plymouth",
-    "west bromwich albion": "west brom",
-    "west brom": "west brom",
-    "brighton and hove albion": "brighton",
-    "brighton & hove albion": "brighton",
-    "tottenham hotspur": "tottenham",
-    "spurs": "tottenham",
-    "queens park rangers": "qpr",
-    "sheffield wednesday": "sheffield weds",
-    "sheffield weds": "sheffield weds",
-    "norwich city": "norwich",
-    "norwich": "norwich",
-    "leicester city": "leicester",
-    "ipswich town": "ipswich",
-    "ipswich": "ipswich",
-    "coventry city": "coventry",
-    "birmingham city": "birmingham",
-    "cardiff city": "cardiff",
-    "swansea city": "swansea",
-    "stoke city": "stoke",
-    "hull city": "hull",
-    "bristol city": "bristol city",
-    "exeter city": "exeter",
-    "lincoln city": "lincoln",
-    "cambridge united": "cambridge",
-    "oxford united": "oxford",
-    "peterborough united": "peterboro",
-    "peterboro": "peterboro",
-    "rotherham united": "rotherham",
-    "scunthorpe united": "scunthorpe",
-    "southend united": "southend",
-    "colchester united": "colchester",
-    "northampton town": "northampton",
-    "mansfield town": "mansfield",
-    "cheltenham town": "cheltenham",
-    "crawley town": "crawley",
-    "shrewsbury town": "shrewsbury",
-    "fleetwood town": "fleetwood",
-    "harrogate town": "harrogate",
-    "newport county": "newport",
-    "salford city": "salford",
-    "stockport county": "stockport",
-    "tranmere rovers": "tranmere",
-    "doncaster rovers": "doncaster",
-    "bristol rovers": "bristol rovers",
-
-    "leeds united": "leeds",
-    "leeds": "leeds",
-    "man united": "manchester united",
-    "manchester utd": "manchester united",
-    "man utd": "manchester united",
-    "man city": "manchester city",
-    "nottingham forest": "nottm forest",
-    "nottm forest": "nottm forest",
-    "notts forest": "nottm forest",
-    "wolverhampton": "wolves",
-    "wolverhampton wanderers": "wolves",
-    "wolves": "wolves",
-    "tottenham hotspur": "tottenham",
-    "spurs": "tottenham",
-    "tottenham": "tottenham",
-    "brighton and hove albion": "brighton",
-    "brighton": "brighton",
-    "west ham united": "west ham",
-    "west ham": "west ham",
-    "newcastle united": "newcastle",
-    "newcastle": "newcastle",
-    "leicester city": "leicester",
-    "leicester": "leicester",
-    "norwich city": "norwich",
-    "norwich": "norwich",
-    "birmingham city": "birmingham",
-    "birmingham": "birmingham",
-    "stoke city": "stoke",
-    "stoke": "stoke",
-    "hull city": "hull",
-    "hull": "hull",
-    "cardiff city": "cardiff",
-    "swansea city": "swansea",
-    "ipswich town": "ipswich",
-    "ipswich": "ipswich",
-    "coventry city": "coventry",
-    "coventry": "coventry",
-
-    "coventry city": "coventry",
-    "coventry": "coventry",
-    "ipswich town": "ipswich",
-    "ipswich": "ipswich",
-    "espanyol": "espanol",
-    "rcd espanyol": "espanol",
-
-    "nott'm forest": "nottingham forest",
-    "nottm forest": "nottingham forest",
-    "man united": "manchester united",
-    "man utd": "manchester united",
-    "manchester utd": "manchester united",
-    "man city": "manchester city",
-    "spurs": "tottenham",
-    "tottenham hotspur": "tottenham",
-    "wolves": "wolverhampton",
-    "wolverhampton wanderers": "wolverhampton",
-    "newcastle united": "newcastle",
-    "west ham united": "west ham",
-    "west brom": "west bromwich",
-    "west bromwich albion": "west bromwich",
-    "brighton and hove albion": "brighton",
-    "brighton hove": "brighton",
-    "sheffield united": "sheffield utd",
-    "sheff utd": "sheffield utd",
-    "sheff wed": "sheffield wed",
-    "sheffield wednesday": "sheffield wed",
-    "qpr": "queens park rangers",
-    "mk dons": "milton keynes dons",
-    "milton keynes dons": "milton keynes dons",
-    "bristol rvs": "bristol rovers",
-    "bristol rovers": "bristol rovers",
-    "notts county": "notts county",
-    "inter": "internazionale",
-    "milan": "ac milan",
-    "atletico": "atletico madrid",
-    "atl madrid": "atletico madrid",
-    "atletico madrid": "atletico madrid",
-    "athletic club": "ath bilbao",
-    "athletic bilbao": "ath bilbao",
-    "ath bilbao": "ath bilbao",
-    "betis": "real betis",
-    "sociedad": "real sociedad",
-    "psg": "paris saint germain",
-    "paris sg": "paris saint germain",
-    "bayern": "bayern munich",
-    "dortmund": "borussia dortmund",
-    "m'gladbach": "monchengladbach",
-    "gladbach": "monchengladbach",
-    "borussia monchengladbach": "monchengladbach",
-    "frankfurt": "eintracht frankfurt",
-    "leverkusen": "bayer leverkusen",
-    "fc cologne": "fc koln",
-    "cologne": "fc koln",
-    "1 fc koln": "fc koln",
-    "1. fc koln": "fc koln",
-    "fc koln": "fc koln",
-    "hamburg sv": "hamburg",
-    "hamburger sv": "hamburg",
-    "1 fc union berlin": "union berlin",
-    "1. fc union berlin": "union berlin",
-    "union berlin": "union berlin",
-    "vfb stuttgart": "stuttgart",
-    "sc paderborn 07": "paderborn",
-    "paderborn 07": "paderborn",
-    "sv elversberg": "elversberg",
-    "rayo vallecano": "vallecano",
-    "alaves": "alaves",
-    "deportivo alaves": "alaves",
-    "malaga": "malaga",
-    "le havre ac": "le havre",
-    "le havre": "le havre",
-    "academico de viseu": "academico viseu",
-    "vitoria de guimaraes": "guimaraes",
-    "vitoria guimaraes": "guimaraes",
-    "fc halifax town": "halifax",
-    "forest green rovers": "forest green",
-    "kidderminster harriers": "kidderminster",
-    "boston united": "boston",
-    "deportivo": "deportivo la coruna",
-    "deportivo la coruña": "deportivo la coruna",
-    "rc deportivo": "deportivo la coruna",
-    "malaga": "malaga",
-    "málaga": "malaga",
-    "atletico madrid": "ath madrid",
-    "atlético madrid": "ath madrid",
-    "ath madrid": "ath madrid",
-    "alaves": "alaves",
-    "alavés": "alaves",
-    "eintracht frankfurt": "ein frankfurt",
-    "frankfurt": "ein frankfurt",
-    "academico de viseu": "academico viseu",
-    "académico de viseu": "academico viseu",
-}
+def parse_date(arg: str) -> date:
+    if arg.lower() == "today":
+        return date.today()
+    if arg.lower() == "yesterday":
+        return date.today() - timedelta(days=1)
+    return datetime.strptime(arg, "%Y-%m-%d").date()
 
 
-
-def norm(name: str) -> str:
-    s = (name or "").lower().strip()
-    s = ALIASES.get(s, s)
-    s = ALIASES.get(s, s)
-    # Word-boundary strip of common noise tokens
-    # Do NOT strip united/city/town — Man United vs Man City must stay distinct
-    noise_words = [
-        "fc", "afc", "cf", "sc", "ssc", "ac", "as", "sv", "vfb", "vfl", "bsc",
-        "hotspur", "albion", "argyle", "alexandra", "stanley", "harriers",
-        # ESPN full names vs football-data short names
-        "rovers", "wanderers", "athletic",
-    ]
-    parts = re.split(r"[^a-z0-9]+", s)
-    parts = [p for p in parts if p and p not in noise_words and p != "1"]
-    s = " ".join(parts)
-    s = ALIASES.get(s, s)
-    
-
-    # Final canon so ESPN long names and FD short names share one key
-    CANON = {
-        "manchester united": "man united", "man utd": "man united", "man united": "man united",
-        "manchester city": "man city", "man city": "man city",
-        "nottingham forest": "nottm forest", "nottm forest": "nottm forest", "notts forest": "nottm forest",
-        "internazionale": "inter", "inter milan": "inter", "inter": "inter",
-        "borussia dortmund": "dortmund", "dortmund": "dortmund",
-        "bayer leverkusen": "leverkusen", "leverkusen": "leverkusen",
-        "eintracht frankfurt": "ein frankfurt", "frankfurt": "ein frankfurt",
-        "peterborough united": "peterboro", "peterborough": "peterboro", "peterboro": "peterboro",
-        "leyton orient": "orient", "orient": "orient",
-        "athletic club": "ath bilbao", "athletic bilbao": "ath bilbao", "ath bilbao": "ath bilbao",
-        "atletico madrid": "ath madrid", "ath madrid": "ath madrid",
-        "espanyol": "espanol", "espanol": "espanol",
-        "sporting cp": "sp lisbon", "sp lisbon": "sp lisbon", "sporting lisbon": "sp lisbon",
-        "braga": "sp braga", "sp braga": "sp braga", "sc braga": "sp braga",
-        "paris saint germain": "paris sg", "psg": "paris sg", "paris sg": "paris sg",
-        "wolverhampton wanderers": "wolves", "wolves": "wolves",
-        "sheffield wednesday": "sheffield weds", "sheffield weds": "sheffield weds",
-        "queens park rangers": "qpr", "qpr": "qpr",
-        "brighton and hove albion": "brighton", "brighton": "brighton",
-        "goztepe": "goztep", "goztep": "goztep",
-        "nott m forest": "nottm forest",
-    }
-    s = CANON.get(s, s)
-    return s
+def norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
 
-
-def _team_index(matches: list) -> dict:
-    """norm -> list of original names seen."""
-    idx = {}
-    for m in matches:
-        for key in ("home_name", "away_name"):
-            n = m.get(key) or ""
-            if not n:
-                continue
-            k = norm(n)
-            idx.setdefault(k, set()).add(n)
-    return idx
-
-
-def resolve_team(matches: list, team: str) -> str:
-    """Map ESPN-style name onto a norm key present in history when possible."""
-    nt = norm(team)
-    if not nt:
-        return nt
-    idx = getattr(resolve_team, "_idx", None)
-    idx_src = getattr(resolve_team, "_src", None)
-    if idx is None or idx_src is not matches:
-        idx = {norm(n) for m in matches for n in (m.get("home_name"), m.get("away_name")) if n}
-        resolve_team._idx = idx
-        resolve_team._src = matches
-    if nt in idx:
-        return nt
-    # Only allow careful prefix match when unique (never merge city/united)
-    candidates = [k for k in idx if k.startswith(nt + " ") or nt.startswith(k + " ")]
-    if len(candidates) == 1:
-        return candidates[0]
-    return nt
+def distance_bucket(dist: str) -> str:
+    if not dist:
+        return "unknown"
+    d = dist.lower().replace("½", ".5").replace("¼", ".25")
+    miles = 0.0
+    m = re.search(r"(\d+(?:\.\d+)?)\s*m", d)
+    if m:
+        miles += float(m.group(1))
+    f = re.search(r"(\d+(?:\.\d+)?)\s*f", d)
+    if f:
+        miles += float(f.group(1)) / 8.0
+    y = re.search(r"(\d+)\s*y", d)
+    if y and miles == 0:
+        miles = float(y.group(1)) / 1760.0
+    if miles <= 0:
+        return "unknown"
+    if miles < 1.1:
+        return "sprint"
+    if miles < 1.6:
+        return "mile"
+    if miles < 2.2:
+        return "middle"
+    if miles < 2.8:
+        return "staying"
+    return "extreme"
 
 
+def going_bucket(going: str) -> str:
+    g = (going or "").lower()
+    if not g:
+        return "unknown"
+    if any(x in g for x in ("heavy", "soft", "yielding")):
+        return "soft"
+    if any(x in g for x in ("firm", "hard")):
+        return "firm"
+    if any(x in g for x in ("standard", "poly", "tapeta", "aw", "dirt")):
+        return "aw"
+    if "good" in g:
+        return "good"
+    return "unknown"
 
-def load_matches() -> list:
-    """Load history/matches.json and also root matches.json if present (merge by id)."""
-    paths = [MATCHES_PATH, ROOT / "matches.json"]
-    by_id = {}
-    for path in paths:
-        if not path.exists():
+
+def detect_surface(course: str, going: str, explicit: str = "") -> str:
+    if explicit in ("AW", "turf"):
+        return explicit
+    g = (going or "").lower()
+    c = (course or "").lower()
+    aw = {"newcastle", "wolverhampton", "lingfield", "chelmsford", "southwell", "kempton", "dundalk"}
+    if any(x in g for x in ("standard", "polytrack", "tapeta", "fibresand", "dirt")):
+        return "AW"
+    if c in aw and "good" not in g and "soft" not in g:
+        return "AW"
+    if g:
+        return "turf"
+    return "unknown"
+
+
+def detect_code(name: str, explicit: str = "") -> str:
+    if explicit in ("flat", "hurdle", "chase", "nh_flat"):
+        return explicit
+    n = (name or "").lower()
+    if re.search(r"\bchase\b|\bsteeplechase\b", n):
+        return "chase"
+    if re.search(r"\bhurdle\b", n):
+        return "hurdle"
+    if re.search(r"\bbumper\b|\bn\.?h\.?\s*flat\b", n):
+        return "nh_flat"
+    return explicit or "unknown"
+
+
+def load_json(path: Path) -> dict | None:
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def load_runs() -> list[dict]:
+    if not RUNS.exists():
+        return []
+    out = []
+    for line in RUNS.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
             continue
         try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-            rows = data if isinstance(data, list) else (data.get("matches") or [])
+            out.append(json.loads(line))
         except Exception:
             continue
-        for m in rows:
-            mid = m.get("id")
-            if not mid:
-                continue
-            # Prefer richer / football-data rows; don't drop existing
-            if mid not in by_id:
-                by_id[mid] = m
-            else:
-                # keep existing unless new has more card stats
-                old, new = by_id[mid], m
-                if old.get("yellow_cards_home") is None and new.get("yellow_cards_home") is not None:
-                    by_id[mid] = new
-    merged = sorted(by_id.values(), key=lambda m: (m.get("date") or "", m.get("id") or ""))
-
-    # Deduplicate same fixture stored under different ids (ESPN + football-data)
-    def richness(m: dict) -> int:
-        score = 0
-        for k in ("yellow_cards_home", "red_cards_home", "corners_home", "shots_home"):
-            if m.get(k) is not None:
-                score += 1
-        if m.get("source") == "football-data.co.uk":
-            score += 1
-        if str(m.get("id") or "").startswith("fd:"):
-            score += 1
-        return score
-
-    by_fixture = {}
-    for m in merged:
-        day = m.get("date") or ""
-        hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")
-        if not day or not hn or not an:
-            key = m.get("id") or id(m)
-        else:
-            key = (day, tuple(sorted([hn, an])))
-        prev = by_fixture.get(key)
-        if prev is None or richness(m) >= richness(prev):
-            by_fixture[key] = m
-    before = len(merged)
-    merged = sorted(by_fixture.values(), key=lambda m: (m.get("date") or "", m.get("id") or ""))
-    if before != len(merged):
-        print(f"history: deduped {before} → {len(merged)} fixtures")
-
-    # Auto-heal: if history/matches.json is tiny but we merged a large set, write it back
-    try:
-        if len(merged) >= 500 and (not MATCHES_PATH.exists() or MATCHES_PATH.stat().st_size < 500_000):
-            MATCHES_PATH.write_text(json.dumps(merged), encoding="utf-8")
-            print(f"history: promoted {len(merged)} matches → {MATCHES_PATH}")
-    except Exception as e:
-        print(f"history promote skip: {e}")
-    return merged
+    return out
 
 
-def save_matches(matches: list) -> None:
-    MATCHES_PATH.write_text(json.dumps(matches, indent=2), encoding="utf-8")
-    # light index
-    by_team = defaultdict(int)
-    for m in matches:
-        by_team[norm(m.get("home_name") or "")] += 1
-        by_team[norm(m.get("away_name") or "")] += 1
-    INDEX_PATH.write_text(
-        json.dumps(
-            {
-                "updated_at": datetime.now(timezone.utc).isoformat(),
-                "matches": len(matches),
-                "teams": len([k for k in by_team if k]),
-            },
-            indent=2,
-        ),
-        encoding="utf-8",
-    )
-
-
-def ingest_results_file(path: Path, matches: list) -> int:
-    """Add finished matches from a results-YYYY-MM-DD.json. Returns new count."""
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return 0
-    existing = {m.get("id") for m in matches if m.get("id")}
-    # also key by date+home+away
-    existing_keys = {
-        (m.get("date"), norm(m.get("home_name") or ""), norm(m.get("away_name") or ""))
-        for m in matches
+def append_runs(records: list[dict]) -> int:
+    HIST.mkdir(parents=True, exist_ok=True)
+    existing = {
+        (r.get("date"), norm(r.get("course") or ""), r.get("time") or "", norm(r.get("horse") or ""))
+        for r in load_runs()
     }
     added = 0
-    day = data.get("date") or ""
-    for m in data.get("matches") or []:
-        mid = str(m.get("id") or "")
-        h = (m.get("home") or {}).get("name") or ""
-        a = (m.get("away") or {}).get("name") or ""
-        key = (day, norm(h), norm(a))
-        if mid and mid in existing:
-            continue
-        if key in existing_keys:
-            continue
-        hs = m.get("home_score")
-        as_ = m.get("away_score")
-        if hs is None or as_ is None:
-            continue
-        try:
-            hs, as_ = int(hs), int(as_)
-        except (TypeError, ValueError):
-            continue
-        if hs > as_:
-            outcome = "home"
-        elif as_ > hs:
-            outcome = "away"
-        else:
-            outcome = "draw"
-        entry = {
-            "id": mid or f"{day}:{norm(h)}:{norm(a)}",
-            "date": day,
-            "league": m.get("league") or "",
-            "league_code": m.get("league_code") or "",
-            "home_name": h,
-            "away_name": a,
-            "home_id": str((m.get("home") or {}).get("id") or ""),
-            "away_id": str((m.get("away") or {}).get("id") or ""),
-            "home_score": hs,
-            "away_score": as_,
-            "ft": f"{hs}-{as_}",
-            "outcome": outcome,
-            "red_cards_home": m.get("red_home"),
-            "red_cards_away": m.get("red_away"),
-            "yellow_cards_home": m.get("yellow_home"),
-            "yellow_cards_away": m.get("yellow_away"),
-            "fouls_home": m.get("fouls_home"),
-            "fouls_away": m.get("fouls_away"),
-            "penalties": m.get("penalties"),
-            "corners_home": m.get("corners_home"),
-            "corners_away": m.get("corners_away"),
-            "shots_home": m.get("shots_home"),
-            "shots_away": m.get("shots_away"),
-        }
-        matches.append(entry)
-        existing.add(entry["id"])
-        existing_keys.add(key)
-        added += 1
+    with RUNS.open("a", encoding="utf-8") as f:
+        for r in records:
+            key = (r.get("date"), norm(r.get("course") or ""), r.get("time") or "", norm(r.get("horse") or ""))
+            if key in existing:
+                continue
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+            existing.add(key)
+            added += 1
     return added
 
 
-def rebuild_from_results() -> dict:
-    """Merge results-*.json into history — NEVER wipe football-data bootstrap rows."""
-    matches = load_matches()
-    before = len(matches)
-    total_new = 0
-    for path in sorted(ROOT.glob("results-*.json")):
-        n = ingest_results_file(path, matches)
-        total_new += n
-        print(f"  {path.name}: +{n}")
-    matches.sort(key=lambda m: (m.get("date") or "", m.get("id") or ""))
-    save_matches(matches)
-    print(f"History: {len(matches)} matches stored (was {before}, +{total_new} from results)")
-    return {"matches": len(matches), "added_this_run": total_new}
+def rebuild_day(day: str) -> int:
+    """Merge results + racecards for one day into history/runs.jsonl.
 
-
-
-# Competition names treated as cups / non-league for form (primary form = league only)
-CUP_NAME_FRAGMENTS = (
-    "cup", "trophy", "champions league", "europa league", "conference league",
-    "uefa", "friendly", "play-off", "playoff", "super cup", "community shield",
-    "efl trophy", "fa cup", "carabao", "league cup", "scottish cup",
-    "coppa", "copa del rey", "dfb-pokal", "coupe de france", "knvb", "taca",
-)
-
-def is_cup_competition(league: str) -> bool:
-    s = (league or "").lower().strip()
-    if not s:
-        return False
-    # Explicit domestic leagues that contain no cup word
-    if s in {
-        "premier league", "championship", "league one", "league two", "national league",
-        "scottish premiership", "scottish championship", "scottish league one", "scottish league two",
-        "la liga", "la liga 2", "serie a", "serie b", "bundesliga", "2. bundesliga",
-        "ligue 1", "ligue 2", "eredivisie", "primeira liga", "belgian pro league",
-        "super lig", "super league greece", "league of ireland premier",
-    }:
-        return False
-    return any(x in s for x in CUP_NAME_FRAGMENTS)
-
-
-def team_results(matches: list, team: str, league_only: bool = True) -> list:
-    """All results for team, newest first, with venue and result from their POV.
-    league_only=True (default): skip cup / European competition fixtures for form.
+    Accepts both scraper shapes:
+      - meetings[].races[].runners[]  (current scrape_results.py)
+      - top-level races[] with positions[] (legacy)
     """
-    nt = resolve_team(matches, team)
-    out = []
-    for m in matches:
-        if league_only and is_cup_competition(m.get("league") or ""):
-            continue
-        hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")
-        if nt == hn:
-            venue = "H"
-            gf, ga = m["home_score"], m["away_score"]
-            opp = m.get("away_name") or ""
-        elif nt == an:
-            venue = "A"
-            gf, ga = m["away_score"], m["home_score"]
-            opp = m.get("home_name") or ""
-        else:
-            continue
-        if gf > ga:
-            res = "W"
-        elif gf < ga:
-            res = "L"
-        else:
-            res = "D"
-        out.append({
-            "date": m.get("date"),
-            "venue": venue,
-            "opponent": opp,
-            "gf": gf,
-            "ga": ga,
-            "ft": f"{gf}-{ga}",
-            "result": res,
-            "league": m.get("league") or "",
-            "red_cards": m.get("red_cards_home") if venue == "H" else m.get("red_cards_away"),
-            "yellow_cards": m.get("yellow_cards_home") if venue == "H" else m.get("yellow_cards_away"),
-            "fouls": m.get("fouls_home") if venue == "H" else m.get("fouls_away"),
-            "penalties": m.get("penalties"),
-        })
-    out.sort(key=lambda x: x.get("date") or "", reverse=True)
-    # Drop ESPN + football-data duplicates of the same fixture
-    seen, uniq = set(), []
-    for r in out:
-        k = (r.get("date"), r.get("venue"), r.get("ft"))
-        if k in seen:
-            continue
-        seen.add(k)
-        uniq.append(r)
-    return uniq
+    results = load_json(ROOT / f"results-{day}.json")
+    if not results:
+        results = load_json(ARCHIVE / f"results-{day}.json")
+    if not results:
+        print(f"No results for {day}")
+        return 0
 
+    cards = load_json(ROOT / f"racecards-{day}.json") or load_json(ARCHIVE / f"racecards-{day}.json") or {}
+    card_races = {}
+    for m in cards.get("meetings") or []:
+        course = m.get("course") or ""
+        m_going = m.get("going") or ""
+        for race in m.get("races") or []:
+            t = (race.get("time") or "").strip()
+            key = (norm(course), t)
+            card_races[key] = {
+                "course": course,
+                "time": t,
+                "name": race.get("name") or "",
+                "distance": race.get("distance") or "",
+                "going": race.get("going") or m_going,
+                "surface": race.get("surface") or "",
+                "code": race.get("code") or "",
+                "runners": {norm(x.get("name") or ""): x for x in race.get("runners") or []},
+            }
 
-def form_slice(rows: list, n: int = 5) -> dict:
-    rows = rows[:n]
-    if not rows:
-        return {
-            "n": 0,
-            "chars": "",
-            "record": "0-0-0",
-            "wins": 0,
-            "draws": 0,
-            "losses": 0,
-            "unbeaten": False,
-            "all_wins": False,
-            "matches": [],
-            "score": 0.45,
-        }
-    wins = sum(1 for r in rows if r["result"] == "W")
-    draws = sum(1 for r in rows if r["result"] == "D")
-    losses = sum(1 for r in rows if r["result"] == "L")
-    chars = "".join(r["result"] for r in rows)
-    score = 0.0
-    weight = 0.0
-    for i, r in enumerate(rows):
-        w = 1.0 / (1.0 + i * 0.4)
-        if r["result"] == "W":
-            score += w
-        elif r["result"] == "D":
-            score += 0.45 * w
-        weight += w
-    return {
-        "n": len(rows),
-        "chars": chars,
-        "record": f"{wins}-{draws}-{losses}",
-        "wins": wins,
-        "draws": draws,
-        "losses": losses,
-        "unbeaten": losses == 0,
-        "all_wins": wins == len(rows) and len(rows) >= 3,
-        "matches": rows,
-        "score": max(0.12, min(0.92, score / weight if weight else 0.45)),
-    }
+    # Normalize results into a flat list of races with runners
+    flat_races = []
+    if results.get("meetings"):
+        for m in results["meetings"]:
+            m_course = m.get("course") or ""
+            for race in m.get("races") or []:
+                flat_races.append({
+                    **race,
+                    "course": race.get("course") or m_course,
+                })
+    elif results.get("races"):
+        flat_races = list(results["races"])
 
+    if not flat_races:
+        print(f"No races in results for {day}")
+        return 0
 
-def team_win_rate(matches: list, team: str) -> float | None:
-    rows = team_results(matches, team)
-    if len(rows) < 3:
-        return None
-    return sum(1 for r in rows if r["result"] == "W") / len(rows)
+    records = []
+    for race in flat_races:
+        course = race.get("course") or ""
+        time_s = (race.get("time") or "").strip()
+        card = card_races.get((norm(course), time_s), {})
+        distance = race.get("distance") or card.get("distance") or ""
+        going = race.get("going") or card.get("going") or ""
+        surface = detect_surface(course, going, race.get("surface") or card.get("surface") or "")
+        code = detect_code(race.get("name") or card.get("name") or "", race.get("code") or card.get("code") or "")
+        race_name = race.get("name") or card.get("name") or ""
 
+        # runners[] with position/sp (current) OR positions[] (legacy)
+        pos_map = {}
+        for ru in race.get("runners") or []:
+            hn = norm(ru.get("name") or "")
+            if hn:
+                pos_map[hn] = {
+                    "horse": ru.get("name"),
+                    "pos": ru.get("position"),
+                    "sp": ru.get("sp") or ru.get("odds"),
+                    "trainer": ru.get("trainer") or "",
+                    "jockey": ru.get("jockey") or "",
+                    "status": ru.get("status") or "",
+                }
+        for p in race.get("positions") or []:
+            hn = norm(p.get("horse") or p.get("name") or "")
+            if hn and hn not in pos_map:
+                pos_map[hn] = {
+                    "horse": p.get("horse") or p.get("name"),
+                    "pos": p.get("pos") or p.get("position"),
+                    "sp": p.get("sp") or p.get("odds"),
+                    "trainer": p.get("trainer") or "",
+                    "jockey": p.get("jockey") or "",
+                }
 
-def opponent_strength_tag(matches: list, opponent: str) -> str:
-    """Rough SoS tag from opponent's win rate in our history."""
-    wr = team_win_rate(matches, opponent)
-    if wr is None:
-        return ""
-    if wr >= 0.55:
-        return "top"
-    if wr <= 0.30:
-        return "bottom"
-    return "mid"
+        names = set(pos_map.keys()) | set((card.get("runners") or {}).keys())
+        field_size = race.get("field_size") or len(names) or len(pos_map)
 
-
-def enrich_form_matches(matches: list, form_rows: list) -> list:
-    out = []
-    for r in form_rows:
-        tag = opponent_strength_tag(matches, r["opponent"])
-        item = dict(r)
-        item["opp_strength"] = tag  # top | mid | bottom | ""
-        item["opp_label"] = {
-            "top": "vs stronger side",
-            "bottom": "vs weaker side",
-            "mid": "vs mid-table form",
-        }.get(tag, "")
-        out.append(item)
-    return out
-
-
-
-def team_goal_stats_from_rows(rows: list) -> dict:
-    if not rows:
-        return {
-            "played": 0, "gf": 0, "ga": 0, "gf_pg": None, "ga_pg": None,
-            "clean_sheets": 0, "cs_pct": None, "failed_to_score": 0,
-        }
-    gf = sum(r["gf"] for r in rows)
-    ga = sum(r["ga"] for r in rows)
-    cs = sum(1 for r in rows if r["ga"] == 0)
-    fts = sum(1 for r in rows if r["gf"] == 0)
-    n = len(rows)
-    return {
-        "played": n,
-        "gf": gf,
-        "ga": ga,
-        "gf_pg": round(gf / n, 2),
-        "ga_pg": round(ga / n, 2),
-        "clean_sheets": cs,
-        "cs_pct": round(100.0 * cs / n, 1),
-        "failed_to_score": fts,
-    }
-
-
-def team_goal_stats(matches: list, team: str, venue: str | None = None) -> dict:
-    """
-    Goals for/against and clean sheets from history.
-    venue: None = overall, 'H' = home only, 'A' = away only.
-    """
-    rows = team_results(matches, team, league_only=True)
-    if venue in ("H", "A"):
-        rows = [r for r in rows if r.get("venue") == venue]
-    if not rows:
-        return {
-            "played": 0,
-            "gf": 0,
-            "ga": 0,
-            "gf_pg": None,
-            "ga_pg": None,
-            "clean_sheets": 0,
-            "cs_pct": None,
-            "failed_to_score": 0,
-        }
-    gf = sum(r["gf"] for r in rows)
-    ga = sum(r["ga"] for r in rows)
-    cs = sum(1 for r in rows if r["ga"] == 0)
-    fts = sum(1 for r in rows if r["gf"] == 0)
-    n = len(rows)
-    return {
-        "played": n,
-        "gf": gf,
-        "ga": ga,
-        "gf_pg": round(gf / n, 2),
-        "ga_pg": round(ga / n, 2),
-        "clean_sheets": cs,
-        "cs_pct": round(100.0 * cs / n, 1),
-        "failed_to_score": fts,
-    }
-
-
-
-def head_to_head(matches: list, team_a: str, team_b: str, limit: int = 6) -> dict:
-    """
-    Previous meetings between team_a and team_b, newest first.
-    Results from team_a's perspective in each meeting.
-    """
-    na, nb = resolve_team(matches, team_a), resolve_team(matches, team_b)
-    rows = []
-    for m in matches:
-        hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")
-        if {hn, an} != {na, nb}:
-            continue
-        if hn == na:
-            venue = "H"
-            gf, ga = m["home_score"], m["away_score"]
-            opp = m.get("away_name") or ""
-        else:
-            venue = "A"
-            gf, ga = m["away_score"], m["home_score"]
-            opp = m.get("home_name") or ""
-        if gf > ga:
-            res = "W"
-        elif gf < ga:
-            res = "L"
-        else:
-            res = "D"
-        rows.append({
-            "date": m.get("date"),
-            "venue": venue,
-            "opponent": opp,
-            "gf": gf,
-            "ga": ga,
-            "ft": f"{gf}-{ga}",
-            "result": res,
-            "league": m.get("league") or "",
-            "home_name": m.get("home_name"),
-            "away_name": m.get("away_name"),
-            "score_home": m.get("home_score"),
-            "score_away": m.get("away_score"),
-        })
-    rows.sort(key=lambda x: x.get("date") or "", reverse=True)
-    # drop same-day duplicates (ESPN+CSV)
-    seen = set()
-    uniq = []
-    for r in rows:
-        k = (r.get("date"), r.get("venue"), r.get("ft"), norm(r.get("opponent") or ""))
-        if k in seen:
-            continue
-        seen.add(k)
-        uniq.append(r)
-    rows = uniq[:limit]
-    wins = sum(1 for r in rows if r["result"] == "W")
-    draws = sum(1 for r in rows if r["result"] == "D")
-    losses = sum(1 for r in rows if r["result"] == "L")
-    return {
-        "n": len(rows),
-        "chars": "".join(r["result"] for r in rows),
-        "record": f"{wins}-{draws}-{losses}",  # from team_a POV
-        "wins": wins,
-        "draws": draws,
-        "losses": losses,
-        "matches": rows,
-    }
-
-
-
-
-
-def yellow_avg(rows: list, n: int = 5) -> dict:
-    """Average yellow cards per game over last n team-POV rows."""
-    use = [r for r in (rows or [])[:n] if r.get("yellow_cards") is not None]
-    if not use:
-        return {"n": 0, "avg": None, "total": 0, "label": "—"}
-    total = sum(int(r.get("yellow_cards") or 0) for r in use)
-    avg = round(total / len(use), 2)
-    return {"n": len(use), "avg": avg, "total": total, "label": f"{avg:.1f}/game ({len(use)})"}
-
-
-def btts_rate(rows: list, n: int | None = None) -> dict:
-    """Both teams scored rate in last n results (team POV rows with gf/ga)."""
-    use = rows[:n] if n else rows
-    if not use:
-        return {"n": 0, "yes": 0, "pct": None, "label": "—"}
-    yes = sum(1 for r in use if int(r.get("gf") or 0) > 0 and int(r.get("ga") or 0) > 0)
-    n_ = len(use)
-    pct = round(100.0 * yes / n_, 0)
-    return {"n": n_, "yes": yes, "pct": int(pct), "label": f"{yes}/{n_}"}
-
-
-def streak_stats(rows: list) -> dict:
-    """
-    Current streaks from newest result first.
-    rows = team_results order (newest first).
-    """
-    if not rows:
-        return {
-            "unbeaten": 0,
-            "wins": 0,
-            "clean_sheets": 0,
-            "scoring": 0,
-            "winless": 0,
-        }
-    unbeaten = 0
-    for r in rows:
-        if r["result"] in ("W", "D"):
-            unbeaten += 1
-        else:
-            break
-    wins = 0
-    for r in rows:
-        if r["result"] == "W":
-            wins += 1
-        else:
-            break
-    cs = 0
-    for r in rows:
-        if r["ga"] == 0:
-            cs += 1
-        else:
-            break
-    scoring = 0
-    for r in rows:
-        if r["gf"] > 0:
-            scoring += 1
-        else:
-            break
-    winless = 0
-    for r in rows:
-        if r["result"] in ("D", "L"):
-            winless += 1
-        else:
-            break
-    return {
-        "unbeaten": unbeaten,
-        "wins": wins,
-        "clean_sheets": cs,
-        "scoring": scoring,
-        "winless": winless,
-    }
-
-
-
-def league_position_estimate(matches: list, team: str, league: str, season_prefix: str | None = None) -> dict | None:
-    """
-    Rough table position from stored results in this league (current-ish season).
-    Points from all matches for each team in that league since season start.
-    """
-    # Prefer 2627 / current season rows if present
-    league_rows = [m for m in matches if (m.get("league") or "") == league]
-    if not league_rows:
-        return None
-    # take most recent season tag if present
-    seasons = sorted({m.get("season") for m in league_rows if m.get("season")}, reverse=True)
-    if seasons:
-        league_rows = [m for m in league_rows if m.get("season") == seasons[0]]
-    pts = {}
-    played = {}
-    for m in league_rows:
-        h, a = m.get("home_name") or "", m.get("away_name") or ""
-        hs_, as_ = m.get("home_score"), m.get("away_score")
-        if hs_ is None or as_ is None:
-            continue
-        for name, gf, ga in ((h, hs_, as_), (a, as_, hs_)):
-            key = norm(name)
-            if not key:
+        for hn in names:
+            pre = (card.get("runners") or {}).get(hn, {})
+            post = pos_map.get(hn, {})
+            horse = post.get("horse") or pre.get("name") or hn
+            pos = post.get("pos")
+            try:
+                pos = int(pos) if pos is not None else None
+            except Exception:
+                pos = None
+            # Non-runners / DNF
+            status = (post.get("status") or "").upper()
+            if status in ("NR", "NON-RUNNER", "WD") and pos is None:
                 continue
-            played[key] = played.get(key, 0) + 1
-            if gf > ga:
-                pts[key] = pts.get(key, 0) + 3
-            elif gf == ga:
-                pts[key] = pts.get(key, 0) + 1
-            else:
-                pts[key] = pts.get(key, 0) + 0
-    if not pts:
-        return None
-    table = sorted(pts.items(), key=lambda x: (-x[1], -played.get(x[0], 0)))
-    nt = norm(team)
-    for i, (k, p) in enumerate(table, 1):
-        if k == nt:
-            n = len(table)
-            band = "top" if i <= max(3, n // 4) else ("bottom" if i > n - max(3, n // 4) else "mid")
-            return {"position": i, "teams": n, "points": p, "played": played.get(k, 0), "band": band, "label": f"{i}/{n}"}
-    return None
+            records.append({
+                "date": day,
+                "course": course,
+                "time": time_s,
+                "race": race_name,
+                "distance": distance,
+                "distance_bucket": distance_bucket(distance),
+                "going": going,
+                "going_bucket": going_bucket(going),
+                "surface": surface,
+                "code": code,
+                "field_size": field_size,
+                "horse": horse,
+                "position": pos,
+                "won": pos == 1,
+                "placed": isinstance(pos, int) and 1 <= pos <= 3,
+                "trainer": pre.get("trainer") or post.get("trainer") or "",
+                "jockey": pre.get("jockey") or post.get("jockey") or "",
+                "odds": pre.get("odds") or post.get("sp") or post.get("odds"),
+                "form": pre.get("form") or "",
+            })
+
+    added = append_runs(records)
+    print(f"History {day}: +{added} runs (candidates {len(records)})")
+    rebuild_index()
+    return added
 
 
-def team_form_pack(matches: list, team: str) -> dict:
-    # Primary form = league only
-    all_rows = team_results(matches, team, league_only=True)
-    all_inc_cups = team_results(matches, team, league_only=False)
-    home_rows = [r for r in all_rows if r["venue"] == "H"]
-    away_rows = [r for r in all_rows if r["venue"] == "A"]
-    overall = form_slice(all_rows, 5)
-    home = form_slice(home_rows, 5)
-    away = form_slice(away_rows, 5)
-    overall3 = form_slice(all_rows, 3)
-    home3 = form_slice(home_rows, 3)
-    away3 = form_slice(away_rows, 3)
-    overall["matches"] = enrich_form_matches(matches, overall["matches"])
-    home["matches"] = enrich_form_matches(matches, home["matches"])
-    away["matches"] = enrich_form_matches(matches, away["matches"])
-    overall3["matches"] = enrich_form_matches(matches, overall3["matches"])
-    home3["matches"] = enrich_form_matches(matches, home3["matches"])
-    away3["matches"] = enrich_form_matches(matches, away3["matches"])
+def _rate(wins: int, n: int, prior: float = 0.12, prior_n: float = 8.0) -> float:
+    if n <= 0:
+        return prior
+    return (wins + prior * prior_n) / (n + prior_n)
 
-    goals_overall = team_goal_stats(matches, team, None)
-    goals_home = team_goal_stats(matches, team, "H")
-    goals_away = team_goal_stats(matches, team, "A")
-    goals_last3 = team_goal_stats_from_rows(all_rows[:3])
-    goals_last5 = team_goal_stats_from_rows(all_rows[:5])
-    goals_home_last3 = team_goal_stats_from_rows(home_rows[:3])
-    goals_away_last3 = team_goal_stats_from_rows(away_rows[:3])
-    goals_home_last5 = team_goal_stats_from_rows(home_rows[:5])
-    goals_away_last5 = team_goal_stats_from_rows(away_rows[:5])
-    streaks = streak_stats(all_rows)
-    streaks_home = streak_stats(home_rows)
-    streaks_away = streak_stats(away_rows)
-    btts_last3 = btts_rate(all_rows, 3)
-    btts_last5 = btts_rate(all_rows, 5)
-    btts_last10 = btts_rate(all_rows, 10)
-    btts_home_last5 = btts_rate(home_rows, 5)
-    btts_away_last5 = btts_rate(away_rows, 5)
-    yellow_last5 = yellow_avg(all_rows, 5)
-    yellow_home_last5 = yellow_avg(home_rows, 5)
-    yellow_away_last5 = yellow_avg(away_rows, 5)
-    fouls_last5 = yellow_avg([{**r, "yellow_cards": r.get("fouls")} for r in all_rows], 5)  # reuse helper on fouls
 
-    # Highlight flags for notable runs (not full-season averages)
-    flags = []
-    if streaks["unbeaten"] >= 5:
-        flags.append(f"Unbeaten in last {streaks['unbeaten']} (league)")
-    if streaks["wins"] >= 4:
-        flags.append(f"Won last {streaks['wins']} (league)")
-    if streaks["clean_sheets"] >= 3:
-        flags.append(f"{streaks['clean_sheets']} clean sheets in a row (league)")
-    if streaks["clean_sheets"] >= 5:
-        flags.append(f"No goals conceded in last {streaks['clean_sheets']} (league)")
-    if streaks_home["unbeaten"] >= 5:
-        flags.append(f"Unbeaten in last {streaks_home['unbeaten']} at home")
-    if streaks_away["unbeaten"] >= 5:
-        flags.append(f"Unbeaten in last {streaks_away['unbeaten']} away")
-    if streaks_home["clean_sheets"] >= 3:
-        flags.append(f"{streaks_home['clean_sheets']} home clean sheets in a row")
-    if streaks_away["clean_sheets"] >= 3:
-        flags.append(f"{streaks_away['clean_sheets']} away clean sheets in a row")
-    if streaks["winless"] >= 5:
-        flags.append(f"Winless in last {streaks['winless']} (league)")
-    # Cup-inclusive run (only if longer / different from league-only)
-    cup_streaks = streak_stats(all_inc_cups)
-    if cup_streaks.get("unbeaten", 0) >= 5 and cup_streaks["unbeaten"] > streaks.get("unbeaten", 0):
-        flags.append(f"Unbeaten in last {cup_streaks['unbeaten']} all comps (cups included)")
-    if cup_streaks.get("wins", 0) >= 4 and cup_streaks["wins"] > streaks.get("wins", 0):
-        flags.append(f"Won last {cup_streaks['wins']} all comps (cups included)")
-    if yellow_last5.get("avg") is not None and yellow_last5["avg"] >= 2.5:
-        flags.append(f"High cards — ~{yellow_last5['avg']:.1f} yellows/game last {yellow_last5['n']}")
-
-    return {
-        "overall": overall,
-        "home": home,
-        "away": away,
-        "overall3": overall3,
-        "home3": home3,
-        "away3": away3,
-        "goals_last3": goals_last3,
-        "goals_last5": goals_last5,
-        "goals_home_last3": goals_home_last3,
-        "goals_away_last3": goals_away_last3,
-        "goals_home_last5": goals_home_last5,
-        "goals_away_last5": goals_away_last5,
-        "streaks": streaks,
-        "streaks_home": streaks_home,
-        "streaks_away": streaks_away,
-        "btts_last3": btts_last3,
-        "btts_last5": btts_last5,
-        "btts_last10": btts_last10,
-        "btts_home_last5": btts_home_last5,
-        "btts_away_last5": btts_away_last5,
-        "yellow_last5": yellow_last5,
-        "yellow_home_last5": yellow_home_last5,
-        "yellow_away_last5": yellow_away_last5,
-        "fouls_last5": fouls_last5,
-        "flags": flags,
-        "played": len(all_rows),
-        # season totals kept only for win% context elsewhere, not primary goals display
-        "goals_overall": goals_overall,
-        "goals_home": goals_home,
-        "goals_away": goals_away,
+def rebuild_index() -> dict:
+    runs = load_runs()
+    tables = {
+        "trainer_course": defaultdict(lambda: [0, 0]),
+        "trainer_code": defaultdict(lambda: [0, 0]),
+        "trainer_surface": defaultdict(lambda: [0, 0]),
+        "jockey_trainer": defaultdict(lambda: [0, 0]),
+        "horse_course": defaultdict(lambda: [0, 0]),
+        "horse_surface": defaultdict(lambda: [0, 0]),
+        "horse_code": defaultdict(lambda: [0, 0]),
+        "horse_going": defaultdict(lambda: [0, 0]),
+        "horse_distance": defaultdict(lambda: [0, 0]),
+        "horse_place_surface": defaultdict(lambda: [0, 0]),
+        "horse_place_code": defaultdict(lambda: [0, 0]),
     }
 
+    for r in runs:
+        if r.get("position") is None:
+            continue
+        won = 1 if r.get("won") else 0
+        placed = 1 if r.get("placed") else 0
+        t, j, h = norm(r.get("trainer") or ""), norm(r.get("jockey") or ""), norm(r.get("horse") or "")
+        c = norm(r.get("course") or "")
+        surface = r.get("surface") or "unknown"
+        code = r.get("code") or "unknown"
+        gb = r.get("going_bucket") or "unknown"
+        db = r.get("distance_bucket") or "unknown"
 
-def fetch_standings_optional() -> dict:
-    """If FOOTBALL_DATA_TOKEN set, pull position maps for free comps."""
-    token = (os.environ.get("FOOTBALL_DATA_TOKEN") or "").strip()
-    if not token:
-        return {}
-    out = {}
-    headers = {"X-Auth-Token": token, "User-Agent": "FootballBot/1.0"}
-    for name, code in FD_COMPS.items():
-        url = f"https://api.football-data.org/v4/competitions/{code}/standings"
-        try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.loads(resp.read().decode())
-            table = []
-            for block in data.get("standings") or []:
-                if block.get("type") == "TOTAL":
-                    table = block.get("table") or []
-                    break
-            if not table and data.get("standings"):
-                table = (data["standings"][0] or {}).get("table") or []
-            positions = {}
-            n = len(table)
-            for row in table:
-                tname = ((row.get("team") or {}).get("name") or "").strip()
-                pos = row.get("position")
-                if tname and pos:
-                    positions[norm(tname)] = {
-                        "position": int(pos),
-                        "played": row.get("playedGames"),
-                        "points": row.get("points"),
-                        "band": "top" if int(pos) <= max(3, n // 4) else (
-                            "bottom" if int(pos) > n - max(3, n // 4) else "mid"
-                        ),
-                    }
-            out[name] = positions
-            print(f"  standings {name}: {len(positions)} teams")
-        except Exception as e:
-            print(f"  standings {name} failed: {e}")
-    path = HISTORY_DIR / "standings.json"
-    path.write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(), "leagues": out}, indent=2), encoding="utf-8")
-    return out
+        def add(table, key, w=won, p=None):
+            tables[table][key][0] += w if p is None else p
+            tables[table][key][1] += 1
+
+        if t and c:
+            add("trainer_course", (t, c))
+        if t and code != "unknown":
+            add("trainer_code", (t, code))
+        if t and surface != "unknown":
+            add("trainer_surface", (t, surface))
+        if t and j:
+            add("jockey_trainer", (j, t))
+        if h and c:
+            add("horse_course", (h, c))
+        if h and surface != "unknown":
+            add("horse_surface", (h, surface))
+            add("horse_place_surface", (h, surface), w=0, p=placed)
+        if h and code != "unknown":
+            add("horse_code", (h, code))
+            add("horse_place_code", (h, code), w=0, p=placed)
+        if h and gb != "unknown":
+            add("horse_going", (h, gb))
+        if h and db != "unknown":
+            add("horse_distance", (h, db))
+
+    def pack(d, place=False):
+        out = {}
+        for k, (a, n) in d.items():
+            key = "|".join(k) if isinstance(k, tuple) else str(k)
+            if place:
+                out[key] = {"places": a, "n": n, "rate": round(_rate(a, n, prior=0.28, prior_n=6), 4)}
+            else:
+                out[key] = {"wins": a, "n": n, "rate": round(_rate(a, n), 4)}
+        return out
+
+    index = {
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "runs": len(runs),
+        "trainer_course": pack(tables["trainer_course"]),
+        "trainer_code": pack(tables["trainer_code"]),
+        "trainer_surface": pack(tables["trainer_surface"]),
+        "jockey_trainer": pack(tables["jockey_trainer"]),
+        "horse_course": pack(tables["horse_course"]),
+        "horse_surface": pack(tables["horse_surface"]),
+        "horse_code": pack(tables["horse_code"]),
+        "horse_going": pack(tables["horse_going"]),
+        "horse_distance": pack(tables["horse_distance"]),
+        "horse_place_surface": pack(tables["horse_place_surface"], place=True),
+        "horse_place_code": pack(tables["horse_place_code"], place=True),
+    }
+    HIST.mkdir(parents=True, exist_ok=True)
+    INDEX.write_text(json.dumps(index, indent=2), encoding="utf-8")
+    print(f"Index rebuilt: {index['runs']} runs → {INDEX}")
+    return index
+
+
+def load_index() -> dict:
+    if INDEX.exists():
+        return json.loads(INDEX.read_text(encoding="utf-8"))
+    return rebuild_index() if RUNS.exists() else {"runs": 0}
+
+
+def lookup(table: dict, *parts: str, default: float = 0.12) -> tuple[float, int]:
+    key = "|".join(norm(p) if p not in {
+        "sprint", "mile", "middle", "staying", "extreme", "soft", "firm", "good", "aw", "unknown",
+        "flat", "hurdle", "chase", "nh_flat", "AW", "turf",
+    } else p for p in parts)
+    # Also try fully normed
+    rec = table.get(key) or table.get("|".join(norm(p) for p in parts))
+    if not rec:
+        return default, 0
+    return float(rec.get("rate", default)), int(rec.get("n") or 0)
+
+
+def horse_history_bits(index: dict, horse: str, course: str, surface: str, code: str, going: str, distance: str) -> list[str]:
+    """Plain-English facts from history for reasons (only if sample size useful)."""
+    bits = []
+    if not index or int(index.get("runs") or 0) == 0:
+        return bits
+    hs = index.get("horse_surface") or {}
+    hc = index.get("horse_code") or {}
+    hcourse = index.get("horse_course") or {}
+    rate, n = lookup(hs, horse, surface)
+    if n >= 2 and surface in ("AW", "turf"):
+        bits.append(f"In our saved results, {horse} has {n} run(s) on {surface} (win rate about {rate:.0%} after caution for small samples)")
+    rate, n = lookup(hc, horse, code)
+    if n >= 2 and code in ("flat", "hurdle", "chase", "nh_flat"):
+        bits.append(f"On {code} races in our history: {n} run(s)")
+    rate, n = lookup(hcourse, horse, course)
+    if n >= 2 and course:
+        bits.append(f"At {course} in our history: {n} run(s)")
+    return bits
+
+
+def archive_old_day_files(keep_days: int = KEEP_DAYS) -> int:
+    """
+    Move racecards/tips/results/settled older than keep_days into history/archive/.
+    Leaves recent files in repo root for the website + debugging.
+    """
+    ARCHIVE.mkdir(parents=True, exist_ok=True)
+    cutoff = date.today() - timedelta(days=keep_days)
+    moved = 0
+    patterns = ["racecards-*.json", "tips-*.json", "results-*.json", "settled-*.json"]
+    for pat in patterns:
+        for path in ROOT.glob(pat):
+            # parse date from filename
+            m = re.search(r"(\d{4}-\d{2}-\d{2})", path.name)
+            if not m:
+                continue
+            try:
+                d = datetime.strptime(m.group(1), "%Y-%m-%d").date()
+            except ValueError:
+                continue
+            if d >= cutoff:
+                continue
+            dest = ARCHIVE / path.name
+            shutil.move(str(path), str(dest))
+            moved += 1
+            print(f"Archived {path.name} → history/archive/")
+    return moved
+
+
+def rebuild_all_pending() -> None:
+    """Find all results-* in root or archive and ensure they're in runs.jsonl."""
+    days = set()
+    for p in list(ROOT.glob("results-*.json")) + list(ARCHIVE.glob("results-*.json")):
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", p.name)
+        if m:
+            days.add(m.group(1))
+    for day in sorted(days):
+        rebuild_day(day)
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--rebuild", action="store_true", help="Rebuild history from all results-*.json")
-    ap.add_argument("--standings", action="store_true", help="Fetch football-data.org standings if token set")
-    args = ap.parse_args()
-    if args.rebuild or not MATCHES_PATH.exists():
-        rebuild_from_results()
-    else:
-        # incremental: ingest any new results files
-        matches = load_matches()
-        before = len(matches)
-        for path in sorted(ROOT.glob("results-*.json")):
-            ingest_results_file(path, matches)
-        if len(matches) != before:
-            matches.sort(key=lambda m: (m.get("date") or "", m.get("id") or ""))
-            save_matches(matches)
-            print(f"History updated {before} -> {len(matches)}")
-        else:
-            print(f"History unchanged ({len(matches)} matches)")
-    if args.standings:
-        fetch_standings_optional()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--rebuild-day", help="YYYY-MM-DD | today | yesterday")
+    parser.add_argument("--archive", action="store_true", help="Move old day-files into history/archive")
+    parser.add_argument("--all-pending", action="store_true")
+    parser.add_argument("--stats", action="store_true")
+    parser.add_argument("--keep-days", type=int, default=KEEP_DAYS)
+    args = parser.parse_args()
+
+    if args.rebuild_day:
+        d = parse_date(args.rebuild_day)
+        rebuild_day(d.isoformat())
+    if args.all_pending:
+        rebuild_all_pending()
+    if args.stats:
+        rebuild_index()
+    if args.archive:
+        n = archive_old_day_files(args.keep_days)
+        print(f"Archived {n} files (kept last {args.keep_days} days in root)")
+    if not any([args.rebuild_day, args.all_pending, args.stats, args.archive]):
+        runs = load_runs()
+        print(f"History runs: {len(runs)} at {RUNS}")
+        if INDEX.exists():
+            idx = json.loads(INDEX.read_text(encoding="utf-8"))
+            print(f"Index runs: {idx.get('runs')} updated {idx.get('updated_at')}")
 
 
 if __name__ == "__main__":
