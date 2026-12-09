@@ -162,8 +162,25 @@ def build_for_day(d: date) -> dict:
                         }
                     # per-runner course hist for this race course
                     rate_c, w_c, n_c = rate_n(tc, tname, course)
+                    rate_jt, w_jt, n_jt = rate_n(jtr, jname, tname)
                     e2 = dict(entry)
                     e2["trainer_course_hist"] = {"wins": w_c, "n": n_c, "rate": rate_c} if n_c else None
+                    e2["jockey_trainer_hist"] = {
+                        "jockey": jname, "wins": w_jt, "n": n_jt, "rate": rate_jt
+                    } if n_jt else None
+                    # Flags for the UI: course form + good jockey match
+                    flags = []
+                    if n_c >= 5 and w_c >= 2 and rate_c >= 0.15:
+                        flags.append("course_trainer")
+                    if n_c >= 3 and w_c >= 1 and rate_c >= 0.20:
+                        flags.append("course_sharp")
+                    if n_jt >= 5 and w_jt >= 2 and rate_jt >= 0.15:
+                        flags.append("good_combo")
+                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.22:
+                        flags.append("hot_combo")
+                    if "course_trainer" in flags and ("good_combo" in flags or "hot_combo" in flags):
+                        flags.append("dream_team")  # good yard at course + solid jockey pairing
+                    e2["flags"] = flags
                     trainers[key]["runners_today"].append(e2)
                     trainers[key]["n_today"] = len(trainers[key]["runners_today"])
                     # refresh today_course if better sample
@@ -203,32 +220,57 @@ def build_for_day(d: date) -> dict:
                             "hist_combo_runs": sum(p["n"] for p in partners),
                         }
                     e3 = dict(entry)
-                    # horse course hist (jockey angle: horse has course form)
                     rate_h, w_h, n_h = rate_n(hcourse, hname, course)
                     e3["horse_course_hist"] = {"wins": w_h, "n": n_h, "rate": rate_h} if n_h else None
-                    # jockey-trainer combo for this ride
                     rate_jt, w_jt, n_jt = rate_n(jtr, jname, tname)
                     e3["jockey_trainer_hist"] = {
                         "trainer": tname, "wins": w_jt, "n": n_jt, "rate": rate_jt
                     } if n_jt else None
+                    # Trainer's record at this course (so jockey tab shows yard course form too)
+                    rate_tc, w_tc, n_tc = rate_n(tc, tname, course)
+                    e3["trainer_course_hist"] = {
+                        "trainer": tname, "wins": w_tc, "n": n_tc, "rate": rate_tc
+                    } if n_tc else None
+                    flags = []
+                    if n_tc >= 5 and w_tc >= 2 and rate_tc >= 0.15:
+                        flags.append("course_trainer")
+                    if n_tc >= 3 and w_tc >= 1 and rate_tc >= 0.20:
+                        flags.append("course_sharp")
+                    if n_jt >= 5 and w_jt >= 2 and rate_jt >= 0.15:
+                        flags.append("good_combo")
+                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.22:
+                        flags.append("hot_combo")
+                    if n_h >= 3 and w_h >= 1:
+                        flags.append("horse_course")
+                    if "course_trainer" in flags and ("good_combo" in flags or "hot_combo" in flags):
+                        flags.append("dream_team")
+                    e3["flags"] = flags
                     jockeys[key]["rides_today"].append(e3)
                     jockeys[key]["n_today"] = len(jockeys[key]["rides_today"])
 
     # Sort trainers: highlight those with hist wins + busy today
     tlist = list(trainers.values())
     for t in tlist:
+        dream = sum(1 for r in t.get("runners_today") or [] if "dream_team" in (r.get("flags") or []))
+        course_flags = sum(1 for r in t.get("runners_today") or [] if "course_trainer" in (r.get("flags") or []) or "course_sharp" in (r.get("flags") or []))
+        t["dream_team_count"] = dream
+        t["course_flag_count"] = course_flags
         t["score"] = (
             t["n_today"] * 2
             + t["hist_wins"] * 3
             + (10 if t.get("highlight_courses") else 0)
             + int(t["hist_rate"] * 20)
+            + dream * 12
+            + course_flags * 4
         )
         t["runners_today"].sort(key=lambda x: (x.get("time") or "", x.get("course") or ""))
     tlist.sort(key=lambda x: (-x["score"], -x["n_today"], -x["hist_wins"]))
 
     jlist = list(jockeys.values())
     for j in jlist:
-        j["score"] = j["n_today"] * 2 + j.get("hist_combo_wins", 0) * 2
+        dream = sum(1 for r in j.get("rides_today") or [] if "dream_team" in (r.get("flags") or []))
+        j["dream_team_count"] = dream
+        j["score"] = j["n_today"] * 2 + j.get("hist_combo_wins", 0) * 2 + dream * 12
         j["rides_today"].sort(key=lambda x: (x.get("time") or "", x.get("course") or ""))
     jlist.sort(key=lambda x: (-x["score"], -x["n_today"]))
 

@@ -1109,62 +1109,106 @@ function pct(rate) {
   return (Number(rate) * 100).toFixed(0) + "%";
 }
 
+
+function flagBadges(flags) {
+  flags = flags || [];
+  const map = {
+    dream_team: ["DREAM TEAM", "#14532d", "#86efac", "Strong trainer course form + solid jockey-yard combo"],
+    course_trainer: ["COURSE YARD", "#1e3a5f", "#7dd3fc", "Trainer has a solid record at this course in our history"],
+    course_sharp: ["COURSE EDGE", "#1e3a5f", "#93c5fd", "Trainer strike rate at this course looks sharp"],
+    good_combo: ["GOOD COMBO", "#3b0764", "#d8b4fe", "Jockey-trainer pairing has wins in our store"],
+    hot_combo: ["HOT COMBO", "#3b0764", "#e9d5ff", "Strong jockey-trainer win rate together"],
+    horse_course: ["HORSE@COURSE", "#422006", "#fcd34d", "Horse has form at this course in our history"],
+  };
+  return flags.filter(f => map[f]).map(f => {
+    const x = map[f];
+    return '<span title="' + x[3] + '" style="display:inline-block;background:' + x[1] + ';color:' + x[2] +
+      ';border-radius:6px;padding:0.12rem 0.4rem;margin:0.12rem 0.2rem 0 0;font-size:0.7rem;font-weight:700">' +
+      x[0] + "</span>";
+  }).join("");
+}
+
+function histLine(label, h) {
+  if (!h || !h.n) return "";
+  return label + " " + (h.wins || 0) + "/" + h.n + " (" + pct(h.rate) + ")";
+}
+
+
 function renderTrainerCard(t) {
-  const highs = (t.highlight_courses || []).slice(0, 4).map(c =>
+  const highs = (t.highlight_courses || []).slice(0, 5).map(c =>
     '<span style="display:inline-block;background:#14532d;color:#86efac;border-radius:6px;padding:0.15rem 0.4rem;margin:0.15rem 0.2rem 0 0;font-size:0.75rem">' +
     (c.course || "") + " " + c.wins + "/" + c.n + " (" + pct(c.rate) + ")</span>"
   ).join("");
   const runners = (t.runners_today || []).map(r => {
     const th = r.trainer_course_hist;
-    const hbit = th && th.n ? (' · yard here ' + th.wins + "/" + th.n) : "";
-    return '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem;padding:0.35rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
+    const jt = r.jockey_trainer_hist;
+    const bits = [];
+    if (th && th.n) bits.push(histLine("yard@course", th));
+    if (jt && jt.n) bits.push(histLine("jockey combo", jt));
+    const badges = flagBadges(r.flags);
+    return '<div style="padding:0.45rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
+      '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem">' +
       '<span style="color:#94a3b8">' + (r.time || "") + "</span>" +
       '<span><strong style="color:#e2e8f0">' + (r.horse || "") + "</strong> · " + (r.course || "") +
-      (r.distance ? " · " + r.distance : "") + hbit +
-      (r.jockey ? '<div style="color:#64748b;font-size:0.75rem">' + r.jockey + "</div>" : "") +
+      (r.distance ? " · " + r.distance : "") +
+      (r.jockey ? '<div style="color:#cbd5e1;font-size:0.78rem;margin-top:0.15rem">Jockey: <b>' + r.jockey + "</b>" +
+        (badges ? " " + badges : "") + "</div>" : (badges ? '<div style="margin-top:0.15rem">' + badges + "</div>" : "")) +
+      (bits.length ? '<div style="color:#64748b;font-size:0.75rem;margin-top:0.1rem">' + bits.join(" · ") + "</div>" : "") +
       "</span>" +
-      '<span style="color:#fbbf24">' + (r.odds != null ? Number(r.odds).toFixed(2) : "—") + "</span></div>";
+      '<span style="color:#fbbf24">' + (r.odds != null ? Number(r.odds).toFixed(2) : "—") + "</span></div></div>";
   }).join("");
+  const topNote = (t.dream_team_count ? (' · <span style="color:#86efac">' + t.dream_team_count + " dream-team rides</span>") : "") +
+    (t.course_flag_count ? (' · <span style="color:#7dd3fc">' + t.course_flag_count + " course angles</span>") : "");
   return '<div class="card" style="margin-bottom:0.85rem">' +
     '<h3 style="margin:0 0 0.35rem;color:#f8fafc">' + (t.name || "") +
     ' <span style="color:#94a3b8;font-size:0.8rem;font-weight:400">(' + (t.n_today || 0) + " today)</span></h3>" +
     '<div style="color:#94a3b8;font-size:0.8rem;margin-bottom:0.4rem">Our history: ' +
-    (t.hist_wins || 0) + " wins from " + (t.hist_runs || 0) + " runs (" + pct(t.hist_rate) + ")" +
+    (t.hist_wins || 0) + " wins from " + (t.hist_runs || 0) + " runs (" + pct(t.hist_rate) + ")" + topNote +
     (t.codes && t.codes[0] ? " · best code " + t.codes[0].code + " " + t.codes[0].wins + "/" + t.codes[0].n : "") +
     "</div>" +
-    (highs ? '<div style="margin:0.25rem 0 0.5rem"><span style="color:#86efac;font-size:0.75rem">Course highlights: </span>' + highs + "</div>" : "") +
+    (highs ? '<div style="margin:0.25rem 0 0.5rem"><span style="color:#86efac;font-size:0.75rem">Best courses in our store: </span>' + highs + "</div>" : "") +
     '<div style="color:#e2e8f0;font-weight:600;font-size:0.8rem;margin:0.4rem 0 0.2rem">Runners today</div>' +
     (runners || '<p style="color:#64748b">No runners listed.</p>') +
     "</div>";
 }
 
+
 function renderJockeyCard(j) {
-  const combos = (j.top_trainer_combos || []).slice(0, 4).map(c =>
+  const combos = (j.top_trainer_combos || []).slice(0, 5).map(c =>
     '<span style="display:inline-block;background:#1e3a5f;color:#7dd3fc;border-radius:6px;padding:0.15rem 0.4rem;margin:0.15rem 0.2rem 0 0;font-size:0.75rem">' +
-    (c.trainer || "") + " " + c.wins + "/" + c.n + "</span>"
+    (c.trainer || "") + " " + c.wins + "/" + c.n + " (" + pct(c.rate) + ")</span>"
   ).join("");
   const rides = (j.rides_today || []).map(r => {
     const hc = r.horse_course_hist;
     const jt = r.jockey_trainer_hist;
-    let extra = [];
-    if (hc && hc.n) extra.push("horse@course " + hc.wins + "/" + hc.n);
-    if (jt && jt.n) extra.push("combo " + jt.wins + "/" + jt.n);
-    return '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem;padding:0.35rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
+    const tc = r.trainer_course_hist;
+    const bits = [];
+    if (tc && tc.n) bits.push(histLine("yard@course", tc));
+    if (jt && jt.n) bits.push(histLine("combo", jt));
+    if (hc && hc.n) bits.push(histLine("horse@course", hc));
+    const badges = flagBadges(r.flags);
+    return '<div style="padding:0.45rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
+      '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem">' +
       '<span style="color:#94a3b8">' + (r.time || "") + "</span>" +
       '<span><strong style="color:#e2e8f0">' + (r.horse || "") + "</strong> · " + (r.course || "") +
       (r.distance ? " · " + r.distance : "") +
-      (r.trainer ? '<div style="color:#64748b;font-size:0.75rem">' + r.trainer + (extra.length ? " · " + extra.join(" · ") : "") + "</div>" : "") +
+      (r.trainer ? '<div style="color:#cbd5e1;font-size:0.78rem;margin-top:0.15rem">Trainer: <b>' + r.trainer + "</b>" +
+        (badges ? " " + badges : "") + "</div>" : (badges ? '<div style="margin-top:0.15rem">' + badges + "</div>" : "")) +
+      (bits.length ? '<div style="color:#64748b;font-size:0.75rem;margin-top:0.1rem">' + bits.join(" · ") + "</div>" : "") +
       "</span>" +
-      '<span style="color:#fbbf24">' + (r.odds != null ? Number(r.odds).toFixed(2) : "—") + "</span></div>";
+      '<span style="color:#fbbf24">' + (r.odds != null ? Number(r.odds).toFixed(2) : "—") + "</span></div></div>";
   }).join("");
+  const topNote = j.dream_team_count ? ('<div style="color:#86efac;font-size:0.8rem;margin-bottom:0.35rem">' + j.dream_team_count + " dream-team rides today</div>") : "";
   return '<div class="card" style="margin-bottom:0.85rem">' +
     '<h3 style="margin:0 0 0.35rem;color:#f8fafc">' + (j.name || "") +
     ' <span style="color:#94a3b8;font-size:0.8rem;font-weight:400">(' + (j.n_today || 0) + " rides)</span></h3>" +
-    (combos ? '<div style="margin:0.25rem 0 0.5rem"><span style="color:#7dd3fc;font-size:0.75rem">Known trainer combos: </span>' + combos + "</div>" : "") +
+    topNote +
+    (combos ? '<div style="margin:0.25rem 0 0.5rem"><span style="color:#7dd3fc;font-size:0.75rem">Best trainer combos in our store: </span>' + combos + "</div>" : "") +
     '<div style="color:#e2e8f0;font-weight:600;font-size:0.8rem;margin:0.4rem 0 0.2rem">Rides today</div>' +
     (rides || '<p style="color:#64748b">No rides listed.</p>') +
     "</div>";
 }
+
 
 async function renderConnections(kind) {
   const data = await loadConnections();
@@ -1176,7 +1220,7 @@ async function renderConnections(kind) {
   let html = '<div class="section-title">' + title + "</div>";
   html += '<p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 1rem">' +
     (data.note || "From today's card + our stored results history.") +
-    " · History runs: " + (data.history_runs || 0) + "</p>";
+    " · History runs: " + (data.history_runs || 0) + ". Badges: COURSE YARD / DREAM TEAM = strong course trainer + good jockey pairing.</p>";
   if (!list.length) {
     html += '<p style="color:#94a3b8;text-align:center">No ' + kind + " found on today's card.</p>";
     return html;

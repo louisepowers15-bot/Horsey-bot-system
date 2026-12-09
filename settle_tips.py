@@ -159,15 +159,9 @@ def settle_tip(tip, pos, field_size, race_name: str = "", enhanced: bool = True)
 
     terms = place_terms(field_size or 0, race_name=race_name, enhanced=enhanced)
     if not terms:
-        won = pos == 1
-        ret = odds if won else 0.0
-        return {
-            "outcome": "win" if won else "lose",
-            "stake": stake,
-            "return": ret,
-            "pnl": ret - stake,
-            "position": pos if pos < 99 else None,
-        }
+        # Still an EW tip — never silently convert to win-only (that was marking
+        # 2nd/3rd as full losses when field_size was wrong/missing).
+        terms = (0.25, 3)  # conservative 1/4 odds, 3 places
 
     frac, places = terms
     # User bets E/W as £1 win + £1 place (1 x 2), not a £1 total split in half
@@ -232,7 +226,17 @@ def settle_one_day(d: date) -> dict | None:
     for race in tips.get("races") or []:
         course = race.get("course") or ""
         time = race.get("time") or ""
-        field = field_by_ct.get((course.lower(), time)) or 8
+        # Field size: prefer the original tips card (real number of runners).
+        # Results scrape often only has top-3 finishers — that must NOT set EW terms.
+        tip_field = race.get("field_size") or len(race.get("runners") or []) or 0
+        res_field = field_by_ct.get((course.lower(), time)) or 0
+        if tip_field and tip_field >= 5:
+            field = int(tip_field)
+        elif res_field and res_field >= 5:
+            field = int(res_field)
+        else:
+            field = max(int(tip_field or 0), int(res_field or 0), 12)
+
         stips = []
         for tip in race.get("tips") or []:
             h = norm(tip.get("horse"))
