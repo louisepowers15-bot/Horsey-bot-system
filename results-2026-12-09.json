@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "source": "sportinglife",
-  "scraped_at": "2026-12-09T14:53:18.017670Z",
+  "scraped_at": "2026-12-09T19:26:19.175074Z",
   "meetings": [
     {
       "course": "Leicester",
@@ -85,6 +85,50 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 21.0
+            }
+          ]
+        },
+        {
+          "time": "14:45",
+          "name": "Weatherbys Racing Bank Mares' Handicap Hurdle",
+          "course": "Leicester",
+          "distance": "1m 7f 113y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Polkaface",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Lady Boujee",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Weatherbys Stallion Book Open NH Flat Race (GBB Race)",
+          "course": "Leicester",
+          "distance": "1m 7f 113y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Cesar D'inor",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Mon Missel",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.1
             }
           ]
         }
@@ -254,6 +298,34 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "15:06",
+          "name": "See You All In March 2027 Handicap Hurdle (Div 2)",
+          "course": "Hexham",
+          "distance": "2m 7f 63y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lewa House",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Je Mr Dawson",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Better Be Definite",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
         }
       ]
     },
@@ -419,6 +491,464 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 2.88
+            }
+          ]
+        },
+        {
+          "time": "14:54",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Lingfield",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hucklesbrook",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Seven Questions",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Intervention",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "15:24",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Caledonian",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Sir Edward Lear",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Metallo",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Kempton",
+      "races": [
+        {
+          "time": "16:30",
+          "name": "Try Unibet's New Smartview Racecards Apprentice Handicap",
+          "course": "Kempton",
+          "distance": "1m 3f 219y",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Champion Lawman",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Tortured Soul",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Boogie Inthejungle",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Unibet's New VAR Goal Guarantee British EBF Maiden Stakes (GBB/GBBPlus Race)",
+          "course": "Kempton",
+          "distance": "1m 2f 219y",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Political Resident",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Manitoba",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Killhope Law",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "Bet 20 Get 20 With Unibet Handicap",
+          "course": "Kempton",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Haltonwood",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Whiteley Way",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Double Time",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 1)",
+          "course": "Kempton",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bundle Of Fun",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Quorum",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Dancing Gold",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+          "course": "Kempton",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Natural Storm",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Sea Fortress",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Rough Guess",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "Unibet Hyde Stakes (Listed)",
+          "course": "Kempton",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Lost King",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Time To Turn",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.73
+            },
+            {
+              "name": "Ebt's Guard",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "races": [
+        {
+          "time": "15:00",
+          "name": "Christmas Party Nights At Dundalk Stadium Claiming Race",
+          "course": "Dundalk",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Jolly Jack Tar",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Palmezzano",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Tyson Fury",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "15:35",
+          "name": "Happy Christmas From All At Dundalk Stadium Handicap (0-60) (Div 1)",
+          "course": "Dundalk",
+          "distance": "1m 2f 150y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Syosset",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "John La Bear",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Captain Ciano",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
+        },
+        {
+          "time": "16:10",
+          "name": "Happy Christmas From All At Dundalk Stadium Handicap (0-60) (Div 2)",
+          "course": "Dundalk",
+          "distance": "1m 2f 150y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hoover Dam",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "Tempted Angel",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Captain Hanley",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "name": "Dundalk Stadium Gift Vouchers Available Online Fillies Maiden",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Miss Cashman Hooke",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Big City Girl",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 126.0
+            },
+            {
+              "name": "Lavolta",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "17:15",
+          "name": "DundalkStadium.com Fillies Maiden",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Subtle Shade",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Stooked",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.12
+            },
+            {
+              "name": "My Shayla",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "17:45",
+          "name": "Irishinjuredjockeys.com Nursery Handicap",
+          "course": "Dundalk",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sonny Hayes",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Mickian Thomas",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Proper Naughty",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "18:15",
+          "name": "Irish Stallion Farms EBF Maiden",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "My Mate Kennedy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Farmerspolish",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Homesick",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "name": "Book Online At DundalkStadium.com Handicap (0-60)",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Pallatine Hills",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Hooves Your Daddy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Liamo",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
