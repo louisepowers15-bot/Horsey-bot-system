@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T19:26:19.618513+00:00",
-  "runs": 5733,
+  "updated_at": "2026-12-09T19:57:54.489909+00:00",
+  "runs": 5747,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -199,8 +199,8 @@
     },
     "aking|kempton": {
       "wins": 1,
-      "n": 6,
-      "rate": 0.14
+      "n": 7,
+      "rate": 0.1307
     },
     "misseclavelle|kempton": {
       "wins": 0,
@@ -2599,8 +2599,8 @@
     },
     "ambalding|kempton": {
       "wins": 3,
-      "n": 18,
-      "rate": 0.1523
+      "n": 19,
+      "rate": 0.1467
     },
     "rvarian|kempton": {
       "wins": 0,
@@ -3083,9 +3083,9 @@
       "rate": 0.1067
     },
     "cjohnston|kempton": {
-      "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "wins": 2,
+      "n": 6,
+      "rate": 0.2114
     },
     "adamkirby|kempton": {
       "wins": 0,
@@ -15422,9 +15422,9 @@
       "rate": 0.132
     },
     "cjohnston|AW": {
-      "wins": 2,
-      "n": 21,
-      "rate": 0.1021
+      "wins": 3,
+      "n": 22,
+      "rate": 0.132
     },
     "rstephens|AW": {
       "wins": 0,
@@ -15513,8 +15513,8 @@
     },
     "aking|AW": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "jrfanshawe|AW": {
       "wins": 0,
@@ -15538,8 +15538,8 @@
     },
     "ambalding|AW": {
       "wins": 8,
-      "n": 38,
-      "rate": 0.1948
+      "n": 39,
+      "rate": 0.1906
     },
     "jscott|AW": {
       "wins": 0,
@@ -22435,8 +22435,8 @@
     },
     "oisinmurphy|ambalding": {
       "wins": 2,
-      "n": 8,
-      "rate": 0.185
+      "n": 9,
+      "rate": 0.1741
     },
     "nonrunner|rvarian": {
       "wins": 0,
@@ -31554,6 +31554,16 @@
       "rate": 0.1067
     },
     "jimmydalton|brendanwalsh": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "danielmuscutt|cjohnston": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "degan|aking": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -55659,6 +55669,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "alignthestars|kempton": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "levellook|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "believitanducan|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -78558,6 +78583,21 @@
       "rate": 0.2178
     },
     "hoovesyourdaddy|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "alignthestars|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "levellook|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "believitanducan|AW": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -114185,6 +114225,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "alignthestars|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "levellook|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "believitanducan|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_distance": {
@@ -137332,6 +137387,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "alignthestars|middle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "levellook|middle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "believitanducan|middle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -160231,6 +160301,21 @@
       "rate": 0.3829
     },
     "hoovesyourdaddy|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "alignthestars|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "levellook|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "believitanducan|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829

@@ -1,12 +1,12 @@
 {
   "date": "2026-12-09",
-  "settled_at": "2026-12-09T19:26:19.217765Z",
+  "settled_at": "2026-12-09T19:57:53.921031Z",
   "summary": {
     "date": "2026-12-09",
     "tips": 16,
-    "settled": 12,
-    "unknown": 4,
-    "pnl": 17.5
+    "settled": 14,
+    "unknown": 2,
+    "pnl": 17.375
   },
   "races": [
     {
@@ -428,10 +428,10 @@
           "class_move": "up",
           "reason": "Zachary Hickes fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 113214 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Kempton over 1m 7f 218y (Standard / Slow) on 2026-11-18. Course evidence at Kempton: 1st over 1m 7f 218y on 2026-11-18 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 1m 5f 219y at Wolverhampton (2026-10-13); 1st over 1m 3f 104y at Yarmouth (2026-08-14). Today's race: Kempton, 1m 3f 219y, going Standard to slow, Class 2, field of 14. This is a step up in grade (Class 2 today versus recent Class 4 form), so improvement is required rather than assumed. Also on the card: official rating 85; carries 8-8. Connections: trained by R Varian (2 on the card today); S D Bowen rides and has 3 booked today. Jockey\u2013trainer combo 33% together from 7 runs we have logged. The market is led by Guildmaster around 2.88 (form 247873); Zachary Hickes is available at about 6.00, which is the price this case is built on. Worth a win bet at around 6.00 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Kempton",
           "time": "19:30",
@@ -447,11 +447,15 @@
           "class_move": "up",
           "reason": "Believitanducan is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 231113 \u2014 finished second last time; has 3 recent wins in the figures. At Kempton: 3rd over 1m 7f 218y (2026-08-10) \u2014 that course form is a real reason to expect another place. Trainer A King is 14% at Kempton from 6 runs in our results store \u2014 a positive yard signal here. Ridden by D Egan. A King is 14% (n=6) at Kempton in our results store. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kempton, 1m 3f 219y, Standard to slow; field 14. Each-way only at this price (confidence 62%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "place",
+          "stake": 2.0,
+          "return": 2.875,
+          "pnl": 0.875,
+          "position": 2,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Kempton",
           "time": "19:30",
           "race": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race) (Class 2)"

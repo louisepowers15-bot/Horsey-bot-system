@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "source": "sportinglife",
-  "scraped_at": "2026-12-09T19:26:19.175074Z",
+  "scraped_at": "2026-12-09T19:57:53.869608Z",
   "meetings": [
     {
       "course": "Leicester",
@@ -720,6 +720,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "Unibet London Stayers' Series (Final) Handicap (GBBPlus Race)",
+          "course": "Kempton",
+          "distance": "1m 7f 218y",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Align The Stars",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Believitanducan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Level Look",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
