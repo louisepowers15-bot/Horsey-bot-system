@@ -31,7 +31,7 @@ HIST = ROOT / "history"
 ARCHIVE = HIST / "archive"
 RUNS = HIST / "runs.jsonl"
 INDEX = HIST / "stats_index.json"
-KEEP_DAYS = 3  # keep this many days of day-files in repo root
+KEEP_DAYS = 14  # keep this many days of day-files in repo root
 
 
 def parse_date(arg: str) -> date:
@@ -417,13 +417,13 @@ def horse_history_bits(index: dict, horse: str, course: str, surface: str, code:
 
 def archive_old_day_files(keep_days: int = KEEP_DAYS) -> int:
     """
-    Move racecards/tips/results/settled older than keep_days into history/archive/.
+    Move racecards/tips/results/settled/connections older than keep_days into history/archive/.
     Leaves recent files in repo root for the website + debugging.
     """
     ARCHIVE.mkdir(parents=True, exist_ok=True)
     cutoff = date.today() - timedelta(days=keep_days)
     moved = 0
-    patterns = ["racecards-*.json", "tips-*.json", "results-*.json", "settled-*.json"]
+    patterns = ["racecards-*.json", "tips-*.json", "results-*.json", "settled-*.json", "connections-*.json"]
     for pat in patterns:
         for path in ROOT.glob(pat):
             # parse date from filename
