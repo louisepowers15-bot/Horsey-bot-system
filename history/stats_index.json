@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T19:57:54.489909+00:00",
-  "runs": 5747,
+  "updated_at": "2026-12-10T06:00:41.988627+00:00",
+  "runs": 5773,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -2624,8 +2624,8 @@
     },
     "scwilliams|kempton": {
       "wins": 0,
-      "n": 4,
-      "rate": 0.08
+      "n": 5,
+      "rate": 0.0738
     },
     "wjhaggas|kempton": {
       "wins": 2,
@@ -3044,8 +3044,8 @@
     },
     "jparr|kempton": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "jrjenkins|kempton": {
       "wins": 0,
@@ -3133,9 +3133,9 @@
       "rate": 0.0686
     },
     "wmuircgrassick|kempton": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "mdiusher|kempton": {
       "wins": 0,
@@ -6203,9 +6203,9 @@
       "rate": 0.096
     },
     "mmurphy|kempton": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "prchamings|kempton": {
       "wins": 1,
@@ -10993,6 +10993,16 @@
       "rate": 0.2178
     },
     "jpfahey|dundalk": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "jryan|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "jinsole|kempton": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -15798,8 +15808,8 @@
     },
     "scwilliams|AW": {
       "wins": 1,
-      "n": 12,
-      "rate": 0.098
+      "n": 13,
+      "rate": 0.0933
     },
     "tlacey|AW": {
       "wins": 0,
@@ -16212,9 +16222,9 @@
       "rate": 0.1067
     },
     "wmuircgrassick|AW": {
-      "wins": 0,
-      "n": 9,
-      "rate": 0.0565
+      "wins": 1,
+      "n": 10,
+      "rate": 0.1089
     },
     "gharris|AW": {
       "wins": 1,
@@ -16933,8 +16943,8 @@
     },
     "jparr|AW": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "martindunne|AW": {
       "wins": 2,
@@ -17457,9 +17467,9 @@
       "rate": 0.096
     },
     "mmurphy|AW": {
-      "wins": 0,
-      "n": 6,
-      "rate": 0.0686
+      "wins": 1,
+      "n": 7,
+      "rate": 0.1307
     },
     "andibrown|AW": {
       "wins": 0,
@@ -18358,8 +18368,8 @@
     },
     "jryan|AW": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "adriannicholls|AW": {
       "wins": 1,
@@ -19063,8 +19073,8 @@
     },
     "jinsole|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "pmorris|turf": {
       "wins": 1,
@@ -23149,9 +23159,9 @@
       "rate": 0.1067
     },
     "lewisedmunds|wmuircgrassick": {
-      "wins": 0,
-      "n": 4,
-      "rate": 0.08
+      "wins": 1,
+      "n": 5,
+      "rate": 0.1508
     },
     "ncallan|mdiusher": {
       "wins": 0,
@@ -23210,8 +23220,8 @@
     },
     "smlevey|scwilliams": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "williamcox|jsbest": {
       "wins": 0,
@@ -31567,6 +31577,26 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "sdbowen|jryan": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "hcrouch|jinsole": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "danielmuscutt|jparr": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "lukecatton|mmurphy": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -55684,6 +55714,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "brazenidol|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "thecoffeepoddotco|kempton": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "lieutenantkije|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "midnightsdream|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "hintofthejungle|kempton": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "middletonview|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -63783,9 +63843,9 @@
       "rate": 0.1067
     },
     "hintofthejungle|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "elfox|AW": {
       "wins": 1,
@@ -69364,8 +69424,8 @@
     },
     "midnightsdream|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "havanahalo|AW": {
       "wins": 0,
@@ -78598,6 +78658,26 @@
       "rate": 0.1067
     },
     "believitanducan|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "brazenidol|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "thecoffeepoddotco|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "lieutenantkije|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "middletonview|AW": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -99197,9 +99277,9 @@
       "rate": 0.1067
     },
     "hintofthejungle|aw": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "elfox|aw": {
       "wins": 1,
@@ -104823,8 +104903,8 @@
     },
     "midnightsdream|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "havanahalo|aw": {
       "wins": 0,
@@ -114240,6 +114320,26 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "brazenidol|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "thecoffeepoddotco|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "lieutenantkije|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "middletonview|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_distance": {
@@ -122364,9 +122464,9 @@
       "rate": 0.1067
     },
     "hintofthejungle|sprint": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "elfox|sprint": {
       "wins": 1,
@@ -127965,8 +128065,8 @@
     },
     "midnightsdream|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "havanahalo|sprint": {
       "wins": 0,
@@ -137402,6 +137502,26 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "brazenidol|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "thecoffeepoddotco|sprint": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "lieutenantkije|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "middletonview|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -145501,9 +145621,9 @@
       "rate": 0.24
     },
     "hintofthejungle|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829
+      "places": 2,
+      "n": 2,
+      "rate": 0.46
     },
     "elfox|AW": {
       "places": 1,
@@ -151081,9 +151201,9 @@
       "rate": 0.24
     },
     "midnightsdream|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24
+      "places": 1,
+      "n": 2,
+      "rate": 0.335
     },
     "havanahalo|AW": {
       "places": 0,
@@ -160316,6 +160436,26 @@
       "rate": 0.3829
     },
     "believitanducan|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "brazenidol|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "thecoffeepoddotco|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "lieutenantkije|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "middletonview|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829
