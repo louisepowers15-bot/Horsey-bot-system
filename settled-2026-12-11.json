@@ -1,12 +1,12 @@
 {
   "date": "2026-12-11",
-  "settled_at": "2026-12-11T19:46:48.892253Z",
+  "settled_at": "2026-12-11T23:14:24.409691Z",
   "summary": {
     "date": "2026-12-11",
     "tips": 31,
-    "settled": 29,
-    "unknown": 2,
-    "pnl": -10.25
+    "settled": 31,
+    "unknown": 0,
+    "pnl": -13.25
   },
   "races": [
     {
@@ -776,10 +776,10 @@
           "class_move": "similar",
           "reason": "Girls Allowed fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 311092 \u2014 finished third last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 3rd at Wolverhampton over 7f 36y (Standard) on 2026-11-23. Similar-trip evidence: 3rd over 7f 36y at Wolverhampton (2026-11-23); 1st over 1m at Kempton (2026-10-28). Today's race: Southwell, 7f 14y, going Standard, Class 6, field of 13. Also on the card: official rating 62; carries 9-6; about 3lb lower than a comparable winning weight on the card. Connections: trained by J & S Birkett; Dylan Hogan rides and has 2 booked today. Jockey\u2013trainer combo 8% together from 4 runs we have logged. The market is led by Newsreader around 2.88 (form 625546); Girls Allowed is available at about 7.50, which is the price this case is built on. Worth a win bet at around 7.50 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Southwell",
           "time": "20:30",
@@ -881,11 +881,15 @@
           "class_move": "",
           "reason": "Dancing Steve is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 752601 \u2014 has a win in the recent figures. At Dundalk: 2nd over 1m 4f (2026-10-28) \u2014 that course form is a real reason to expect another place. At a similar trip: 2nd over 1m 4f at Dundalk (2026-10-28); 1st over 1m 4f 194y at Down Royal (2026-09-04). Trainer A McGuinness is 15% at Dundalk from 26 runs in our results store \u2014 a positive yard signal here. Ridden by Adam Caffrey. A McGuinness is 15% (n=26) at Dundalk in our results store. Jockey\u2013trainer combo 17% together from 9 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Dundalk, 1m 4f, Standard; field 17. Each-way only at this price (confidence 60%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Dundalk",
           "time": "20:15",
           "race": "Happy Christmas From All At Dundalk Stadium Handicap"

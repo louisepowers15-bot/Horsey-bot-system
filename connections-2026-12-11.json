@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T19:46:47.333391+00:00",
-  "history_runs": 6318,
+  "generated_at": "2026-12-11T23:14:23.557087+00:00",
+  "history_runs": 6403,
   "trainers": [
     {
       "name": "D Skelton",
@@ -577,24 +577,25 @@
           "trainer": "M & D Easterby",
           "trainer_course_hist": {
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_trainer_hist": {
             "jockey": "Joanna Mason",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
           "horse_course_hist": {
             "wins": 1,
-            "n": 1,
-            "rate": 1.0
+            "n": 2,
+            "rate": 0.5
           },
           "flags": [
+            "horse_course",
             "dream_team"
           ]
         },
@@ -610,14 +611,14 @@
           "trainer": "M & D Easterby",
           "trainer_course_hist": {
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_trainer_hist": {
             "jockey": "Joanna Mason",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -639,14 +640,14 @@
           "trainer": "M & D Easterby",
           "trainer_course_hist": {
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_trainer_hist": {
             "jockey": "Joanna Mason",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -663,19 +664,19 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 5.5,
           "jockey": "Joanna Mason",
           "trainer": "M & D Easterby",
           "trainer_course_hist": {
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_trainer_hist": {
             "jockey": "Joanna Mason",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -688,8 +689,8 @@
       ],
       "n_today": 4,
       "hist_wins": 3,
-      "hist_runs": 15,
-      "hist_rate": 0.2,
+      "hist_runs": 16,
+      "hist_rate": 0.1875,
       "top_courses": [
         {
           "course": "newcastle",
@@ -700,16 +701,16 @@
         {
           "course": "southwell",
           "wins": 1,
-          "n": 5,
-          "rate": 0.1508
+          "n": 6,
+          "rate": 0.14
         }
       ],
       "codes": [],
       "today_course_hist": {
         "course": "Southwell",
         "wins": 1,
-        "n": 5,
-        "rate": 0.2
+        "n": 6,
+        "rate": 0.16666666666666666
       },
       "highlight_courses": [
         {
@@ -721,7 +722,7 @@
       ],
       "dream_team_count": 4,
       "course_flag_count": 4,
-      "score": 95
+      "score": 94
     },
     {
       "name": "M Appleby",
@@ -824,7 +825,7 @@
           "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Class 5)",
           "distance": "6f 16y",
           "going": "Standard",
-          "odds": 1.62,
+          "odds": 2.0,
           "jockey": "Joanna Mason",
           "trainer": "M Appleby",
           "trainer_course_hist": {
@@ -857,7 +858,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 21.0,
+          "odds": 34.0,
           "jockey": "Jason Watson",
           "trainer": "M Appleby",
           "trainer_course_hist": {
@@ -1275,8 +1276,8 @@
           "trainer": "J P Murtagh",
           "trainer_course_hist": {
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_trainer_hist": {
             "jockey": "Rory Mulligan",
@@ -1308,8 +1309,8 @@
           "trainer": "J P Murtagh",
           "trainer_course_hist": {
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_trainer_hist": {
             "jockey": "Ben Coen",
@@ -1341,19 +1342,23 @@
           "trainer": "J P Murtagh",
           "trainer_course_hist": {
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_trainer_hist": {
             "jockey": "Patrick McGettigan",
             "wins": 0,
-            "n": 1,
+            "n": 2,
             "rate": 0.0
           },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "flags": [
             "course_yard"
           ]
@@ -1370,8 +1375,8 @@
           "trainer": "J P Murtagh",
           "trainer_course_hist": {
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_trainer_hist": {
             "jockey": "Rory Mulligan",
@@ -1399,13 +1404,13 @@
           "trainer": "J P Murtagh",
           "trainer_course_hist": {
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_trainer_hist": {
             "jockey": "Patrick McGettigan",
             "wins": 0,
-            "n": 1,
+            "n": 2,
             "rate": 0.0
           },
           "race_code": "unknown",
@@ -1423,13 +1428,13 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 17.0,
+          "odds": 29.0,
           "jockey": "Ben Coen",
           "trainer": "J P Murtagh",
           "trainer_course_hist": {
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_trainer_hist": {
             "jockey": "Ben Coen",
@@ -1448,34 +1453,34 @@
       ],
       "n_today": 6,
       "hist_wins": 3,
-      "hist_runs": 8,
-      "hist_rate": 0.375,
+      "hist_runs": 9,
+      "hist_rate": 0.3333,
       "top_courses": [
         {
           "course": "dundalk",
           "wins": 3,
-          "n": 8,
-          "rate": 0.2475
+          "n": 9,
+          "rate": 0.2329
         }
       ],
       "codes": [],
       "today_course_hist": {
         "course": "Dundalk",
         "wins": 3,
-        "n": 8,
-        "rate": 0.375
+        "n": 9,
+        "rate": 0.3333333333333333
       },
       "highlight_courses": [
         {
           "course": "dundalk",
           "wins": 3,
-          "n": 8,
-          "rate": 0.2475
+          "n": 9,
+          "rate": 0.2329
         }
       ],
       "dream_team_count": 2,
       "course_flag_count": 6,
-      "score": 86
+      "score": 85
     },
     {
       "name": "A McGuinness",
@@ -1601,7 +1606,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 8.5,
+          "odds": 11.0,
           "jockey": "Adam Caffrey",
           "trainer": "A McGuinness",
           "trainer_course_hist": {
@@ -1952,147 +1957,6 @@
       "score": 76
     },
     {
-      "name": "S Dixon",
-      "runners_today": [
-        {
-          "horse": "Crypto Quest",
-          "course": "Southwell",
-          "time": "17:00",
-          "race": "Midnite A Next Generation Betting App Handicap (Class 6)",
-          "distance": "4f 214y",
-          "going": "Standard",
-          "odds": 26.0,
-          "jockey": "K T O'Neill",
-          "trainer": "S Dixon",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 4,
-            "rate": 0.25
-          },
-          "jockey_trainer_hist": {
-            "jockey": "K T O'Neill",
-            "wins": 5,
-            "n": 28,
-            "rate": 0.17857142857142858
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "King Of York",
-          "course": "Southwell",
-          "time": "18:30",
-          "race": "All-Weather Championship Is Back Handicap (Class 6)",
-          "distance": "1m 13y",
-          "going": "Standard",
-          "odds": 23.0,
-          "jockey": "K T O'Neill",
-          "trainer": "S Dixon",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 4,
-            "rate": 0.25
-          },
-          "jockey_trainer_hist": {
-            "jockey": "K T O'Neill",
-            "wins": 5,
-            "n": 28,
-            "rate": 0.17857142857142858
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "flags": [
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "Shaw Park",
-          "course": "Southwell",
-          "time": "20:30",
-          "race": "Southwell Racecourse Handicap (Class 6)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 4.5,
-          "jockey": "K T O'Neill",
-          "trainer": "S Dixon",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 4,
-            "rate": 0.25
-          },
-          "jockey_trainer_hist": {
-            "jockey": "K T O'Neill",
-            "wins": 5,
-            "n": 28,
-            "rate": 0.17857142857142858
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "flags": [
-            "dream_team"
-          ]
-        }
-      ],
-      "n_today": 3,
-      "hist_wins": 5,
-      "hist_runs": 35,
-      "hist_rate": 0.1429,
-      "top_courses": [
-        {
-          "course": "wolverhampton",
-          "wins": 2,
-          "n": 16,
-          "rate": 0.1233
-        },
-        {
-          "course": "chelmsfordcity",
-          "wins": 1,
-          "n": 3,
-          "rate": 0.1782
-        },
-        {
-          "course": "southwell",
-          "wins": 1,
-          "n": 4,
-          "rate": 0.1633
-        },
-        {
-          "course": "newcastle",
-          "wins": 1,
-          "n": 12,
-          "rate": 0.098
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Southwell",
-        "wins": 1,
-        "n": 4,
-        "rate": 0.25
-      },
-      "highlight_courses": [],
-      "dream_team_count": 3,
-      "course_flag_count": 3,
-      "score": 71
-    },
-    {
       "name": "James Owen",
       "runners_today": [
         {
@@ -2133,9 +1997,9 @@
           "jockey": "Christian Howarth",
           "trainer": "James Owen",
           "trainer_course_hist": {
-            "wins": 2,
-            "n": 12,
-            "rate": 0.16666666666666666
+            "wins": 3,
+            "n": 13,
+            "rate": 0.23076923076923078
           },
           "jockey_trainer_hist": {
             "jockey": "Christian Howarth",
@@ -2166,9 +2030,9 @@
           "jockey": "Christian Howarth",
           "trainer": "James Owen",
           "trainer_course_hist": {
-            "wins": 2,
-            "n": 12,
-            "rate": 0.16666666666666666
+            "wins": 3,
+            "n": 13,
+            "rate": 0.23076923076923078
           },
           "jockey_trainer_hist": {
             "jockey": "Christian Howarth",
@@ -2195,41 +2059,45 @@
           "jockey": "Cieren Fallon",
           "trainer": "James Owen",
           "trainer_course_hist": {
-            "wins": 2,
-            "n": 12,
-            "rate": 0.16666666666666666
+            "wins": 3,
+            "n": 13,
+            "rate": 0.23076923076923078
           },
           "jockey_trainer_hist": {
             "jockey": "Cieren Fallon",
-            "wins": 1,
-            "n": 6,
-            "rate": 0.16666666666666666
+            "wins": 2,
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
           "flags": [
             "dream_team"
           ]
         }
       ],
       "n_today": 4,
-      "hist_wins": 8,
-      "hist_runs": 53,
-      "hist_rate": 0.1509,
+      "hist_wins": 9,
+      "hist_runs": 54,
+      "hist_rate": 0.1667,
       "top_courses": [
+        {
+          "course": "southwell",
+          "wins": 3,
+          "n": 13,
+          "rate": 0.1886
+        },
         {
           "course": "kempton",
           "wins": 2,
           "n": 8,
           "rate": 0.185
-        },
-        {
-          "course": "southwell",
-          "wins": 2,
-          "n": 12,
-          "rate": 0.148
         },
         {
           "course": "leicester",
@@ -2266,11 +2134,17 @@
       ],
       "today_course_hist": {
         "course": "Southwell",
-        "wins": 2,
-        "n": 12,
-        "rate": 0.16666666666666666
+        "wins": 3,
+        "n": 13,
+        "rate": 0.23076923076923078
       },
       "highlight_courses": [
+        {
+          "course": "southwell",
+          "wins": 3,
+          "n": 13,
+          "rate": 0.1886
+        },
         {
           "course": "kempton",
           "wins": 2,
@@ -2280,7 +2154,460 @@
       ],
       "dream_team_count": 1,
       "course_flag_count": 3,
-      "score": 69
+      "score": 72
+    },
+    {
+      "name": "S Dixon",
+      "runners_today": [
+        {
+          "horse": "Crypto Quest",
+          "course": "Southwell",
+          "time": "17:00",
+          "race": "Midnite A Next Generation Betting App Handicap (Class 6)",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "odds": 26.0,
+          "jockey": "K T O'Neill",
+          "trainer": "S Dixon",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 5,
+            "rate": 0.2
+          },
+          "jockey_trainer_hist": {
+            "jockey": "K T O'Neill",
+            "wins": 5,
+            "n": 29,
+            "rate": 0.1724137931034483
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": [
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "King Of York",
+          "course": "Southwell",
+          "time": "18:30",
+          "race": "All-Weather Championship Is Back Handicap (Class 6)",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "odds": 23.0,
+          "jockey": "K T O'Neill",
+          "trainer": "S Dixon",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 5,
+            "rate": 0.2
+          },
+          "jockey_trainer_hist": {
+            "jockey": "K T O'Neill",
+            "wins": 5,
+            "n": 29,
+            "rate": 0.1724137931034483
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "flags": [
+            "horse_course",
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "Shaw Park",
+          "course": "Southwell",
+          "time": "20:30",
+          "race": "Southwell Racecourse Handicap (Class 6)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 5.0,
+          "jockey": "K T O'Neill",
+          "trainer": "S Dixon",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 5,
+            "rate": 0.2
+          },
+          "jockey_trainer_hist": {
+            "jockey": "K T O'Neill",
+            "wins": 5,
+            "n": 29,
+            "rate": 0.1724137931034483
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": [
+            "dream_team"
+          ]
+        }
+      ],
+      "n_today": 3,
+      "hist_wins": 5,
+      "hist_runs": 36,
+      "hist_rate": 0.1389,
+      "top_courses": [
+        {
+          "course": "wolverhampton",
+          "wins": 2,
+          "n": 16,
+          "rate": 0.1233
+        },
+        {
+          "course": "chelmsfordcity",
+          "wins": 1,
+          "n": 3,
+          "rate": 0.1782
+        },
+        {
+          "course": "southwell",
+          "wins": 1,
+          "n": 5,
+          "rate": 0.1508
+        },
+        {
+          "course": "newcastle",
+          "wins": 1,
+          "n": 12,
+          "rate": 0.098
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Southwell",
+        "wins": 1,
+        "n": 5,
+        "rate": 0.2
+      },
+      "highlight_courses": [],
+      "dream_team_count": 3,
+      "course_flag_count": 3,
+      "score": 71
+    },
+    {
+      "name": "J P O'Brien",
+      "runners_today": [
+        {
+          "horse": "Thosegirlsdontplay",
+          "course": "Dundalk",
+          "time": "18:45",
+          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 6.0,
+          "jockey": "Declan McDonogh",
+          "trainer": "J P O'Brien",
+          "trainer_course_hist": {
+            "wins": 4,
+            "n": 23,
+            "rate": 0.17391304347826086
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Declan McDonogh",
+            "wins": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "flags": [
+            "horse_course",
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "Brise Fraiche",
+          "course": "Dundalk",
+          "time": "19:15",
+          "race": "Kilmardinney Inn Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 4.33,
+          "jockey": "J M Sheridan",
+          "trainer": "J P O'Brien",
+          "trainer_course_hist": {
+            "wins": 4,
+            "n": 23,
+            "rate": 0.17391304347826086
+          },
+          "jockey_trainer_hist": {
+            "jockey": "J M Sheridan",
+            "wins": 2,
+            "n": 12,
+            "rate": 0.16666666666666666
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": [
+            "dream_team"
+          ]
+        }
+      ],
+      "n_today": 2,
+      "hist_wins": 5,
+      "hist_runs": 35,
+      "hist_rate": 0.1429,
+      "top_courses": [
+        {
+          "course": "dundalk",
+          "wins": 4,
+          "n": 23,
+          "rate": 0.16
+        },
+        {
+          "course": "thurles",
+          "wins": 0,
+          "n": 5,
+          "rate": 0.0738
+        }
+      ],
+      "codes": [
+        {
+          "code": "hurdle",
+          "wins": 1,
+          "n": 10,
+          "rate": 0.1
+        }
+      ],
+      "today_course_hist": {
+        "course": "Dundalk",
+        "wins": 4,
+        "n": 23,
+        "rate": 0.17391304347826086
+      },
+      "highlight_courses": [
+        {
+          "course": "dundalk",
+          "wins": 4,
+          "n": 23,
+          "rate": 0.16
+        }
+      ],
+      "dream_team_count": 2,
+      "course_flag_count": 2,
+      "score": 63
+    },
+    {
+      "name": "A Slattery",
+      "runners_today": [
+        {
+          "horse": "Sovereign Banter",
+          "course": "Dundalk",
+          "time": "18:15",
+          "race": "Gift Vouchers Available Online Handicap (0-60)",
+          "distance": "6f",
+          "going": "Standard",
+          "odds": 9.0,
+          "jockey": "Jimmy Dalton",
+          "trainer": "A Slattery",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Jimmy Dalton",
+            "wins": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "flags": [
+            "horse_course",
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "Court Date",
+          "course": "Dundalk",
+          "time": "18:45",
+          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 26.0,
+          "jockey": "Orla Tynan",
+          "trainer": "A Slattery",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_trainer_hist": null,
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "El Rehaiby",
+          "course": "Dundalk",
+          "time": "19:15",
+          "race": "Kilmardinney Inn Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 1.57,
+          "jockey": "Ben Coen",
+          "trainer": "A Slattery",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Ben Coen",
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Exceeding",
+          "course": "Dundalk",
+          "time": "19:45",
+          "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
+          "distance": "1m",
+          "going": "Standard",
+          "odds": 51.0,
+          "jockey": "Ava Maher",
+          "trainer": "A Slattery",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_trainer_hist": null,
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Cherry Hill Girl",
+          "course": "Dundalk",
+          "time": "20:15",
+          "race": "Happy Christmas From All At Dundalk Stadium Handicap",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "odds": 15.0,
+          "jockey": "Reserve 1",
+          "trainer": "A Slattery",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Reserve 1",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": [
+            "course_yard"
+          ]
+        }
+      ],
+      "n_today": 5,
+      "hist_wins": 2,
+      "hist_runs": 16,
+      "hist_rate": 0.125,
+      "top_courses": [
+        {
+          "course": "dundalk",
+          "wins": 2,
+          "n": 11,
+          "rate": 0.1558
+        },
+        {
+          "course": "thurles",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0873
+        }
+      ],
+      "codes": [
+        {
+          "code": "chase",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0
+        }
+      ],
+      "today_course_hist": {
+        "course": "Dundalk",
+        "wins": 2,
+        "n": 11,
+        "rate": 0.18181818181818182
+      },
+      "highlight_courses": [
+        {
+          "course": "dundalk",
+          "wins": 2,
+          "n": 11,
+          "rate": 0.1558
+        }
+      ],
+      "dream_team_count": 1,
+      "course_flag_count": 5,
+      "score": 60
     },
     {
       "name": "Robson Aguiar",
@@ -2619,7 +2946,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 17.0,
+          "odds": 21.0,
           "jockey": "Nina Doherty",
           "trainer": "G Elliott",
           "trainer_course_hist": {
@@ -2706,94 +3033,6 @@
       "highlight_courses": [],
       "dream_team_count": 0,
       "course_flag_count": 0,
-      "score": 43
-    },
-    {
-      "name": "M Herrington",
-      "runners_today": [
-        {
-          "horse": "Down To The Kid",
-          "course": "Southwell",
-          "time": "19:30",
-          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 13.0,
-          "jockey": "Jason Hart",
-          "trainer": "M Herrington",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 5,
-            "rate": 0.6
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Jason Hart",
-            "wins": 2,
-            "n": 2,
-            "rate": 1.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "course_yard"
-          ]
-        },
-        {
-          "horse": "Feel The Need",
-          "course": "Southwell",
-          "time": "19:30",
-          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 11.0,
-          "jockey": "S M Levey",
-          "trainer": "M Herrington",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 5,
-            "rate": 0.6
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "course_yard"
-          ]
-        }
-      ],
-      "n_today": 2,
-      "hist_wins": 3,
-      "hist_runs": 5,
-      "hist_rate": 0.6,
-      "top_courses": [
-        {
-          "course": "southwell",
-          "wins": 3,
-          "n": 5,
-          "rate": 0.3046
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Southwell",
-        "wins": 3,
-        "n": 5,
-        "rate": 0.6
-      },
-      "highlight_courses": [
-        {
-          "course": "southwell",
-          "wins": 3,
-          "n": 5,
-          "rate": 0.3046
-        }
-      ],
-      "dream_team_count": 0,
-      "course_flag_count": 2,
       "score": 43
     },
     {
@@ -2884,6 +3123,103 @@
       "dream_team_count": 0,
       "course_flag_count": 1,
       "score": 42
+    },
+    {
+      "name": "M Herrington",
+      "runners_today": [
+        {
+          "horse": "Down To The Kid",
+          "course": "Southwell",
+          "time": "19:30",
+          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 13.0,
+          "jockey": "Jason Hart",
+          "trainer": "M Herrington",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Jason Hart",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Feel The Need",
+          "course": "Southwell",
+          "time": "19:30",
+          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 11.0,
+          "jockey": "S M Levey",
+          "trainer": "M Herrington",
+          "trainer_course_hist": {
+            "wins": 3,
+            "n": 6,
+            "rate": 0.5
+          },
+          "jockey_trainer_hist": {
+            "jockey": "S M Levey",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": [
+            "course_yard"
+          ]
+        }
+      ],
+      "n_today": 2,
+      "hist_wins": 3,
+      "hist_runs": 6,
+      "hist_rate": 0.5,
+      "top_courses": [
+        {
+          "course": "southwell",
+          "wins": 3,
+          "n": 6,
+          "rate": 0.2829
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Southwell",
+        "wins": 3,
+        "n": 6,
+        "rate": 0.5
+      },
+      "highlight_courses": [
+        {
+          "course": "southwell",
+          "wins": 3,
+          "n": 6,
+          "rate": 0.2829
+        }
+      ],
+      "dream_team_count": 0,
+      "course_flag_count": 2,
+      "score": 41
     },
     {
       "name": "N J Henderson",
@@ -3019,6 +3355,92 @@
       ],
       "dream_team_count": 0,
       "course_flag_count": 0,
+      "score": 39
+    },
+    {
+      "name": "Ollie Sangster",
+      "runners_today": [
+        {
+          "horse": "Ruby Sands",
+          "course": "Southwell",
+          "time": "19:00",
+          "race": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race) (Class 3)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 2.1,
+          "jockey": "H Crouch",
+          "trainer": "Ollie Sangster",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "jockey_trainer_hist": {
+            "jockey": "H Crouch",
+            "wins": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "flags": [
+            "dream_team"
+          ]
+        }
+      ],
+      "n_today": 1,
+      "hist_wins": 3,
+      "hist_runs": 22,
+      "hist_rate": 0.1364,
+      "top_courses": [
+        {
+          "course": "southwell",
+          "wins": 2,
+          "n": 6,
+          "rate": 0.2114
+        },
+        {
+          "course": "wolverhampton",
+          "wins": 1,
+          "n": 6,
+          "rate": 0.14
+        },
+        {
+          "course": "lingfield",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0873
+        },
+        {
+          "course": "kempton",
+          "wins": 0,
+          "n": 6,
+          "rate": 0.0686
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Southwell",
+        "wins": 2,
+        "n": 6,
+        "rate": 0.3333333333333333
+      },
+      "highlight_courses": [
+        {
+          "course": "southwell",
+          "wins": 2,
+          "n": 6,
+          "rate": 0.2114
+        }
+      ],
+      "dream_team_count": 1,
+      "course_flag_count": 1,
       "score": 39
     },
     {
@@ -3170,7 +3592,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 3.5,
+          "odds": 2.75,
           "jockey": "Darragh O'Sullivan",
           "trainer": "A W Carroll",
           "trainer_course_hist": {
@@ -4707,19 +5129,23 @@
           "trainer": "S Crisford",
           "trainer_course_hist": {
             "wins": 0,
-            "n": 4,
+            "n": 5,
             "rate": 0.0
           },
           "jockey_trainer_hist": {
             "jockey": "Harry Davies",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "flags": [
             "combo"
           ]
@@ -4727,8 +5153,8 @@
       ],
       "n_today": 1,
       "hist_wins": 5,
-      "hist_runs": 14,
-      "hist_rate": 0.3571,
+      "hist_runs": 15,
+      "hist_rate": 0.3333,
       "top_courses": [
         {
           "course": "wolverhampton",
@@ -4745,168 +5171,16 @@
         {
           "course": "southwell",
           "wins": 0,
-          "n": 4,
-          "rate": 0.08
+          "n": 5,
+          "rate": 0.0738
         }
       ],
       "codes": [],
       "today_course_hist": {
         "course": "Southwell",
         "wins": 0,
-        "n": 4,
+        "n": 5,
         "rate": 0.0
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 24
-    },
-    {
-      "name": "G P Cromwell",
-      "runners_today": [
-        {
-          "horse": "Treasured Royal",
-          "course": "Dundalk",
-          "time": "18:15",
-          "race": "Gift Vouchers Available Online Handicap (0-60)",
-          "distance": "6f",
-          "going": "Standard",
-          "odds": 6.5,
-          "jockey": "Jack Kearney",
-          "trainer": "G P Cromwell",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 7,
-            "rate": 0.14285714285714285
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Jack Kearney",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "flags": []
-        },
-        {
-          "horse": "Amorcito",
-          "course": "Dundalk",
-          "time": "18:45",
-          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 67.0,
-          "jockey": "Nathan Crosse",
-          "trainer": "G P Cromwell",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 7,
-            "rate": 0.14285714285714285
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Jade Fox",
-          "course": "Dundalk",
-          "time": "18:45",
-          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 8.0,
-          "jockey": "Reese Holohan",
-          "trainer": "G P Cromwell",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 7,
-            "rate": 0.14285714285714285
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 3,
-      "hist_wins": 5,
-      "hist_runs": 50,
-      "hist_rate": 0.1,
-      "top_courses": [
-        {
-          "course": "tramore",
-          "wins": 1,
-          "n": 4,
-          "rate": 0.1633
-        },
-        {
-          "course": "thurles",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "course": "cork",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "course": "dundalk",
-          "wins": 1,
-          "n": 7,
-          "rate": 0.1307
-        },
-        {
-          "course": "fairyhouse",
-          "wins": 1,
-          "n": 17,
-          "rate": 0.0784
-        },
-        {
-          "course": "clonmel",
-          "wins": 0,
-          "n": 4,
-          "rate": 0.08
-        },
-        {
-          "course": "navan",
-          "wins": 0,
-          "n": 6,
-          "rate": 0.0686
-        }
-      ],
-      "codes": [
-        {
-          "code": "hurdle",
-          "wins": 3,
-          "n": 31,
-          "rate": 0.0967741935483871
-        },
-        {
-          "code": "chase",
-          "wins": 0,
-          "n": 11,
-          "rate": 0.0
-        }
-      ],
-      "today_course_hist": {
-        "course": "Dundalk",
-        "wins": 1,
-        "n": 7,
-        "rate": 0.14285714285714285
       },
       "highlight_courses": [],
       "dream_team_count": 0,
@@ -4923,7 +5197,7 @@
           "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Class 5)",
           "distance": "6f 16y",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 3.25,
           "jockey": "Conor Whiteley",
           "trainer": "D O'Meara",
           "trainer_course_hist": {
@@ -5148,6 +5422,167 @@
       "score": 22
     },
     {
+      "name": "G P Cromwell",
+      "runners_today": [
+        {
+          "horse": "Treasured Royal",
+          "course": "Dundalk",
+          "time": "18:15",
+          "race": "Gift Vouchers Available Online Handicap (0-60)",
+          "distance": "6f",
+          "going": "Standard",
+          "odds": 6.5,
+          "jockey": "Jack Kearney",
+          "trainer": "G P Cromwell",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 8,
+            "rate": 0.125
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Jack Kearney",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": []
+        },
+        {
+          "horse": "Amorcito",
+          "course": "Dundalk",
+          "time": "18:45",
+          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 67.0,
+          "jockey": "Nathan Crosse",
+          "trainer": "G P Cromwell",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 8,
+            "rate": 0.125
+          },
+          "jockey_trainer_hist": null,
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Jade Fox",
+          "course": "Dundalk",
+          "time": "18:45",
+          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 8.0,
+          "jockey": "Reese Holohan",
+          "trainer": "G P Cromwell",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 8,
+            "rate": 0.125
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Reese Holohan",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": []
+        }
+      ],
+      "n_today": 3,
+      "hist_wins": 5,
+      "hist_runs": 51,
+      "hist_rate": 0.098,
+      "top_courses": [
+        {
+          "course": "tramore",
+          "wins": 1,
+          "n": 4,
+          "rate": 0.1633
+        },
+        {
+          "course": "thurles",
+          "wins": 1,
+          "n": 5,
+          "rate": 0.1508
+        },
+        {
+          "course": "cork",
+          "wins": 1,
+          "n": 5,
+          "rate": 0.1508
+        },
+        {
+          "course": "dundalk",
+          "wins": 1,
+          "n": 8,
+          "rate": 0.1225
+        },
+        {
+          "course": "fairyhouse",
+          "wins": 1,
+          "n": 17,
+          "rate": 0.0784
+        },
+        {
+          "course": "clonmel",
+          "wins": 0,
+          "n": 4,
+          "rate": 0.08
+        },
+        {
+          "course": "navan",
+          "wins": 0,
+          "n": 6,
+          "rate": 0.0686
+        }
+      ],
+      "codes": [
+        {
+          "code": "hurdle",
+          "wins": 3,
+          "n": 31,
+          "rate": 0.0967741935483871
+        },
+        {
+          "code": "chase",
+          "wins": 0,
+          "n": 11,
+          "rate": 0.0
+        }
+      ],
+      "today_course_hist": {
+        "course": "Dundalk",
+        "wins": 1,
+        "n": 8,
+        "rate": 0.125
+      },
+      "highlight_courses": [],
+      "dream_team_count": 0,
+      "course_flag_count": 0,
+      "score": 22
+    },
+    {
       "name": "S Allwood",
       "runners_today": [
         {
@@ -5358,6 +5793,102 @@
       "highlight_courses": [],
       "dream_team_count": 0,
       "course_flag_count": 0,
+      "score": 21
+    },
+    {
+      "name": "H Palmer",
+      "runners_today": [
+        {
+          "horse": "Nolton Cross",
+          "course": "Southwell",
+          "time": "17:30",
+          "race": "Midnite Its Actually Pretty Good Handicap (GBBPlus Race) (Class 4)",
+          "distance": "1m 4f 14y",
+          "going": "Standard",
+          "odds": 2.62,
+          "jockey": "H Crouch",
+          "trainer": "H Palmer",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "jockey_trainer_hist": {
+            "jockey": "H Crouch",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Spent All Me Money",
+          "course": "Southwell",
+          "time": "18:30",
+          "race": "All-Weather Championship Is Back Handicap (Class 6)",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "odds": 2.25,
+          "jockey": "H Crouch",
+          "trainer": "H Palmer",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "jockey_trainer_hist": {
+            "jockey": "H Crouch",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "flags": [
+            "course_yard"
+          ]
+        }
+      ],
+      "n_today": 2,
+      "hist_wins": 2,
+      "hist_runs": 12,
+      "hist_rate": 0.1667,
+      "top_courses": [
+        {
+          "course": "southwell",
+          "wins": 1,
+          "n": 6,
+          "rate": 0.14
+        },
+        {
+          "course": "newcastle",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0873
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Southwell",
+        "wins": 1,
+        "n": 6,
+        "rate": 0.16666666666666666
+      },
+      "highlight_courses": [],
+      "dream_team_count": 0,
+      "course_flag_count": 2,
       "score": 21
     },
     {
@@ -5739,19 +6270,23 @@
           "trainer": "R Varian",
           "trainer_course_hist": {
             "wins": 0,
-            "n": 3,
+            "n": 4,
             "rate": 0.0
           },
           "jockey_trainer_hist": {
             "jockey": "S D Bowen",
             "wins": 4,
-            "n": 7,
-            "rate": 0.5714285714285714
+            "n": 8,
+            "rate": 0.5
           },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "flags": [
             "combo"
           ]
@@ -5759,8 +6294,8 @@
       ],
       "n_today": 1,
       "hist_wins": 4,
-      "hist_runs": 12,
-      "hist_rate": 0.3333,
+      "hist_runs": 13,
+      "hist_rate": 0.3077,
       "top_courses": [
         {
           "course": "newcastle",
@@ -5769,23 +6304,23 @@
           "rate": 0.33
         },
         {
-          "course": "southwell",
+          "course": "wolverhampton",
           "wins": 0,
           "n": 3,
           "rate": 0.0873
         },
         {
-          "course": "wolverhampton",
+          "course": "southwell",
           "wins": 0,
-          "n": 3,
-          "rate": 0.0873
+          "n": 4,
+          "rate": 0.08
         }
       ],
       "codes": [],
       "today_course_hist": {
         "course": "Southwell",
         "wins": 0,
-        "n": 3,
+        "n": 4,
         "rate": 0.0
       },
       "highlight_courses": [],
@@ -6262,109 +6797,6 @@
       "score": 19
     },
     {
-      "name": "J P O'Brien",
-      "runners_today": [
-        {
-          "horse": "Thosegirlsdontplay",
-          "course": "Dundalk",
-          "time": "18:45",
-          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 6.0,
-          "jockey": "Declan McDonogh",
-          "trainer": "J P O'Brien",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 21,
-            "rate": 0.14285714285714285
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Declan McDonogh",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.2
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "flags": [
-            "combo"
-          ]
-        },
-        {
-          "horse": "Brise Fraiche",
-          "course": "Dundalk",
-          "time": "19:15",
-          "race": "Kilmardinney Inn Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 4.33,
-          "jockey": "J M Sheridan",
-          "trainer": "J P O'Brien",
-          "trainer_course_hist": {
-            "wins": 3,
-            "n": 21,
-            "rate": 0.14285714285714285
-          },
-          "jockey_trainer_hist": {
-            "jockey": "J M Sheridan",
-            "wins": 2,
-            "n": 11,
-            "rate": 0.18181818181818182
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "combo"
-          ]
-        }
-      ],
-      "n_today": 2,
-      "hist_wins": 4,
-      "hist_runs": 33,
-      "hist_rate": 0.1212,
-      "top_courses": [
-        {
-          "course": "dundalk",
-          "wins": 3,
-          "n": 21,
-          "rate": 0.1366
-        },
-        {
-          "course": "thurles",
-          "wins": 0,
-          "n": 5,
-          "rate": 0.0738
-        }
-      ],
-      "codes": [
-        {
-          "code": "hurdle",
-          "wins": 1,
-          "n": 10,
-          "rate": 0.1
-        }
-      ],
-      "today_course_hist": {
-        "course": "Dundalk",
-        "wins": 3,
-        "n": 21,
-        "rate": 0.14285714285714285
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 18
-    },
-    {
       "name": "Dan Horsford",
       "runners_today": [
         {
@@ -6465,63 +6897,6 @@
       "score": 18
     },
     {
-      "name": "Jack Jones",
-      "runners_today": [
-        {
-          "horse": "Royal County Glory",
-          "course": "Southwell",
-          "time": "19:30",
-          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 10.0,
-          "jockey": "H Crouch",
-          "trainer": "Jack Jones",
-          "trainer_course_hist": {
-            "wins": 2,
-            "n": 3,
-            "rate": 0.6666666666666666
-          },
-          "jockey_trainer_hist": {
-            "jockey": "H Crouch",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "course_yard"
-          ]
-        }
-      ],
-      "n_today": 1,
-      "hist_wins": 2,
-      "hist_runs": 6,
-      "hist_rate": 0.3333,
-      "top_courses": [
-        {
-          "course": "southwell",
-          "wins": 2,
-          "n": 3,
-          "rate": 0.2691
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Southwell",
-        "wins": 2,
-        "n": 3,
-        "rate": 0.6666666666666666
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 1,
-      "score": 18
-    },
-    {
       "name": "W Delahunty",
       "runners_today": [
         {
@@ -6562,7 +6937,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 21.0,
           "jockey": "J M Sheridan",
           "trainer": "W Delahunty",
           "trainer_course_hist": {
@@ -6663,6 +7038,67 @@
       "highlight_courses": [],
       "dream_team_count": 0,
       "course_flag_count": 0,
+      "score": 17
+    },
+    {
+      "name": "Jack Jones",
+      "runners_today": [
+        {
+          "horse": "Royal County Glory",
+          "course": "Southwell",
+          "time": "19:30",
+          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 10.0,
+          "jockey": "H Crouch",
+          "trainer": "Jack Jones",
+          "trainer_course_hist": {
+            "wins": 2,
+            "n": 4,
+            "rate": 0.5
+          },
+          "jockey_trainer_hist": {
+            "jockey": "H Crouch",
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": [
+            "course_yard"
+          ]
+        }
+      ],
+      "n_today": 1,
+      "hist_wins": 2,
+      "hist_runs": 7,
+      "hist_rate": 0.2857,
+      "top_courses": [
+        {
+          "course": "southwell",
+          "wins": 2,
+          "n": 4,
+          "rate": 0.2467
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Southwell",
+        "wins": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "highlight_courses": [],
+      "dream_team_count": 0,
+      "course_flag_count": 1,
       "score": 17
     },
     {
@@ -7222,7 +7658,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 19.0,
+          "odds": 21.0,
           "jockey": "Cam Hardie",
           "trainer": "Mrs R Carr",
           "trainer_course_hist": {
@@ -7557,63 +7993,6 @@
       "score": 15
     },
     {
-      "name": "J Feane",
-      "runners_today": [
-        {
-          "horse": "Divine Blue",
-          "course": "Dundalk",
-          "time": "19:15",
-          "race": "Kilmardinney Inn Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 51.0,
-          "jockey": "Nathan Crosse",
-          "trainer": "J Feane",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 3,
-            "rate": 0.3333333333333333
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Nathan Crosse",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "course_yard"
-          ]
-        }
-      ],
-      "n_today": 1,
-      "hist_wins": 1,
-      "hist_runs": 3,
-      "hist_rate": 0.3333,
-      "top_courses": [
-        {
-          "course": "dundalk",
-          "wins": 1,
-          "n": 3,
-          "rate": 0.1782
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Dundalk",
-        "wins": 1,
-        "n": 3,
-        "rate": 0.3333333333333333
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 1,
-      "score": 15
-    },
-    {
       "name": "S Lavery",
       "runners_today": [
         {
@@ -7623,7 +8002,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 6.0,
           "jockey": "Robbie Colgan",
           "trainer": "S Lavery",
           "trainer_course_hist": {
@@ -8245,6 +8624,67 @@
       "score": 14
     },
     {
+      "name": "J Feane",
+      "runners_today": [
+        {
+          "horse": "Divine Blue",
+          "course": "Dundalk",
+          "time": "19:15",
+          "race": "Kilmardinney Inn Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 51.0,
+          "jockey": "Nathan Crosse",
+          "trainer": "J Feane",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Nathan Crosse",
+            "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "flags": [
+            "course_yard"
+          ]
+        }
+      ],
+      "n_today": 1,
+      "hist_wins": 1,
+      "hist_runs": 4,
+      "hist_rate": 0.25,
+      "top_courses": [
+        {
+          "course": "dundalk",
+          "wins": 1,
+          "n": 4,
+          "rate": 0.1633
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Dundalk",
+        "wins": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "highlight_courses": [],
+      "dream_team_count": 0,
+      "course_flag_count": 1,
+      "score": 14
+    },
+    {
       "name": "A King",
       "runners_today": [
         {
@@ -8558,7 +8998,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 19.0,
+          "odds": 21.0,
           "jockey": "Nicola Burns",
           "trainer": "J C McConnell",
           "trainer_course_hist": {
@@ -8589,7 +9029,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 34.0,
           "jockey": "Adam Browne-Souza",
           "trainer": "J C McConnell",
           "trainer_course_hist": {
@@ -8894,81 +9334,6 @@
       "highlight_courses": [],
       "dream_team_count": 0,
       "course_flag_count": 0,
-      "score": 13
-    },
-    {
-      "name": "Ollie Sangster",
-      "runners_today": [
-        {
-          "horse": "Ruby Sands",
-          "course": "Southwell",
-          "time": "19:00",
-          "race": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race) (Class 3)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 2.1,
-          "jockey": "H Crouch",
-          "trainer": "Ollie Sangster",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 5,
-            "rate": 0.2
-          },
-          "jockey_trainer_hist": {
-            "jockey": "H Crouch",
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "course_yard"
-          ]
-        }
-      ],
-      "n_today": 1,
-      "hist_wins": 2,
-      "hist_runs": 21,
-      "hist_rate": 0.0952,
-      "top_courses": [
-        {
-          "course": "southwell",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "course": "wolverhampton",
-          "wins": 1,
-          "n": 6,
-          "rate": 0.14
-        },
-        {
-          "course": "lingfield",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        },
-        {
-          "course": "kempton",
-          "wins": 0,
-          "n": 6,
-          "rate": 0.0686
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Southwell",
-        "wins": 1,
-        "n": 5,
-        "rate": 0.2
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 1,
       "score": 13
     },
     {
@@ -9364,7 +9729,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 3.25,
+          "odds": 3.5,
           "jockey": "Billy Lee",
           "trainer": "Kevin Coleman",
           "trainer_course_hist": {
@@ -9461,7 +9826,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 29.0,
+          "odds": 67.0,
           "jockey": "Taylor Fisher",
           "trainer": "Billy Aprahamian",
           "trainer_course_hist": {
@@ -9704,7 +10069,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 10.0,
+          "odds": 17.0,
           "jockey": "Rhys Elliott",
           "trainer": "R A Teal",
           "trainer_course_hist": {
@@ -9755,175 +10120,6 @@
       "dream_team_count": 0,
       "course_flag_count": 0,
       "score": 11
-    },
-    {
-      "name": "A Slattery",
-      "runners_today": [
-        {
-          "horse": "Sovereign Banter",
-          "course": "Dundalk",
-          "time": "18:15",
-          "race": "Gift Vouchers Available Online Handicap (0-60)",
-          "distance": "6f",
-          "going": "Standard",
-          "odds": 9.0,
-          "jockey": "Jimmy Dalton",
-          "trainer": "A Slattery",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Jimmy Dalton",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "flags": []
-        },
-        {
-          "horse": "Court Date",
-          "course": "Dundalk",
-          "time": "18:45",
-          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 26.0,
-          "jockey": "Orla Tynan",
-          "trainer": "A Slattery",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "El Rehaiby",
-          "course": "Dundalk",
-          "time": "19:15",
-          "race": "Kilmardinney Inn Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 1.57,
-          "jockey": "Ben Coen",
-          "trainer": "A Slattery",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Exceeding",
-          "course": "Dundalk",
-          "time": "19:45",
-          "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
-          "distance": "1m",
-          "going": "Standard",
-          "odds": 41.0,
-          "jockey": "Ava Maher",
-          "trainer": "A Slattery",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "flags": []
-        },
-        {
-          "horse": "Cherry Hill Girl",
-          "course": "Dundalk",
-          "time": "20:15",
-          "race": "Happy Christmas From All At Dundalk Stadium Handicap",
-          "distance": "1m 4f",
-          "going": "Standard",
-          "odds": 15.0,
-          "jockey": "Reserve 1",
-          "trainer": "A Slattery",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Reserve 1",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 5,
-      "hist_wins": 0,
-      "hist_runs": 14,
-      "hist_rate": 0.0,
-      "top_courses": [
-        {
-          "course": "thurles",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        },
-        {
-          "course": "dundalk",
-          "wins": 0,
-          "n": 9,
-          "rate": 0.0565
-        }
-      ],
-      "codes": [
-        {
-          "code": "chase",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0
-        }
-      ],
-      "today_course_hist": {
-        "course": "Dundalk",
-        "wins": 0,
-        "n": 9,
-        "rate": 0.0
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 10
     },
     {
       "name": "T G McCourt",
@@ -10750,94 +10946,6 @@
         "course": "Southwell",
         "wins": 0,
         "n": 4,
-        "rate": 0.0
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 8
-    },
-    {
-      "name": "H Palmer",
-      "runners_today": [
-        {
-          "horse": "Nolton Cross",
-          "course": "Southwell",
-          "time": "17:30",
-          "race": "Midnite Its Actually Pretty Good Handicap (GBBPlus Race) (Class 4)",
-          "distance": "1m 4f 14y",
-          "going": "Standard",
-          "odds": 2.62,
-          "jockey": "H Crouch",
-          "trainer": "H Palmer",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 5,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "H Crouch",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Spent All Me Money",
-          "course": "Southwell",
-          "time": "18:30",
-          "race": "All-Weather Championship Is Back Handicap (Class 6)",
-          "distance": "1m 13y",
-          "going": "Standard",
-          "odds": 2.25,
-          "jockey": "H Crouch",
-          "trainer": "H Palmer",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 5,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "H Crouch",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 2,
-      "hist_wins": 1,
-      "hist_runs": 11,
-      "hist_rate": 0.0909,
-      "top_courses": [
-        {
-          "course": "newcastle",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        },
-        {
-          "course": "southwell",
-          "wins": 0,
-          "n": 5,
-          "rate": 0.0738
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Southwell",
-        "wins": 0,
-        "n": 5,
         "rate": 0.0
       },
       "highlight_courses": [],
@@ -12372,7 +12480,7 @@
           "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Class 5)",
           "distance": "6f 16y",
           "going": "Standard",
-          "odds": 11.0,
+          "odds": 10.0,
           "jockey": "Billy Garritty",
           "trainer": "L Bailey",
           "trainer_course_hist": {
@@ -12708,7 +12816,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 5.0,
+          "odds": 7.0,
           "jockey": "Rebecca Parsons",
           "trainer": "D Marnane",
           "trainer_course_hist": {
@@ -12841,7 +12949,7 @@
           "trainer": "C O'Connell",
           "trainer_course_hist": {
             "wins": 0,
-            "n": 5,
+            "n": 6,
             "rate": 0.0
           },
           "jockey_trainer_hist": {
@@ -12872,16 +12980,21 @@
           "trainer": "C O'Connell",
           "trainer_course_hist": {
             "wins": 0,
-            "n": 5,
+            "n": 6,
             "rate": 0.0
           },
-          "jockey_trainer_hist": null,
+          "jockey_trainer_hist": {
+            "jockey": "Nina Doherty",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
           "horse_course_hist": {
             "wins": 0,
-            "n": 1,
+            "n": 2,
             "rate": 0.0
           },
           "flags": []
@@ -12889,14 +13002,14 @@
       ],
       "n_today": 2,
       "hist_wins": 0,
-      "hist_runs": 9,
+      "hist_runs": 10,
       "hist_rate": 0.0,
       "top_courses": [
         {
           "course": "dundalk",
           "wins": 0,
-          "n": 5,
-          "rate": 0.0738
+          "n": 6,
+          "rate": 0.0686
         }
       ],
       "codes": [
@@ -12910,7 +13023,7 @@
       "today_course_hist": {
         "course": "Dundalk",
         "wins": 0,
-        "n": 5,
+        "n": 6,
         "rate": 0.0
       },
       "highlight_courses": [],
@@ -12950,7 +13063,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 6.0,
+          "odds": 7.0,
           "jockey": "Adam Grant",
           "trainer": "R O'Brien",
           "trainer_course_hist": {
@@ -14585,7 +14698,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 4.33,
           "jockey": "Dylan Hogan",
           "trainer": "J & S Birkett",
           "trainer_course_hist": {
@@ -14633,7 +14746,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 10.0,
+          "odds": 13.0,
           "jockey": "D Fentiman",
           "trainer": "Olly Williams",
           "trainer_course_hist": {
@@ -14685,7 +14798,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 26.0,
           "jockey": "Ethan Tindall",
           "trainer": "J Gallagher",
           "trainer_course_hist": null,
@@ -15085,22 +15198,40 @@
           "odds": 17.0,
           "jockey": "Rory Cleary",
           "trainer": "Derek McCormack",
-          "trainer_course_hist": null,
-          "jockey_trainer_hist": null,
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Rory Cleary",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "flags": []
         }
       ],
       "n_today": 1,
       "hist_wins": 0,
-      "hist_runs": 0,
+      "hist_runs": 1,
       "hist_rate": 0.0,
       "top_courses": [],
       "codes": [],
-      "today_course_hist": null,
+      "today_course_hist": {
+        "course": "Dundalk",
+        "wins": 0,
+        "n": 1,
+        "rate": 0.0
+      },
       "highlight_courses": [],
       "dream_team_count": 0,
       "course_flag_count": 0,
@@ -15360,7 +15491,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 34.0,
+          "odds": 26.0,
           "jockey": "Patrick McGettigan",
           "trainer": "Jamie Heavey",
           "trainer_course_hist": {
@@ -15403,7 +15534,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 51.0,
+          "odds": 67.0,
           "jockey": "Reese Holohan",
           "trainer": "M Fahey",
           "trainer_course_hist": {
@@ -15511,7 +15642,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 6.0,
+          "odds": 7.0,
           "jockey": "Kian McNally",
           "trainer": "Rory Devine",
           "trainer_course_hist": {
@@ -15565,7 +15696,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 5.5,
           "jockey": "Conor Cusack",
           "trainer": "P J F Murphy",
           "trainer_course_hist": {
@@ -15624,7 +15755,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 26.0,
           "jockey": "Jimmy Dalton",
           "trainer": "R Sweeney",
           "trainer_course_hist": null,
@@ -15774,7 +15905,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 6.0,
+          "odds": 7.0,
           "jockey": "Robyn Donaghue-Leahy",
           "trainer": "T O'Brien",
           "trainer_course_hist": null,
@@ -15822,7 +15953,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 15.0,
+          "odds": 13.0,
           "jockey": "Rory Cleary",
           "trainer": "T Collins",
           "trainer_course_hist": {
@@ -15870,7 +16001,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 34.0,
+          "odds": 41.0,
           "jockey": "Gavin Ryan",
           "trainer": "E McCarthy",
           "trainer_course_hist": null,
@@ -15924,7 +16055,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 17.0,
+          "odds": 21.0,
           "jockey": "Julian Pietropaolo",
           "trainer": "Debbie Cody",
           "trainer_course_hist": {
@@ -16117,25 +16248,25 @@
           "trainer": "M & D Easterby",
           "horse_course_hist": {
             "wins": 1,
-            "n": 1,
-            "rate": 1.0
+            "n": 2,
+            "rate": 0.5
           },
           "jockey_trainer_hist": {
             "trainer": "M & D Easterby",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "trainer_course_hist": {
             "trainer": "M & D Easterby",
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_horse_hist": {
             "wins": 1,
-            "n": 1,
-            "rate": 1.0
+            "n": 2,
+            "rate": 0.5
           },
           "horse_distance_hist": {
             "wins": 1,
@@ -16145,6 +16276,8 @@
           "new_yard": false,
           "prev_trainer": "",
           "flags": [
+            "horse_course",
+            "jockey_horse",
             "dream_team"
           ]
         },
@@ -16162,14 +16295,14 @@
           "jockey_trainer_hist": {
             "trainer": "M & D Easterby",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "trainer_course_hist": {
             "trainer": "M & D Easterby",
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -16197,14 +16330,14 @@
           "jockey_trainer_hist": {
             "trainer": "M & D Easterby",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "trainer_course_hist": {
             "trainer": "M & D Easterby",
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -16225,7 +16358,7 @@
           "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Class 5)",
           "distance": "6f 16y",
           "going": "Standard",
-          "odds": 1.62,
+          "odds": 2.0,
           "jockey": "Joanna Mason",
           "trainer": "M Appleby",
           "horse_course_hist": {
@@ -16251,7 +16384,7 @@
             "rate": 1.0
           },
           "horse_distance_hist": {
-            "wins": 1,
+            "wins": 2,
             "n": 3
           },
           "race_code": "unknown",
@@ -16268,21 +16401,21 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 5.5,
           "jockey": "Joanna Mason",
           "trainer": "M & D Easterby",
           "horse_course_hist": null,
           "jockey_trainer_hist": {
             "trainer": "M & D Easterby",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "trainer_course_hist": {
             "trainer": "M & D Easterby",
             "wins": 1,
-            "n": 5,
-            "rate": 0.2
+            "n": 6,
+            "rate": 0.16666666666666666
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -16302,8 +16435,8 @@
         {
           "trainer": "mdeasterby",
           "wins": 2,
-          "n": 6,
-          "rate": 0.2114
+          "n": 7,
+          "rate": 0.1973
         },
         {
           "trainer": "mrsrcarr",
@@ -16337,7 +16470,7 @@
         }
       ],
       "hist_combo_wins": 5,
-      "hist_combo_runs": 29,
+      "hist_combo_runs": 30,
       "dream_team_count": 4,
       "score": 70
     },
@@ -16596,14 +16729,14 @@
           "jockey_trainer_hist": {
             "trainer": "S Dixon",
             "wins": 5,
-            "n": 28,
-            "rate": 0.17857142857142858
+            "n": 29,
+            "rate": 0.1724137931034483
           },
           "trainer_course_hist": {
             "trainer": "S Dixon",
             "wins": 1,
-            "n": 4,
-            "rate": 0.25
+            "n": 5,
+            "rate": 0.2
           },
           "jockey_horse_hist": {
             "wins": 0,
@@ -16656,25 +16789,25 @@
           "trainer": "S Dixon",
           "horse_course_hist": {
             "wins": 1,
-            "n": 1,
-            "rate": 1.0
+            "n": 2,
+            "rate": 0.5
           },
           "jockey_trainer_hist": {
             "trainer": "S Dixon",
             "wins": 5,
-            "n": 28,
-            "rate": 0.17857142857142858
+            "n": 29,
+            "rate": 0.1724137931034483
           },
           "trainer_course_hist": {
             "trainer": "S Dixon",
             "wins": 1,
-            "n": 4,
-            "rate": 0.25
+            "n": 5,
+            "rate": 0.2
           },
           "jockey_horse_hist": {
             "wins": 1,
-            "n": 1,
-            "rate": 1.0
+            "n": 2,
+            "rate": 0.5
           },
           "horse_distance_hist": {
             "wins": 1,
@@ -16684,6 +16817,8 @@
           "new_yard": false,
           "prev_trainer": "",
           "flags": [
+            "horse_course",
+            "jockey_horse",
             "dream_team"
           ]
         },
@@ -16694,7 +16829,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 5.0,
           "jockey": "K T O'Neill",
           "trainer": "S Dixon",
           "horse_course_hist": {
@@ -16705,19 +16840,19 @@
           "jockey_trainer_hist": {
             "trainer": "S Dixon",
             "wins": 5,
-            "n": 28,
-            "rate": 0.17857142857142858
+            "n": 29,
+            "rate": 0.1724137931034483
           },
           "trainer_course_hist": {
             "trainer": "S Dixon",
             "wins": 1,
-            "n": 4,
-            "rate": 0.25
+            "n": 5,
+            "rate": 0.2
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
-            "wins": 0,
-            "n": 3
+            "wins": 1,
+            "n": 4
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -16732,8 +16867,8 @@
         {
           "trainer": "sdixon",
           "wins": 5,
-          "n": 28,
-          "rate": 0.1656
+          "n": 29,
+          "rate": 0.1611
         },
         {
           "trainer": "rcookjbridger",
@@ -16767,7 +16902,7 @@
         }
       ],
       "hist_combo_wins": 7,
-      "hist_combo_runs": 44,
+      "hist_combo_runs": 45,
       "dream_team_count": 3,
       "score": 58
     },
@@ -16990,6 +17125,222 @@
       "hist_combo_runs": 68,
       "dream_team_count": 0,
       "score": 56
+    },
+    {
+      "name": "H Crouch",
+      "rides_today": [
+        {
+          "horse": "Nolton Cross",
+          "course": "Southwell",
+          "time": "17:30",
+          "race": "Midnite Its Actually Pretty Good Handicap (GBBPlus Race) (Class 4)",
+          "distance": "1m 4f 14y",
+          "going": "Standard",
+          "odds": 2.62,
+          "jockey": "H Crouch",
+          "trainer": "H Palmer",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "H Palmer",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "trainer_course_hist": {
+            "trainer": "H Palmer",
+            "wins": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 6
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Spent All Me Money",
+          "course": "Southwell",
+          "time": "18:30",
+          "race": "All-Weather Championship Is Back Handicap (Class 6)",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "odds": 2.25,
+          "jockey": "H Crouch",
+          "trainer": "H Palmer",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "H Palmer",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "trainer_course_hist": {
+            "trainer": "H Palmer",
+            "wins": 1,
+            "n": 6,
+            "rate": 0.16666666666666666
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 3
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Ruby Sands",
+          "course": "Southwell",
+          "time": "19:00",
+          "race": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race) (Class 3)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 2.1,
+          "jockey": "H Crouch",
+          "trainer": "Ollie Sangster",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "Ollie Sangster",
+            "wins": 1,
+            "n": 3,
+            "rate": 0.3333333333333333
+          },
+          "trainer_course_hist": {
+            "trainer": "Ollie Sangster",
+            "wins": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 4
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "Royal County Glory",
+          "course": "Southwell",
+          "time": "19:30",
+          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "odds": 10.0,
+          "jockey": "H Crouch",
+          "trainer": "Jack Jones",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "Jack Jones",
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "trainer_course_hist": {
+            "trainer": "Jack Jones",
+            "wins": 2,
+            "n": 4,
+            "rate": 0.5
+          },
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "horse_distance_hist": {
+            "wins": 4,
+            "n": 5
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "course_yard"
+          ]
+        }
+      ],
+      "n_today": 4,
+      "top_trainer_combos": [
+        {
+          "trainer": "rmbeckett",
+          "wins": 2,
+          "n": 9,
+          "rate": 0.1741
+        },
+        {
+          "trainer": "hpalmer",
+          "wins": 2,
+          "n": 2,
+          "rate": 0.296
+        },
+        {
+          "trainer": "olliesangster",
+          "wins": 1,
+          "n": 3,
+          "rate": 0.1782
+        },
+        {
+          "trainer": "jrboyle",
+          "wins": 1,
+          "n": 2,
+          "rate": 0.196
+        },
+        {
+          "trainer": "jackjones",
+          "wins": 1,
+          "n": 2,
+          "rate": 0.196
+        },
+        {
+          "trainer": "hmorrison",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        }
+      ],
+      "hist_combo_wins": 10,
+      "hist_combo_runs": 37,
+      "dream_team_count": 1,
+      "score": 40
     },
     {
       "name": "S Bowen",
@@ -17319,20 +17670,28 @@
           "odds": 2.0,
           "jockey": "Cieren Fallon",
           "trainer": "James Owen",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
           "jockey_trainer_hist": {
             "trainer": "James Owen",
-            "wins": 1,
-            "n": 6,
-            "rate": 0.16666666666666666
+            "wins": 2,
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "trainer_course_hist": {
             "trainer": "James Owen",
-            "wins": 2,
-            "n": 12,
-            "rate": 0.16666666666666666
+            "wins": 3,
+            "n": 13,
+            "rate": 0.23076923076923078
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
           "horse_distance_hist": {
             "wins": 1,
             "n": 2
@@ -17355,9 +17714,9 @@
         },
         {
           "trainer": "jamesowen",
-          "wins": 1,
-          "n": 6,
-          "rate": 0.14
+          "wins": 2,
+          "n": 7,
+          "rate": 0.1973
         },
         {
           "trainer": "rharris",
@@ -17384,10 +17743,10 @@
           "rate": 0.096
         }
       ],
-      "hist_combo_wins": 8,
-      "hist_combo_runs": 52,
+      "hist_combo_wins": 9,
+      "hist_combo_runs": 53,
       "dream_team_count": 1,
-      "score": 36
+      "score": 38
     },
     {
       "name": "Donagh O'Connor",
@@ -17548,6 +17907,175 @@
       ],
       "hist_combo_wins": 3,
       "hist_combo_runs": 18,
+      "dream_team_count": 2,
+      "score": 36
+    },
+    {
+      "name": "Ben Coen",
+      "rides_today": [
+        {
+          "horse": "Chicago Call",
+          "course": "Dundalk",
+          "time": "17:45",
+          "race": "BAR 1 Betting Festive Season Handicap",
+          "distance": "6f",
+          "going": "Standard",
+          "odds": 9.0,
+          "jockey": "Ben Coen",
+          "trainer": "J P Murtagh",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "J P Murtagh",
+            "wins": 1,
+            "n": 5,
+            "rate": 0.2
+          },
+          "trainer_course_hist": {
+            "trainer": "J P Murtagh",
+            "wins": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          },
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 2
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "El Rehaiby",
+          "course": "Dundalk",
+          "time": "19:15",
+          "race": "Kilmardinney Inn Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 1.57,
+          "jockey": "Ben Coen",
+          "trainer": "A Slattery",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A Slattery",
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "trainer_course_hist": {
+            "trainer": "A Slattery",
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 2
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Phlox",
+          "course": "Dundalk",
+          "time": "20:15",
+          "race": "Happy Christmas From All At Dundalk Stadium Handicap",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "odds": 29.0,
+          "jockey": "Ben Coen",
+          "trainer": "J P Murtagh",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "J P Murtagh",
+            "wins": 1,
+            "n": 5,
+            "rate": 0.2
+          },
+          "trainer_course_hist": {
+            "trainer": "J P Murtagh",
+            "wins": 3,
+            "n": 9,
+            "rate": 0.3333333333333333
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 5
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "dream_team"
+          ]
+        }
+      ],
+      "n_today": 3,
+      "top_trainer_combos": [
+        {
+          "trainer": "jpmurtagh",
+          "wins": 1,
+          "n": 5,
+          "rate": 0.1508
+        },
+        {
+          "trainer": "nlupini",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "aslattery",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "ciaranmurphy",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "mfahey",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "danielmcloughlin",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
+      "hist_combo_wins": 3,
+      "hist_combo_runs": 11,
       "dream_team_count": 2,
       "score": 36
     },
@@ -17890,160 +18418,6 @@
       ],
       "hist_combo_wins": 2,
       "hist_combo_runs": 12,
-      "dream_team_count": 2,
-      "score": 34
-    },
-    {
-      "name": "Ben Coen",
-      "rides_today": [
-        {
-          "horse": "Chicago Call",
-          "course": "Dundalk",
-          "time": "17:45",
-          "race": "BAR 1 Betting Festive Season Handicap",
-          "distance": "6f",
-          "going": "Standard",
-          "odds": 9.0,
-          "jockey": "Ben Coen",
-          "trainer": "J P Murtagh",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "trainer": "J P Murtagh",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.2
-          },
-          "trainer_course_hist": {
-            "trainer": "J P Murtagh",
-            "wins": 3,
-            "n": 8,
-            "rate": 0.375
-          },
-          "jockey_horse_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 2
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "dream_team"
-          ]
-        },
-        {
-          "horse": "El Rehaiby",
-          "course": "Dundalk",
-          "time": "19:15",
-          "race": "Kilmardinney Inn Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 1.57,
-          "jockey": "Ben Coen",
-          "trainer": "A Slattery",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "A Slattery",
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 2
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Phlox",
-          "course": "Dundalk",
-          "time": "20:15",
-          "race": "Happy Christmas From All At Dundalk Stadium Handicap",
-          "distance": "1m 4f",
-          "going": "Standard",
-          "odds": 17.0,
-          "jockey": "Ben Coen",
-          "trainer": "J P Murtagh",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "J P Murtagh",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.2
-          },
-          "trainer_course_hist": {
-            "trainer": "J P Murtagh",
-            "wins": 3,
-            "n": 8,
-            "rate": 0.375
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 4
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "dream_team"
-          ]
-        }
-      ],
-      "n_today": 3,
-      "top_trainer_combos": [
-        {
-          "trainer": "jpmurtagh",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "trainer": "nlupini",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "ciaranmurphy",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "mfahey",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "danielmcloughlin",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "danielmurphy",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        }
-      ],
-      "hist_combo_wins": 2,
-      "hist_combo_runs": 10,
       "dream_team_count": 2,
       "score": 34
     },
@@ -18780,6 +19154,202 @@
       "score": 26
     },
     {
+      "name": "J M Sheridan",
+      "rides_today": [
+        {
+          "horse": "Wiltshire",
+          "course": "Dundalk",
+          "time": "17:45",
+          "race": "BAR 1 Betting Festive Season Handicap",
+          "distance": "6f",
+          "going": "Standard",
+          "odds": 26.0,
+          "jockey": "J M Sheridan",
+          "trainer": "D Hogan",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "D Hogan",
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0
+          },
+          "trainer_course_hist": {
+            "trainer": "D Hogan",
+            "wins": 2,
+            "n": 18,
+            "rate": 0.1111111111111111
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 5
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        },
+        {
+          "horse": "Hero Of The Hour",
+          "course": "Dundalk",
+          "time": "18:15",
+          "race": "Gift Vouchers Available Online Handicap (0-60)",
+          "distance": "6f",
+          "going": "Standard",
+          "odds": 6.0,
+          "jockey": "J M Sheridan",
+          "trainer": "W Delahunty",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "W Delahunty",
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "trainer_course_hist": {
+            "trainer": "W Delahunty",
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 4
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        },
+        {
+          "horse": "Brise Fraiche",
+          "course": "Dundalk",
+          "time": "19:15",
+          "race": "Kilmardinney Inn Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 4.33,
+          "jockey": "J M Sheridan",
+          "trainer": "J P O'Brien",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "J P O'Brien",
+            "wins": 2,
+            "n": 12,
+            "rate": 0.16666666666666666
+          },
+          "trainer_course_hist": {
+            "trainer": "J P O'Brien",
+            "wins": 4,
+            "n": 23,
+            "rate": 0.17391304347826086
+          },
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 2
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "Wolfpack",
+          "course": "Dundalk",
+          "time": "20:15",
+          "race": "Happy Christmas From All At Dundalk Stadium Handicap",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "odds": 21.0,
+          "jockey": "J M Sheridan",
+          "trainer": "W Delahunty",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "W Delahunty",
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "trainer_course_hist": {
+            "trainer": "W Delahunty",
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 4
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        }
+      ],
+      "n_today": 4,
+      "top_trainer_combos": [
+        {
+          "trainer": "jpobrien",
+          "wins": 2,
+          "n": 12,
+          "rate": 0.148
+        },
+        {
+          "trainer": "wdelahunty",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "dhogan",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0873
+        },
+        {
+          "trainer": "aoliver",
+          "wins": 0,
+          "n": 2,
+          "rate": 0.096
+        },
+        {
+          "trainer": "ddias",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
+      "hist_combo_wins": 3,
+      "hist_combo_runs": 19,
+      "dream_team_count": 1,
+      "score": 26
+    },
+    {
       "name": "Harry Atkins",
       "rides_today": [
         {
@@ -19306,194 +19876,6 @@
       "score": 24
     },
     {
-      "name": "H Crouch",
-      "rides_today": [
-        {
-          "horse": "Nolton Cross",
-          "course": "Southwell",
-          "time": "17:30",
-          "race": "Midnite Its Actually Pretty Good Handicap (GBBPlus Race) (Class 4)",
-          "distance": "1m 4f 14y",
-          "going": "Standard",
-          "odds": 2.62,
-          "jockey": "H Crouch",
-          "trainer": "H Palmer",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "H Palmer",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "trainer_course_hist": {
-            "trainer": "H Palmer",
-            "wins": 0,
-            "n": 5,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 6
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Spent All Me Money",
-          "course": "Southwell",
-          "time": "18:30",
-          "race": "All-Weather Championship Is Back Handicap (Class 6)",
-          "distance": "1m 13y",
-          "going": "Standard",
-          "odds": 2.25,
-          "jockey": "H Crouch",
-          "trainer": "H Palmer",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "H Palmer",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "trainer_course_hist": {
-            "trainer": "H Palmer",
-            "wins": 0,
-            "n": 5,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 3
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Ruby Sands",
-          "course": "Southwell",
-          "time": "19:00",
-          "race": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race) (Class 3)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 2.1,
-          "jockey": "H Crouch",
-          "trainer": "Ollie Sangster",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "Ollie Sangster",
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "trainer_course_hist": {
-            "trainer": "Ollie Sangster",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.2
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 4
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "course_yard"
-          ]
-        },
-        {
-          "horse": "Royal County Glory",
-          "course": "Southwell",
-          "time": "19:30",
-          "race": "AWC Season 14 Has Begun Handicap (Class 4)",
-          "distance": "7f 14y",
-          "going": "Standard",
-          "odds": 10.0,
-          "jockey": "H Crouch",
-          "trainer": "Jack Jones",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "Jack Jones",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "trainer_course_hist": {
-            "trainer": "Jack Jones",
-            "wins": 2,
-            "n": 3,
-            "rate": 0.6666666666666666
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 4,
-            "n": 5
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "course_yard"
-          ]
-        }
-      ],
-      "n_today": 4,
-      "top_trainer_combos": [
-        {
-          "trainer": "rmbeckett",
-          "wins": 2,
-          "n": 9,
-          "rate": 0.1741
-        },
-        {
-          "trainer": "jrboyle",
-          "wins": 1,
-          "n": 2,
-          "rate": 0.196
-        },
-        {
-          "trainer": "hmorrison",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "hpalmer",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "jackjones",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "dloughnane",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        }
-      ],
-      "hist_combo_wins": 8,
-      "hist_combo_runs": 34,
-      "dream_team_count": 0,
-      "score": 24
-    },
-    {
       "name": "Adam Caffrey",
       "rides_today": [
         {
@@ -19615,7 +19997,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 8.5,
+          "odds": 11.0,
           "jockey": "Adam Caffrey",
           "trainer": "A McGuinness",
           "horse_course_hist": null,
@@ -19633,7 +20015,7 @@
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
-            "wins": 1,
+            "wins": 0,
             "n": 6
           },
           "race_code": "unknown",
@@ -19724,7 +20106,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 10.0,
+          "odds": 17.0,
           "jockey": "Rhys Elliott",
           "trainer": "R A Teal",
           "horse_course_hist": null,
@@ -20452,6 +20834,111 @@
       "score": 20
     },
     {
+      "name": "Declan McDonogh",
+      "rides_today": [
+        {
+          "horse": "Bright Eyed Bear",
+          "course": "Dundalk",
+          "time": "17:15",
+          "race": "Irish Stallion Farms EBF Race",
+          "distance": "5f",
+          "going": "Standard",
+          "odds": 51.0,
+          "jockey": "Declan McDonogh",
+          "trainer": "D Dias",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": null,
+          "trainer_course_hist": {
+            "trainer": "D Dias",
+            "wins": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "course_yard"
+          ]
+        },
+        {
+          "horse": "Thosegirlsdontplay",
+          "course": "Dundalk",
+          "time": "18:45",
+          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+          "distance": "7f",
+          "going": "Standard",
+          "odds": 6.0,
+          "jockey": "Declan McDonogh",
+          "trainer": "J P O'Brien",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "jockey_trainer_hist": {
+            "trainer": "J P O'Brien",
+            "wins": 2,
+            "n": 6,
+            "rate": 0.3333333333333333
+          },
+          "trainer_course_hist": {
+            "trainer": "J P O'Brien",
+            "wins": 4,
+            "n": 23,
+            "rate": 0.17391304347826086
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 1
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "horse_course",
+            "jockey_horse",
+            "dream_team"
+          ]
+        }
+      ],
+      "n_today": 2,
+      "top_trainer_combos": [
+        {
+          "trainer": "jpobrien",
+          "wins": 2,
+          "n": 6,
+          "rate": 0.2114
+        },
+        {
+          "trainer": "danielmurphy",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "cobrien",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
+      "hist_combo_wins": 2,
+      "hist_combo_runs": 8,
+      "dream_team_count": 1,
+      "score": 20
+    },
+    {
       "name": "C Gethings",
       "rides_today": [
         {
@@ -20853,6 +21340,121 @@
       "score": 18
     },
     {
+      "name": "Jimmy Dalton",
+      "rides_today": [
+        {
+          "horse": "Sovereign Banter",
+          "course": "Dundalk",
+          "time": "18:15",
+          "race": "Gift Vouchers Available Online Handicap (0-60)",
+          "distance": "6f",
+          "going": "Standard",
+          "odds": 9.0,
+          "jockey": "Jimmy Dalton",
+          "trainer": "A Slattery",
+          "horse_course_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "jockey_trainer_hist": {
+            "trainer": "A Slattery",
+            "wins": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "trainer_course_hist": {
+            "trainer": "A Slattery",
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "jockey_horse_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 6
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "horse_course",
+            "dream_team"
+          ]
+        },
+        {
+          "horse": "Sceitimini",
+          "course": "Dundalk",
+          "time": "19:45",
+          "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
+          "distance": "1m",
+          "going": "Standard",
+          "odds": 26.0,
+          "jockey": "Jimmy Dalton",
+          "trainer": "R Sweeney",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": null,
+          "trainer_course_hist": null,
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 4
+          },
+          "race_code": "unknown",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        }
+      ],
+      "n_today": 2,
+      "top_trainer_combos": [
+        {
+          "trainer": "aslattery",
+          "wins": 1,
+          "n": 4,
+          "rate": 0.1633
+        },
+        {
+          "trainer": "seandavis",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "jcmcconnell",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "jaberry",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "ccoakley",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        },
+        {
+          "trainer": "brendanwalsh",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
+      "hist_combo_wins": 1,
+      "hist_combo_runs": 9,
+      "dream_team_count": 1,
+      "score": 18
+    },
+    {
       "name": "Colin Keane",
       "rides_today": [
         {
@@ -20923,7 +21525,7 @@
           "trainer_course_hist": {
             "trainer": "C O'Connell",
             "wins": 0,
-            "n": 5,
+            "n": 6,
             "rate": 0.0
           },
           "jockey_horse_hist": null,
@@ -21028,7 +21630,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -21474,194 +22076,6 @@
       "score": 14
     },
     {
-      "name": "J M Sheridan",
-      "rides_today": [
-        {
-          "horse": "Wiltshire",
-          "course": "Dundalk",
-          "time": "17:45",
-          "race": "BAR 1 Betting Festive Season Handicap",
-          "distance": "6f",
-          "going": "Standard",
-          "odds": 26.0,
-          "jockey": "J M Sheridan",
-          "trainer": "D Hogan",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "trainer": "D Hogan",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "trainer_course_hist": {
-            "trainer": "D Hogan",
-            "wins": 2,
-            "n": 18,
-            "rate": 0.1111111111111111
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 5
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Hero Of The Hour",
-          "course": "Dundalk",
-          "time": "18:15",
-          "race": "Gift Vouchers Available Online Handicap (0-60)",
-          "distance": "6f",
-          "going": "Standard",
-          "odds": 6.0,
-          "jockey": "J M Sheridan",
-          "trainer": "W Delahunty",
-          "horse_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "jockey_trainer_hist": {
-            "trainer": "W Delahunty",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "trainer_course_hist": {
-            "trainer": "W Delahunty",
-            "wins": 1,
-            "n": 2,
-            "rate": 0.5
-          },
-          "jockey_horse_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 4
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Brise Fraiche",
-          "course": "Dundalk",
-          "time": "19:15",
-          "race": "Kilmardinney Inn Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 4.33,
-          "jockey": "J M Sheridan",
-          "trainer": "J P O'Brien",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "J P O'Brien",
-            "wins": 2,
-            "n": 11,
-            "rate": 0.18181818181818182
-          },
-          "trainer_course_hist": {
-            "trainer": "J P O'Brien",
-            "wins": 3,
-            "n": 21,
-            "rate": 0.14285714285714285
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 2
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "combo"
-          ]
-        },
-        {
-          "horse": "Wolfpack",
-          "course": "Dundalk",
-          "time": "20:15",
-          "race": "Happy Christmas From All At Dundalk Stadium Handicap",
-          "distance": "1m 4f",
-          "going": "Standard",
-          "odds": 23.0,
-          "jockey": "J M Sheridan",
-          "trainer": "W Delahunty",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "W Delahunty",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "trainer_course_hist": {
-            "trainer": "W Delahunty",
-            "wins": 1,
-            "n": 2,
-            "rate": 0.5
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 3
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        }
-      ],
-      "n_today": 4,
-      "top_trainer_combos": [
-        {
-          "trainer": "jpobrien",
-          "wins": 2,
-          "n": 11,
-          "rate": 0.1558
-        },
-        {
-          "trainer": "wdelahunty",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "dhogan",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        },
-        {
-          "trainer": "aoliver",
-          "wins": 0,
-          "n": 2,
-          "rate": 0.096
-        },
-        {
-          "trainer": "ddias",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        }
-      ],
-      "hist_combo_wins": 3,
-      "hist_combo_runs": 18,
-      "dream_team_count": 0,
-      "score": 14
-    },
-    {
       "name": "Darragh O'Sullivan",
       "rides_today": [
         {
@@ -21738,7 +22152,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 3.5,
+          "odds": 2.75,
           "jockey": "Darragh O'Sullivan",
           "trainer": "A W Carroll",
           "horse_course_hist": null,
@@ -21757,7 +22171,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -22396,17 +22810,26 @@
           "trainer": "C O'Connell",
           "horse_course_hist": {
             "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "C O'Connell",
+            "wins": 0,
             "n": 1,
             "rate": 0.0
           },
-          "jockey_trainer_hist": null,
           "trainer_course_hist": {
             "trainer": "C O'Connell",
             "wins": 0,
-            "n": 5,
+            "n": 6,
             "rate": 0.0
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 2
@@ -22423,7 +22846,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 17.0,
+          "odds": 21.0,
           "jockey": "Nina Doherty",
           "trainer": "G Elliott",
           "horse_course_hist": null,
@@ -22476,10 +22899,16 @@
           "wins": 0,
           "n": 1,
           "rate": 0.1067
+        },
+        {
+          "trainer": "coconnell",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
         }
       ],
       "hist_combo_wins": 2,
-      "hist_combo_runs": 7,
+      "hist_combo_runs": 8,
       "dream_team_count": 0,
       "score": 12
     },
@@ -22687,8 +23116,8 @@
           "trainer_course_hist": {
             "trainer": "J P Murtagh",
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_horse_hist": {
             "wins": 1,
@@ -22760,8 +23189,8 @@
           "trainer_course_hist": {
             "trainer": "J P Murtagh",
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -22799,8 +23228,8 @@
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
-            "wins": 0,
-            "n": 4
+            "wins": 1,
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -23399,7 +23828,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 3.25,
+          "odds": 3.5,
           "jockey": "Billy Lee",
           "trainer": "Kevin Coleman",
           "horse_course_hist": {
@@ -23417,7 +23846,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 1,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -23555,20 +23984,28 @@
           "odds": 3.75,
           "jockey": "S D Bowen",
           "trainer": "R Varian",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "jockey_trainer_hist": {
             "trainer": "R Varian",
             "wins": 4,
-            "n": 7,
-            "rate": 0.5714285714285714
+            "n": 8,
+            "rate": 0.5
           },
           "trainer_course_hist": {
             "trainer": "R Varian",
             "wins": 0,
-            "n": 3,
+            "n": 4,
             "rate": 0.0
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 1
@@ -23586,8 +24023,8 @@
         {
           "trainer": "rvarian",
           "wins": 4,
-          "n": 7,
-          "rate": 0.3307
+          "n": 8,
+          "rate": 0.31
         },
         {
           "trainer": "jcandlish",
@@ -23621,7 +24058,7 @@
         }
       ],
       "hist_combo_wins": 5,
-      "hist_combo_runs": 14,
+      "hist_combo_runs": 15,
       "dream_team_count": 0,
       "score": 12
     },
@@ -24130,7 +24567,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 21.0,
+          "odds": 34.0,
           "jockey": "Jason Watson",
           "trainer": "M Appleby",
           "horse_course_hist": {
@@ -24151,7 +24588,10 @@
             "rate": 0.2727272727272727
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
@@ -24714,15 +25154,28 @@
           "odds": 11.0,
           "jockey": "S M Levey",
           "trainer": "M Herrington",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "M Herrington",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "trainer_course_hist": {
             "trainer": "M Herrington",
             "wins": 3,
-            "n": 5,
-            "rate": 0.6
+            "n": 6,
+            "rate": 0.5
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 1,
             "n": 5
@@ -24775,7 +25228,7 @@
         }
       ],
       "hist_combo_wins": 3,
-      "hist_combo_runs": 29,
+      "hist_combo_runs": 30,
       "dream_team_count": 0,
       "score": 10
     },
@@ -24835,8 +25288,8 @@
           "trainer_course_hist": {
             "trainer": "M Herrington",
             "wins": 3,
-            "n": 5,
-            "rate": 0.6
+            "n": 6,
+            "rate": 0.5
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -25332,15 +25785,28 @@
           "odds": 8.0,
           "jockey": "Reese Holohan",
           "trainer": "G P Cromwell",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "G P Cromwell",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "trainer_course_hist": {
             "trainer": "G P Cromwell",
             "wins": 1,
-            "n": 7,
-            "rate": 0.14285714285714285
+            "n": 8,
+            "rate": 0.125
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 3
@@ -25357,7 +25823,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 51.0,
+          "odds": 67.0,
           "jockey": "Reese Holohan",
           "trainer": "M Fahey",
           "horse_course_hist": {
@@ -25373,7 +25839,10 @@
             "rate": 0.0
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
@@ -25381,9 +25850,16 @@
         }
       ],
       "n_today": 4,
-      "top_trainer_combos": [],
+      "top_trainer_combos": [
+        {
+          "trainer": "gpcromwell",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
       "hist_combo_wins": 0,
-      "hist_combo_runs": 0,
+      "hist_combo_runs": 1,
       "dream_team_count": 0,
       "score": 8
     },
@@ -25474,10 +25950,28 @@
           "odds": 17.0,
           "jockey": "Rory Cleary",
           "trainer": "Derek McCormack",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": null,
-          "jockey_horse_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "trainer": "Derek McCormack",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "trainer_course_hist": {
+            "trainer": "Derek McCormack",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 1
@@ -25494,7 +25988,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 15.0,
+          "odds": 13.0,
           "jockey": "Rory Cleary",
           "trainer": "T Collins",
           "horse_course_hist": null,
@@ -25561,7 +26055,7 @@
         }
       ],
       "hist_combo_wins": 0,
-      "hist_combo_runs": 14,
+      "hist_combo_runs": 15,
       "dream_team_count": 0,
       "score": 8
     },
@@ -25668,7 +26162,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 17.0,
+          "odds": 21.0,
           "jockey": "Julian Pietropaolo",
           "trainer": "Debbie Cody",
           "horse_course_hist": {
@@ -25801,20 +26295,28 @@
           "odds": 4.0,
           "jockey": "Patrick McGettigan",
           "trainer": "J P Murtagh",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "jockey_trainer_hist": {
             "trainer": "J P Murtagh",
             "wins": 0,
-            "n": 1,
+            "n": 2,
             "rate": 0.0
           },
           "trainer_course_hist": {
             "trainer": "J P Murtagh",
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 3
@@ -25840,14 +26342,14 @@
           "jockey_trainer_hist": {
             "trainer": "J P Murtagh",
             "wins": 0,
-            "n": 1,
+            "n": 2,
             "rate": 0.0
           },
           "trainer_course_hist": {
             "trainer": "J P Murtagh",
             "wins": 3,
-            "n": 8,
-            "rate": 0.375
+            "n": 9,
+            "rate": 0.3333333333333333
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -25868,7 +26370,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 34.0,
+          "odds": 26.0,
           "jockey": "Patrick McGettigan",
           "trainer": "Jamie Heavey",
           "horse_course_hist": null,
@@ -25882,7 +26384,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -25905,6 +26407,12 @@
           "rate": 0.0873
         },
         {
+          "trainer": "jpmurtagh",
+          "wins": 0,
+          "n": 2,
+          "rate": 0.096
+        },
+        {
           "trainer": "smduffy",
           "wins": 0,
           "n": 1,
@@ -25921,16 +26429,10 @@
           "wins": 0,
           "n": 1,
           "rate": 0.1067
-        },
-        {
-          "trainer": "jpmurtagh",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
         }
       ],
       "hist_combo_wins": 0,
-      "hist_combo_runs": 13,
+      "hist_combo_runs": 14,
       "dream_team_count": 0,
       "score": 8
     },
@@ -27831,20 +28333,28 @@
           "odds": 12.0,
           "jockey": "Harry Davies",
           "trainer": "S Crisford",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "jockey_trainer_hist": {
             "trainer": "S Crisford",
             "wins": 2,
-            "n": 6,
-            "rate": 0.3333333333333333
+            "n": 7,
+            "rate": 0.2857142857142857
           },
           "trainer_course_hist": {
             "trainer": "S Crisford",
             "wins": 0,
-            "n": 4,
+            "n": 5,
             "rate": 0.0
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 1
@@ -27862,8 +28372,8 @@
         {
           "trainer": "scrisford",
           "wins": 2,
-          "n": 6,
-          "rate": 0.2114
+          "n": 7,
+          "rate": 0.1973
         },
         {
           "trainer": "cgcox",
@@ -27897,7 +28407,7 @@
         }
       ],
       "hist_combo_wins": 3,
-      "hist_combo_runs": 17,
+      "hist_combo_runs": 18,
       "dream_team_count": 0,
       "score": 8
     },
@@ -28289,7 +28799,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 6.0,
           "jockey": "Robbie Colgan",
           "trainer": "S Lavery",
           "horse_course_hist": null,
@@ -28308,7 +28818,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 1,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -29229,7 +29739,7 @@
           "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Class 5)",
           "distance": "6f 16y",
           "going": "Standard",
-          "odds": 11.0,
+          "odds": 10.0,
           "jockey": "Billy Garritty",
           "trainer": "L Bailey",
           "horse_course_hist": null,
@@ -29252,7 +29762,7 @@
           },
           "horse_distance_hist": {
             "wins": 1,
-            "n": 3
+            "n": 4
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -29331,7 +29841,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 4.33,
           "jockey": "Dylan Hogan",
           "trainer": "J & S Birkett",
           "horse_course_hist": null,
@@ -29401,109 +29911,6 @@
       "score": 6
     },
     {
-      "name": "Declan McDonogh",
-      "rides_today": [
-        {
-          "horse": "Bright Eyed Bear",
-          "course": "Dundalk",
-          "time": "17:15",
-          "race": "Irish Stallion Farms EBF Race",
-          "distance": "5f",
-          "going": "Standard",
-          "odds": 51.0,
-          "jockey": "Declan McDonogh",
-          "trainer": "D Dias",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "D Dias",
-            "wins": 1,
-            "n": 4,
-            "rate": 0.25
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 1
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "course_yard"
-          ]
-        },
-        {
-          "horse": "Thosegirlsdontplay",
-          "course": "Dundalk",
-          "time": "18:45",
-          "race": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
-          "distance": "7f",
-          "going": "Standard",
-          "odds": 6.0,
-          "jockey": "Declan McDonogh",
-          "trainer": "J P O'Brien",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "trainer": "J P O'Brien",
-            "wins": 1,
-            "n": 5,
-            "rate": 0.2
-          },
-          "trainer_course_hist": {
-            "trainer": "J P O'Brien",
-            "wins": 3,
-            "n": 21,
-            "rate": 0.14285714285714285
-          },
-          "jockey_horse_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 1
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "combo"
-          ]
-        }
-      ],
-      "n_today": 2,
-      "top_trainer_combos": [
-        {
-          "trainer": "jpobrien",
-          "wins": 1,
-          "n": 5,
-          "rate": 0.1508
-        },
-        {
-          "trainer": "danielmurphy",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "cobrien",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        }
-      ],
-      "hist_combo_wins": 1,
-      "hist_combo_runs": 7,
-      "dream_team_count": 0,
-      "score": 6
-    },
-    {
       "name": "Adam Grant",
       "rides_today": [
         {
@@ -29557,7 +29964,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 6.0,
+          "odds": 7.0,
           "jockey": "Adam Grant",
           "trainer": "R O'Brien",
           "horse_course_hist": {
@@ -29583,7 +29990,7 @@
             "rate": 0.0
           },
           "horse_distance_hist": {
-            "wins": 1,
+            "wins": 2,
             "n": 3
           },
           "race_code": "unknown",
@@ -29642,8 +30049,8 @@
           "trainer_course_hist": {
             "trainer": "G P Cromwell",
             "wins": 1,
-            "n": 7,
-            "rate": 0.14285714285714285
+            "n": 8,
+            "rate": 0.125
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -29665,20 +30072,28 @@
           "odds": 51.0,
           "jockey": "Nathan Crosse",
           "trainer": "J Feane",
-          "horse_course_hist": null,
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "jockey_trainer_hist": {
             "trainer": "J Feane",
             "wins": 0,
-            "n": 1,
+            "n": 2,
             "rate": 0.0
           },
           "trainer_course_hist": {
             "trainer": "J Feane",
             "wins": 1,
-            "n": 3,
-            "rate": 0.3333333333333333
+            "n": 4,
+            "rate": 0.25
           },
-          "jockey_horse_hist": null,
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
           "horse_distance_hist": {
             "wins": 0,
             "n": 2
@@ -29712,13 +30127,13 @@
           "rate": 0.096
         },
         {
-          "trainer": "danielmurphy",
+          "trainer": "jfeane",
           "wins": 0,
-          "n": 1,
-          "rate": 0.1067
+          "n": 2,
+          "rate": 0.096
         },
         {
-          "trainer": "jfeane",
+          "trainer": "danielmurphy",
           "wins": 0,
           "n": 1,
           "rate": 0.1067
@@ -29731,7 +30146,7 @@
         }
       ],
       "hist_combo_wins": 1,
-      "hist_combo_runs": 11,
+      "hist_combo_runs": 12,
       "dream_team_count": 0,
       "score": 6
     },
@@ -29777,14 +30192,17 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 34.0,
+          "odds": 41.0,
           "jockey": "Gavin Ryan",
           "trainer": "E McCarthy",
           "horse_course_hist": null,
           "jockey_trainer_hist": null,
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
@@ -30804,7 +31222,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 26.0,
           "jockey": "Ethan Tindall",
           "trainer": "J Gallagher",
           "horse_course_hist": null,
@@ -30813,7 +31231,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 3
+            "n": 4
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -30885,9 +31303,9 @@
           },
           "trainer_course_hist": {
             "trainer": "James Owen",
-            "wins": 2,
-            "n": 12,
-            "rate": 0.16666666666666666
+            "wins": 3,
+            "n": 13,
+            "rate": 0.23076923076923078
           },
           "jockey_horse_hist": {
             "wins": 0,
@@ -30924,9 +31342,9 @@
           },
           "trainer_course_hist": {
             "trainer": "James Owen",
-            "wins": 2,
-            "n": 12,
-            "rate": 0.16666666666666666
+            "wins": 3,
+            "n": 13,
+            "rate": 0.23076923076923078
           },
           "jockey_horse_hist": {
             "wins": 0,
@@ -30962,114 +31380,6 @@
       ],
       "hist_combo_wins": 0,
       "hist_combo_runs": 10,
-      "dream_team_count": 0,
-      "score": 4
-    },
-    {
-      "name": "Jimmy Dalton",
-      "rides_today": [
-        {
-          "horse": "Sovereign Banter",
-          "course": "Dundalk",
-          "time": "18:15",
-          "race": "Gift Vouchers Available Online Handicap (0-60)",
-          "distance": "6f",
-          "going": "Standard",
-          "odds": 9.0,
-          "jockey": "Jimmy Dalton",
-          "trainer": "A Slattery",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "trainer": "A Slattery",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "trainer_course_hist": {
-            "trainer": "A Slattery",
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 1,
-            "n": 6
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Sceitimini",
-          "course": "Dundalk",
-          "time": "19:45",
-          "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
-          "distance": "1m",
-          "going": "Standard",
-          "odds": 23.0,
-          "jockey": "Jimmy Dalton",
-          "trainer": "R Sweeney",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": null,
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 3
-          },
-          "race_code": "unknown",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        }
-      ],
-      "n_today": 2,
-      "top_trainer_combos": [
-        {
-          "trainer": "aslattery",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        },
-        {
-          "trainer": "seandavis",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "jcmcconnell",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "jaberry",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "ccoakley",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        },
-        {
-          "trainer": "brendanwalsh",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        }
-      ],
-      "hist_combo_wins": 0,
-      "hist_combo_runs": 8,
       "dream_team_count": 0,
       "score": 4
     },
@@ -31115,9 +31425,9 @@
           },
           "trainer_course_hist": {
             "trainer": "A Slattery",
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -31127,7 +31437,9 @@
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "flags": []
+          "flags": [
+            "course_yard"
+          ]
         }
       ],
       "n_today": 2,
@@ -31325,7 +31637,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 5.5,
           "jockey": "Conor Cusack",
           "trainer": "P J F Murphy",
           "horse_course_hist": {
@@ -31348,7 +31660,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 5
+            "n": 6
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -31545,7 +31857,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 5
+            "n": 6
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -32405,7 +32717,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 19.0,
+          "odds": 21.0,
           "jockey": "Cam Hardie",
           "trainer": "Mrs R Carr",
           "horse_course_hist": {
@@ -32502,8 +32814,8 @@
           "trainer_course_hist": {
             "trainer": "G P Cromwell",
             "wins": 1,
-            "n": 7,
-            "rate": 0.14285714285714285
+            "n": 8,
+            "rate": 0.125
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -32552,7 +32864,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 19.0,
+          "odds": 21.0,
           "jockey": "Nicola Burns",
           "trainer": "J C McConnell",
           "horse_course_hist": {
@@ -32575,7 +32887,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -33666,7 +33978,7 @@
           "race": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Class 5)",
           "distance": "6f 16y",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 3.25,
           "jockey": "Conor Whiteley",
           "trainer": "D O'Meara",
           "horse_course_hist": null,
@@ -33680,7 +33992,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -33724,7 +34036,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 29.0,
+          "odds": 67.0,
           "jockey": "Taylor Fisher",
           "trainer": "Billy Aprahamian",
           "horse_course_hist": null,
@@ -33782,7 +34094,7 @@
           "race": "Southwell Racecourse Handicap (Class 6)",
           "distance": "7f 14y",
           "going": "Standard",
-          "odds": 10.0,
+          "odds": 13.0,
           "jockey": "D Fentiman",
           "trainer": "Olly Williams",
           "horse_course_hist": {
@@ -33966,9 +34278,9 @@
           "jockey_trainer_hist": null,
           "trainer_course_hist": {
             "trainer": "A Slattery",
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
@@ -33978,7 +34290,9 @@
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "flags": []
+          "flags": [
+            "course_yard"
+          ]
         }
       ],
       "n_today": 1,
@@ -34132,7 +34446,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -34157,7 +34471,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 5.0,
+          "odds": 7.0,
           "jockey": "Rebecca Parsons",
           "trainer": "D Marnane",
           "horse_course_hist": {
@@ -34212,7 +34526,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 34.0,
           "jockey": "Adam Browne-Souza",
           "trainer": "J C McConnell",
           "horse_course_hist": {
@@ -34280,7 +34594,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 6.0,
+          "odds": 7.0,
           "jockey": "Kian McNally",
           "trainer": "Rory Devine",
           "horse_course_hist": {
@@ -34298,7 +34612,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "unknown",
           "new_yard": false,
@@ -34330,7 +34644,7 @@
           "race": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
           "distance": "1m",
           "going": "Standard",
-          "odds": 41.0,
+          "odds": 51.0,
           "jockey": "Ava Maher",
           "trainer": "A Slattery",
           "horse_course_hist": {
@@ -34341,19 +34655,21 @@
           "jockey_trainer_hist": null,
           "trainer_course_hist": {
             "trainer": "A Slattery",
-            "wins": 0,
-            "n": 9,
-            "rate": 0.0
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "unknown",
           "new_yard": false,
           "prev_trainer": "",
-          "flags": []
+          "flags": [
+            "course_yard"
+          ]
         }
       ],
       "n_today": 1,
@@ -34434,7 +34750,7 @@
           "race": "Happy Christmas From All At Dundalk Stadium Handicap",
           "distance": "1m 4f",
           "going": "Standard",
-          "odds": 6.0,
+          "odds": 7.0,
           "jockey": "Robyn Donaghue-Leahy",
           "trainer": "T O'Brien",
           "horse_course_hist": null,
@@ -34443,7 +34759,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "unknown",
           "new_yard": false,

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "source": "sportinglife",
-  "scraped_at": "2026-12-11T19:46:48.849914Z",
+  "scraped_at": "2026-12-11T23:14:24.370534Z",
   "meetings": [
     {
       "course": "Cheltenham",
@@ -720,6 +720,50 @@
               "sp": 11.0
             }
           ]
+        },
+        {
+          "time": "20:00",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Head For Freedom",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            }
+          ]
+        },
+        {
+          "time": "20:30",
+          "name": "Southwell Racecourse Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Shaw Park",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Mickey Mongoose",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "North View",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
         }
       ]
     },
@@ -863,6 +907,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "19:45",
+          "name": "Ampion Electrical & Solar Apprentice Handicap (0-60)",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Spiritofthedawn",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Polanco",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Exceeding",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "20:15",
+          "name": "Happy Christmas From All At Dundalk Stadium Handicap",
+          "course": "Dundalk",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Young Churchill",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Big Dispute",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Phlox",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }
