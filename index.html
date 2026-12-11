@@ -258,8 +258,10 @@
 
     <div class="tabs" id="main-tabs">
       <button class="tab active" data-tab="today">📅 Today</button>
+      <button class="tab" data-tab="tomorrow">📆 Tomorrow</button>
       <button class="tab" data-tab="hot">🔥 Hot Pick</button>
       <button class="tab" data-tab="trainers">🏇 Trainers</button>
+      <button class="tab" data-tab="trainers_tmr">🏇 Trainers (Tmr)</button>
       <button class="tab" data-tab="jockeys">🧭 Jockeys</button>
       <button class="tab" data-tab="big">🏆 Big Festivals</button>
       <button class="tab" data-tab="doubles">🎲 Doubles & Accas</button>
@@ -280,6 +282,8 @@ const BOTS = {
 };
 
 let todayData = null;
+let tomorrowData = null;
+let connectionsDataTmr = null;
 let currentTab = "today";
 
 /** Local calendar date YYYY-MM-DD (not UTC — avoids wrong day near midnight). */
@@ -1090,6 +1094,38 @@ async function fillLeaderboard(period) {
 
 let connectionsData = null;
 
+
+async function loadTomorrowData() {
+  if (tomorrowData) return tomorrowData;
+  const ds = getDateOffset(1);
+  try {
+    const res = await fetch("./tips-" + ds + ".json?t=" + Date.now());
+    if (res.ok) {
+      tomorrowData = await res.json();
+      return tomorrowData;
+    }
+  } catch (e) {}
+  tomorrowData = { date: ds, races: [], meetings: [], note: "Tomorrow's tips not generated yet. They appear after the morning job writes tips for tomorrow." };
+  return tomorrowData;
+}
+
+async function loadConnectionsFor(dayOffset) {
+  const ds = getDateOffset(dayOffset);
+  const cacheKey = dayOffset === 0 ? "today" : "tmr";
+  if (dayOffset === 0 && connectionsData) return connectionsData;
+  if (dayOffset === 1 && connectionsDataTmr) return connectionsDataTmr;
+  try {
+    const res = await fetch("./connections-" + ds + ".json?t=" + Date.now());
+    if (res.ok) {
+      const data = await res.json();
+      if (dayOffset === 0) connectionsData = data;
+      else connectionsDataTmr = data;
+      return data;
+    }
+  } catch (e) {}
+  return null;
+}
+
 async function loadConnections() {
   if (connectionsData) return connectionsData;
   const ds = (todayData && todayData.date) || getDateOffset(0);
@@ -1113,12 +1149,12 @@ function pct(rate) {
 function flagBadges(flags) {
   flags = flags || [];
   const map = {
-    dream_team: ["DREAM TEAM", "#14532d", "#86efac", "Strong trainer course form + solid jockey-yard combo"],
-    course_trainer: ["COURSE YARD", "#1e3a5f", "#7dd3fc", "Trainer has a solid record at this course in our history"],
-    course_sharp: ["COURSE EDGE", "#1e3a5f", "#93c5fd", "Trainer strike rate at this course looks sharp"],
-    good_combo: ["GOOD COMBO", "#3b0764", "#d8b4fe", "Jockey-trainer pairing has wins in our store"],
-    hot_combo: ["HOT COMBO", "#3b0764", "#e9d5ff", "Strong jockey-trainer win rate together"],
-    horse_course: ["HORSE@COURSE", "#422006", "#fcd34d", "Horse has form at this course in our history"],
+    dream_team: ["DREAM TEAM", "#14532d", "#86efac", "Course yard form + solid jockey-trainer combo"],
+    course_yard: ["COURSE YARD", "#1e3a5f", "#7dd3fc", "Trainer record at this course (true wins/runs)"],
+    combo: ["JT COMBO", "#3b0764", "#d8b4fe", "Jockey-trainer pairing wins/runs in our store"],
+    horse_course: ["HORSE@COURSE", "#422006", "#fcd34d", "Horse form at this course"],
+    jockey_horse: ["J/H COMBO", "#4c1d95", "#c4b5fd", "This jockey has won/placed on this horse before"],
+    new_yard: ["NEW YARD", "#7c2d12", "#fdba74", "Different trainer to recent runs"],
   };
   return flags.filter(f => map[f]).map(f => {
     const x = map[f];
@@ -1186,6 +1222,12 @@ function renderJockeyCard(j) {
     if (tc && tc.n) bits.push(histLine("yard@course", tc));
     if (jt && jt.n) bits.push(histLine("combo", jt));
     if (hc && hc.n) bits.push(histLine("horse@course", hc));
+    const jh = r.jockey_horse_hist;
+    if (jh && jh.n) bits.push(histLine("jockey/horse", jh));
+    const hd = r.horse_distance_hist;
+    if (hd && hd.n) bits.push("trip form " + (hd.wins||0) + "/" + hd.n);
+    if (r.race_code) bits.push(String(r.race_code));
+    if (r.new_yard) bits.push("new yard");
     const badges = flagBadges(r.flags);
     return '<div style="padding:0.45rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
       '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem">' +
@@ -1210,8 +1252,9 @@ function renderJockeyCard(j) {
 }
 
 
-async function renderConnections(kind) {
-  const data = await loadConnections();
+async function renderConnections(kind, dayOffset) {
+  dayOffset = dayOffset || 0;
+  const data = await loadConnectionsFor(dayOffset);
   if (!data) {
     return '<p style="color:#94a3b8;text-align:center;padding:2rem">No connections file for today yet. It builds after the morning racecard scrape (build_connections.py).</p>';
   }
@@ -1245,14 +1288,26 @@ function renderContent() {
   if (currentTab === "today") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = renderRacecards(todayData);
+  } else if (currentTab === "tomorrow") {
+    updateHeaderDate(getDateOffset(1));
+    el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading tomorrow…</p>';
+    loadTomorrowData().then(d => {
+      el.innerHTML = '<p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 0.75rem">Early card & tips — does not change today. Prices may be missing or provisional.</p>' + renderRacecards(d);
+    });
   } else if (currentTab === "trainers") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading trainers…</p>';
-    renderConnections("trainers").then(h => { el.innerHTML = h; });
+    renderConnections("trainers", 0).then(h => { el.innerHTML = h; });
+  } else if (currentTab === "trainers_tmr") {
+    updateHeaderDate(getDateOffset(1));
+    el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading tomorrow trainers…</p>';
+    renderConnections("trainers", 1).then(h => {
+      el.innerHTML = '<p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 0.75rem">Tomorrow only — separate from today’s trainer board.</p>' + h;
+    });
   } else if (currentTab === "jockeys") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading jockeys…</p>';
-    renderConnections("jockeys").then(h => { el.innerHTML = h; });
+    renderConnections("jockeys", 0).then(h => { el.innerHTML = h; });
   } else if (currentTab === "hot") {
 
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));

@@ -41,14 +41,21 @@ def load_index() -> dict:
 
 
 def rate_n(table: dict, *parts: str) -> tuple[float, int, int]:
-    """Return (rate, wins, n) from a packed stats table."""
+    """Return (display_rate, wins, n). display_rate = true wins/n (not Bayesian prior)."""
     if not table:
         return 0.0, 0, 0
     key = "|".join(norm(p) for p in parts if p)
     rec = table.get(key)
     if not rec:
         return 0.0, 0, 0
-    return float(rec.get("rate") or 0), int(rec.get("wins") or 0), int(rec.get("n") or 0)
+    wins = int(rec.get("wins") or 0)
+    n = int(rec.get("n") or 0)
+    # Prefer true strike rate for UI (0/2 = 0%, not 10% from prior)
+    if "win_pct" in rec:
+        rate = float(rec.get("win_pct") or 0)
+    else:
+        rate = (wins / n) if n else 0.0
+    return rate, wins, n
 
 
 def aggregate_person(table: dict, person_key: str) -> dict:
@@ -73,7 +80,7 @@ def aggregate_person(table: dict, person_key: str) -> dict:
             })
     best_courses.sort(key=lambda x: (-x["wins"], -x["rate"], -x["n"]))
     rate = (wins / n) if n else 0.0
-    return {"wins": wins, "n": n, "rate": round(rate, 4), "top_courses": best_courses[:8]}
+    return {"wins": wins, "n": n, "rate": round(rate, 4), "win_pct": round(rate, 4), "top_courses": best_courses[:8]}
 
 
 def build_for_day(d: date) -> dict:
@@ -168,18 +175,25 @@ def build_for_day(d: date) -> dict:
                     e2["jockey_trainer_hist"] = {
                         "jockey": jname, "wins": w_jt, "n": n_jt, "rate": rate_jt
                     } if n_jt else None
+                    e2["race_code"] = (race.get("code") or "").lower()
+                    prev = h.get("previous_results") or []
+                    prev_trainers = {str(p.get("trainer") or "").strip().lower() for p in prev if isinstance(p, dict)}
+                    e2["new_yard"] = bool(prev_trainers) and tname.strip().lower() not in prev_trainers and bool(tname)
                     # Flags for the UI: course form + good jockey match
                     flags = []
-                    if n_c >= 5 and w_c >= 2 and rate_c >= 0.15:
-                        flags.append("course_trainer")
-                    if n_c >= 3 and w_c >= 1 and rate_c >= 0.20:
-                        flags.append("course_sharp")
-                    if n_jt >= 5 and w_jt >= 2 and rate_jt >= 0.15:
-                        flags.append("good_combo")
-                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.22:
-                        flags.append("hot_combo")
-                    if "course_trainer" in flags and ("good_combo" in flags or "hot_combo" in flags):
-                        flags.append("dream_team")  # good yard at course + solid jockey pairing
+                    # One course badge only (prefer stronger)
+                    if n_c >= 5 and w_c >= 2 and rate_c >= 0.18:
+                        flags.append("course_yard")
+                    elif n_c >= 3 and w_c >= 1 and rate_c >= 0.15:
+                        flags.append("course_yard")
+                    # One combo badge only
+                    if n_jt >= 5 and w_jt >= 2 and rate_jt >= 0.18:
+                        flags.append("combo")
+                    elif n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.15:
+                        flags.append("combo")
+                    # Dream team replaces both when both present
+                    if "course_yard" in flags and "combo" in flags:
+                        flags = ["dream_team"]
                     e2["flags"] = flags
                     trainers[key]["runners_today"].append(e2)
                     trainers[key]["n_today"] = len(trainers[key]["runners_today"])
@@ -231,19 +245,46 @@ def build_for_day(d: date) -> dict:
                     e3["trainer_course_hist"] = {
                         "trainer": tname, "wins": w_tc, "n": n_tc, "rate": rate_tc
                     } if n_tc else None
+                    # jockey–horse from history if available
+                    jh = index.get("jockey_horse") or {}
+                    rate_jh, w_jh, n_jh = rate_n(jh, jname, hname)
+                    e3["jockey_horse_hist"] = {"wins": w_jh, "n": n_jh, "rate": rate_jh} if n_jh else None
+                    # horse distance / code from card previous_results when present
+                    prev = h.get("previous_results") or []
+                    dist_wins = dist_n = 0
+                    codes_seen = set()
+                    for p in prev:
+                        if not isinstance(p, dict):
+                            continue
+                        codes_seen.add(str(p.get("code") or p.get("race_type") or "").lower())
+                        # crude distance match via string
+                        pd = str(p.get("distance") or "")
+                        if dist and pd and (dist[:3] in pd or pd[:3] in dist):
+                            dist_n += 1
+                            try:
+                                if int(p.get("position") or 99) == 1:
+                                    dist_wins += 1
+                            except Exception:
+                                pass
+                    e3["horse_distance_hist"] = {"wins": dist_wins, "n": dist_n} if dist_n else None
+                    race_code = (race.get("code") or "").lower()
+                    e3["race_code"] = race_code
+                    # new yard: trainer not seen on previous results
+                    prev_trainers = {str(p.get("trainer") or "").strip().lower() for p in prev if isinstance(p, dict)}
+                    e3["new_yard"] = bool(prev_trainers) and tname.strip().lower() not in prev_trainers and tname
                     flags = []
-                    if n_tc >= 5 and w_tc >= 2 and rate_tc >= 0.15:
-                        flags.append("course_trainer")
-                    if n_tc >= 3 and w_tc >= 1 and rate_tc >= 0.20:
-                        flags.append("course_sharp")
-                    if n_jt >= 5 and w_jt >= 2 and rate_jt >= 0.15:
-                        flags.append("good_combo")
-                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.22:
-                        flags.append("hot_combo")
-                    if n_h >= 3 and w_h >= 1:
+                    if n_tc >= 3 and w_tc >= 1 and rate_tc >= 0.15:
+                        flags.append("course_yard")
+                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.15:
+                        flags.append("combo")
+                    if n_h >= 2 and w_h >= 1:
                         flags.append("horse_course")
-                    if "course_trainer" in flags and ("good_combo" in flags or "hot_combo" in flags):
-                        flags.append("dream_team")
+                    if n_jh >= 2 and w_jh >= 1:
+                        flags.append("jockey_horse")
+                    if e3.get("new_yard"):
+                        flags.append("new_yard")
+                    if "course_yard" in flags and "combo" in flags:
+                        flags = [f for f in flags if f not in ("course_yard", "combo")] + ["dream_team"]
                     e3["flags"] = flags
                     jockeys[key]["rides_today"].append(e3)
                     jockeys[key]["n_today"] = len(jockeys[key]["rides_today"])
@@ -252,7 +293,7 @@ def build_for_day(d: date) -> dict:
     tlist = list(trainers.values())
     for t in tlist:
         dream = sum(1 for r in t.get("runners_today") or [] if "dream_team" in (r.get("flags") or []))
-        course_flags = sum(1 for r in t.get("runners_today") or [] if "course_trainer" in (r.get("flags") or []) or "course_sharp" in (r.get("flags") or []))
+        course_flags = sum(1 for r in t.get("runners_today") or [] if "course_yard" in (r.get("flags") or []) or "dream_team" in (r.get("flags") or []))
         t["dream_team_count"] = dream
         t["course_flag_count"] = course_flags
         t["score"] = (

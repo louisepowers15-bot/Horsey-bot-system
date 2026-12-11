@@ -300,6 +300,7 @@ def rebuild_index() -> dict:
         "trainer_code": defaultdict(lambda: [0, 0]),
         "trainer_surface": defaultdict(lambda: [0, 0]),
         "jockey_trainer": defaultdict(lambda: [0, 0]),
+        "jockey_horse": defaultdict(lambda: [0, 0]),
         "horse_course": defaultdict(lambda: [0, 0]),
         "horse_surface": defaultdict(lambda: [0, 0]),
         "horse_code": defaultdict(lambda: [0, 0]),
@@ -333,6 +334,8 @@ def rebuild_index() -> dict:
             add("trainer_surface", (t, surface))
         if t and j:
             add("jockey_trainer", (j, t))
+        if j and h:
+            add("jockey_horse", (j, h))
         if h and c:
             add("horse_course", (h, c))
         if h and surface != "unknown":
@@ -351,7 +354,8 @@ def rebuild_index() -> dict:
         for k, (a, n) in d.items():
             key = "|".join(k) if isinstance(k, tuple) else str(k)
             if place:
-                out[key] = {"places": a, "n": n, "rate": round(_rate(a, n, prior=0.28, prior_n=6), 4)}
+                raw = round(a / n, 4) if n else 0.0
+                out[key] = {"places": a, "n": n, "rate": round(_rate(a, n, prior=0.28, prior_n=6), 4), "win_pct": raw}
             else:
                 out[key] = {"wins": a, "n": n, "rate": round(_rate(a, n), 4)}
         return out
@@ -363,6 +367,7 @@ def rebuild_index() -> dict:
         "trainer_code": pack(tables["trainer_code"]),
         "trainer_surface": pack(tables["trainer_surface"]),
         "jockey_trainer": pack(tables["jockey_trainer"]),
+        "jockey_horse": pack(tables["jockey_horse"]),
         "horse_course": pack(tables["horse_course"]),
         "horse_surface": pack(tables["horse_surface"]),
         "horse_code": pack(tables["horse_code"]),
