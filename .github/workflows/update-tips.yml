@@ -129,9 +129,6 @@ jobs:
               print("FAIL: no tips after morning run"); sys.exit(1)
           print("Health OK — tips frozen for the day")
           PY
-          python scrape_racecards.py --date tomorrow || true
-          python generate_tips.py --date tomorrow || true
-          python build_connections.py --date tomorrow || true
           # Early results settle (morning finishes) — does not rewrite tips
           python scrape_results.py --date yesterday || true
           python settle_tips.py --date yesterday || true
