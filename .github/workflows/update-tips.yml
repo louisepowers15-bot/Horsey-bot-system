@@ -2,7 +2,7 @@ name: Update tips and results
 
 on:
   schedule:
-    # Multiple morning slots — GitHub cron is often late or skips a slot
+    # Morning — tips
     - cron: "0 6 * * *"
     - cron: "30 7 * * *"
     - cron: "0 8 * * *"
@@ -10,10 +10,18 @@ on:
     - cron: "30 9 * * *"
     - cron: "0 10 * * *"
     - cron: "0 11 * * *"
-    # Results + settle
+    # Daytime + evening — results/settle (so you need not run workflow by hand)
+    - cron: "0 12 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 14 * * *"
+    - cron: "0 15 * * *"
     - cron: "0 16 * * *"
+    - cron: "0 17 * * *"
     - cron: "0 18 * * *"
+    - cron: "0 19 * * *"
+    - cron: "0 20 * * *"
     - cron: "15 21 * * *"
+    - cron: "0 22 * * *"
     - cron: "0 23 * * *"
   workflow_dispatch:
     inputs:
@@ -69,12 +77,11 @@ jobs:
               "0 6 * * *"|"30 7 * * *"|"0 8 * * *"|"0 9 * * *"|"30 9 * * *"|"0 10 * * *"|"0 11 * * *")
                 echo "mode=tips" >> $GITHUB_OUTPUT
                 ;;
-              "0 16 * * *"|"0 18 * * *"|"15 21 * * *"|"0 23 * * *")
+              "0 12 * * *"|"0 13 * * *"|"0 14 * * *"|"0 15 * * *"|"0 16 * * *"|"0 17 * * *"|"0 18 * * *"|"0 19 * * *"|"0 20 * * *"|"15 21 * * *"|"0 22 * * *"|"0 23 * * *")
                 echo "mode=results" >> $GITHUB_OUTPUT
                 ;;
               *)
-                # Delayed job with empty/unknown cron: morning hours → tips
-                if [ "$HOUR" -ge 6 ] && [ "$HOUR" -le 12 ]; then
+                if [ "$HOUR" -ge 6 ] && [ "$HOUR" -le 11 ]; then
                   echo "mode=tips" >> $GITHUB_OUTPUT
                 else
                   echo "mode=results" >> $GITHUB_OUTPUT
@@ -124,6 +131,12 @@ jobs:
           PY
           python scrape_racecards.py --date tomorrow || true
           python generate_tips.py --date tomorrow || true
+          python build_connections.py --date tomorrow || true
+          # Early results settle (morning finishes) — does not rewrite tips
+          python scrape_results.py --date yesterday || true
+          python settle_tips.py --date yesterday || true
+          python scrape_results.py --date today || true
+          python settle_tips.py --date today || true
 
       - name: Force regenerate tips (manual only)
         if: steps.mode.outputs.mode == 'force-tips'
