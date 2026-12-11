@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "source": "sportinglife",
-  "scraped_at": "2026-12-11T18:22:45.617512Z",
+  "scraped_at": "2026-12-11T19:46:48.849914Z",
   "meetings": [
     {
       "course": "Cheltenham",
@@ -636,6 +636,90 @@
               "sp": 2.5
             }
           ]
+        },
+        {
+          "time": "18:30",
+          "name": "All-Weather Championship Is Back Handicap",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Spent All Me Money",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Keats House",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "King Of York",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ruby Sands",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Tootgarook",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Lady Franklin",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "On The Inlet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Royal County Glory",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Feel The Need",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
         }
       ]
     },
@@ -695,6 +779,90 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "18:15",
+          "name": "Gift Vouchers Available Online Handicap (0-60)",
+          "course": "Dundalk",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sovereign Banter",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Poweracclaim",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Star Allure",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "name": "Irish Stallion Farms EBF Median Auction Fillies Maiden",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Thosegirlsdontplay",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Jade Fox",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Liverpool Girl",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "name": "Kilmardinney Inn Maiden",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "El Rehaiby",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            },
+            {
+              "name": "Brise Fraiche",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Divine Blue",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
             }
           ]
         }
@@ -936,6 +1104,74 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 101.0
+            }
+          ]
+        },
+        {
+          "time": "18:10",
+          "name": "Race 9 - Jafza One Handicap (Div 2)",
+          "course": "Meydan",
+          "distance": "1m 1f",
+          "going": "Good",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Pantani",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Masubi",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "High Season",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Olympic Candle",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "name": "Race 10 - Dubai Traders Market Handicap (Div 2)",
+          "course": "Meydan",
+          "distance": "6f",
+          "going": "Good",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Dyonisos",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Arabian Angel",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Aiglemont",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Zubaru",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 5.0
             }
           ]
         }
