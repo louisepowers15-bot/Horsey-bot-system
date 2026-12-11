@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T10:54:21.629604+00:00",
-  "runs": 6058,
+  "updated_at": "2026-12-11T11:51:18.054153+00:00",
+  "runs": 6068,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -11211,6 +11211,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "dmccainjnr|bangorondee": {
+      "wins": 0,
+      "n": 2,
+      "rate": 0.096
+    },
+    "sallwood|bangorondee": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_code": {
@@ -11835,14 +11845,14 @@
       "rate": 0.198
     },
     "sallwood|hurdle": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "dmccainjnr|hurdle": {
       "wins": 1,
-      "n": 11,
-      "rate": 0.1032
+      "n": 13,
+      "rate": 0.0933
     },
     "spearce|hurdle": {
       "wins": 0,
@@ -15077,9 +15087,9 @@
       "rate": 0.1508
     },
     "sallwood|turf": {
-      "wins": 1,
-      "n": 7,
-      "rate": 0.1307
+      "wins": 2,
+      "n": 8,
+      "rate": 0.185
     },
     "jaoneill|turf": {
       "wins": 4,
@@ -16258,8 +16268,8 @@
     },
     "dmccainjnr|turf": {
       "wins": 2,
-      "n": 21,
-      "rate": 0.1021
+      "n": 23,
+      "rate": 0.0955
     },
     "spearce|turf": {
       "wins": 0,
@@ -24770,8 +24780,8 @@
     },
     "harrybrown|dmccainjnr": {
       "wins": 0,
-      "n": 5,
-      "rate": 0.0738
+      "n": 6,
+      "rate": 0.0686
     },
     "mrscotter|akeatley": {
       "wins": 0,
@@ -31942,6 +31952,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "cianmurphy|dmccainjnr": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "twalsh|sallwood": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -56444,6 +56464,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "kadjardesmottes|bangorondee": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "thesoldiersminit|bangorondee": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "soldierinmayo|bangorondee": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -64378,9 +64413,9 @@
       "rate": 0.1067
     },
     "thesoldiersminit|turf": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "anxiousmoments|turf": {
       "wins": 1,
@@ -79661,6 +79696,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "kadjardesmottes|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "soldierinmayo|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_code": {
@@ -83530,9 +83575,9 @@
       "rate": 0.1067
     },
     "thesoldiersminit|hurdle": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "anxiousmoments|hurdle": {
       "wins": 1,
@@ -92365,6 +92410,16 @@
       "rate": 0.2178
     },
     "malikodespins|nh_flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kadjardesmottes|hurdle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "soldierinmayo|hurdle": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -115830,6 +115885,21 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "kadjardesmottes|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "thesoldiersminit|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "soldierinmayo|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_distance": {
@@ -123784,9 +123854,9 @@
       "rate": 0.1067
     },
     "thesoldiersminit|staying": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "anxiousmoments|staying": {
       "wins": 1,
@@ -139312,6 +139382,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "kadjardesmottes|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "soldierinmayo|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -147246,9 +147326,9 @@
       "rate": 0.24
     },
     "thesoldiersminit|turf": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829
+      "places": 2,
+      "n": 2,
+      "rate": 0.46
     },
     "anxiousmoments|turf": {
       "places": 1,
@@ -162529,6 +162609,16 @@
       "places": 1,
       "n": 1,
       "rate": 0.3829
+    },
+    "kadjardesmottes|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "soldierinmayo|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
     }
   },
   "horse_place_code": {
@@ -166398,9 +166488,9 @@
       "rate": 0.24
     },
     "thesoldiersminit|hurdle": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829
+      "places": 2,
+      "n": 2,
+      "rate": 0.46
     },
     "anxiousmoments|hurdle": {
       "places": 1,
@@ -175233,6 +175323,16 @@
       "rate": 0.3829
     },
     "malikodespins|nh_flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "kadjardesmottes|hurdle": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829
+    },
+    "soldierinmayo|hurdle": {
       "places": 1,
       "n": 1,
       "rate": 0.3829

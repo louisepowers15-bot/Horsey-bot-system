@@ -1,12 +1,12 @@
 {
   "date": "2026-12-11",
-  "settled_at": "2026-12-11T10:54:21.263279Z",
+  "settled_at": "2026-12-11T11:51:17.569428Z",
   "summary": {
     "date": "2026-12-11",
     "tips": 31,
-    "settled": 0,
-    "unknown": 31,
-    "pnl": 0.0
+    "settled": 2,
+    "unknown": 29,
+    "pnl": -3.0
   },
   "races": [
     {
@@ -366,11 +366,11 @@
           "class_move": "similar",
           "reason": "Soldier In Mayo fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are F24213 \u2014 fell last time; has been top-three 4 times recently. Last time out the horse failed to complete (recorded as 'F'), so any case has to allow for that risk. Latest recorded start: Fell at Sedgefield over 2m 3f 65y (Good) on 2026-11-13. Course evidence at Bangor-on-Dee: 2nd over 2m 4f 72y on 2026-09-04; 1st over 2m 3f 123y on 2025-05-17 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 2nd over 2m 4f at Uttoxeter (2026-10-30); 4th over 2m 4f 15y at Hexham (2026-10-02). Today's race: Bangor-on-Dee, 2m 3f 123y, going Hurdle: good to soft-good in places; chase: good to soft-soft in places, Class 5, field of 10. Also on the card: official rating 97; carries 11-8; about 3lb lower than a comparable winning weight on the card. Connections: trained by D McCain Jnr (8 on the card today); Harry Brown rides and has 3 booked today. Jockey\u2013trainer combo 7% together from 5 runs we have logged. Soldier In Mayo is at the head of the market around 3.75 on our prices. Worth a win bet at around 3.75 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "pnl": -1.0,
+          "position": 2,
           "course": "Bangor-on-Dee",
           "time": "11:20",
           "race": "Atlantic Partners And Hyperloop Recruitment 'Hands And Heels' Handicap Hurdle (Conditional & Amateurs) (Class 5)"
@@ -385,11 +385,15 @@
           "class_move": "similar",
           "reason": "Diamond White is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 916227 \u2014 has been top-three 3 times recently. At a similar trip: 1st over 2m 3f 29y at Fontwell (2026-10-21). Trained by J & A O'Neill (8 on the card today). Ridden by Richard Upton. Race conditions: Bangor-on-Dee, 2m 3f 123y, Hurdle: good to soft-good in places; chase: good to soft-soft in places; field 10. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Bangor-on-Dee",
           "time": "11:20",
           "race": "Atlantic Partners And Hyperloop Recruitment 'Hands And Heels' Handicap Hurdle (Conditional & Amateurs) (Class 5)"
