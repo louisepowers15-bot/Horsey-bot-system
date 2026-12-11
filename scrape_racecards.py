@@ -339,10 +339,17 @@ def fetch_race_detail(date_str, course_name, race_id, race_name):
     ]
     for url in urls:
         try:
-            r = requests.get(url, headers=HEADERS, timeout=15)
+            r = requests.get(url, headers=HEADERS, timeout=15, allow_redirects=True)
             if r.status_code != 200:
                 continue
+            # Reject redirects onto the generic /racecards hub (pollutes with other meetings)
+            final = (r.url or "").lower()
+            if final.rstrip("/").endswith("/racing/racecards") or "/racecard/" not in final:
+                if f"/racecard/{race_id}" not in final and f"/{race_id}" not in final:
+                    continue
             data = extract_next_data(r.text)
+            if not data or (data.get("props") or {}).get("pageProps", {}).get("statusCode") == 404:
+                continue
             rides = find_rides(data) or []
             if not rides:
                 continue
@@ -677,9 +684,6 @@ def fetch_meetings(d: date) -> list:
             runners, dist, going_ov = fetch_race_detail(date_str, course_name, race_id, race_name)
             time.sleep(0.35)
 
-            # Prefer list-page distance — per-race and reliable on Sporting Life.
-            # Detail-page find_first() was often returning the *first* race's trip
-            # for every race at the meeting.
             dist_final = (list_distance or dist or "").strip()
             going_final = going_ov or meeting_going or ""
             rc_today = parse_race_class(race_class, race_name)
@@ -691,8 +695,9 @@ def fetch_meetings(d: date) -> list:
                 "surface": detect_surface(course_name, going_final),
                 "code": detect_race_code(race_name, dist_final, course_name),
                 "race_class": rc_today,
-                "runners": runners,
+                "runners": runners,  # may be [] if SL has not published the full card yet
                 "race_id": race_id,
+                "runners_pending": not bool(runners),
             })
 
         if races:
@@ -776,10 +781,21 @@ def main():
             )
             print(note)
 
-    if unpublished:
+    # No fake cards: if we have no real runners, clear the day.
+    # Tomorrow tab stays empty until a free source publishes full runner lists.
+    if total == 0 and d > date.today():
         meetings = []
         race_ids = []
-        total = 0
+        unpublished = True
+        note = (
+            f"No full runner lists for {d.isoformat()} on free Sporting Life yet "
+            "(meetings may be listed as DORMANT). Tomorrow tab stays empty until "
+            "real runners are available — usually late evening or morning of race day."
+        )
+        print(note)
+    elif unpublished and total == 0:
+        meetings = []
+        race_ids = []
     elif total == 0 and d == date.today():
         note = (
             f"Scrape returned 0 runners for today ({d.isoformat()}). "

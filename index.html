@@ -1152,9 +1152,9 @@ function flagBadges(flags) {
     dream_team: ["DREAM TEAM", "#14532d", "#86efac", "Course yard form + solid jockey-trainer combo"],
     course_yard: ["COURSE YARD", "#1e3a5f", "#7dd3fc", "Trainer record at this course (true wins/runs)"],
     combo: ["JT COMBO", "#3b0764", "#d8b4fe", "Jockey-trainer pairing wins/runs in our store"],
-    horse_course: ["HORSE@COURSE", "#422006", "#fcd34d", "Horse form at this course"],
+    horse_course: ["HORSE@COURSE", "#422006", "#fcd34d", "This horse has won/placed at this course in our history"],
     jockey_horse: ["J/H COMBO", "#4c1d95", "#c4b5fd", "This jockey has won/placed on this horse before"],
-    new_yard: ["NEW YARD", "#7c2d12", "#fdba74", "Different trainer to recent runs"],
+    new_yard: ["NEW YARD", "#7c2d12", "#fdba74", "Horse is with a different trainer than last run in our history"],
   };
   return flags.filter(f => map[f]).map(f => {
     const x = map[f];
@@ -1181,6 +1181,9 @@ function renderTrainerCard(t) {
     const bits = [];
     if (th && th.n) bits.push(histLine("yard@course", th));
     if (jt && jt.n) bits.push(histLine("jockey combo", jt));
+    const hc = r.horse_course_hist;
+    if (hc && hc.n) bits.push(histLine("horse@course", hc));
+    if (r.new_yard && r.prev_trainer) bits.push("was with " + r.prev_trainer);
     const badges = flagBadges(r.flags);
     return '<div style="padding:0.45rem 0;border-bottom:1px solid #1e293b;font-size:0.85rem">' +
       '<div style="display:grid;grid-template-columns:4rem 1fr auto;gap:0.35rem">' +

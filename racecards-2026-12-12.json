@@ -1,9 +1,393 @@
 {
   "date": "2026-12-12",
-  "source": "sportinglife",
-  "scraped_at": "2026-12-11T18:20:30.714378Z",
-  "race_id_fingerprint": [],
-  "published": false,
-  "note": "Tomorrow's card is not on Sporting Life yet (still showing 2026-12-11's races). Betting sites sometimes list early markets before full racecards appear here. Tips will fill once the real card is published \u2014 usually late evening or early morning.",
-  "meetings": []
+  "source": "sportinglife-list",
+  "scraped_at": "2026-12-11T18:38:14.859225+00:00",
+  "published": true,
+  "note": "Early card from Sporting Life list page. Full runners not published on SL detail pages yet (404) \u2014 times & race names only until evening/morning.",
+  "meetings": [
+    {
+      "course": "Cheltenham",
+      "going": "Good (Good to Soft in places)",
+      "races": [
+        {
+          "time": "12:05",
+          "name": "British EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+          "distance": "2m 87y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952835",
+          "runners_pending": true
+        },
+        {
+          "time": "12:40",
+          "name": "Hotham Hall Estate 'Chasing Excellence' Novices' Chase (GBB Race)",
+          "distance": "2m 4f 44y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "2",
+          "runners": [],
+          "race_id": "952836",
+          "runners_pending": true
+        },
+        {
+          "time": "13:15",
+          "name": "Catesby Estates Handicap Hurdle",
+          "distance": "2m 87y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952837",
+          "runners_pending": true
+        },
+        {
+          "time": "13:50",
+          "name": "DPD Novices' Limited Handicap Chase (GBB Race)",
+          "distance": "1m 7f 199y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "953361",
+          "runners_pending": true
+        },
+        {
+          "time": "14:25",
+          "name": "Angry Birds Movie 3 Coming Soon Handicap Chase (Premier Handicap) (Registered As The George Stevens) (GBB Race)",
+          "distance": "3m 1f 117y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "1",
+          "runners": [],
+          "race_id": "951302",
+          "runners_pending": true
+        },
+        {
+          "time": "15:00",
+          "name": "Unibet Middle Distance Veterans' Chase Series Handicap Chase",
+          "distance": "2m 4f 44y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "2",
+          "runners": [],
+          "race_id": "952838",
+          "runners_pending": true
+        },
+        {
+          "time": "15:35",
+          "name": "Citipost Handicap Hurdle (GBB Race)",
+          "distance": "2m 7f 208y",
+          "going": "Good (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "2",
+          "runners": [],
+          "race_id": "952839",
+          "runners_pending": true
+        }
+      ]
+    },
+    {
+      "course": "Doncaster",
+      "going": "Good",
+      "races": [
+        {
+          "time": "11:40",
+          "name": "Download The At The Races App Juvenile Maiden Hurdle (GBB Race)",
+          "distance": "2m 128y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952840",
+          "runners_pending": true
+        },
+        {
+          "time": "12:15",
+          "name": "Doncaster 2027 Annual Membership Novices' Handicap Hurdle",
+          "distance": "2m 3f 88y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "5",
+          "runners": [],
+          "race_id": "952841",
+          "runners_pending": true
+        },
+        {
+          "time": "12:50",
+          "name": "Alfa Site Services Novices' Handicap Chase (GBB Race)",
+          "distance": "2m 7f 214y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952842",
+          "runners_pending": true
+        },
+        {
+          "time": "13:25",
+          "name": "Skill Step Group Handicap Chase (GBB Race)",
+          "distance": "2m 78y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952843",
+          "runners_pending": true
+        },
+        {
+          "time": "14:00",
+          "name": "M&D Foundations Nationwide Piling Contractors Handicap Hurdle",
+          "distance": "2m 3f 88y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952844",
+          "runners_pending": true
+        },
+        {
+          "time": "14:35",
+          "name": "Polypipe Building Products Handicap Hurdle",
+          "distance": "2m 128y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952845",
+          "runners_pending": true
+        },
+        {
+          "time": "15:10",
+          "name": "Winter Family Raceday 29th December Mares' Handicap Hurdle",
+          "distance": "3m 84y",
+          "going": "Good",
+          "surface": "",
+          "code": "",
+          "race_class": "5",
+          "runners": [],
+          "race_id": "952846",
+          "runners_pending": true
+        }
+      ]
+    },
+    {
+      "course": "Bangor-on-Dee",
+      "going": "Good to Soft (Soft in places)",
+      "races": [
+        {
+          "time": "11:20",
+          "name": "Atlantic Partners And Hyperloop Recruitment 'Hands And Heels' Handicap Hurdle (Conditional & Amateurs)",
+          "distance": "2m 3f 123y",
+          "going": "Good to Soft (Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "5",
+          "runners": [],
+          "race_id": "953362",
+          "runners_pending": true
+        },
+        {
+          "time": "11:50",
+          "name": "Alfa Aggregates Products Golden Spurs Novices' Hurdle (GBB Race) (Div 1)",
+          "distance": "2m 145y",
+          "going": "Good to Soft (Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952855",
+          "runners_pending": true
+        },
+        {
+          "time": "12:25",
+          "name": "Alfa Aggregates Products Golden Spurs Novices' Hurdle (GBB Race) (Div 2)",
+          "distance": "2m 145y",
+          "going": "Good to Soft (Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952856",
+          "runners_pending": true
+        },
+        {
+          "time": "13:00",
+          "name": "Neo Business Finance Handicap Chase",
+          "distance": "2m 4f 72y",
+          "going": "Good to Soft (Good in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "5",
+          "runners": [],
+          "race_id": "952857",
+          "runners_pending": true
+        },
+        {
+          "time": "13:35",
+          "name": "Virgin Bet A Good Bet Handicap Chase (GBB Race)",
+          "distance": "3m 30y",
+          "going": "Soft (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952858",
+          "runners_pending": true
+        },
+        {
+          "time": "14:10",
+          "name": "Virgin Bet Handicap Chase (GBB Race)",
+          "distance": "2m 1f 77y",
+          "going": "Soft (Good to Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952859",
+          "runners_pending": true
+        },
+        {
+          "time": "14:45",
+          "name": "AT Green Electrical Contractors Handicap Hurdle",
+          "distance": "2m 145y",
+          "going": "Good to Soft (Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952860",
+          "runners_pending": true
+        },
+        {
+          "time": "15:20",
+          "name": "Xenon Workplace 'Junior' NH Flat Race (GBB Race)",
+          "distance": "2m 145y",
+          "going": "Good to Soft (Soft in places)",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952861",
+          "runners_pending": true
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "going": "Standard",
+      "races": [
+        {
+          "time": "17:00",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "6",
+          "runners": [],
+          "race_id": "952847",
+          "runners_pending": true
+        },
+        {
+          "time": "17:30",
+          "name": "Midnite Its Actually Pretty Good Handicap (GBBPlus Race)",
+          "distance": "1m 4f 14y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952848",
+          "runners_pending": true
+        },
+        {
+          "time": "18:00",
+          "name": "Make The Move To Midnite Maiden Stakes (GBB/GBBPlus Race)",
+          "distance": "1m 3f 23y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952849",
+          "runners_pending": true
+        },
+        {
+          "time": "18:30",
+          "name": "All-Weather Championship Is Back Handicap",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "6",
+          "runners": [],
+          "race_id": "952850",
+          "runners_pending": true
+        },
+        {
+          "time": "19:00",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race)",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "3",
+          "runners": [],
+          "race_id": "952851",
+          "runners_pending": true
+        },
+        {
+          "time": "19:30",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "4",
+          "runners": [],
+          "race_id": "952852",
+          "runners_pending": true
+        },
+        {
+          "time": "20:00",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "5",
+          "runners": [],
+          "race_id": "952853",
+          "runners_pending": true
+        },
+        {
+          "time": "20:30",
+          "name": "Southwell Racecourse Handicap",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "surface": "",
+          "code": "",
+          "race_class": "6",
+          "runners": [],
+          "race_id": "952854",
+          "runners_pending": true
+        }
+      ]
+    }
+  ]
 }

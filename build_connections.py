@@ -31,6 +31,41 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
+
+def load_horse_last_trainers(max_lines: int = 250000) -> dict[str, str]:
+    """Most recent trainer we have stored for each horse (from history/runs.jsonl)."""
+    path = HIST / "runs.jsonl"
+    if not path.exists():
+        return {}
+    last: dict[str, tuple[str, str]] = {}  # horse -> (date, trainer)
+    try:
+        with path.open(encoding="utf-8") as f:
+            for i, line in enumerate(f):
+                if i > max_lines:
+                    break
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    r = json.loads(line)
+                except Exception:
+                    continue
+                h = norm(r.get("horse") or "")
+                t = (r.get("trainer") or "").strip()
+                d = (r.get("date") or "")
+                if not h or not t:
+                    continue
+                prev = last.get(h)
+                if not prev or d >= prev[0]:
+                    last[h] = (d, t)
+    except Exception:
+        return {}
+    return {h: t for h, (_d, t) in last.items()}
+
+
+def pure_pct(wins: int, n: int) -> float:
+    return (wins / n) if n else 0.0
+
 def load_index() -> dict:
     if INDEX.exists():
         try:
@@ -97,6 +132,7 @@ def build_for_day(d: date) -> dict:
 
     rc = json.loads(rc_path.read_text(encoding="utf-8"))
     index = load_index()
+    last_trainers = load_horse_last_trainers()
     tc = index.get("trainer_course") or {}
     tcode = index.get("trainer_code") or {}
     tsurf = index.get("trainer_surface") or {}
@@ -178,22 +214,29 @@ def build_for_day(d: date) -> dict:
                     e2["race_code"] = (race.get("code") or "").lower()
                     prev = h.get("previous_results") or []
                     prev_trainers = {str(p.get("trainer") or "").strip().lower() for p in prev if isinstance(p, dict)}
-                    e2["new_yard"] = bool(prev_trainers) and tname.strip().lower() not in prev_trainers and bool(tname)
+                    # New yard = horse's last stored trainer differs from today's (horse angle)
+                    prev_tr = last_trainers.get(norm(hname), "")
+                    e2["new_yard"] = bool(prev_tr) and bool(tname) and norm(prev_tr) != norm(tname)
+                    e2["prev_trainer"] = prev_tr if e2["new_yard"] else ""
+
                     # Flags for the UI: course form + good jockey match
+                    # Horse course form (the important one — this specific horse)
+                    rate_hc, w_hc, n_hc = rate_n(hcourse, hname, course)
+                    e2["horse_course_hist"] = {"wins": w_hc, "n": n_hc, "rate": rate_hc} if n_hc else None
                     flags = []
-                    # One course badge only (prefer stronger)
-                    if n_c >= 5 and w_c >= 2 and rate_c >= 0.18:
+                    if n_hc >= 2 and w_hc >= 1:
+                        flags.append("horse_course")
+                    elif n_hc >= 3 and rate_hc >= 0.2:
+                        flags.append("horse_course")
+                    if n_c >= 3 and w_c >= 1 and rate_c >= 0.15:
                         flags.append("course_yard")
-                    elif n_c >= 3 and w_c >= 1 and rate_c >= 0.15:
-                        flags.append("course_yard")
-                    # One combo badge only
-                    if n_jt >= 5 and w_jt >= 2 and rate_jt >= 0.18:
+                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.15:
                         flags.append("combo")
-                    elif n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.15:
-                        flags.append("combo")
-                    # Dream team replaces both when both present
+                    if e2.get("new_yard"):
+                        flags.append("new_yard")
+                    # Dream team only for yard+combo; keep horse_course + new_yard visible
                     if "course_yard" in flags and "combo" in flags:
-                        flags = ["dream_team"]
+                        flags = [f for f in flags if f not in ("course_yard", "combo")] + ["dream_team"]
                     e2["flags"] = flags
                     trainers[key]["runners_today"].append(e2)
                     trainers[key]["n_today"] = len(trainers[key]["runners_today"])
@@ -271,7 +314,10 @@ def build_for_day(d: date) -> dict:
                     e3["race_code"] = race_code
                     # new yard: trainer not seen on previous results
                     prev_trainers = {str(p.get("trainer") or "").strip().lower() for p in prev if isinstance(p, dict)}
-                    e3["new_yard"] = bool(prev_trainers) and tname.strip().lower() not in prev_trainers and tname
+                    prev_tr = last_trainers.get(norm(hname), "")
+                    e3["new_yard"] = bool(prev_tr) and bool(tname) and norm(prev_tr) != norm(tname)
+                    e3["prev_trainer"] = prev_tr if e3["new_yard"] else ""
+
                     flags = []
                     if n_tc >= 3 and w_tc >= 1 and rate_tc >= 0.15:
                         flags.append("course_yard")
