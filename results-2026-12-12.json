@@ -1,6 +1,73 @@
 {
   "date": "2026-12-12",
   "source": "sportinglife",
-  "scraped_at": "2026-12-12T11:36:14.895403Z",
-  "meetings": []
+  "scraped_at": "2026-12-12T12:00:42.590772Z",
+  "meetings": [
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "11:40",
+          "name": "Sky Sports Racing Virgin 512 Conditional Jockeys' Handicap Chase",
+          "course": "Lingfield",
+          "distance": "2m 4f",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lily Grace",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Fourtwofour",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "King Of Brazil",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Fairyhouse",
+      "races": [
+        {
+          "time": "11:30",
+          "name": "Irish Stallion Farms EBF Beginners Chase",
+          "course": "Fairyhouse",
+          "distance": "2m 55y",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Apolon De Charnie",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Karbau",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Talk The Talk",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

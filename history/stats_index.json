@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T11:36:15.048942+00:00",
-  "runs": 6454,
+  "updated_at": "2026-12-12T12:00:43.187415+00:00",
+  "runs": 6481,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -5403,9 +5403,9 @@
       "rate": 0.0873
     },
     "wpmullins|fairyhouse": {
-      "wins": 2,
-      "n": 18,
-      "rate": 0.1138
+      "wins": 3,
+      "n": 20,
+      "rate": 0.1414
     },
     "gpcromwell|fairyhouse": {
       "wins": 1,
@@ -5579,8 +5579,8 @@
     },
     "jpobrien|fairyhouse": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "ecawley|fairyhouse": {
       "wins": 1,
@@ -11406,6 +11406,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "missvwilliams|lingfield": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "katyprice|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kjewell|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_code": {
@@ -12215,9 +12230,9 @@
       "rate": 0.196
     },
     "wpmullins|chase": {
-      "wins": 8,
-      "n": 29,
-      "rate": 0.2422
+      "wins": 9,
+      "n": 31,
+      "rate": 0.2554
     },
     "tmullins|chase": {
       "wins": 0,
@@ -13235,9 +13250,9 @@
       "rate": 0.08
     },
     "missvwilliams|chase": {
-      "wins": 1,
-      "n": 13,
-      "rate": 0.0933
+      "wins": 2,
+      "n": 14,
+      "rate": 0.1345
     },
     "tdeasterby|hurdle": {
       "wins": 0,
@@ -14176,8 +14191,8 @@
     },
     "jpobrien|chase": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "gbewley|hurdle": {
       "wins": 0,
@@ -15163,6 +15178,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "katyprice|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kjewell|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_surface": {
@@ -16188,8 +16213,8 @@
     },
     "jpobrien|turf": {
       "wins": 1,
-      "n": 12,
-      "rate": 0.098
+      "n": 13,
+      "rate": 0.0933
     },
     "jfogarty|turf": {
       "wins": 0,
@@ -16222,9 +16247,9 @@
       "rate": 0.0973
     },
     "wpmullins|turf": {
-      "wins": 20,
-      "n": 56,
-      "rate": 0.3275
+      "wins": 21,
+      "n": 58,
+      "rate": 0.3327
     },
     "mjmcdonagh|turf": {
       "wins": 0,
@@ -16958,8 +16983,8 @@
     },
     "katyprice|turf": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "dflood|turf": {
       "wins": 0,
@@ -17867,9 +17892,9 @@
       "rate": 0.1067
     },
     "missvwilliams|turf": {
-      "wins": 1,
-      "n": 15,
-      "rate": 0.0852
+      "wins": 2,
+      "n": 16,
+      "rate": 0.1233
     },
     "hhogarth|turf": {
       "wins": 0,
@@ -19560,6 +19585,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "kjewell|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "jockey_trainer": {
@@ -21030,8 +21060,8 @@
     },
     "jjslevin|jpobrien": {
       "wins": 1,
-      "n": 9,
-      "rate": 0.1153
+      "n": 10,
+      "rate": 0.1089
     },
     "seanokeeffe|jfogarty": {
       "wins": 0,
@@ -21069,9 +21099,9 @@
       "rate": 0.1057
     },
     "paultownend|wpmullins": {
-      "wins": 10,
-      "n": 23,
-      "rate": 0.3535
+      "wins": 11,
+      "n": 24,
+      "rate": 0.3738
     },
     "joshyounge|mjmcdonagh": {
       "wins": 0,
@@ -24460,8 +24490,8 @@
     },
     "dannymullins|wpmullins": {
       "wins": 0,
-      "n": 6,
-      "rate": 0.0686
+      "n": 7,
+      "rate": 0.064
     },
     "seanflanagan|bconnell": {
       "wins": 0,
@@ -25749,9 +25779,9 @@
       "rate": 0.1067
     },
     "murraydodd|missvwilliams": {
-      "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "wins": 2,
+      "n": 4,
+      "rate": 0.2467
     },
     "callumbewley|jparkinsonssmith": {
       "wins": 0,
@@ -32284,6 +32314,16 @@
       "rate": 0.2178
     },
     "billylee|kevincoleman": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "shanequinlan|katyprice": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "chadbament|kjewell": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -57101,6 +57141,36 @@
       "rate": 0.1067
     },
     "billylee|bigdispute": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "murraydodd|lilygrace": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "shanequinlan|kingofbrazil": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "chadbament|fourtwofour": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "jjslevin|talkthetalk": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "paultownend|apolondecharnie": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "dannymullins|karbau": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -82146,6 +82216,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "lilygrace|lingfield": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "kingofbrazil|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "fourtwofour|lingfield": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "talkthetalk|fairyhouse": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "apolondecharnie|fairyhouse": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "karbau|fairyhouse": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -105828,6 +105928,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "lilygrace|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "kingofbrazil|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "fourtwofour|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "talkthetalk|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "apolondecharnie|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "karbau|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_code": {
@@ -118750,6 +118880,36 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "lilygrace|chase": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "kingofbrazil|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "fourtwofour|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "talkthetalk|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "apolondecharnie|chase": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "karbau|chase": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -142644,6 +142804,36 @@
       "rate": 0.1067
     },
     "phlox|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "lilygrace|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "kingofbrazil|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "fourtwofour|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "talkthetalk|soft": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "apolondecharnie|soft": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "karbau|soft": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -166616,6 +166806,36 @@
       "rate": 0.2178
     },
     "phlox|mile": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "lilygrace|staying": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "kingofbrazil|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "fourtwofour|staying": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "talkthetalk|middle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "apolondecharnie|middle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "karbau|middle": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -195037,6 +195257,42 @@
       "n": 1,
       "rate": 0.3829,
       "win_pct": 1.0
+    },
+    "lilygrace|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "kingofbrazil|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "fourtwofour|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "talkthetalk|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "apolondecharnie|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "karbau|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
     }
   },
   "horse_place_code": {
@@ -210539,6 +210795,42 @@
       "win_pct": 1.0
     },
     "folkham|nh_flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "lilygrace|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "kingofbrazil|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "fourtwofour|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "talkthetalk|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "apolondecharnie|chase": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "karbau|chase": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,

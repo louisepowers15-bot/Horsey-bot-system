@@ -1,12 +1,12 @@
 {
   "date": "2026-12-12",
-  "settled_at": "2026-12-12T11:36:14.928511Z",
+  "settled_at": "2026-12-12T12:00:42.635218Z",
   "summary": {
     "date": "2026-12-12",
     "tips": 43,
-    "settled": 0,
-    "unknown": 43,
-    "pnl": 0.0
+    "settled": 1,
+    "unknown": 42,
+    "pnl": -2.0
   },
   "races": [
     {
@@ -964,11 +964,15 @@
           "class_move": "",
           "reason": "Vitorio Piel is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is 332132 \u2014 finished third last time; has been top-three 6 times recently. At Fairyhouse: 2nd over 2m 7f 170y (2026-04-04) \u2014 that course form is a real reason to expect another place. At a similar trip: 3rd over 2m 2f 75y at Punchestown (2026-10-14); 1st over 2m at Leopardstown (2026-03-02). Trained by E Mullins (2 on the card today). Ridden by Donagh Meyler. Jockey\u2013trainer combo 16% together from 4 runs we have logged. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Fairyhouse, 2m 55y, Hurdle: yielding to soft-yielding in places; chase: yielding; field 17. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 3 places",
+          "places_paid": 3,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Fairyhouse",
           "time": "11:30",
           "race": "Irish Stallion Farms EBF Beginners Chase"
