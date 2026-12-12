@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "source": "sportinglife",
-  "scraped_at": "2026-12-12T16:30:55.215852Z",
+  "scraped_at": "2026-12-12T21:58:18.631223Z",
   "meetings": [
     {
       "course": "Cheltenham",
@@ -477,6 +477,122 @@
               "sp": 8.5
             }
           ]
+        },
+        {
+          "time": "16:30",
+          "name": "Midnite Built Different Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Merci Monsieur",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Watch The King",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "AWC Finals Day At Newcastle 26th March Maiden Fillies' Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Velvet Vega",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.06
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bomb Squad",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Bad Habits",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Intervention",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.38
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "San Juanito",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Tortola",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "ARC All Weather Bonus Is Back Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Palliser",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Anton Mauve",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Ubetterseethis",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
         }
       ]
     },
@@ -564,6 +680,168 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "name": "All-Weather Championship Is Back EBF Novice Stakes (GBB/GBBPlus Race)",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ordnance",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Jazlaan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Diablesa",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "17:15",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Flowstate",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Sea Legend",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Jamaican Storm",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "17:45",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Allegrino",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Sword",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "18:15",
+          "name": "Midnite Built Different Handicap",
+          "course": "Newcastle",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Justmyluck",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Sugar Baby",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Go Victor",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Saffron Dandy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 51.0
+            },
+            {
+              "name": "Zain Primus",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Beale Street",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "name": "AWC Finals Day At Newcastle 'Hands And Heels' Apprentice Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Asian Journey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Enola Grey",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Signcastle City",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
             }
           ]
         }
