@@ -258,10 +258,8 @@
 
     <div class="tabs" id="main-tabs">
       <button class="tab active" data-tab="today">📅 Today</button>
-      <button class="tab" data-tab="tomorrow">📆 Tomorrow</button>
       <button class="tab" data-tab="hot">🔥 Hot Pick</button>
       <button class="tab" data-tab="trainers">🏇 Trainers</button>
-      <button class="tab" data-tab="trainers_tmr">🏇 Trainers (Tmr)</button>
       <button class="tab" data-tab="jockeys">🧭 Jockeys</button>
       <button class="tab" data-tab="big">🏆 Big Festivals</button>
       <button class="tab" data-tab="doubles">🎲 Doubles & Accas</button>
@@ -282,8 +280,6 @@ const BOTS = {
 };
 
 let todayData = null;
-let tomorrowData = null;
-let connectionsDataTmr = null;
 let currentTab = "today";
 
 /** Local calendar date YYYY-MM-DD (not UTC — avoids wrong day near midnight). */
@@ -1095,36 +1091,7 @@ async function fillLeaderboard(period) {
 let connectionsData = null;
 
 
-async function loadTomorrowData() {
-  if (tomorrowData) return tomorrowData;
-  const ds = getDateOffset(1);
-  try {
-    const res = await fetch("./tips-" + ds + ".json?t=" + Date.now());
-    if (res.ok) {
-      tomorrowData = await res.json();
-      return tomorrowData;
-    }
-  } catch (e) {}
-  tomorrowData = { date: ds, races: [], meetings: [], note: "Tomorrow's tips not generated yet. They appear after the morning job writes tips for tomorrow." };
-  return tomorrowData;
-}
 
-async function loadConnectionsFor(dayOffset) {
-  const ds = getDateOffset(dayOffset);
-  const cacheKey = dayOffset === 0 ? "today" : "tmr";
-  if (dayOffset === 0 && connectionsData) return connectionsData;
-  if (dayOffset === 1 && connectionsDataTmr) return connectionsDataTmr;
-  try {
-    const res = await fetch("./connections-" + ds + ".json?t=" + Date.now());
-    if (res.ok) {
-      const data = await res.json();
-      if (dayOffset === 0) connectionsData = data;
-      else connectionsDataTmr = data;
-      return data;
-    }
-  } catch (e) {}
-  return null;
-}
 
 async function loadConnections() {
   if (connectionsData) return connectionsData;
@@ -1255,9 +1222,8 @@ function renderJockeyCard(j) {
 }
 
 
-async function renderConnections(kind, dayOffset) {
-  dayOffset = dayOffset || 0;
-  const data = await loadConnectionsFor(dayOffset);
+async function renderConnections(kind) {
+  const data = await loadConnections();
   if (!data) {
     return '<p style="color:#94a3b8;text-align:center;padding:2rem">No connections file for today yet. It builds after the morning racecard scrape (build_connections.py).</p>';
   }
@@ -1291,26 +1257,14 @@ function renderContent() {
   if (currentTab === "today") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = renderRacecards(todayData);
-  } else if (currentTab === "tomorrow") {
-    updateHeaderDate(getDateOffset(1));
-    el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading tomorrow…</p>';
-    loadTomorrowData().then(d => {
-      el.innerHTML = '<p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 0.75rem">Early card & tips — does not change today. Prices may be missing or provisional.</p>' + renderRacecards(d);
-    });
   } else if (currentTab === "trainers") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading trainers…</p>';
-    renderConnections("trainers", 0).then(h => { el.innerHTML = h; });
-  } else if (currentTab === "trainers_tmr") {
-    updateHeaderDate(getDateOffset(1));
-    el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading tomorrow trainers…</p>';
-    renderConnections("trainers", 1).then(h => {
-      el.innerHTML = '<p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 0.75rem">Tomorrow only — separate from today’s trainer board.</p>' + h;
-    });
+    renderConnections("trainers").then(h => { el.innerHTML = h; });
   } else if (currentTab === "jockeys") {
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
     el.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1rem">Loading jockeys…</p>';
-    renderConnections("jockeys", 0).then(h => { el.innerHTML = h; });
+    renderConnections("jockeys").then(h => { el.innerHTML = h; });
   } else if (currentTab === "hot") {
 
     updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
