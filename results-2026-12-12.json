@@ -1,8 +1,51 @@
 {
   "date": "2026-12-12",
   "source": "sportinglife",
-  "scraped_at": "2026-12-12T12:00:42.590772Z",
+  "scraped_at": "2026-12-12T13:01:51.209089Z",
   "meetings": [
+    {
+      "course": "Cheltenham",
+      "races": [
+        {
+          "time": "12:05",
+          "name": "JCB Triumph Trial Juvenile Hurdle (GBB Race)",
+          "course": "Cheltenham",
+          "distance": "2m 87y",
+          "going": "Good",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Don Dandy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.44
+            }
+          ]
+        },
+        {
+          "time": "12:40",
+          "name": "Michael Eakins Senior Novices' Limited Handicap Chase (GBB Race)",
+          "course": "Cheltenham",
+          "distance": "3m 1f",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Tormund Giantsbane",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Champagne Chic",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        }
+      ]
+    },
     {
       "course": "Lingfield",
       "races": [
@@ -31,6 +74,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "12:12",
+          "name": "Cancerbusters Den And Taz Maiden Hurdle (GBB Race)",
+          "course": "Lingfield",
+          "distance": "2m",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Willow Tide",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Lord Melbourne",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "The Noble Butler",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
             }
           ]
         }
@@ -64,6 +135,117 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "12:00",
+          "name": "Easter Festival Early Bird Rated Novice Chase",
+          "course": "Fairyhouse",
+          "distance": "2m 5f",
+          "going": "Yielding",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "The Big Clubman",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Look Sport",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "name": "Sign Up To GavinLynchRacing.com 3-Y-O Maiden Hurdle",
+          "course": "Fairyhouse",
+          "distance": "2m 55y",
+          "going": "Yielding to Soft (Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Contador",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "No Tears",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.73
+            },
+            {
+              "name": "Nephin Mountain",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 81.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Abu Dhabi",
+      "races": [
+        {
+          "time": "12:00",
+          "name": "Race 1 - Yas Sprint (Group 3)",
+          "course": "Abu Dhabi",
+          "distance": "7f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Zouhair",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Munhiah Athbah",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Thayir",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "name": "Race 2 - Al Wathba Mile Stakes",
+          "course": "Abu Dhabi",
+          "distance": "1m",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Nahil Al Coyan",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Alfurat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.73
+            },
+            {
+              "name": "Spareo",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.88
             }
           ]
         }
