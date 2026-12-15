@@ -1,6 +1,879 @@
 {
   "date": "2026-12-14",
   "source": "sportinglife",
-  "scraped_at": "2026-12-14T10:19:48.488945Z",
-  "meetings": []
+  "scraped_at": "2026-12-15T01:19:39.403566Z",
+  "meetings": [
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "11:12",
+          "name": "AWC Finals Day At Newcastle 26th March Nursery",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Queen Of Christmas",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Fully Stocked",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            }
+          ]
+        },
+        {
+          "time": "11:42",
+          "name": "ARC All Weather Bonus Fillies' Novice Stakes (GBB/GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Southover Gardens",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "El Nawal",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "12:12",
+          "name": "All-Weather Championships Nursery",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Cloak Of Power",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Global Success",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "12:42",
+          "name": "Midnite Built Different Handicap",
+          "course": "Lingfield",
+          "distance": "5f 6y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kiss Don't Tell",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Bridget's Baby",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Unico",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "13:12",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "War Hawk",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Sunset On Leros",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "13:42",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Thundering Breeze",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Shielas Well",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Blue Samuna",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "14:12",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Pedros Dream",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Royal Jet",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Dawn Romance",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "14:42",
+          "name": "AWC Season 14 Handicap (Div 1)",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Blue Hill",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Roccobear",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Mooncoin",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "15:12",
+          "name": "AWC Season 14 Handicap (Div 2)",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ernie Mccrew",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Upsomdowns",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Berning Hot",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Plumpton",
+      "races": [
+        {
+          "time": "12:30",
+          "name": "Weatherbys Racing Bank Novices' Hurdle (GBB Race)",
+          "course": "Plumpton",
+          "distance": "1m 7f 207y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Marnier",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Master Roque",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Hello Max",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "G.E.White & Sons Agricultural Buildings Handicap Chase (GBB Race)",
+          "course": "Plumpton",
+          "distance": "3m 1f 157y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Always Busy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Jubilant",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Kalm Club Christmas Maiden Hurdle (GBB Race)",
+          "course": "Plumpton",
+          "distance": "2m 4f 116y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Meetmebythelake",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Fine Tuning",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "Lisdowney Brickwork R Venn Memorial Handicap Chase",
+          "course": "Plumpton",
+          "distance": "2m 3f 166y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sea Thrift",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Kill The Groove",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Killarney",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.1
+            }
+          ]
+        },
+        {
+          "time": "14:30",
+          "name": "Dawson Hart Solicitors Handicap Hurdle",
+          "course": "Plumpton",
+          "distance": "2m 4f 116y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Zeus Forlonge",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Ephyra",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "Kalm Club Christmas Handicap Hurdle",
+          "course": "Plumpton",
+          "distance": "1m 7f 207y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Imperial Trooper",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.8
+            }
+          ]
+        },
+        {
+          "time": "15:30",
+          "name": "weatherbysshop.co.uk Mares' Open NH Flat Race (GBB Race)",
+          "course": "Plumpton",
+          "distance": "2m 1f 169y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Longhouse Lady",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Crystal Bee",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Alabama Way",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "16:30",
+          "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Enola Grey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Handle With Care",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "All Weather Championships EBF Restricted Maiden Stakes (GBB Race) (Div 1)",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mr Rocco",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.67
+            },
+            {
+              "name": "Macau",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Fizzler",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "All Weather Championships EBF Restricted Maiden Stakes (GBB Race) (Div 2)",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Puzzle Head",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Grinanbearit",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Star Run",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "Midnite Built Different Maiden Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Two Steps Twice",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Butterfly Beach",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Nando Tornado",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Freddie's Star",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Azure Zain",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.12
+            },
+            {
+              "name": "Aberama Gold",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Let's Go Hugo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Showtime Mahomes",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Macanudo",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "AWC Season 14 Fillies' Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Samra Green",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Lady Milton",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "20:00",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Barachiel",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            }
+          ]
+        },
+        {
+          "time": "20:30",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Wolverhampton",
+          "distance": "2m 120y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Fleurman",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Galahad Threepwood",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Sun Lord",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Naas",
+      "races": [
+        {
+          "time": "11:50",
+          "name": "BAR 1 Betting Download The App Beginners Chase",
+          "course": "Naas",
+          "distance": "2m 4f",
+          "going": "Yielding (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Court Compliance",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Thedeviluno",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Lord Rouge",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "12:20",
+          "name": "Race Displays Handicap Chase (0-100)",
+          "course": "Naas",
+          "distance": "2m",
+          "going": "Yielding (Yielding to Soft in places)",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Arkhill",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Stily",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Struck Oil",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Get It Right",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "12:50",
+          "name": "Irish Stallion Farms EBF Academy Hurdle",
+          "course": "Naas",
+          "distance": "2m 1f 40y",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Noon Blu Dodville",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Lead By Example",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Hansel The Purse",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "13:20",
+          "name": "BAR 1 Betting Bet 10 Get 50 Maiden Hurdle",
+          "course": "Naas",
+          "distance": "2m 3f",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Gallows Hill",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Mes Chers Freres",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Whenthesunshines",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "13:50",
+          "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+          "course": "Naas",
+          "distance": "2m 3f",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rathnaleen Aj",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 101.0
+            },
+            {
+              "name": "Luxor Love",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.44
+            },
+            {
+              "name": "Gonewild",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "name": "BAR 1 Casino Maiden Hurdle",
+          "course": "Naas",
+          "distance": "2m 3f",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mcallister",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Pros And Cons",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Park On The Green",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 251.0
+            }
+          ]
+        },
+        {
+          "time": "14:50",
+          "name": "Naas Racecourse Membership On Sale Now Mares Maiden Hurdle",
+          "course": "Naas",
+          "distance": "2m",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Royale Walk",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Contorsion",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Tintara",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "15:20",
+          "name": "John Thomas McNamara Series (Q.R.) Handicap Hurdle",
+          "course": "Naas",
+          "distance": "2m",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Poetic Parable",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "Better Times",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Jerisk Star",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
