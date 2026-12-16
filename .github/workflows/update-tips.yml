@@ -159,6 +159,8 @@ jobs:
           python history_store.py --rebuild-day yesterday || true
           python history_store.py --rebuild-day today || true
           python history_store.py --archive --keep-days 14 || true
+          python predict_engine.py --train || true
+          python backtest.py || true
           test -f leaderboard.json
           python - <<'PY'
           import json, pathlib
