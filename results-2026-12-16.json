@@ -1,6 +1,656 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T09:59:44.092366Z",
-  "meetings": []
+  "scraped_at": "2026-12-16T17:00:22.824184Z",
+  "meetings": [
+    {
+      "course": "Newbury",
+      "races": [
+        {
+          "time": "12:00",
+          "name": "Darts Boost Now Live At BetVictor Juvenile Hurdle (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 69y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Spyce",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Pass The Buck",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Mature",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 1.83
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "name": "Try The BetVictor Win Boost Wheel Maiden Hurdle (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 69y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Tally Ho Back",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Friendly Glance",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Realco",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "GHE Solar & OVO Thames West 'Chasing Excellence' Beginners' Chase (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 7f 91y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Reckless Spending",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Klimt Madrik",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "name": "Amber River Life Landscape EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 4f 118y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eastern Rock",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Moulins Rouge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Stars Aligning",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "14:10",
+          "name": "BetVictor Favourite Things Handicap Chase (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 92y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "David's Well",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Javert Allen",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.62
+            }
+          ]
+        },
+        {
+          "time": "14:45",
+          "name": "BetVictor Wishes You A Merry Christmas Handicap Chase (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 3f 187y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Duffry Trixs",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Sherborne",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Soldierofthestorm",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "15:20",
+          "name": "OLBG Racing Syndicates Fillies' 'Junior' NH Flat Race (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 69y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Bigbury Bullet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 151.0
+            },
+            {
+              "name": "Starfire Forlonge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "And So It Begins",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Ayr",
+      "races": [
+        {
+          "time": "12:15",
+          "name": "Racing TV EBF Junior 'National Hunt' Hurdle (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m",
+          "going": "Soft (Heavy in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Noble Max",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Nathan Du Chenet",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.1
+            }
+          ]
+        },
+        {
+          "time": "12:45",
+          "name": "Racing TV Profits Returned To Racing EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Fiyero",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Watery Borren",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.53
+            },
+            {
+              "name": "Stroke Play",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "13:17",
+          "name": "Betting Oracle Handicap Chase (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m 4f 110y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lance Les Des",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Buzz Iceclear",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Jirko",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "13:48",
+          "name": "RMG Proudly Supports Teenage Cancer Trust EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m 5f 91y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Galatrona",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.07
+            }
+          ]
+        },
+        {
+          "time": "14:23",
+          "name": "One Place. Every Race. Head To racingtv.com Handicap Hurdle",
+          "course": "Ayr",
+          "distance": "2m 5f 91y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Captain Butler",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Fox's Fancy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Allfor",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "14:58",
+          "name": "Racing TV Handicap Chase (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m 110y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Soft Risk",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Ninna Collina",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "15:32",
+          "name": "Racing TV Is The Home Of Live Racing Open NH Flat Race (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dennehys Cross",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Sea Loch",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "Double Barrel",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "races": [
+        {
+          "time": "13:27",
+          "name": "All-Weather Championships Nursery",
+          "course": "Southwell",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "North Coates",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Mr Darling",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Past Passion",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "Midnite:Built For 2026 Not 2006 Handicap",
+          "course": "Southwell",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Teardrops",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Fordham Flyer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "14:35",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Southwell",
+          "distance": "1m 4f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sigliosa",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Appier",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Bint Al Daar",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "name": "Midnite Built Different Handicap",
+          "course": "Southwell",
+          "distance": "1m 3f 23y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Habari",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Tales Old As Time",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Lednikov",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Asian Journey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Captain Parma",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "16:10",
+          "name": "AWC Season 14 Maiden Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Aziz Malak",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "State Of War",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "El Mutamaken",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "16:40",
+          "name": "AW Trials Day At Newcastle 13th Feb Handicap (Div 1)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ridger",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Shaw Park",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Dream Illusion",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Kempton",
+      "races": [
+        {
+          "time": "16:15",
+          "name": "Set Your Limits With Unibet Handicap",
+          "course": "Kempton",
+          "distance": "6f",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dashing Donkey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Lazzar",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Two And Two",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.5
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "name": "Unibet/EBF Fillies' Novice Stakes (GBB Race)",
+          "course": "Kempton",
+          "distance": "6f",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lucky For Baileys",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Drink Free",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Swipe Left",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "races": [
+        {
+          "time": "16:30",
+          "name": "Christmas Party Nights At Dundalk Stadium Handicap",
+          "course": "Dundalk",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Jordan Breeze",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Collective Power",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Cuban Grey",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
