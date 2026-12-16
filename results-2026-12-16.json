@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T17:00:22.824184Z",
+  "scraped_at": "2026-12-16T18:17:59.272637Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -555,6 +555,62 @@
               "sp": 17.0
             }
           ]
+        },
+        {
+          "time": "17:10",
+          "name": "AW Trials Day At Newcastle 13th Feb Handicap (Div 2)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "King Of York",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Whatever Bruce",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Beauty Choice",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "17:40",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kodi Lion",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Weffaag",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Irish Nectar",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
+            }
+          ]
         }
       ]
     },
@@ -616,6 +672,50 @@
               "sp": 29.0
             }
           ]
+        },
+        {
+          "time": "17:15",
+          "name": "Try Unibet's New Racing Bet Builder Fillies' Novice Stakes (GBB/GBBPlus Race)",
+          "course": "Kempton",
+          "distance": "1m 3f 219y",
+          "going": "Standard / Slow",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Wosta",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Sister Cecilia",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "17:45",
+          "name": "Tom Farrell Memorial Handicap (GBBPlus Race)",
+          "course": "Kempton",
+          "distance": "1m 2f 219y",
+          "going": "Standard / Slow",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Arbaawy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Dust Cover",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
         }
       ]
     },
@@ -647,6 +747,90 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Happy Christmas From All At Dundalk Stadium Nursery Handicap",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Proper Naughty",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Sevengrandchildren",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Fire Thunder",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "BAR 1 Betting Best Odds Overnight Handicap",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "City House",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Send Harry",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "She's A Nation",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "Dundalk Stadium Gift Vouchers Available Online Handicap (0-60) (Div 1)",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Chester Nimitz",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Desert Of The Sea",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Roman Harry",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
             }
           ]
         }
