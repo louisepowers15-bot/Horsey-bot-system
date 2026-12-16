@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T20:04:57.536225+00:00",
-  "runs": 8017,
+  "updated_at": "2026-12-16T20:54:56.657526+00:00",
+  "runs": 8046,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -2579,8 +2579,8 @@
     },
     "edegiles|kempton": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "dmenuisier|kempton": {
       "wins": 0,
@@ -2779,8 +2779,8 @@
     },
     "rosullivan|dundalk": {
       "wins": 0,
-      "n": 4,
-      "rate": 0.08
+      "n": 5,
+      "rate": 0.0738
     },
     "damcloughlin|dundalk": {
       "wins": 0,
@@ -2854,8 +2854,8 @@
     },
     "dmarnane|dundalk": {
       "wins": 0,
-      "n": 9,
-      "rate": 0.0565
+      "n": 10,
+      "rate": 0.0533
     },
     "wmccreery|dundalk": {
       "wins": 0,
@@ -2888,9 +2888,9 @@
       "rate": 0.1067
     },
     "aslattery|dundalk": {
-      "wins": 2,
-      "n": 12,
-      "rate": 0.148
+      "wins": 3,
+      "n": 13,
+      "rate": 0.1886
     },
     "definn|dundalk": {
       "wins": 0,
@@ -6079,8 +6079,8 @@
     },
     "hayleyburton|kempton": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "wjknight|kempton": {
       "wins": 0,
@@ -6093,9 +6093,9 @@
       "rate": 0.1067
     },
     "hcandy|kempton": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "dsteele|kempton": {
       "wins": 0,
@@ -16103,6 +16103,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "hayleyburton|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "edegiles|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "hcandy|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "dmarnane|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "aslattery|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "rosullivan|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_surface": {
@@ -16788,8 +16818,8 @@
     },
     "hayleyburton|AW": {
       "wins": 2,
-      "n": 6,
-      "rate": 0.2114
+      "n": 7,
+      "rate": 0.1973
     },
     "mrsachamilton|AW": {
       "wins": 0,
@@ -16868,8 +16898,8 @@
     },
     "edegiles|AW": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "michaelkeady|AW": {
       "wins": 2,
@@ -18068,8 +18098,8 @@
     },
     "rosullivan|AW": {
       "wins": 0,
-      "n": 4,
-      "rate": 0.08
+      "n": 5,
+      "rate": 0.0738
     },
     "damcloughlin|AW": {
       "wins": 0,
@@ -18143,8 +18173,8 @@
     },
     "dmarnane|AW": {
       "wins": 0,
-      "n": 9,
-      "rate": 0.0565
+      "n": 10,
+      "rate": 0.0533
     },
     "wmccreery|AW": {
       "wins": 0,
@@ -18177,9 +18207,9 @@
       "rate": 0.1067
     },
     "aslattery|AW": {
-      "wins": 2,
-      "n": 12,
-      "rate": 0.148
+      "wins": 3,
+      "n": 13,
+      "rate": 0.1886
     },
     "definn|AW": {
       "wins": 0,
@@ -19377,9 +19407,9 @@
       "rate": 0.096
     },
     "hcandy|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "dsteele|AW": {
       "wins": 0,
@@ -26465,8 +26495,8 @@
     },
     "nathancrosse|dmarnane": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "adambrownesouza|aslattery": {
       "wins": 0,
@@ -27770,8 +27800,8 @@
     },
     "marcoghiani|hayleyburton": {
       "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "n": 3,
+      "rate": 0.2691
     },
     "ncallan|wjknight": {
       "wins": 0,
@@ -33809,6 +33839,26 @@
       "rate": 0.2178
     },
     "rorymulligan|coconnell": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "jasonwatson|edegiles": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "joeleavy|hcandy": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "orlatynan|aslattery": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "julianpietropaolo|rosullivan": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -42697,8 +42747,8 @@
     },
     "nathancrosse|movinandgroovin": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "adambrownesouza|emilyestherfaye": {
       "wins": 0,
@@ -45647,8 +45697,8 @@
     },
     "marcoghiani|superstorm": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "ncallan|based": {
       "wins": 0,
@@ -60219,6 +60269,26 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "jasonwatson|chifa": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "joeleavy|leiaantilles": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "orlatynan|queenaethelflaed": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "julianpietropaolo|wildberries": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_course": {
@@ -69129,8 +69199,8 @@
     },
     "movinandgroovin|dundalk": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "emilyestherfaye|dundalk": {
       "wins": 0,
@@ -69139,8 +69209,8 @@
     },
     "wildberries|dundalk": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "aprettypenny|dundalk": {
       "wins": 0,
@@ -72099,8 +72169,8 @@
     },
     "superstorm|kempton": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "based|kempton": {
       "wins": 0,
@@ -72143,9 +72213,9 @@
       "rate": 0.1067
     },
     "leiaantilles|kempton": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "tellingtime|kempton": {
       "wins": 0,
@@ -87076,6 +87146,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "chifa|kempton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "queenaethelflaed|dundalk": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_surface": {
@@ -88341,8 +88421,8 @@
     },
     "chifa|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "spiritofjenny|AW": {
       "wins": 0,
@@ -95886,8 +95966,8 @@
     },
     "movinandgroovin|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "emilyestherfaye|AW": {
       "wins": 0,
@@ -95896,8 +95976,8 @@
     },
     "wildberries|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "aprettypenny|AW": {
       "wins": 0,
@@ -98806,8 +98886,8 @@
     },
     "superstorm|AW": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "missayala|AW": {
       "wins": 0,
@@ -98840,9 +98920,9 @@
       "rate": 0.1067
     },
     "leiaantilles|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "tellingtime|AW": {
       "wins": 0,
@@ -112113,6 +112193,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "queenaethelflaed|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_code": {
@@ -126215,6 +126300,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "superstorm|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "chifa|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "leiaantilles|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "movinandgroovin|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "queenaethelflaed|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "wildberries|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -127480,8 +127595,8 @@
     },
     "chifa|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "spiritofjenny|aw": {
       "wins": 0,
@@ -135035,8 +135150,8 @@
     },
     "movinandgroovin|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "emilyestherfaye|aw": {
       "wins": 0,
@@ -135045,8 +135160,8 @@
     },
     "wildberries|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "aprettypenny|aw": {
       "wins": 0,
@@ -137985,8 +138100,8 @@
     },
     "superstorm|aw": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "missayala|aw": {
       "wins": 0,
@@ -138019,9 +138134,9 @@
       "rate": 0.1067
     },
     "leiaantilles|aw": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "tellingtime|aw": {
       "wins": 0,
@@ -151527,6 +151642,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "queenaethelflaed|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_distance": {
@@ -152792,8 +152912,8 @@
     },
     "chifa|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "spiritofjenny|sprint": {
       "wins": 0,
@@ -160362,8 +160482,8 @@
     },
     "movinandgroovin|mile": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "emilyestherfaye|mile": {
       "wins": 0,
@@ -160372,8 +160492,8 @@
     },
     "wildberries|mile": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "aprettypenny|mile": {
       "wins": 0,
@@ -163297,8 +163417,8 @@
     },
     "superstorm|sprint": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "missayala|sprint": {
       "wins": 0,
@@ -163331,9 +163451,9 @@
       "rate": 0.1067
     },
     "leiaantilles|sprint": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "tellingtime|sprint": {
       "wins": 0,
@@ -176929,6 +177049,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "queenaethelflaed|mile": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_place_surface": {
@@ -178445,10 +178570,10 @@
       "win_pct": 0.0
     },
     "chifa|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "spiritofjenny|AW": {
       "places": 0,
@@ -187499,9 +187624,9 @@
       "win_pct": 0.0
     },
     "movinandgroovin|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "emilyestherfaye|AW": {
@@ -187511,10 +187636,10 @@
       "win_pct": 0.0
     },
     "wildberries|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "aprettypenny|AW": {
       "places": 0,
@@ -191003,9 +191128,9 @@
       "win_pct": 0.0
     },
     "superstorm|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "missayala|AW": {
@@ -191045,10 +191170,10 @@
       "win_pct": 0.0
     },
     "leiaantilles|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "tellingtime|AW": {
       "places": 0,
@@ -206969,6 +207094,12 @@
       "win_pct": 1.0
     },
     "essentialcomedy|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "queenaethelflaed|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -223891,6 +224022,42 @@
       "win_pct": 1.0
     },
     "essentialcomedy|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "superstorm|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "chifa|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "leiaantilles|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "movinandgroovin|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "queenaethelflaed|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "wildberries|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
