@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T18:30:36.548031Z",
+  "scraped_at": "2026-12-16T19:18:03.912581Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -738,6 +738,34 @@
               "sp": 15.0
             }
           ]
+        },
+        {
+          "time": "18:45",
+          "name": "Unibet's New VAR Goal Guarantee Handicap (Div 1)",
+          "course": "Kempton",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Tex",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Cogitate",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "One Smack Mac",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 67.0
+            }
+          ]
         }
       ]
     },
@@ -853,6 +881,56 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "Dundalk Stadium Gift Vouchers Available Online Handicap (0-60) (Div 2)",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Una Matata",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "This Guy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Whistling Jamesie",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "BAR 1 Casino Slots Games & Live Casino Race",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Tosca No Candis",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Celestial Order",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.67
             }
           ]
         }
