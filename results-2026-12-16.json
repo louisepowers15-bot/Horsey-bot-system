@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T19:35:43.073209Z",
+  "scraped_at": "2026-12-16T19:43:37.750557Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -959,6 +959,34 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 1.67
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "Floodlit Fridays At Dundalk Stadium Maiden",
+          "course": "Dundalk",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cool Steel",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Essential Comedy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Testaverde",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.5
             }
           ]
         }

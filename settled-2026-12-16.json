@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
-  "settled_at": "2026-12-16T19:35:43.121960Z",
+  "settled_at": "2026-12-16T19:43:37.795062Z",
   "summary": {
     "date": "2026-12-16",
     "tips": 21,
-    "settled": 17,
-    "unknown": 4,
-    "pnl": -23.75
+    "settled": 18,
+    "unknown": 3,
+    "pnl": -22.875
   },
   "races": [
     {
@@ -669,11 +669,15 @@
           "class_move": "",
           "reason": "Essential Comedy is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 275035 \u2014 finished second last time. At Dundalk: 2nd over 1m 4f (2026-11-18) \u2014 that course form is a real reason to expect another place. At a similar trip: 2nd over 1m 4f at Dundalk (2026-11-18); 3rd over 1m 4f at Tramore (2026-08-15). Trainer C O'Connell is 7% at Dundalk from 6 runs in our results store \u2014 a positive yard signal here. Ridden by Rory Mulligan. C O'Connell is 7% (n=6) at Dundalk in our results store. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Dundalk, 1m 4f, Standard; field 13. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "place",
+          "stake": 2.0,
+          "return": 2.875,
+          "pnl": 0.875,
+          "position": 2,
+          "place_terms": "0.25 odds, 3 places",
+          "places_paid": 3,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Dundalk",
           "time": "19:30",
           "race": "Floodlit Fridays At Dundalk Stadium Maiden"
