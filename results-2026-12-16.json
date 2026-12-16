@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T19:43:37.750557Z",
+  "scraped_at": "2026-12-16T20:04:57.017143Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -792,6 +792,28 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "19:45",
+          "name": "Try Unibet's New Smartview Racecards Handicap",
+          "course": "Kempton",
+          "distance": "6f",
+          "going": "Standard / Slow",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Annaf",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Berkshire Whisper",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
             }
           ]
         }
