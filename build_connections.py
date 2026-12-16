@@ -224,18 +224,25 @@ def build_for_day(d: date) -> dict:
                     rate_hc, w_hc, n_hc = rate_n(hcourse, hname, course)
                     e2["horse_course_hist"] = {"wins": w_hc, "n": n_hc, "rate": rate_hc} if n_hc else None
                     flags = []
-                    if n_hc >= 2 and w_hc >= 1:
+                    # Horse at this course — meaningful sample only
+                    if n_hc >= 3 and w_hc >= 1 and rate_hc >= 0.20:
                         flags.append("horse_course")
-                    elif n_hc >= 3 and rate_hc >= 0.2:
+                    elif n_hc >= 5 and w_hc >= 2:
                         flags.append("horse_course")
-                    if n_c >= 3 and w_c >= 1 and rate_c >= 0.15:
+                    # Course yard: need real volume (not 1-from-5 noise)
+                    if n_c >= 8 and w_c >= 2 and rate_c >= 0.18:
                         flags.append("course_yard")
-                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.15:
+                    elif n_c >= 12 and w_c >= 3 and rate_c >= 0.15:
+                        flags.append("course_yard")
+                    # Jockey–trainer combo: same idea
+                    if n_jt >= 8 and w_jt >= 2 and rate_jt >= 0.18:
+                        flags.append("combo")
+                    elif n_jt >= 12 and w_jt >= 3 and rate_jt >= 0.15:
                         flags.append("combo")
                     if e2.get("new_yard"):
                         flags.append("new_yard")
-                    # Dream team only for yard+combo; keep horse_course + new_yard visible
-                    if "course_yard" in flags and "combo" in flags:
+                    # Dream team = strong yard AND strong combo (not barely-15%)
+                    if "course_yard" in flags and "combo" in flags and rate_c >= 0.18 and rate_jt >= 0.18:
                         flags = [f for f in flags if f not in ("course_yard", "combo")] + ["dream_team"]
                     e2["flags"] = flags
                     trainers[key]["runners_today"].append(e2)
@@ -319,17 +326,23 @@ def build_for_day(d: date) -> dict:
                     e3["prev_trainer"] = prev_tr if e3["new_yard"] else ""
 
                     flags = []
-                    if n_tc >= 3 and w_tc >= 1 and rate_tc >= 0.15:
+                    if n_tc >= 8 and w_tc >= 2 and rate_tc >= 0.18:
                         flags.append("course_yard")
-                    if n_jt >= 3 and w_jt >= 1 and rate_jt >= 0.15:
+                    elif n_tc >= 12 and w_tc >= 3 and rate_tc >= 0.15:
+                        flags.append("course_yard")
+                    if n_jt >= 8 and w_jt >= 2 and rate_jt >= 0.18:
                         flags.append("combo")
-                    if n_h >= 2 and w_h >= 1:
+                    elif n_jt >= 12 and w_jt >= 3 and rate_jt >= 0.15:
+                        flags.append("combo")
+                    if n_h >= 3 and w_h >= 1 and rate_h >= 0.20:
                         flags.append("horse_course")
-                    if n_jh >= 2 and w_jh >= 1:
+                    elif n_h >= 5 and w_h >= 2:
+                        flags.append("horse_course")
+                    if n_jh >= 3 and w_jh >= 1:
                         flags.append("jockey_horse")
                     if e3.get("new_yard"):
                         flags.append("new_yard")
-                    if "course_yard" in flags and "combo" in flags:
+                    if "course_yard" in flags and "combo" in flags and rate_tc >= 0.18 and rate_jt >= 0.18:
                         flags = [f for f in flags if f not in ("course_yard", "combo")] + ["dream_team"]
                     e3["flags"] = flags
                     jockeys[key]["rides_today"].append(e3)
