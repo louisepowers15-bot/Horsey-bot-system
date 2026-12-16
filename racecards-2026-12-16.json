@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T20:04:55.694492Z",
+  "scraped_at": "2026-12-16T20:08:48.206276Z",
   "race_id_fingerprint": [
     "953574",
     "953575",
@@ -28090,7 +28090,7 @@
           "runners": [
             {
               "name": "Chifa",
-              "odds": 6.0,
+              "odds": 5.5,
               "jockey": "Jason Watson",
               "trainer": "E De Giles",
               "form": "709670",
@@ -28102,7 +28102,7 @@
               "trainer_score": 0.4,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
-              "value_score": 0.27,
+              "value_score": 0.28,
               "weight": "9-9",
               "weight_lbs": 135,
               "last_win_weight_lbs": null,
@@ -28200,7 +28200,7 @@
             },
             {
               "name": "Station Bar",
-              "odds": 7.5,
+              "odds": 7.0,
               "jockey": "Charles Bishop",
               "trainer": "Eve Johnson Houghton",
               "form": "884645",
@@ -28212,7 +28212,7 @@
               "trainer_score": 0.4,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
-              "value_score": 0.23,
+              "value_score": 0.24,
               "weight": "9-7",
               "weight_lbs": 133,
               "last_win_weight_lbs": null,
@@ -28310,7 +28310,7 @@
             },
             {
               "name": "Tie Fighter",
-              "odds": 7.0,
+              "odds": 7.5,
               "jockey": "Paddy Bradley",
               "trainer": "S Dow",
               "form": "536584",
@@ -28322,7 +28322,7 @@
               "trainer_score": 0.4,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
-              "value_score": 0.24,
+              "value_score": 0.23,
               "weight": "9-7",
               "weight_lbs": 133,
               "last_win_weight_lbs": null,
@@ -28420,7 +28420,7 @@
             },
             {
               "name": "Superstorm",
-              "odds": 4.33,
+              "odds": 4.0,
               "jockey": "Marco Ghiani",
               "trainer": "Hayley Burton",
               "form": "719642",
@@ -28432,7 +28432,7 @@
               "trainer_score": 0.48,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
-              "value_score": 0.33,
+              "value_score": 0.35,
               "weight": "9-7",
               "weight_lbs": 133,
               "last_win_weight_lbs": 131,
@@ -28530,7 +28530,7 @@
             },
             {
               "name": "Preferred",
-              "odds": 8.0,
+              "odds": 7.5,
               "jockey": "Billy Loughnane",
               "trainer": "J Tate",
               "form": "572654",
@@ -28750,7 +28750,7 @@
             },
             {
               "name": "Sioux Warrior",
-              "odds": 23.0,
+              "odds": 34.0,
               "jockey": "Finley Marsh",
               "trainer": "A Wintle",
               "form": "051332",
@@ -28860,7 +28860,7 @@
             },
             {
               "name": "Sanditon",
-              "odds": 13.0,
+              "odds": 15.0,
               "jockey": "Callum Shepherd",
               "trainer": "C Johnston",
               "form": "629725",
@@ -28872,7 +28872,7 @@
               "trainer_score": 0.4,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
-              "value_score": 0.18,
+              "value_score": 0.17,
               "weight": "8-13",
               "weight_lbs": 125,
               "last_win_weight_lbs": null,
@@ -28970,7 +28970,7 @@
             },
             {
               "name": "Maury",
-              "odds": 19.0,
+              "odds": 23.0,
               "jockey": "Georgia Dobie",
               "trainer": "Craig Benton",
               "form": "535279",
@@ -29080,7 +29080,7 @@
             },
             {
               "name": "Leia Antilles",
-              "odds": 13.0,
+              "odds": 15.0,
               "jockey": "Joe Leavy",
               "trainer": "H Candy",
               "form": "462765",
@@ -29092,7 +29092,7 @@
               "trainer_score": 0.4,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
-              "value_score": 0.18,
+              "value_score": 0.17,
               "weight": "8-9",
               "weight_lbs": 121,
               "last_win_weight_lbs": null,
@@ -38761,7 +38761,7 @@
               "odds": 7.0,
               "jockey": "Adam Grant",
               "trainer": "R O'Brien",
-              "form": "626716",
+              "form": "62671",
               "form_source": "previous_results",
               "form_summary_raw": "617626",
               "last_run_code": "6",
@@ -38776,6 +38776,20 @@
               "last_win_weight_lbs": 142,
               "weight_delta_lbs": -2,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "10-0",
+                  "weight_lbs": 140,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "6/1"
+                },
                 {
                   "date": "2026-11-27",
                   "course": "Dundalk",
@@ -38845,20 +38859,6 @@
                   "race_name": "Irishinjuredjockeys.com Handicap (0-60)",
                   "race_class": null,
                   "odds": "7/2"
-                },
-                {
-                  "date": "2026-09-18",
-                  "course": "Dundalk",
-                  "distance": "1m",
-                  "weight": "10-2",
-                  "weight_lbs": 142,
-                  "position": 6,
-                  "casualty": "",
-                  "going": "Standard",
-                  "run_type": "FLAT",
-                  "race_name": "SIS, Proud Supporters Of Irish Racing Handicap (0-60)",
-                  "race_class": null,
-                  "odds": "6/1"
                 }
               ],
               "headgear": "",
@@ -38871,7 +38871,7 @@
               "odds": 10.0,
               "jockey": "Nicola Burns",
               "trainer": "N Lupini",
-              "form": "809970",
+              "form": "80997",
               "form_source": "previous_results",
               "form_summary_raw": "079908",
               "last_run_code": "8",
@@ -38886,6 +38886,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-12",
+                  "weight_lbs": 138,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "9/1"
+                },
                 {
                   "date": "2026-11-27",
                   "course": "Dundalk",
@@ -38955,20 +38969,6 @@
                   "race_name": "Jim Ryan Racecourse Services Memorial Handicap",
                   "race_class": null,
                   "odds": "12/1"
-                },
-                {
-                  "date": "2026-05-23",
-                  "course": "Curragh",
-                  "distance": "1m 2f",
-                  "weight": "8-9",
-                  "weight_lbs": 121,
-                  "position": 17,
-                  "casualty": "",
-                  "going": "Good (Good to Yielding in places)",
-                  "run_type": "FLAT",
-                  "race_name": "Keadeen Hotel Handicap (Premier Handicap)",
-                  "race_class": null,
-                  "odds": "28/1"
                 }
               ],
               "headgear": "",
@@ -38981,7 +38981,7 @@
               "odds": 3.5,
               "jockey": "Nathan Crosse",
               "trainer": "D Marnane",
-              "form": "218373",
+              "form": "221837",
               "form_source": "previous_results",
               "form_summary_raw": "373812",
               "last_run_code": "2",
@@ -38996,6 +38996,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-12",
+                  "weight_lbs": 138,
+                  "position": 2,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "5/2"
+                },
                 {
                   "date": "2026-11-27",
                   "course": "Dundalk",
@@ -39065,20 +39079,6 @@
                   "race_name": "O'NEILLS.COM Handicap (0-60)",
                   "race_class": null,
                   "odds": "7/2"
-                },
-                {
-                  "date": "2026-08-15",
-                  "course": "Dundalk",
-                  "distance": "1m",
-                  "weight": "9-8",
-                  "weight_lbs": 134,
-                  "position": 3,
-                  "casualty": "",
-                  "going": "Standard",
-                  "run_type": "FLAT",
-                  "race_name": "BAR 1 Casino 'Slot Games & Live Casino' Handicap (0-60)",
-                  "race_class": null,
-                  "odds": "10/1"
                 }
               ],
               "headgear": "",
@@ -39106,6 +39106,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-11",
+                  "weight_lbs": 137,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "50/1"
+                },
                 {
                   "date": "2026-11-13",
                   "course": "Dundalk",
@@ -39187,12 +39201,12 @@
               "odds": 19.0,
               "jockey": "Shay Wallace",
               "trainer": "J P O'Brien",
-              "form": "716327",
+              "form": "471632",
               "form_source": "previous_results",
               "form_summary_raw": "7236-17",
-              "last_run_code": "7",
+              "last_run_code": "4",
               "last_run_casualty": "",
-              "form_score": 0.51,
+              "form_score": 0.59,
               "trainer_score": 0.48,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
@@ -39202,6 +39216,20 @@
               "last_win_weight_lbs": 129,
               "weight_delta_lbs": 7,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-10",
+                  "weight_lbs": 136,
+                  "position": 4,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "18/1"
+                },
                 {
                   "date": "2026-10-23",
                   "course": "Dundalk",
@@ -39271,20 +39299,6 @@
                   "race_name": "Al Basti Equiworld, Dubai British EBF Restricted Maiden Fillies' Stakes (GBB Rac",
                   "race_class": 2,
                   "odds": "10/3"
-                },
-                {
-                  "date": "2025-07-18",
-                  "course": "Newbury",
-                  "distance": "6f",
-                  "weight": "9-2",
-                  "weight_lbs": 128,
-                  "position": 7,
-                  "casualty": "",
-                  "going": "Good to Firm (Good in places)",
-                  "run_type": "FLAT",
-                  "race_name": "Watch Weekend Winners Powered By BetVictor EBF Maiden Fillies' Stakes (GBB Race)",
-                  "race_class": 4,
-                  "odds": "14/1"
                 }
               ],
               "headgear": "",
@@ -39312,6 +39326,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-9",
+                  "weight_lbs": 135,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "33/1"
+                },
                 {
                   "date": "2026-10-23",
                   "course": "Dundalk",
@@ -39365,7 +39393,7 @@
               "odds": 15.0,
               "jockey": "Danny O'Leary",
               "trainer": "Gerard O'Leary",
-              "form": "770600",
+              "form": "77060",
               "form_source": "previous_results",
               "form_summary_raw": "006077",
               "last_run_code": "7",
@@ -39380,6 +39408,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-9",
+                  "weight_lbs": 135,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "14/1"
+                },
                 {
                   "date": "2026-12-02",
                   "course": "Dundalk",
@@ -39449,20 +39491,6 @@
                   "race_name": "Business Plus Handicap",
                   "race_class": null,
                   "odds": "28/1"
-                },
-                {
-                  "date": "2026-04-19",
-                  "course": "Curragh",
-                  "distance": "7f",
-                  "weight": "10-5",
-                  "weight_lbs": 145,
-                  "position": 14,
-                  "casualty": "",
-                  "going": "Soft",
-                  "run_type": "FLAT",
-                  "race_name": "1xBet.ie Supports Safe Gambling Handicap",
-                  "race_class": null,
-                  "odds": "16/1"
                 }
               ],
               "headgear": "",
@@ -39490,6 +39518,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-6",
+                  "weight_lbs": 132,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "25/1"
+                },
                 {
                   "date": "2026-11-11",
                   "course": "Dundalk",
@@ -39543,21 +39585,35 @@
               "odds": 4.0,
               "jockey": "Orla Tynan",
               "trainer": "A Slattery",
-              "form": "239004",
+              "form": "123900",
               "form_source": "previous_results",
               "form_summary_raw": "400932",
-              "last_run_code": "2",
+              "last_run_code": "1",
               "last_run_casualty": "",
-              "form_score": 0.47,
-              "trainer_score": 0.4,
+              "form_score": 0.64,
+              "trainer_score": 0.48,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
               "value_score": 0.35,
               "weight": "9-6",
               "weight_lbs": 132,
-              "last_win_weight_lbs": null,
-              "weight_delta_lbs": null,
+              "last_win_weight_lbs": 132,
+              "weight_delta_lbs": 0,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-6",
+                  "weight_lbs": 132,
+                  "position": 1,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "3/1"
+                },
                 {
                   "date": "2026-10-18",
                   "course": "Leopardstown",
@@ -39627,20 +39683,6 @@
                   "race_name": "Racing Again July 8th Fillies Handicap",
                   "race_class": null,
                   "odds": "12/1"
-                },
-                {
-                  "date": "2026-06-18",
-                  "course": "Leopardstown",
-                  "distance": "1m 1f",
-                  "weight": "10-9",
-                  "weight_lbs": 149,
-                  "position": 4,
-                  "casualty": "",
-                  "going": "Good to Firm",
-                  "run_type": "FLAT",
-                  "race_name": "1878 At 3Arena Handicap (0-60) (Div 2)",
-                  "race_class": null,
-                  "odds": "4/1"
                 }
               ],
               "headgear": "",
@@ -39653,7 +39695,7 @@
               "odds": 67.0,
               "jockey": "Siobhan Rutledge",
               "trainer": "J C McConnell",
-              "form": "014850",
+              "form": "01485",
               "form_source": "previous_results",
               "form_summary_raw": "058410",
               "last_run_code": "0",
@@ -39668,6 +39710,20 @@
               "last_win_weight_lbs": 138,
               "weight_delta_lbs": -6,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-6",
+                  "weight_lbs": 132,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "66/1"
+                },
                 {
                   "date": "2026-11-18",
                   "course": "Dundalk",
@@ -39737,20 +39793,6 @@
                   "race_name": "attheraces.com/marketmovers Handicap (Div 2)",
                   "race_class": 5,
                   "odds": "7/1"
-                },
-                {
-                  "date": "2026-05-27",
-                  "course": "Kempton",
-                  "distance": "1m",
-                  "weight": "9-10",
-                  "weight_lbs": 136,
-                  "position": 14,
-                  "casualty": "",
-                  "going": "Standard / Slow",
-                  "run_type": "FLAT",
-                  "race_name": "Unibet More Extra Place Races Apprentice Handicap",
-                  "race_class": 5,
-                  "odds": "20/1"
                 }
               ],
               "headgear": "",
@@ -39763,7 +39805,7 @@
               "odds": 15.0,
               "jockey": "Jack Kearney",
               "trainer": "L Comer",
-              "form": "700377",
+              "form": "70037",
               "form_source": "previous_results",
               "form_summary_raw": "773007",
               "last_run_code": "7",
@@ -39778,6 +39820,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-6",
+                  "weight_lbs": 132,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "14/1"
+                },
                 {
                   "date": "2026-11-25",
                   "course": "Dundalk",
@@ -39847,20 +39903,6 @@
                   "race_name": "View Restaurant At Dundalk Stadium Maiden",
                   "race_class": null,
                   "odds": "18/1"
-                },
-                {
-                  "date": "2026-05-05",
-                  "course": "Gowran Park",
-                  "distance": "1m",
-                  "weight": "10-7",
-                  "weight_lbs": 147,
-                  "position": 7,
-                  "casualty": "",
-                  "going": "Good to Yielding",
-                  "run_type": "FLAT",
-                  "race_name": "Thomastown Maiden",
-                  "race_class": null,
-                  "odds": "16/1"
                 }
               ],
               "headgear": "Tongue strap",
@@ -39873,7 +39915,7 @@
               "odds": 51.0,
               "jockey": "Adam Browne-Souza",
               "trainer": "A Slattery",
-              "form": "077450",
+              "form": "07745",
               "form_source": "previous_results",
               "form_summary_raw": "054770",
               "last_run_code": "0",
@@ -39888,6 +39930,20 @@
               "last_win_weight_lbs": null,
               "weight_delta_lbs": null,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-4",
+                  "weight_lbs": 130,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "50/1"
+                },
                 {
                   "date": "2026-11-27",
                   "course": "Dundalk",
@@ -39957,20 +40013,6 @@
                   "race_name": "Irish Stallion Farms EBF Fillies Maiden",
                   "race_class": null,
                   "odds": "200/1"
-                },
-                {
-                  "date": "2026-07-31",
-                  "course": "Galway",
-                  "distance": "1m 4f",
-                  "weight": "9-3",
-                  "weight_lbs": 129,
-                  "position": 11,
-                  "casualty": "",
-                  "going": "Yielding to Soft",
-                  "run_type": "FLAT",
-                  "race_name": "Guinness Irish EBF Fillies Maiden",
-                  "race_class": null,
-                  "odds": "100/1"
                 }
               ],
               "headgear": "Hood",
@@ -39983,12 +40025,12 @@
               "odds": 7.5,
               "jockey": "Robert Whearty",
               "trainer": "A Oliver",
-              "form": "121623",
+              "form": "12162",
               "form_source": "previous_results",
               "form_summary_raw": "326121",
               "last_run_code": "1",
               "last_run_casualty": "",
-              "form_score": 0.82,
+              "form_score": 0.76,
               "trainer_score": 0.56,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
@@ -39998,6 +40040,20 @@
               "last_win_weight_lbs": 141,
               "weight_delta_lbs": -11,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-4",
+                  "weight_lbs": 130,
+                  "position": null,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "13/2"
+                },
                 {
                   "date": "2026-12-04",
                   "course": "Dundalk",
@@ -40067,20 +40123,6 @@
                   "race_name": "Golf At Gowran Park Handicap",
                   "race_class": null,
                   "odds": "11/2"
-                },
-                {
-                  "date": "2026-06-03",
-                  "course": "Curragh",
-                  "distance": "6f 63y",
-                  "weight": "8-11",
-                  "weight_lbs": 123,
-                  "position": 3,
-                  "casualty": "",
-                  "going": "Good to Yielding",
-                  "run_type": "FLAT",
-                  "race_name": "Sky Bet Extra Places Handicap",
-                  "race_class": null,
-                  "odds": "12/1"
                 }
               ],
               "headgear": "",
@@ -40093,12 +40135,12 @@
               "odds": 19.0,
               "jockey": "Julian Pietropaolo",
               "trainer": "R O'Sullivan",
-              "form": "901007",
+              "form": "390100",
               "form_source": "previous_results",
               "form_summary_raw": "700109",
-              "last_run_code": "9",
+              "last_run_code": "3",
               "last_run_casualty": "",
-              "form_score": 0.39,
+              "form_score": 0.53,
               "trainer_score": 0.48,
               "jockey_score": 0.55,
               "pedigree_score": 0.5,
@@ -40108,6 +40150,20 @@
               "last_win_weight_lbs": 131,
               "weight_delta_lbs": -1,
               "previous_results": [
+                {
+                  "date": "2026-12-16",
+                  "course": "Dundalk",
+                  "distance": "1m 2f 150y",
+                  "weight": "9-4",
+                  "weight_lbs": 130,
+                  "position": 3,
+                  "casualty": "",
+                  "going": "Standard",
+                  "run_type": "FLAT",
+                  "race_name": "DundalkStadium.com Handicap",
+                  "race_class": null,
+                  "odds": "18/1"
+                },
                 {
                   "date": "2026-11-27",
                   "course": "Dundalk",
@@ -40177,20 +40233,6 @@
                   "race_name": "Renault Ireland Handicap",
                   "race_class": null,
                   "odds": "50/1"
-                },
-                {
-                  "date": "2026-07-12",
-                  "course": "Dundalk",
-                  "distance": "7f",
-                  "weight": "9-11",
-                  "weight_lbs": 137,
-                  "position": 7,
-                  "casualty": "",
-                  "going": "Standard",
-                  "run_type": "FLAT",
-                  "race_name": "RACING TV FREE ONE MONTH TRIAL Handicap",
-                  "race_class": null,
-                  "odds": "66/1"
                 }
               ],
               "headgear": "Cheek pieces",
