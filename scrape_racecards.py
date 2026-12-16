@@ -84,29 +84,21 @@ def slugify(text: str) -> str:
 
 
 def detect_race_code(race_name: str, distance: str = "", course: str = "") -> str:
-    """
-    Classify race as flat | hurdle | chase | nh_flat | unknown from title text.
-    Free-card heuristic only — based on race name wording.
-    """
+    """Classify flat | hurdle | chase | nh_flat from title/distance text."""
     n = f"{race_name or ''} {distance or ''}".lower()
-    # Order matters: chase before hurdle (some titles mention both rarely)
-    if re.search(r"chase|steeplechase|beginners'? chase|novice(?:s)? chase", n):
+    if re.search(r"\bchase\b|steeplechase|hunter chase|beginners'?\s*chase|novice(?:s)?\s*chase", n):
         return "chase"
-    if re.search(r"hurdle|hurdles|novice(?:s)? hurdle|maiden hurdle", n):
+    if re.search(r"\bhurdle\b|hurdles|novice(?:s)?\s*hurdle|maiden\s*hurdle", n):
         return "hurdle"
-    if re.search(r"n\.?h\.?\s*flat|bumper|national hunt flat", n):
+    if re.search(r"\bbumper\b|n\.?h\.?\s*flat|national hunt flat", n):
         return "nh_flat"
-    if re.search(r"flat|handicap|maiden|stakes|nursery|listed|group", n):
-        # Handicap/maiden alone are ambiguous (can be jumps), so require non-jumps context
-        if re.search(r"(hurdle|chase|bumper)", n):
-            pass
-        elif re.search(r"(flat|nursery|group\s*[123]|listed|sprint)", n):
-            return "flat"
-    # Course-level hint: known AW flat tracks often flat when not jumps meeting
-    # Leave unknown if unclear rather than guess wrong
-    if re.search(r"(handicap|maiden|stakes)", n) and not re.search(r"(hurdle|chase|bumper)", n):
-        # Many UK winter "handicap" on AW are flat; on turf winter often jumps — leave unknown if mixed
-        return "unknown"
+    if re.search(
+        r"\b(maiden|novice|nursery|handicap|stakes|conditions|listed|group\s*[123]|fillies|selling|claiming)\b",
+        n,
+    ) and not re.search(r"hurdle|chase|bumper|steeple", n):
+        return "flat"
+    if re.search(r"\b\d+f\b|\bfurlongs?\b", n) and not re.search(r"hurdle|chase|bumper", n):
+        return "flat"
     return "unknown"
 
 

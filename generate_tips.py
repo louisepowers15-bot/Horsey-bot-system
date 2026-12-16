@@ -35,6 +35,21 @@ except Exception:
     def horse_history_bits(*a, **k):
         return []
 
+# Optional history-trained probability engine
+try:
+    from predict_engine import (
+        load_model as _pe_load_model,
+        WIN_MODEL as _PE_WIN,
+        PLACE_MODEL as _PE_PLACE,
+        build_stats_through_history as _pe_build_stats,
+        score_race_runners as _pe_score_race,
+        FEATURE_NAMES as _PE_FEATURES,
+    )
+    HAS_PREDICT_ENGINE = True
+except Exception:
+    HAS_PREDICT_ENGINE = False
+
+
 BOT_NAMES = [
     "BloodlineBetty",  # sole win tipster — trip + going + form
     "PlaceHunter",     # EW only, odds 8/1+, field must fit, can pass
@@ -141,14 +156,20 @@ def trip_label(dist: str) -> str:
 
 
 def race_code_from_name(race_name: str) -> str:
+    """Classify flat / hurdle / chase / nh_flat from race title. Never prefer unknown when name is clear."""
     n = (race_name or "").lower()
-    if re.search(r"\bchase\b|\bsteeplechase\b", n):
+    if re.search(r"\bchase\b|steeplechase|hunter chase|beginners'?\s*chase|novice(?:s)?\s*chase", n):
         return "chase"
-    if re.search(r"\bhurdle\b|\bhurdles\b", n):
+    if re.search(r"\bhurdle\b|hurdles|novice(?:s)?\s*hurdle|maiden\s*hurdle", n):
         return "hurdle"
-    if re.search(r"\bbumper\b|\bn\.?h\.?\s*flat\b|\bnational hunt flat\b", n):
+    if re.search(r"\bbumper\b|n\.?h\.?\s*flat|national hunt flat", n):
         return "nh_flat"
-    if re.search(r"\b(nursery|group\s*[123]|listed stake)\b", n):
+    if re.search(
+        r"\b(maiden|novice|nursery|handicap|stakes|conditions|listed|group\s*[123]|fillies|selling|claiming)\b",
+        n,
+    ) and not re.search(r"hurdle|chase|bumper|steeple", n):
+        return "flat"
+    if re.search(r"\bfurlongs?\b|\b\d+f\b", n) and not re.search(r"hurdle|chase|bumper", n):
         return "flat"
     return "unknown"
 
@@ -730,6 +751,23 @@ def score_bot(bot, r, rng):
         elif odds >= 25.0 and not has_course:
             s -= 0.05
 
+    # Blend history-trained model probabilities (when present)
+    mw = r.get("_model_win_p_race")
+    if mw is None:
+        mw = r.get("_model_win_p")
+    mp = r.get("_model_place_p")
+    try:
+        mw = float(mw) if mw is not None else None
+        mp = float(mp) if mp is not None else None
+    except (TypeError, ValueError):
+        mw, mp = None, None
+    if bot == "BloodlineBetty" and mw is not None:
+        s = 0.65 * s + 0.35 * max(0.05, min(0.9, mw * 3.0))  # scale race-softmax ~ into score space
+    if bot == "PlaceHunter" and mp is not None:
+        s = 0.60 * s + 0.40 * max(0.05, min(0.9, mp))
+        if mw is not None:
+            s += 0.05 * max(0.0, min(0.5, mw))
+
     s += rng.uniform(-0.015, 0.015)
     return max(0.05, min(0.93, s))
 
@@ -1228,6 +1266,14 @@ def build_tips_for_races(d, flat_races):
     day_books = build_day_books(flat_races)
     hist_index = load_index()
     print(f"History index: {int(hist_index.get('runs') or 0)} past runs")
+    pe_stats = None
+    if HAS_PREDICT_ENGINE:
+        try:
+            pe_stats = _pe_build_stats()
+            print(f"Predict engine ready (stats built)")
+        except Exception as e:
+            print(f"Predict engine stats skip: {e}")
+
 
     for idx, race in enumerate(flat_races):
         raw = [x for x in (race.get("runners") or []) if x.get("name")]
@@ -1245,10 +1291,11 @@ def build_tips_for_races(d, flat_races):
             er = enrich(x, field_size, all_odds, going, distance, course, day_books)
             if race_surface:
                 er["_surface"] = race_surface
-            if race_code:
+            if race_code and race_code != "unknown":
                 er["_code"] = race_code
             else:
-                er["_code"] = er.get("_code") or "unknown"
+                derived = race_code_from_name(race.get("name") or "")
+                er["_code"] = derived if derived != "unknown" else (race_code or er.get("_code") or "unknown")
             # Attach today's race class (from meeting list / race name)
             rc_today = race.get("race_class")
             if rc_today is None:
@@ -1374,6 +1421,21 @@ def build_tips_for_races(d, flat_races):
         w_avg = (sum(w_list) / len(w_list)) if w_list else None
         for r in runners:
             r["_field_avg_weight_lbs"] = w_avg
+        # Attach trained model probabilities when available
+        if HAS_PREDICT_ENGINE and pe_stats is not None:
+            try:
+                scored = _pe_score_race(runners, pe_stats)
+                # map back by name
+                by_name = {(x.get("name") or x.get("horse") or "").strip(): x for x in scored}
+                for r in runners:
+                    s = by_name.get((r.get("name") or "").strip())
+                    if not s:
+                        continue
+                    r["_model_win_p"] = s.get("model_win_p")
+                    r["_model_win_p_race"] = s.get("model_win_p_race")
+                    r["_model_place_p"] = s.get("model_place_p")
+            except Exception:
+                pass
         rng = random.Random(f"{d.isoformat()}|{course}|{race.get('time')}|{idx}")
 
         tips = []
@@ -1398,6 +1460,23 @@ def build_tips_for_races(d, flat_races):
                     break
             margin = max(0.0, float(prob) - float(second))
             conf = int(round(48 + margin * 220 + max(0, float(prob) - 0.35) * 40))
+            # Nudge confidence toward model race probability when present
+            mwp = best.get("_model_win_p_race") or best.get("_model_win_p")
+            try:
+                mwp = float(mwp) if mwp is not None else None
+            except (TypeError, ValueError):
+                mwp = None
+            if mwp is not None and bot == "BloodlineBetty":
+                conf = int(round(0.7 * conf + 0.3 * max(40, min(85, mwp * 100 * 2.2))))
+            if bot == "PlaceHunter":
+                mpp = best.get("_model_place_p")
+                try:
+                    mpp = float(mpp) if mpp is not None else None
+                except (TypeError, ValueError):
+                    mpp = None
+                if mpp is not None:
+                    conf = int(round(0.7 * conf + 0.3 * max(40, min(80, mpp * 100))))
+
             if float(best.get("odds") or 99) >= 10:
                 conf = min(conf, 62)
             if float(best.get("_form") or 0) < 0.50:
