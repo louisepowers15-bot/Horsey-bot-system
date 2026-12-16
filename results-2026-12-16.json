@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "source": "sportinglife",
-  "scraped_at": "2026-12-16T19:18:03.912581Z",
+  "scraped_at": "2026-12-16T19:35:43.073209Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -764,6 +764,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "name": "Unibet's New VAR Goal Guarantee Handicap (Div 2)",
+          "course": "Kempton",
+          "distance": "1m",
+          "going": "Standard / Slow",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Enacting",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Comic Hero",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Sea Founder",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
             }
           ]
         }

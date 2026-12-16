@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
-  "settled_at": "2026-12-16T19:18:03.964959Z",
+  "settled_at": "2026-12-16T19:35:43.121960Z",
   "summary": {
     "date": "2026-12-16",
     "tips": 21,
-    "settled": 16,
-    "unknown": 5,
-    "pnl": -21.75
+    "settled": 17,
+    "unknown": 4,
+    "pnl": -23.75
   },
   "races": [
     {
@@ -464,11 +464,15 @@
           "class_move": "similar",
           "reason": "Havana Touch is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is 811821 \u2014 has 3 recent wins in the figures. At Kempton: 1st over 1m (2026-10-09); 1st over 1m (2026-06-10) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 7f 162y at Chelmsford City (2026-11-05); 1st over 1m at Kempton (2026-10-09). Trainer J Butler is 17% at Kempton from 9 runs in our results store \u2014 a positive yard signal here. Ridden by D Egan. J Butler is 17% (n=9) at Kempton in our results store. Jockey\u2013trainer combo 6% together from 9 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kempton, 1m, Standard to slow; field 10. Each-way only at this price (confidence 62%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Kempton",
           "time": "19:15",
           "race": "Unibet's New VAR Goal Guarantee Handicap (Div 2) (Class 4)"
