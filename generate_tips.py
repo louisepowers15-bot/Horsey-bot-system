@@ -42,7 +42,7 @@ BOT_NAMES = [
 
 WEIGHTS = {
     "BloodlineBetty": {"form": 0.20, "trend": 0.12, "trainer": 0.10, "jockey": 0.06, "combo": 0.08, "value": 0.04, "field": 0.04, "going": 0.18, "trip": 0.18},
-    "PlaceHunter":    {"form": 0.26, "trend": 0.10, "trainer": 0.10, "jockey": 0.08, "combo": 0.08, "value": 0.20, "field": 0.12, "going": 0.04, "trip": 0.02},
+    "PlaceHunter":    {"form": 0.24, "trend": 0.08, "trainer": 0.16, "jockey": 0.08, "combo": 0.10, "value": 0.10, "field": 0.10, "going": 0.06, "trip": 0.08},
 }
 
 # Common UK/IRE all-weather tracks
@@ -566,11 +566,12 @@ def score_bot(bot, r, rng):
         # rate is win rate ~0.05-0.35; centre around 0.12
         s += weight * (float(rate) - 0.12)
 
-    _hr("_hist_tc_rate", "_hist_tc_n", weight=0.12, min_n=4)
-    _hr("_hist_combo_rate", "_hist_combo_n", weight=0.10, min_n=4)
+    _hr("_hist_tc_rate", "_hist_tc_n", weight=0.14, min_n=4)
+    _hr("_hist_combo_rate", "_hist_combo_n", weight=0.11, min_n=4)
     _hr("_hist_going_rate", "_hist_going_n", weight=0.09, min_n=3)
-    _hr("_hist_trip_rate", "_hist_trip_n", weight=0.09, min_n=3)
-    _hr("_hist_course_rate", "_hist_course_n", weight=0.11, min_n=2)
+    _hr("_hist_trip_rate", "_hist_trip_n", weight=0.10, min_n=3)
+    # Horse at this course — critical for EW place cases
+    _hr("_hist_course_rate", "_hist_course_n", weight=0.16, min_n=2)
 
     # Card-level previous_results: jockey has won on this horse; course places
     jwins = _jockey_wins_on_horse(r)
@@ -578,11 +579,13 @@ def score_bot(bot, r, rng):
         s += 0.05
     cbits, tbits = _course_distance_bits(r)
     if cbits:
-        s += 0.04
+        s += 0.06  # placed/won at course before
         if any("1st" in x for x in cbits):
+            s += 0.04
+        if any("2nd" in x or "3rd" in x for x in cbits):
             s += 0.03
     if tbits:
-        s += 0.03
+        s += 0.04
 
     # --- Class move + OR interaction ---
     move = r.get("_class_move") or ""
@@ -652,7 +655,82 @@ def score_bot(bot, r, rng):
     elif days is not None and days > 100:
         s -= 0.02
 
-    s += rng.uniform(-0.02, 0.02)
+    # --- PlaceHunter EW-specific factors ---
+    if bot == "PlaceHunter":
+        odds = float(r.get("odds") or 99)
+        furlongs = r.get("_furlongs")
+        try:
+            furlongs = float(furlongs) if furlongs is not None else None
+        except (TypeError, ValueError):
+            furlongs = None
+        # Weight: lighter vs field avg helps more in longer races (staying / jumping)
+        w_lbs = r.get("_weight_lbs")
+        w_avg = r.get("_field_avg_weight_lbs")
+        try:
+            w_lbs = float(w_lbs) if w_lbs is not None else None
+            w_avg = float(w_avg) if w_avg is not None else None
+        except (TypeError, ValueError):
+            w_lbs, w_avg = None, None
+        if w_lbs is not None and w_avg is not None and w_avg > 0:
+            rel = w_avg - w_lbs  # positive = this horse lighter than field avg
+            long_race = furlongs is not None and furlongs >= 12  # ~1m4f+
+            mid_race = furlongs is not None and furlongs >= 8
+            if long_race:
+                if rel >= 4:
+                    s += 0.07
+                elif rel >= 2:
+                    s += 0.04
+                elif rel <= -4:
+                    s -= 0.06
+                elif rel <= -2:
+                    s -= 0.03
+            elif mid_race:
+                if rel >= 3:
+                    s += 0.03
+                elif rel <= -3:
+                    s -= 0.03
+        # Carrying more than last winning weight hurts more over a trip
+        delta = r.get("_weight_delta_lbs")
+        try:
+            delta = float(delta) if delta is not None else None
+        except (TypeError, ValueError):
+            delta = None
+        if delta is not None and furlongs is not None and furlongs >= 12:
+            if delta >= 5:
+                s -= 0.06
+            elif delta >= 3:
+                s -= 0.03
+            elif delta <= -3:
+                s += 0.03
+        # Age: very young in marathon NH / very old in sharp sprints
+        age = r.get("_age")
+        try:
+            age = int(age) if age is not None else None
+        except (TypeError, ValueError):
+            age = None
+        code = (r.get("_code") or r.get("_race_code") or "").lower()
+        if age is not None:
+            if furlongs is not None and furlongs >= 16 and age <= 4:
+                s -= 0.03  # green for a real test of stamina
+            if furlongs is not None and furlongs <= 6 and age >= 9:
+                s -= 0.02
+            if 5 <= age <= 7 and furlongs is not None and furlongs >= 10:
+                s += 0.02  # prime age for many trips
+        # Trainer impact already weighted higher; boost busy in-form day books
+        if int(r.get("_t_day_n") or 0) >= 4:
+            s += 0.03
+        # Must have a place-shaped story for longer prices
+        has_course = bool(cbits) or int(r.get("_hist_course_n") or 0) >= 2
+        has_form = float(r.get("_form") or 0) >= 0.52
+        if odds >= 14 and not has_course and not has_form:
+            s -= 0.08
+        # Prefer mid-band EW prices over extreme longshots
+        if 8.0 <= odds <= 14.0:
+            s += 0.03
+        elif odds >= 25.0 and not has_course:
+            s -= 0.05
+
+    s += rng.uniform(-0.015, 0.015)
     return max(0.05, min(0.93, s))
 
 
@@ -698,7 +776,7 @@ def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True)
                 continue
             if odds > 25.0 and form < 0.52:
                 continue
-            if form < 0.44:
+            if form < 0.48:
                 continue
             if rank == 1 and odds < 8.5:
                 continue
@@ -1291,6 +1369,11 @@ def build_tips_for_races(d, flat_races):
             else:
                 er["_hist_facts"] = []
             runners.append(er)
+        # Field average weight (lbs) for relative light/heavy in score_bot
+        w_list = [float(r["_weight_lbs"]) for r in runners if r.get("_weight_lbs") is not None]
+        w_avg = (sum(w_list) / len(w_list)) if w_list else None
+        for r in runners:
+            r["_field_avg_weight_lbs"] = w_avg
         rng = random.Random(f"{d.isoformat()}|{course}|{race.get('time')}|{idx}")
 
         tips = []
@@ -1337,14 +1420,14 @@ def build_tips_for_races(d, flat_races):
                     pass_reason = "huge price needs solid form for EW"
                 elif odds_f > 25.0 and conf < 62:
                     pass_reason = "huge price needs conf 62%+"
-                elif form_f < 0.44:
+                elif form_f < 0.48:
                     pass_reason = "form too soft for EW at the price"
-                elif conf < 58:
-                    pass_reason = "confidence below PlaceHunter bar (need 58%+)"
+                elif conf < 64:
+                    pass_reason = "confidence below PlaceHunter bar (need 64%+)"
                 else:
                     tip_type = "ew"  # force
-            elif conf < 64:
-                pass_reason = "confidence below threshold (need 64%+)"
+            elif conf < 70:
+                pass_reason = "confidence below threshold (need 70%+)"
             elif form_f < 0.48:
                 pass_reason = "form too soft"
             elif odds_f < 1.30:
