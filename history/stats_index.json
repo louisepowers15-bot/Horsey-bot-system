@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T20:11:17.766996+00:00",
-  "runs": 8486,
+  "updated_at": "2026-12-17T20:55:28.006247+00:00",
+  "runs": 8506,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -3684,8 +3684,8 @@
     },
     "cwallis|chelmsfordcity": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "harryeustace|chelmsfordcity": {
       "wins": 0,
@@ -3758,9 +3758,9 @@
       "rate": 0.1067
     },
     "jbutler|chelmsfordcity": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "rmhcowell|chelmsfordcity": {
       "wins": 0,
@@ -3898,9 +3898,9 @@
       "rate": 0.36
     },
     "scwilliams|chelmsfordcity": {
-      "wins": 2,
-      "n": 7,
-      "rate": 0.1973
+      "wins": 3,
+      "n": 8,
+      "rate": 0.2475
     },
     "georgebaker|chelmsfordcity": {
       "wins": 0,
@@ -8139,8 +8139,8 @@
     },
     "pdevans|chelmsfordcity": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "domeara|chelmsfordcity": {
       "wins": 0,
@@ -8434,8 +8434,8 @@
     },
     "mbotti|chelmsfordcity": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "hpalmer|chelmsfordcity": {
       "wins": 0,
@@ -12216,6 +12216,11 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "rhannon|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_code": {
@@ -16186,8 +16191,8 @@
     },
     "cwallis|flat": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "wstone|flat": {
       "wins": 1,
@@ -16225,9 +16230,9 @@
       "rate": 0.1067
     },
     "jbutler|flat": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "bjmeehan|flat": {
       "wins": 0,
@@ -16490,14 +16495,29 @@
       "rate": 0.1067
     },
     "scwilliams|flat": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "jessicamacey|flat": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "pdevans|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "mbotti|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "rhannon|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_surface": {
@@ -16898,8 +16918,8 @@
     },
     "mbotti|AW": {
       "wins": 7,
-      "n": 23,
-      "rate": 0.2568
+      "n": 24,
+      "rate": 0.2487
     },
     "akeatley|AW": {
       "wins": 0,
@@ -17213,8 +17233,8 @@
     },
     "rhannon|AW": {
       "wins": 5,
-      "n": 25,
-      "rate": 0.1806
+      "n": 26,
+      "rate": 0.1753
     },
     "cjohnston|AW": {
       "wins": 4,
@@ -17257,9 +17277,9 @@
       "rate": 0.141
     },
     "jbutler|AW": {
-      "wins": 3,
-      "n": 23,
-      "rate": 0.1277
+      "wins": 4,
+      "n": 24,
+      "rate": 0.155
     },
     "edegiles|AW": {
       "wins": 0,
@@ -17592,9 +17612,9 @@
       "rate": 0.0738
     },
     "scwilliams|AW": {
-      "wins": 2,
-      "n": 17,
-      "rate": 0.1184
+      "wins": 3,
+      "n": 18,
+      "rate": 0.1523
     },
     "tlacey|AW": {
       "wins": 0,
@@ -18743,8 +18763,8 @@
     },
     "pdevans|AW": {
       "wins": 1,
-      "n": 15,
-      "rate": 0.0852
+      "n": 16,
+      "rate": 0.0817
     },
     "jcfox|AW": {
       "wins": 0,
@@ -18928,8 +18948,8 @@
     },
     "cwallis|AW": {
       "wins": 0,
-      "n": 5,
-      "rate": 0.0738
+      "n": 6,
+      "rate": 0.0686
     },
     "harryeustace|AW": {
       "wins": 0,
@@ -21945,8 +21965,8 @@
     },
     "smlevey|rhannon": {
       "wins": 0,
-      "n": 8,
-      "rate": 0.06
+      "n": 9,
+      "rate": 0.0565
     },
     "callumshepherd|cjohnston": {
       "wins": 2,
@@ -21999,9 +22019,9 @@
       "rate": 0.196
     },
     "degan|jbutler": {
-      "wins": 1,
-      "n": 10,
-      "rate": 0.1089
+      "wins": 2,
+      "n": 11,
+      "rate": 0.1558
     },
     "edwardgreatrex|ianwilliams": {
       "wins": 0,
@@ -27340,8 +27360,8 @@
     },
     "teaves|pdevans": {
       "wins": 1,
-      "n": 7,
-      "rate": 0.1307
+      "n": 8,
+      "rate": 0.1225
     },
     "freyafrain|gboughey": {
       "wins": 0,
@@ -29005,8 +29025,8 @@
     },
     "hcrouch|mbotti": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "clee|rmhcowell": {
       "wins": 0,
@@ -33824,9 +33844,9 @@
       "rate": 0.1067
     },
     "oliviahaines|scwilliams": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "omcsweeney|pdniven": {
       "wins": 0,
@@ -34389,6 +34409,11 @@
       "rate": 0.1067
     },
     "chloelyons|scwilliams": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "degan|cwallis": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -61299,6 +61324,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "degan|shalaaasker": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "teaves|levelup": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "oliviahaines|rebelpath": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "hcrouch|traininvain": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "smlevey|luckyluna": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "degan|solanna": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -68178,9 +68233,9 @@
       "rate": 0.2178
     },
     "rebelpath|chelmsfordcity": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "macanudo|chelmsfordcity": {
       "wins": 0,
@@ -85754,8 +85809,8 @@
     },
     "traininvain|chelmsfordcity": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "showbizkid|chelmsfordcity": {
       "wins": 0,
@@ -88683,6 +88738,26 @@
       "rate": 0.2178
     },
     "darksidethunder|chelmsfordcity": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "shalaaasker|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "levelup|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "luckyluna|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "solanna|chelmsfordcity": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -94206,8 +94281,8 @@
     },
     "luckyluna|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "midnightmedia|AW": {
       "wins": 0,
@@ -95505,9 +95580,9 @@
       "rate": 0.2178
     },
     "rebelpath|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "macanudo|AW": {
       "wins": 0,
@@ -111866,8 +111941,8 @@
     },
     "traininvain|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "showbizkid|AW": {
       "wins": 0,
@@ -114085,6 +114160,21 @@
       "rate": 0.1067
     },
     "darksidethunder|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "shalaaasker|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "levelup|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "solanna|AW": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -128700,6 +128790,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "shalaaasker|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "levelup|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "rebelpath|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "traininvain|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "luckyluna|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "solanna|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_going": {
@@ -134220,8 +134340,8 @@
     },
     "luckyluna|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "midnightmedia|aw": {
       "wins": 0,
@@ -135529,9 +135649,9 @@
       "rate": 0.2178
     },
     "rebelpath|aw": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "macanudo|aw": {
       "wins": 0,
@@ -152125,8 +152245,8 @@
     },
     "traininvain|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "showbizkid|aw": {
       "wins": 0,
@@ -154399,6 +154519,21 @@
       "rate": 0.1067
     },
     "darksidethunder|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "shalaaasker|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "levelup|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "solanna|aw": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -159927,8 +160062,8 @@
     },
     "luckyluna|mile": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "midnightmedia|mile": {
       "wins": 0,
@@ -161231,9 +161366,9 @@
       "rate": 0.2178
     },
     "rebelpath|sprint": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "macanudo|sprint": {
       "wins": 0,
@@ -177847,8 +177982,8 @@
     },
     "traininvain|mile": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "showbizkid|mile": {
       "wins": 0,
@@ -180201,6 +180336,21 @@
       "rate": 0.1067
     },
     "darksidethunder|sprint": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "shalaaasker|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "levelup|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "solanna|mile": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -186826,9 +186976,9 @@
       "win_pct": 0.0
     },
     "luckyluna|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "midnightmedia|AW": {
@@ -188386,9 +188536,9 @@
       "win_pct": 1.0
     },
     "rebelpath|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "macanudo|AW": {
@@ -208018,9 +208168,9 @@
       "win_pct": 1.0
     },
     "traininvain|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "showbizkid|AW": {
@@ -210682,6 +210832,24 @@
       "win_pct": 1.0
     },
     "darksidethunder|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "shalaaasker|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "levelup|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "solanna|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -228216,6 +228384,42 @@
       "win_pct": 1.0
     },
     "merrimack|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "shalaaasker|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "levelup|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "rebelpath|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "traininvain|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "luckyluna|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "solanna|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
