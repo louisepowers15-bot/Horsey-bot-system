@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T14:43:54.109940Z",
+  "scraped_at": "2026-12-17T15:38:46.173478Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -97,6 +97,44 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "14:45",
+          "name": "PricedUp Boosts And BOG Handicap Chase",
+          "course": "Exeter",
+          "distance": "2m 3f 48y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Georges Street",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Senor Diaz",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Passage House Inn, Topsham Mares' Handicap Hurdle",
+          "course": "Exeter",
+          "distance": "2m 5f 137y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Livingonaprayer",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
             }
           ]
         }
@@ -230,6 +268,50 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "14:34",
+          "name": "Christmas At Catterick Handicap Chase",
+          "course": "Catterick",
+          "distance": "1m 7f 145y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Mr Lincoln",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Hans Lippershey",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "15:04",
+          "name": "Racing Again 28th December Open NH Flat Race (GBB Race)",
+          "course": "Catterick",
+          "distance": "1m 7f 156y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Knowonelikesus",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Melodys Encore",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
             }
           ]
         }
@@ -381,6 +463,68 @@
               "position": 4,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "14:51",
+          "name": "Mickey Bowen Racing Mares' Handicap Hurdle",
+          "course": "Ffos Las",
+          "distance": "2m 7f 191y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Seventeenothree",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Jurassic Pet",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Good Girl Rachel",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "15:21",
+          "name": "Adept GRP Cabinets 'Newcomers' NH Flat Race (GBB Race)",
+          "course": "Ffos Las",
+          "distance": "1m 7f 182y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Major Gold",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Posh Park",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Mabel's Dream",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Remco's Friend",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }
@@ -566,6 +710,56 @@
               "sp": 2.38
             }
           ]
+        },
+        {
+          "time": "14:40",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Veil Of Clouds",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Atticum",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "name": "Midnite Built Different Handicap",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Beach Partee",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Henry Tudor",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Bungle Bay",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
         }
       ]
     },
@@ -687,6 +881,68 @@
               "position": 4,
               "status": "FINISHED",
               "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "14:27",
+          "name": "Watch The Matchbook Cheltenham Trail Maiden Hurdle",
+          "course": "Punchestown",
+          "distance": "2m 3f 136y",
+          "going": "Yielding to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Love Sign D'aunou",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            },
+            {
+              "name": "Sine Qua Non",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Bonnie Gold",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "14:57",
+          "name": "Matchbook Betting Exchange Handicap Hurdle (0-100)",
+          "course": "Punchestown",
+          "distance": "2m 3f 136y",
+          "going": "Soft",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Jonzac",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Jacenry",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Comanche Moon",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Journey So Far",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 9.0
             }
           ]
         }
