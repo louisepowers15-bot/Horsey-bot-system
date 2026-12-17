@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T17:07:14.573575Z",
+  "scraped_at": "2026-12-17T17:47:56.827931Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -786,6 +786,55 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 9.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Chelmsford City",
+      "races": [
+        {
+          "time": "17:00",
+          "name": "All-Weather Championships Nursery",
+          "course": "Chelmsford City",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Terry O",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "AWC Finals Day At Newcastle 26th March EBF 'Confined' Novice Stakes (GBB Race)",
+          "course": "Chelmsford City",
+          "distance": "7f 162y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Frankenstyne",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Shiyam",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Third Chapter",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
