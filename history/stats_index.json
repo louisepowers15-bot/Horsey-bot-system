@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:29:07.557817+00:00",
-  "runs": 8479,
+  "updated_at": "2026-12-17T20:11:17.766996+00:00",
+  "runs": 8486,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -3899,8 +3899,8 @@
     },
     "scwilliams|chelmsfordcity": {
       "wins": 2,
-      "n": 6,
-      "rate": 0.2114
+      "n": 7,
+      "rate": 0.1973
     },
     "georgebaker|chelmsfordcity": {
       "wins": 0,
@@ -8523,9 +8523,9 @@
       "rate": 0.1782
     },
     "jessicamacey|chelmsfordcity": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "sdow|chelmsfordcity": {
       "wins": 0,
@@ -16491,8 +16491,13 @@
     },
     "scwilliams|flat": {
       "wins": 0,
+      "n": 2,
+      "rate": 0.096
+    },
+    "jessicamacey|flat": {
+      "wins": 1,
       "n": 1,
-      "rate": 0.1067
+      "rate": 0.2178
     }
   },
   "trainer_surface": {
@@ -17588,8 +17593,8 @@
     },
     "scwilliams|AW": {
       "wins": 2,
-      "n": 16,
-      "rate": 0.1233
+      "n": 17,
+      "rate": 0.1184
     },
     "tlacey|AW": {
       "wins": 0,
@@ -20427,9 +20432,9 @@
       "rate": 0.1067
     },
     "jessicamacey|AW": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "tbritten|turf": {
       "wins": 0,
@@ -31204,9 +31209,9 @@
       "rate": 0.1067
     },
     "lewisedmunds|jessicamacey": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "olivercarmichael|tkent": {
       "wins": 0,
@@ -34379,6 +34384,11 @@
       "rate": 0.1067
     },
     "hcrouch|dmsimcock": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "chloelyons|scwilliams": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -61279,6 +61289,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "lewisedmunds|darksidethunder": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "chloelyons|merrimack": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_course": {
@@ -78554,8 +78574,8 @@
     },
     "merrimack|chelmsfordcity": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "intervention|chelmsfordcity": {
       "wins": 1,
@@ -88658,6 +88678,11 @@
       "rate": 0.1067
     },
     "headforfreedom|chelmsfordcity": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "darksidethunder|chelmsfordcity": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -105486,8 +105511,8 @@
     },
     "merrimack|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "intervention|AW": {
       "wins": 1,
@@ -114058,6 +114083,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "darksidethunder|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_code": {
@@ -128660,6 +128690,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "darksidethunder|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "merrimack|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -145590,8 +145630,8 @@
     },
     "merrimack|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "intervention|aw": {
       "wins": 1,
@@ -154357,6 +154397,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "darksidethunder|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_distance": {
@@ -171257,8 +171302,8 @@
     },
     "merrimack|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "intervention|sprint": {
       "wins": 1,
@@ -180154,6 +180199,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "darksidethunder|sprint": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_place_surface": {
@@ -200342,9 +200392,9 @@
       "win_pct": 0.0
     },
     "merrimack|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "intervention|AW": {
@@ -210626,6 +210676,12 @@
       "win_pct": 1.0
     },
     "solarmajor|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "darksidethunder|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -228148,6 +228204,18 @@
       "win_pct": 1.0
     },
     "headforfreedom|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "darksidethunder|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "merrimack|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
