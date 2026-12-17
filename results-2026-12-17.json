@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T14:34:54.575903Z",
+  "scraped_at": "2026-12-17T14:43:54.109940Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -347,6 +347,40 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "14:21",
+          "name": "Adept GRP Cabinets Handicap Chase",
+          "course": "Ffos Las",
+          "distance": "3m 1f 60y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Karuma Grey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Klic Boum",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Skin Full",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "River Voyage",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
