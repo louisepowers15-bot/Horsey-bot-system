@@ -1,12 +1,12 @@
 {
   "date": "2026-12-17",
-  "settled_at": "2026-12-17T12:48:05.136851Z",
+  "settled_at": "2026-12-17T14:34:54.627902Z",
   "summary": {
     "date": "2026-12-17",
     "tips": 3,
-    "settled": 0,
-    "unknown": 3,
-    "pnl": 0.0
+    "settled": 2,
+    "unknown": 1,
+    "pnl": -0.27
   },
   "races": [
     {
@@ -24,10 +24,10 @@
           "class_move": "down",
           "reason": "A Path To Ronda fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 713321 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 7th at Fairyhouse over 2m 4f (Yielding to Soft (Soft in places)) on 2026-04-05. Course evidence at Exeter: 2nd over 2m 2f 111y on 2025-11-17 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 2m 51y at Kelso (2026-02-28); 3rd over 2m 3f at Warwick (2026-02-07). Today's race: Exeter, 2m 1f 109y, going Good-good to firm in places, Class 3, field of 3. Eased in class (Class 3 today vs recent Class 1), which can help if the ability is still there. Also on the card: official rating 125; carries 11-2; about 5lb lower than a comparable winning weight on the card; cheek pieces; off 256 days since last run on the card. Connections: trained by Jamie Snowden (4 on the card today); G Sheehan rides and has 2 booked today. Jockey\u2013trainer combo 34% together from 21 runs we have logged. A Path To Ronda is at the head of the market around 1.83 on our prices. Worth a win bet at around 1.83 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Exeter",
           "time": "12:45",
@@ -50,11 +50,11 @@
           "class_move": "similar",
           "reason": "Quickkick fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 22134 \u2014 finished second last time; has been top-three 4 times recently. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 2nd at Ffos Las over 1m 7f 182y (Good to Soft) on 2026-11-18. Course evidence at Exeter: 4th over 2m 161y on 2026-01-09 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 2nd over 1m 7f 182y at Ffos Las (2026-11-18); 2nd over 1m 7f 182y at Ffos Las (2026-10-22). Trainer signal: P Hobbs & J White is 15% at Exeter from 5 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Exeter, 2m 161y, going Good-good to firm in places, Class 4, field of 14. Also on the card: official rating 116; carries 11-4; hood. Connections: trained by P Hobbs & J White (3 on the card today); Sean Houlihan rides and has 3 booked today. P Hobbs & J White is 15% (n=5) at Exeter in our results store. Jockey\u2013trainer combo 6% together from 7 runs we have logged. Quickkick is at the head of the market around 1.73 on our prices. Worth a win bet at around 1.73 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "win",
+          "stake": 1.0,
+          "return": 1.73,
+          "pnl": 0.73,
+          "position": 1,
           "course": "Exeter",
           "time": "13:15",
           "race": "PricedUp Bet Maiden Hurdle (GBB Race) (Class 4)"

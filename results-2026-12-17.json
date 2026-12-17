@@ -1,8 +1,107 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T12:48:05.094003Z",
+  "scraped_at": "2026-12-17T14:34:54.575903Z",
   "meetings": [
+    {
+      "course": "Exeter",
+      "races": [
+        {
+          "time": "12:45",
+          "name": "PricedUp Boosted Prices Daily 'Chasing Excellence' Mares' Novices' Chase (GBB Race)",
+          "course": "Exeter",
+          "distance": "2m 1f 109y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Star Walking",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "name": "PricedUp Bet Maiden Hurdle (GBB Race)",
+          "course": "Exeter",
+          "distance": "2m 161y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Quickkick",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.53
+            },
+            {
+              "name": "Out In De Wild",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Maya L'abeille",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "PricedUp Now With Best Odds Guaranteed Juvenile Maiden Hurdle (GBB Race)",
+          "course": "Exeter",
+          "distance": "2m 161y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mathoura",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Royal Castle",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Electric Gambler",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "14:15",
+          "name": "PricedUp BOG From 10am 'Christmas Cup' Handicap Chase (GBB Race)",
+          "course": "Exeter",
+          "distance": "3m 54y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Tommie Beau",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Charles Ritz",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        }
+      ]
+    },
     {
       "course": "Catterick",
       "races": [
@@ -61,6 +160,78 @@
               "sp": 26.0
             }
           ]
+        },
+        {
+          "time": "13:04",
+          "name": "Every Race Live On Racing TV Novices' Hurdle (GBB Race)",
+          "course": "Catterick",
+          "distance": "2m 3f 66y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Loki",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Hang Out",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "13:34",
+          "name": "Support The Injured Jockeys Fund Novices' Handicap Chase",
+          "course": "Catterick",
+          "distance": "2m 3f 51y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Golly Gosh",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Rule Me In",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "14:04",
+          "name": "racingtv.com Mares' Handicap Hurdle",
+          "course": "Catterick",
+          "distance": "2m 3f 66y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Milady Du Breuil",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "No No Fizz",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Riviera Walk",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
         }
       ]
     },
@@ -92,6 +263,90 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "12:51",
+          "name": "Mickey Bowen Racing Mares' 'National Hunt' Maiden Hurdle (GBB Race)",
+          "course": "Ffos Las",
+          "distance": "1m 7f 182y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Port And Brandy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Emerald Quest",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Luna Marquesa",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "13:21",
+          "name": "Adept GRP Cabinets Novices' Hurdle (GBB Race)",
+          "course": "Ffos Las",
+          "distance": "2m 4f",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Merry Away",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Moments In Time",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Noble Fleet",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "13:51",
+          "name": "Janine's 50th Birthday Novices' Handicap Chase (GBB Race)",
+          "course": "Ffos Las",
+          "distance": "2m 3f 83y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Catch On Me",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Prophesea",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "W B Easy",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
             }
           ]
         }
@@ -183,6 +438,100 @@
               "sp": 51.0
             }
           ]
+        },
+        {
+          "time": "12:40",
+          "name": "All-Weather Championship Nursery",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Palms Oasis",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Yellow Mission",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.12
+            }
+          ]
+        },
+        {
+          "time": "13:10",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB Race)",
+          "course": "Lingfield",
+          "distance": "5f 6y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Raw Speed",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Time To Try",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "13:40",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 7f 169y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mr Freedom",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Digger One",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Division Day",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "14:10",
+          "name": "AWC Season 14 Handicap",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Musical Soldier",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Dark Mandate",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            }
+          ]
         }
       ]
     },
@@ -214,6 +563,96 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "12:57",
+          "name": "Support Your On-Course Bookmakers Maiden Hurdle",
+          "course": "Punchestown",
+          "distance": "1m 7f 170y",
+          "going": "Yielding to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bulgaden Castle",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Blue Rebel",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Petit Secret",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "13:27",
+          "name": "Follow The Action With Racecard.ie Mares Handicap Hurdle",
+          "course": "Punchestown",
+          "distance": "1m 7f 170y",
+          "going": "Yielding to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cathryns Ruby",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Powerful Rosie",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Chosen Shant",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "13:57",
+          "name": "Overround LIVE Sponsored By Matchbook Handicap Hurdle (0-100)",
+          "course": "Punchestown",
+          "distance": "1m 7f 170y",
+          "going": "Yielding to Soft (Soft in places)",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Wild Wild Wind",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Rough And Tough",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Zaryagle",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Sapphire Jewel",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 12.0
             }
           ]
         }
