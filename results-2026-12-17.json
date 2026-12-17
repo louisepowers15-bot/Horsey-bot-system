@@ -1,6 +1,223 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T02:54:59.466602Z",
-  "meetings": []
+  "scraped_at": "2026-12-17T12:48:05.094003Z",
+  "meetings": [
+    {
+      "course": "Catterick",
+      "races": [
+        {
+          "time": "12:04",
+          "name": "AJA Amateur Jockeys' Handicap Hurdle",
+          "course": "Catterick",
+          "distance": "3m 1f 71y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cave Article",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Rebel Intentions",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Simiyann",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "12:34",
+          "name": "Download The Raceday Ready App Now Juvenile Hurdle (GBB Race)",
+          "course": "Catterick",
+          "distance": "1m 7f 156y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Minella Buoy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Central Command",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.36
+            },
+            {
+              "name": "Ellens Bay",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Ffos Las",
+      "races": [
+        {
+          "time": "12:21",
+          "name": "Adept GRP Cabinets Conditional Jockeys' Handicap Hurdle",
+          "course": "Ffos Las",
+          "distance": "2m 4f",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Emerald Tir",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Mister Des Places",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Face d'Music",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "11:10",
+          "name": "Midnite A Next Generation Betting App 'Hands And Heels' Apprentice Handicap",
+          "course": "Lingfield",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eighty Eight",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Deep Sleep",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Pure Theory",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "11:40",
+          "name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div 1)",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Quavo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Clear Code",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Sunday In The Park",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "12:10",
+          "name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Carry You Home",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "St Jude Of Galilee",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Victory Max",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Punchestown",
+      "races": [
+        {
+          "time": "12:27",
+          "name": "Matchbook Backing Irish Racing 3-Y-O Maiden Hurdle",
+          "course": "Punchestown",
+          "distance": "1m 7f 170y",
+          "going": "Yielding to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Plug In Hybrid",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Nustty",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Tsunawatari",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
