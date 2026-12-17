@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T15:59:08.781522Z",
+  "scraped_at": "2026-12-17T16:10:04.593505Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -135,6 +135,34 @@
               "position": 1,
               "status": "FINISHED",
               "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "15:45",
+          "name": "Corinthian Spirit Amateur Jockeys' Handicap Hurdle",
+          "course": "Exeter",
+          "distance": "2m 5f 137y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Poet's Muse",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Berry Edge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Bredon Hill Dart",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
             }
           ]
         }
