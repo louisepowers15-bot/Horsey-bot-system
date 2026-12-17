@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T18:58:20.879936Z",
+  "scraped_at": "2026-12-17T19:29:07.028200Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -891,6 +891,28 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "ARC All Weather Bonus Handicap",
+          "course": "Chelmsford City",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Head For Freedom",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.53
+            },
+            {
+              "name": "Stellar Vision",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:58:21.572565+00:00",
-  "runs": 8473,
+  "updated_at": "2026-12-17T19:29:07.557817+00:00",
+  "runs": 8479,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -3743,9 +3743,9 @@
       "rate": 0.1067
     },
     "mappleby|chelmsfordcity": {
-      "wins": 2,
-      "n": 11,
-      "rate": 0.1558
+      "wins": 3,
+      "n": 12,
+      "rate": 0.198
     },
     "jmackie|chelmsfordcity": {
       "wins": 0,
@@ -3899,8 +3899,8 @@
     },
     "scwilliams|chelmsfordcity": {
       "wins": 2,
-      "n": 5,
-      "rate": 0.2277
+      "n": 6,
+      "rate": 0.2114
     },
     "georgebaker|chelmsfordcity": {
       "wins": 0,
@@ -16175,9 +16175,9 @@
       "rate": 0.1067
     },
     "mappleby|flat": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "joeyramsden|flat": {
       "wins": 0,
@@ -16485,6 +16485,11 @@
       "rate": 0.1067
     },
     "jamiejoshmoore|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "scwilliams|flat": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -16877,9 +16882,9 @@
       "rate": 0.1722
     },
     "mappleby|AW": {
-      "wins": 11,
-      "n": 38,
-      "rate": 0.26
+      "wins": 12,
+      "n": 39,
+      "rate": 0.2757
     },
     "lwilliamson|AW": {
       "wins": 0,
@@ -17583,8 +17588,8 @@
     },
     "scwilliams|AW": {
       "wins": 2,
-      "n": 15,
-      "rate": 0.1287
+      "n": 16,
+      "rate": 0.1233
     },
     "tlacey|AW": {
       "wins": 0,
@@ -24325,8 +24330,8 @@
     },
     "marcoghiani|scwilliams": {
       "wins": 2,
-      "n": 5,
-      "rate": 0.2277
+      "n": 6,
+      "rate": 0.2114
     },
     "holliedoyle|wjhaggas": {
       "wins": 0,
@@ -27434,9 +27439,9 @@
       "rate": 0.1067
     },
     "joannamason|mappleby": {
-      "wins": 2,
-      "n": 3,
-      "rate": 0.2691
+      "wins": 3,
+      "n": 4,
+      "rate": 0.33
     },
     "michaelkenneally|garymcgill": {
       "wins": 0,
@@ -52566,9 +52571,9 @@
       "rate": 0.196
     },
     "joannamason|headforfreedom": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "kshoemark|orangeemperor": {
       "wins": 0,
@@ -52672,8 +52677,8 @@
     },
     "marcoghiani|stellarvision": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "harrydavies|portroad": {
       "wins": 0,
@@ -79654,8 +79659,8 @@
     },
     "stellarvision|chelmsfordcity": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "portroad|chelmsfordcity": {
       "wins": 0,
@@ -88651,6 +88656,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "headforfreedom|chelmsfordcity": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_surface": {
@@ -106355,9 +106365,9 @@
       "rate": 0.196
     },
     "headforfreedom|AW": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "willolarupi|AW": {
       "wins": 1,
@@ -106441,8 +106451,8 @@
     },
     "stellarvision|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "portroad|AW": {
       "wins": 0,
@@ -128640,6 +128650,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "stellarvision|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "headforfreedom|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_going": {
@@ -146449,9 +146469,9 @@
       "rate": 0.196
     },
     "headforfreedom|aw": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "willolarupi|aw": {
       "wins": 1,
@@ -146535,8 +146555,8 @@
     },
     "stellarvision|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "portroad|aw": {
       "wins": 0,
@@ -172121,9 +172141,9 @@
       "rate": 0.196
     },
     "headforfreedom|sprint": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "willolarupi|sprint": {
       "wins": 1,
@@ -172207,8 +172227,8 @@
     },
     "stellarvision|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "portroad|sprint": {
       "wins": 0,
@@ -201378,9 +201398,9 @@
       "win_pct": 1.0
     },
     "headforfreedom|AW": {
-      "places": 2,
-      "n": 2,
-      "rate": 0.46,
+      "places": 3,
+      "n": 3,
+      "rate": 0.52,
       "win_pct": 1.0
     },
     "willolarupi|AW": {
@@ -201480,10 +201500,10 @@
       "win_pct": 1.0
     },
     "stellarvision|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "portroad|AW": {
       "places": 1,
@@ -228116,6 +228136,18 @@
       "win_pct": 1.0
     },
     "elpresidente|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "stellarvision|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "headforfreedom|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
