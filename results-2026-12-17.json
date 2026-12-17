@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T17:47:56.827931Z",
+  "scraped_at": "2026-12-17T18:15:18.550368Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -835,6 +835,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "AWC Season 14 Restricted Novice Stakes (GBB Race)",
+          "course": "Chelmsford City",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ezz Al Leith",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            },
+            {
+              "name": "Solar Major",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Son Of Vega",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }

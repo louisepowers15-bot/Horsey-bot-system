@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:47:57.506561+00:00",
-  "runs": 8437,
+  "updated_at": "2026-12-17T18:15:19.212989+00:00",
+  "runs": 8447,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -3804,8 +3804,8 @@
     },
     "dmsimcock|chelmsfordcity": {
       "wins": 0,
-      "n": 5,
-      "rate": 0.0738
+      "n": 6,
+      "rate": 0.0686
     },
     "wmuircgrassick|chelmsfordcity": {
       "wins": 0,
@@ -3849,8 +3849,8 @@
     },
     "rateal|chelmsfordcity": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "mfenton|chelmsfordcity": {
       "wins": 0,
@@ -12211,6 +12211,11 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "krburke|chelmsfordcity": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_code": {
@@ -16201,8 +16206,8 @@
     },
     "rateal|flat": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "hmorrison|flat": {
       "wins": 0,
@@ -16458,6 +16463,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "dmsimcock|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "krburke|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_surface": {
@@ -16907,9 +16922,9 @@
       "rate": 0.171
     },
     "krburke|AW": {
-      "wins": 4,
-      "n": 17,
-      "rate": 0.1984
+      "wins": 5,
+      "n": 18,
+      "rate": 0.2292
     },
     "rvarian|AW": {
       "wins": 4,
@@ -17188,8 +17203,8 @@
     },
     "dmsimcock|AW": {
       "wins": 4,
-      "n": 17,
-      "rate": 0.1984
+      "n": 18,
+      "rate": 0.1908
     },
     "sirmarkprescott|AW": {
       "wins": 0,
@@ -17348,8 +17363,8 @@
     },
     "rateal|AW": {
       "wins": 3,
-      "n": 15,
-      "rate": 0.1722
+      "n": 16,
+      "rate": 0.165
     },
     "chills|AW": {
       "wins": 2,
@@ -21794,9 +21809,9 @@
       "rate": 0.096
     },
     "clee|krburke": {
-      "wins": 3,
-      "n": 14,
-      "rate": 0.18
+      "wins": 4,
+      "n": 15,
+      "rate": 0.2157
     },
     "dccostello|mptregoning": {
       "wins": 1,
@@ -34337,6 +34352,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "lewisedmunds|rateal": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "hcrouch|dmsimcock": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "jockey_horse": {
@@ -42641,9 +42666,9 @@
       "rate": 0.1067
     },
     "clee|ezzalleith": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "cierenfallon|baysline": {
       "wins": 0,
@@ -61211,6 +61236,16 @@
       "rate": 0.2178
     },
     "mrjdunne|airforcemarshal": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "lewisedmunds|solarmajor": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "hcrouch|sonofvega": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -88561,6 +88596,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "solarmajor|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "sonofvega|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ezzalleith|chelmsfordcity": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_surface": {
@@ -91696,8 +91746,8 @@
     },
     "sonofvega|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "thaiboxer|AW": {
       "wins": 0,
@@ -96800,9 +96850,9 @@
       "rate": 0.1067
     },
     "ezzalleith|AW": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "baysline|AW": {
       "wins": 0,
@@ -113953,6 +114003,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "solarmajor|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_code": {
@@ -128515,6 +128570,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "solarmajor|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "sonofvega|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ezzalleith|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_going": {
@@ -131650,8 +131720,8 @@
     },
     "sonofvega|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "thaiboxer|aw": {
       "wins": 0,
@@ -136764,9 +136834,9 @@
       "rate": 0.1067
     },
     "ezzalleith|aw": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "baysline|aw": {
       "wins": 0,
@@ -154207,6 +154277,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "solarmajor|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_distance": {
@@ -157342,8 +157417,8 @@
     },
     "sonofvega|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "thaiboxer|sprint": {
       "wins": 0,
@@ -162471,9 +162546,9 @@
       "rate": 0.1067
     },
     "ezzalleith|sprint": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "baysline|sprint": {
       "wins": 0,
@@ -179999,6 +180074,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "solarmajor|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -183759,10 +183839,10 @@
       "win_pct": 1.0
     },
     "sonofvega|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "thaiboxer|AW": {
       "places": 0,
@@ -189885,9 +189965,9 @@
       "win_pct": 0.0
     },
     "ezzalleith|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "baysline|AW": {
@@ -210469,6 +210549,12 @@
       "n": 1,
       "rate": 0.3829,
       "win_pct": 1.0
+    },
+    "solarmajor|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
     }
   },
   "horse_place_code": {
@@ -227939,6 +228025,24 @@
       "win_pct": 1.0
     },
     "airforcemarshal|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "solarmajor|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "sonofvega|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "ezzalleith|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
