@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:15:19.212989+00:00",
-  "runs": 8447,
+  "updated_at": "2026-12-17T18:51:10.731284+00:00",
+  "runs": 8455,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -3729,8 +3729,8 @@
     },
     "jamiejoshmoore|chelmsfordcity": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "acarson|chelmsfordcity": {
       "wins": 0,
@@ -3809,8 +3809,8 @@
     },
     "wmuircgrassick|chelmsfordcity": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "ewalker|chelmsfordcity": {
       "wins": 0,
@@ -3893,9 +3893,9 @@
       "rate": 0.1067
     },
     "dloughnane|chelmsfordcity": {
-      "wins": 2,
-      "n": 2,
-      "rate": 0.296
+      "wins": 3,
+      "n": 3,
+      "rate": 0.36
     },
     "scwilliams|chelmsfordcity": {
       "wins": 2,
@@ -16473,6 +16473,21 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "dloughnane|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "wmuircgrassick|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "jamiejoshmoore|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_surface": {
@@ -17222,9 +17237,9 @@
       "rate": 0.1633
     },
     "dloughnane|AW": {
-      "wins": 6,
-      "n": 20,
-      "rate": 0.2486
+      "wins": 7,
+      "n": 21,
+      "rate": 0.2745
     },
     "jchannon|AW": {
       "wins": 2,
@@ -17348,8 +17363,8 @@
     },
     "jamiejoshmoore|AW": {
       "wins": 3,
-      "n": 9,
-      "rate": 0.2329
+      "n": 10,
+      "rate": 0.22
     },
     "ggmargarson|AW": {
       "wins": 0,
@@ -17983,8 +17998,8 @@
     },
     "wmuircgrassick|AW": {
       "wins": 1,
-      "n": 10,
-      "rate": 0.1089
+      "n": 11,
+      "rate": 0.1032
     },
     "gharris|AW": {
       "wins": 1,
@@ -25010,8 +25025,8 @@
     },
     "lewisedmunds|wmuircgrassick": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "ncallan|mdiusher": {
       "wins": 0,
@@ -25595,8 +25610,8 @@
     },
     "rhysclutterbuck|jamiejoshmoore": {
       "wins": 1,
-      "n": 4,
-      "rate": 0.1633
+      "n": 5,
+      "rate": 0.1508
     },
     "williamcarson|acarson": {
       "wins": 0,
@@ -31164,9 +31179,9 @@
       "rate": 0.1067
     },
     "hcrouch|dloughnane": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "rhavlin|mappleby": {
       "wins": 0,
@@ -52487,8 +52502,8 @@
     },
     "rhysclutterbuck|elpresidente": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "cierenfallon|anniesioux": {
       "wins": 0,
@@ -61246,6 +61261,16 @@
       "rate": 0.1067
     },
     "hcrouch|sonofvega": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "hcrouch|reciprocated": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "lewisedmunds|enricher": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -88611,6 +88636,21 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "reciprocated|chelmsfordcity": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "enricher|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "elpresidente|chelmsfordcity": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -90020,9 +90060,9 @@
       "rate": 0.1067
     },
     "reciprocated|AW": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "pietro|AW": {
       "wins": 0,
@@ -102966,8 +103006,8 @@
     },
     "enricher|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "sergeantpep|AW": {
       "wins": 0,
@@ -106266,8 +106306,8 @@
     },
     "elpresidente|AW": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "anniesioux|AW": {
       "wins": 0,
@@ -128585,6 +128625,21 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "reciprocated|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "enricher|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "elpresidente|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -129994,9 +130049,9 @@
       "rate": 0.1067
     },
     "reciprocated|aw": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "pietro|aw": {
       "wins": 0,
@@ -142995,8 +143050,8 @@
     },
     "enricher|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "sergeantpep|aw": {
       "wins": 0,
@@ -146345,8 +146400,8 @@
     },
     "elpresidente|aw": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "anniesioux|aw": {
       "wins": 0,
@@ -155691,9 +155746,9 @@
       "rate": 0.1067
     },
     "reciprocated|sprint": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "pietro|sprint": {
       "wins": 0,
@@ -168687,8 +168742,8 @@
     },
     "enricher|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "sergeantpep|sprint": {
       "wins": 0,
@@ -172017,8 +172072,8 @@
     },
     "elpresidente|sprint": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "anniesioux|sprint": {
       "wins": 0,
@@ -181769,10 +181824,10 @@
       "win_pct": 0.0
     },
     "reciprocated|AW": {
-      "places": 0,
-      "n": 2,
-      "rate": 0.21,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 3,
+      "rate": 0.2978,
+      "win_pct": 0.3333
     },
     "pietro|AW": {
       "places": 0,
@@ -197303,9 +197358,9 @@
       "win_pct": 1.0
     },
     "enricher|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "sergeantpep|AW": {
@@ -201263,9 +201318,9 @@
       "win_pct": 0.0
     },
     "elpresidente|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "anniesioux|AW": {
@@ -228043,6 +228098,24 @@
       "win_pct": 1.0
     },
     "ezzalleith|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "reciprocated|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "enricher|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "elpresidente|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,

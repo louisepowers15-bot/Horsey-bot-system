@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "source": "sportinglife",
-  "scraped_at": "2026-12-17T18:15:18.550368Z",
+  "scraped_at": "2026-12-17T18:51:10.214943Z",
   "meetings": [
     {
       "course": "Exeter",
@@ -863,6 +863,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+          "course": "Chelmsford City",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Reciprocated",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "El Presidente",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Enricher",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
