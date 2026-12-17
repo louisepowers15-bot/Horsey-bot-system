@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(".").resolve()
 
 # Leaderboard counts only settled days on/after this date (reset point)
-LEADERBOARD_FROM = date(2026, 12, 9)
+LEADERBOARD_FROM = date(2026, 12, 17)
 
 BOTS = ["BloodlineBetty", "PlaceHunter"]
 
@@ -130,7 +130,11 @@ def result_index(results: dict):
 
 def settle_tip(tip, pos, field_size, race_name: str = "", enhanced: bool = True):
     odds = float(tip.get("odds") or 0) or 0
+    bot = (tip.get("bot") or "").strip()
     ttype = (tip.get("type") or "win").lower()
+    # PlaceHunter is always each-way 1x2 (£1 win + £1 place) — never a £1 split
+    if bot == "PlaceHunter":
+        ttype = "ew"
     stake = 1.0
     if pos is None:
         return {"outcome": "unknown", "stake": 0.0, "return": 0.0, "pnl": 0.0, "position": None}

@@ -814,7 +814,7 @@ def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True)
                 continue
             if odds > 25.0 and form < 0.52:
                 continue
-            if form < 0.48:
+            if form < 0.45:
                 continue
             if rank == 1 and odds < 8.5:
                 continue
@@ -1499,14 +1499,14 @@ def build_tips_for_races(d, flat_races):
                     pass_reason = "huge price needs solid form for EW"
                 elif odds_f > 25.0 and conf < 62:
                     pass_reason = "huge price needs conf 62%+"
-                elif form_f < 0.48:
+                elif form_f < 0.45:
                     pass_reason = "form too soft for EW at the price"
-                elif conf < 64:
-                    pass_reason = "confidence below PlaceHunter bar (need 64%+)"
+                elif conf < 58:
+                    pass_reason = "confidence below PlaceHunter bar (need 58%+)"
                 else:
                     tip_type = "ew"  # force
-            elif conf < 70:
-                pass_reason = "confidence below threshold (need 70%+)"
+            elif conf < 66:
+                pass_reason = "confidence below threshold (need 66%+)"
             elif form_f < 0.48:
                 pass_reason = "form too soft"
             elif odds_f < 1.30:
@@ -1523,7 +1523,7 @@ def build_tips_for_races(d, flat_races):
                 tip_type = "win"
             elif edge is not None and float(edge) < -0.04 and 2.0 <= odds_f < 4.5:
                 pass_reason = "no price edge vs implied odds"
-            if pass_reason is None and bot != "PlaceHunter" and conf < 68 and odds_f > 8:
+            if pass_reason is None and bot != "PlaceHunter" and conf < 66 and odds_f > 8:
                 pass_reason = "longish price needs higher confidence"
 
             if pass_reason:
