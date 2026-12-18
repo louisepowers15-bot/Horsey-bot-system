@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T18:40:11.758008Z",
+  "scraped_at": "2026-12-18T19:24:23.613039Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -778,6 +778,62 @@
               "sp": 10.0
             }
           ]
+        },
+        {
+          "time": "18:30",
+          "name": "All-Weather Championship Season 14 Has Begun Handicap (Div 1)",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kinross Claret",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Suntino Lady",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Chesneys Charm",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "All-Weather Championship Season 14 Has Begun Handicap (Div 2)",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dragonflame",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Nakatomi",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Berkshire Phantom",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
         }
       ]
     },
@@ -921,6 +977,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "18:50",
+          "name": "MCM Surfacing Rated Race",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Gavoo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Lough Leane",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Exquisite Acclaim",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
