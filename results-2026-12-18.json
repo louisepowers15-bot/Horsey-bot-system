@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T17:32:23.322334Z",
+  "scraped_at": "2026-12-18T18:00:51.909184Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -601,6 +601,34 @@
               "sp": 3.0
             }
           ]
+        },
+        {
+          "time": "17:40",
+          "name": "Midnite A Next Generation Betting App Fillies' Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Storm Esme",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Insuspense",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Mayo County",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
         }
       ]
     },
@@ -698,6 +726,28 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Generous Rascal",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Mythical Phoenix",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
             }
           ]
         }
@@ -985,6 +1035,34 @@
             },
             {
               "name": "Zandvoort",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "17:35",
+          "name": "Race 8 - Dubai Racing Club Classic Sponsored By Emaar Handicap",
+          "course": "Meydan",
+          "distance": "1m 4f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Will Scarlet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Remaadd",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Reyenzi",
               "position": 3,
               "status": "FINISHED",
               "sp": 23.0

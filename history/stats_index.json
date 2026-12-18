@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:32:24.082129+00:00",
-  "runs": 8841,
+  "updated_at": "2026-12-18T18:00:52.468399+00:00",
+  "runs": 8860,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -349,8 +349,8 @@
     },
     "missjacamacho|newcastle": {
       "wins": 3,
-      "n": 14,
-      "rate": 0.18
+      "n": 15,
+      "rate": 0.1722
     },
     "lrussellmscudamore|newcastle": {
       "wins": 1,
@@ -498,9 +498,9 @@
       "rate": 0.1153
     },
     "dylancunha|newcastle": {
-      "wins": 1,
-      "n": 4,
-      "rate": 0.1633
+      "wins": 2,
+      "n": 5,
+      "rate": 0.2277
     },
     "kscott|newcastle": {
       "wins": 0,
@@ -4639,8 +4639,8 @@
     },
     "rburdon|southwell": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "mmurphy|southwell": {
       "wins": 0,
@@ -4689,8 +4689,8 @@
     },
     "missjacamacho|southwell": {
       "wins": 1,
-      "n": 7,
-      "rate": 0.1307
+      "n": 8,
+      "rate": 0.1225
     },
     "rhannon|southwell": {
       "wins": 2,
@@ -5648,9 +5648,9 @@
       "rate": 0.14
     },
     "tdeasterby|southwell": {
-      "wins": 1,
-      "n": 6,
-      "rate": 0.14
+      "wins": 2,
+      "n": 7,
+      "rate": 0.1973
     },
     "dmenuisier|southwell": {
       "wins": 0,
@@ -16336,8 +16336,8 @@
     },
     "rburdon|flat": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "jbutler|flat": {
       "wins": 2,
@@ -16723,6 +16723,21 @@
       "wins": 0,
       "n": 2,
       "rate": 0.096
+    },
+    "tdeasterby|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "missjacamacho|flat": {
+      "wins": 0,
+      "n": 2,
+      "rate": 0.096
+    },
+    "dylancunha|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_surface": {
@@ -17038,8 +17053,8 @@
     },
     "missjacamacho|AW": {
       "wins": 4,
-      "n": 24,
-      "rate": 0.155
+      "n": 26,
+      "rate": 0.1459
     },
     "lrussellmscudamore|AW": {
       "wins": 1,
@@ -17182,14 +17197,14 @@
       "rate": 0.2255
     },
     "tdeasterby|AW": {
-      "wins": 1,
-      "n": 12,
-      "rate": 0.098
+      "wins": 2,
+      "n": 13,
+      "rate": 0.141
     },
     "dylancunha|AW": {
-      "wins": 2,
-      "n": 16,
-      "rate": 0.1233
+      "wins": 3,
+      "n": 17,
+      "rate": 0.1584
     },
     "kscott|AW": {
       "wins": 0,
@@ -19193,8 +19208,8 @@
     },
     "rburdon|AW": {
       "wins": 1,
-      "n": 6,
-      "rate": 0.14
+      "n": 7,
+      "rate": 0.1307
     },
     "aslattery|turf": {
       "wins": 0,
@@ -21635,8 +21650,8 @@
     },
     "tomkielymarshall|missjacamacho": {
       "wins": 1,
-      "n": 8,
-      "rate": 0.1225
+      "n": 9,
+      "rate": 0.1153
     },
     "laurenyoung|jsgoldie": {
       "wins": 0,
@@ -21710,8 +21725,8 @@
     },
     "ryansexton|missjacamacho": {
       "wins": 2,
-      "n": 10,
-      "rate": 0.1644
+      "n": 11,
+      "rate": 0.1558
     },
     "ojorr|ebethell": {
       "wins": 3,
@@ -24264,9 +24279,9 @@
       "rate": 0.14
     },
     "seankirrane|tdeasterby": {
-      "wins": 0,
-      "n": 5,
-      "rate": 0.0738
+      "wins": 1,
+      "n": 6,
+      "rate": 0.14
     },
     "teaves|craiglidster": {
       "wins": 0,
@@ -34687,6 +34702,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "kaiyafraser|rburdon": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "rhavlin|dylancunha": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "jockey_horse": {
@@ -35402,8 +35427,8 @@
     },
     "tomkielymarshall|mythicalphoenix": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "jpsullivan|wisecrack": {
       "wins": 0,
@@ -55881,9 +55906,9 @@
       "rate": 0.1067
     },
     "seankirrane|stormesme": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "ojorr|princeofpillo": {
       "wins": 0,
@@ -58197,8 +58222,8 @@
     },
     "ryansexton|mayocounty": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "joannamason|bigapplejack": {
       "wins": 0,
@@ -61909,6 +61934,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "kaiyafraser|insuspense": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "rhavlin|generousrascal": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -62624,8 +62659,8 @@
     },
     "mythicalphoenix|newcastle": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "wisecrack|newcastle": {
       "wins": 0,
@@ -85479,8 +85514,8 @@
     },
     "mayocounty|southwell": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "bigapplejack|southwell": {
       "wins": 0,
@@ -89766,6 +89801,36 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "stormesme|southwell": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "insuspense|southwell": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "generousrascal|newcastle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "reyenzi|meydan": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "remaadd|meydan": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "willscarlet|meydan": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_surface": {
@@ -90450,9 +90515,9 @@
       "rate": 0.096
     },
     "stormesme|AW": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "moonstoneboy|AW": {
       "wins": 0,
@@ -90481,8 +90546,8 @@
     },
     "mythicalphoenix|AW": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "wisecrack|AW": {
       "wins": 0,
@@ -96556,8 +96621,8 @@
     },
     "insuspense|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "siralfie|AW": {
       "wins": 0,
@@ -101925,9 +101990,9 @@
       "rate": 0.1067
     },
     "generousrascal|AW": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "iconictimes|AW": {
       "wins": 0,
@@ -112261,8 +112326,8 @@
     },
     "mayocounty|AW": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "bigapplejack|AW": {
       "wins": 0,
@@ -115518,6 +115583,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "reyenzi|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "remaadd|turf": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "willscarlet|turf": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_code": {
@@ -130505,6 +130585,31 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "stormesme|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "mayocounty|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "insuspense|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "mythicalphoenix|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "generousrascal|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_going": {
@@ -131189,9 +131294,9 @@
       "rate": 0.096
     },
     "stormesme|aw": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "moonstoneboy|aw": {
       "wins": 0,
@@ -131220,8 +131325,8 @@
     },
     "mythicalphoenix|aw": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "wisecrack|aw": {
       "wins": 0,
@@ -137305,8 +137410,8 @@
     },
     "insuspense|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "siralfie|aw": {
       "wins": 0,
@@ -142704,9 +142809,9 @@
       "rate": 0.1067
     },
     "generousrascal|aw": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "iconictimes|aw": {
       "wins": 0,
@@ -153220,8 +153325,8 @@
     },
     "mayocounty|aw": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "bigapplejack|aw": {
       "wins": 0,
@@ -156532,6 +156637,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "reyenzi|good": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "remaadd|good": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "willscarlet|good": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_distance": {
@@ -157216,9 +157336,9 @@
       "rate": 0.096
     },
     "stormesme|sprint": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "moonstoneboy|sprint": {
       "wins": 0,
@@ -157247,8 +157367,8 @@
     },
     "mythicalphoenix|sprint": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "wisecrack|sprint": {
       "wins": 0,
@@ -163332,8 +163452,8 @@
     },
     "insuspense|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "siralfie|sprint": {
       "wins": 0,
@@ -168731,9 +168851,9 @@
       "rate": 0.1067
     },
     "generousrascal|sprint": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "iconictimes|sprint": {
       "wins": 0,
@@ -179242,8 +179362,8 @@
     },
     "mayocounty|sprint": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "bigapplejack|sprint": {
       "wins": 0,
@@ -182719,6 +182839,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "reyenzi|mile": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "remaadd|mile": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "willscarlet|mile": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_place_surface": {
@@ -183539,10 +183674,10 @@
       "win_pct": 0.0
     },
     "stormesme|AW": {
-      "places": 1,
-      "n": 2,
-      "rate": 0.335,
-      "win_pct": 0.5
+      "places": 2,
+      "n": 3,
+      "rate": 0.4089,
+      "win_pct": 0.6667
     },
     "moonstoneboy|AW": {
       "places": 1,
@@ -183575,9 +183710,9 @@
       "win_pct": 1.0
     },
     "mythicalphoenix|AW": {
-      "places": 2,
-      "n": 2,
-      "rate": 0.46,
+      "places": 3,
+      "n": 3,
+      "rate": 0.52,
       "win_pct": 1.0
     },
     "wisecrack|AW": {
@@ -190865,10 +191000,10 @@
       "win_pct": 0.0
     },
     "insuspense|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "siralfie|AW": {
       "places": 0,
@@ -197309,9 +197444,9 @@
       "win_pct": 0.0
     },
     "generousrascal|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "iconictimes|AW": {
@@ -209711,9 +209846,9 @@
       "win_pct": 1.0
     },
     "mayocounty|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "bigapplejack|AW": {
@@ -213617,6 +213752,24 @@
       "win_pct": 1.0
     },
     "zandvoort|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "reyenzi|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "remaadd|turf": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "willscarlet|turf": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -231601,6 +231754,36 @@
       "win_pct": 1.0
     },
     "shoottokill|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "stormesme|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "mayocounty|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "insuspense|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "mythicalphoenix|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "generousrascal|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
