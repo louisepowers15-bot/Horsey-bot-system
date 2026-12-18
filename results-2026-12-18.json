@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T14:29:35.483995Z",
+  "scraped_at": "2026-12-18T15:36:54.121225Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -69,6 +69,68 @@
               "position": 1,
               "status": "FINISHED",
               "sp": 2.62
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "name": "Howden Handicap Chase (GBB Race)",
+          "course": "Ascot",
+          "distance": "2m 5f 13y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dig Deep",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Golan Loop",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Star Of Affinity",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "14:55",
+          "name": "Give The Gift Of Ascot Membership Handicap Hurdle",
+          "course": "Ascot",
+          "distance": "1m 7f 157y",
+          "going": "Good",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "The Hardest Geezer",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Lord Chamberlain",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "St Pancras",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Moves Like Mason",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
@@ -238,6 +300,62 @@
               "sp": 21.0
             }
           ]
+        },
+        {
+          "time": "14:42",
+          "name": "APB Group Novices' Limited Handicap Hurdle",
+          "course": "Uttoxeter",
+          "distance": "1m 7f 168y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kimai",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Prince Phil",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Billy Butcher",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "QuinnBet Handicap Chase (GBB Race)",
+          "course": "Uttoxeter",
+          "distance": "2m 4f",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bob Bob Ricard",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Whiskeywealth",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 101.0
+            },
+            {
+              "name": "Luron D'oudairies",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
+            }
+          ]
         }
       ]
     },
@@ -291,6 +409,95 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 2.88
+            }
+          ]
+        },
+        {
+          "time": "14:33",
+          "name": "AW Trials Day At Newcastle 13th Feb Handicap (Div 1)",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Splinterwood",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Yoko",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Kingcharles",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "15:08",
+          "name": "AW Trials Day At Newcastle 13th Feb Handicap (Div 2)",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Riyadh Gem",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "The Ormer Gatherer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "African Spirit",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "races": [
+        {
+          "time": "15:20",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Newcastle",
+          "distance": "1m 2f 42y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rory's Gold",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Casement Park",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Darkwing",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
             }
           ]
         }
@@ -352,6 +559,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "14:40",
+          "name": "Race 3 - Shahama Stakes Sponsored By Emaar Conditions Stakes - Dirt",
+          "course": "Meydan",
+          "distance": "7f",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mukheefah",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Epic Bling",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "La Mas Bonita",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.88
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Race 4 - Ertijaal Dubai Dash Sponsored By Emaar Listed Stakes",
+          "course": "Meydan",
+          "distance": "5f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Stratusnine",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Cover Up",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Colour Up",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }
