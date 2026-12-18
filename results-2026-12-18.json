@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T15:59:22.298671Z",
+  "scraped_at": "2026-12-18T16:38:28.480769Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -523,6 +523,34 @@
               "sp": 10.0
             }
           ]
+        },
+        {
+          "time": "16:10",
+          "name": "AWC Season 14 Has Begun EBF Fillies' Novice Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bessie Smith",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Dalanijujo Clan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Spell Catcher",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
         }
       ]
     },
@@ -554,6 +582,28 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "15:55",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Aqua Bear",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Lady Vega",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
             }
           ]
         }
@@ -671,6 +721,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "15:50",
+          "name": "Race 5 - The Entisar Sponsored By Emaar Listed Stakes - Dirt",
+          "course": "Meydan",
+          "distance": "1m 1f 110y",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Al Zanati",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Swing Vote",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Artorius",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "16:25",
+          "name": "Race 6 - Al Rashidiya Sponsored By Emaar Stakes (Group 2)",
+          "course": "Meydan",
+          "distance": "1m 1f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sallaal",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.62
+            },
+            {
+              "name": "Snellen",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "King's Trail",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.0
             }
           ]
         }
