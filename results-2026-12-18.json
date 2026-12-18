@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T16:38:28.480769Z",
+  "scraped_at": "2026-12-18T17:32:23.322334Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -551,6 +551,56 @@
               "sp": 8.5
             }
           ]
+        },
+        {
+          "time": "16:40",
+          "name": "ARC AW Bonus Is One Of A Kind Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Packetofbiscuits",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Maldevious",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Stenmark",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "17:10",
+          "name": "Midnite Aint Your Grandads Bookie Handicap (GBBPlus Race)",
+          "course": "Southwell",
+          "distance": "2m 102y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Tarbat Ness",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Hello Friend",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
         }
       ]
     },
@@ -604,6 +654,139 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "16:30",
+          "name": "All-Weather Championship Is Back Nursery",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Odegaard",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Kings Medal",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.62
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "AWC Season 14 Has Begun EBF Fillies' Restricted Novice Stakes (GBB/GBBPlus Race)",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Estella Havisham",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "My Amanah",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Dundalk",
+      "races": [
+        {
+          "time": "16:20",
+          "name": "BAR 1 Betting Merry Christmas Maiden",
+          "course": "Dundalk",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kilcullen",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Flying Bryan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "National Debate",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "16:50",
+          "name": "Champion Surveyors Handicap",
+          "course": "Dundalk",
+          "distance": "2m",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Yogini",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Tyson Fury",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Black Gem",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "17:20",
+          "name": "ML Quinn Construction Ltd Handicap (Div 1)",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Nikki Swango",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Shoot To Kill",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Blue Anthem",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
             }
           ]
         }
@@ -777,6 +960,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Race 7 - Al Maktoum Mile Sponsored By Emaar Stakes (Group 2) - Dirt",
+          "course": "Meydan",
+          "distance": "1m",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hypnus",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Imperial Emperor",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Zandvoort",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
             }
           ]
         }
