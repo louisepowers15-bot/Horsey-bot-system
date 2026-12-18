@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "settled_at": "2026-12-18T19:24:23.656308Z",
+  "settled_at": "2026-12-18T20:14:33.524393Z",
   "summary": {
     "date": "2026-12-18",
     "tips": 11,
-    "settled": 10,
-    "unknown": 1,
-    "pnl": -2.0
+    "settled": 11,
+    "unknown": 0,
+    "pnl": -4.0
   },
   "races": [
     {
@@ -490,11 +490,15 @@
           "class_move": "",
           "reason": "Ohailbhic is the each-way pick at about 8.00 because the place case is stronger than a blind stab at a big price. Form on the card is 147671 \u2014 won last time; has 2 recent wins in the figures. At Dundalk: 1st over 1m 2f 150y (2026-12-02); 4th over 7f (2026-10-16) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 1m 2f 150y at Dundalk (2026-12-02); 1st over 1m at Dundalk (2026-03-20). Trainer J Feane is 16% at Dundalk from 4 runs in our results store \u2014 a positive yard signal here. Ridden by Gavin Ryan. J Feane is 16% (n=4) at Dundalk in our results store. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Dundalk, 1m 2f 150y, Standard; field 9. Each-way only at this price (confidence 60%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Dundalk",
           "time": "20:00",
           "race": "PrivateSickPay.co.uk - The UK's Personal Sick Pay Handicap"

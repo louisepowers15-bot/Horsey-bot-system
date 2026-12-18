@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T19:24:23.613039Z",
+  "scraped_at": "2026-12-18T20:14:33.471437Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -834,6 +834,34 @@
               "sp": 11.0
             }
           ]
+        },
+        {
+          "time": "19:30",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Newcastle",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Paddy's Day",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Our Absent Friends",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Leading Times",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
         }
       ]
     },
@@ -1005,6 +1033,56 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "19:25",
+          "name": "Deeside Decor Handicap (0-60)",
+          "course": "Dundalk",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Prada's World",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Queen Of Astolat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Syosset",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "20:00",
+          "name": "PrivateSickPay.co.uk - The UK's Personal Sick Pay Handicap",
+          "course": "Dundalk",
+          "distance": "1m 2f 150y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Thyer",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Star Harbour",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
             }
           ]
         }
