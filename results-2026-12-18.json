@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T14:19:16.608452Z",
+  "scraped_at": "2026-12-18T14:29:35.483995Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -208,6 +208,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "14:07",
+          "name": "Carol And Tracey Time To Take It Easy Novices' Handicap Chase",
+          "course": "Uttoxeter",
+          "distance": "3m 10y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ker D'oudairies",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Daly Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Nedzor",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
             }
           ]
         }
