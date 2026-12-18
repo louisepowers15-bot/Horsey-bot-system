@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "settled_at": "2026-12-18T15:36:54.175582Z",
+  "settled_at": "2026-12-18T15:54:57.990376Z",
   "summary": {
     "date": "2026-12-18",
     "tips": 11,
-    "settled": 4,
-    "unknown": 7,
-    "pnl": -2.375
+    "settled": 5,
+    "unknown": 6,
+    "pnl": -1.5
   },
   "races": [
     {
@@ -228,11 +228,15 @@
           "class_move": "similar",
           "reason": "Hello You Ten is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 347283 \u2014 finished third last time; has been top-three 3 times recently. At Southwell: 2nd over 1m 13y (2026-10-08) \u2014 that course form is a real reason to expect another place. At a similar trip: 3rd over 7f 14y at Newcastle (2026-12-05); 4th over 1m 1f 104y at Wolverhampton (2026-11-23). Trainer S Dixon is 25% at Southwell from 8 runs in our results store \u2014 a positive yard signal here. Ridden by K T O'Neill. S Dixon is 25% (n=8) at Southwell in our results store. Jockey\u2013trainer combo 19% together from 33 runs we have logged. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Southwell, 7f 14y, Standard; field 14. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "place",
+          "stake": 2.0,
+          "return": 2.875,
+          "pnl": 0.875,
+          "position": 3,
+          "place_terms": "0.25 odds, 3 places",
+          "places_paid": 3,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Southwell",
           "time": "15:40",
           "race": "ARC All Weather Bonus Nursery (Class 6)"

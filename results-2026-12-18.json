@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T15:36:54.121225Z",
+  "scraped_at": "2026-12-18T15:54:57.946326Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -131,6 +131,34 @@
               "position": 4,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:30",
+          "name": "Scudamore Open NH Flat Race (Listed) (GBB Race)",
+          "course": "Ascot",
+          "distance": "1m 7f 157y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Helios Forlonge",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Don't Panic",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Power Steering",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
@@ -465,6 +493,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "name": "ARC All Weather Bonus Nursery",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Admiral Leach",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Wintour",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Hello You Ten",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
             }
           ]
         }
