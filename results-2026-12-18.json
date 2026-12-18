@@ -1,6 +1,68 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T01:50:52.090068Z",
-  "meetings": []
+  "scraped_at": "2026-12-18T12:27:13.060814Z",
+  "meetings": [
+    {
+      "course": "Uttoxeter",
+      "races": [
+        {
+          "time": "11:35",
+          "name": "QuinnBet Daily Free Bet Mares' Novices' Hurdle (GBB Race)",
+          "course": "Uttoxeter",
+          "distance": "2m 6f 45y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rainbow Tara",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Malina Road",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Largy Force",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.0
+            }
+          ]
+        },
+        {
+          "time": "12:05",
+          "name": "Go Greener Energy Maiden Hurdle (GBB Race)",
+          "course": "Uttoxeter",
+          "distance": "1m 7f 168y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sea The Day",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            },
+            {
+              "name": "Keeptheflagflying",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Red One",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
