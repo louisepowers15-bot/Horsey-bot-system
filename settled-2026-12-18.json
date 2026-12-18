@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "settled_at": "2026-12-18T12:27:13.100836Z",
+  "settled_at": "2026-12-18T14:19:16.658892Z",
   "summary": {
     "date": "2026-12-18",
     "tips": 11,
-    "settled": 0,
-    "unknown": 11,
-    "pnl": 0.0
+    "settled": 1,
+    "unknown": 10,
+    "pnl": -2.0
   },
   "races": [
     {
@@ -24,11 +24,15 @@
           "class_move": "similar",
           "reason": "Idaho Fire is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 36113P \u2014 finished third last time; has 2 recent wins in the figures. At a similar trip: 1st over 2m 7f 70y at Uttoxeter (2026-07-26); 1st over 2m 4f at Worcester (2026-07-10). Trained by James Owen (5 on the card today). Ridden by Toby McCain-Mitchell. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Ascot, 2m 5f 146y, Good; field 14. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Ascot",
           "time": "12:45",
           "race": "Howden Conditional Jockeys' Handicap Hurdle (Class 3)"

@@ -1,8 +1,79 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T12:27:13.060814Z",
+  "scraped_at": "2026-12-18T14:19:16.608452Z",
   "meetings": [
+    {
+      "course": "Ascot",
+      "races": [
+        {
+          "time": "12:45",
+          "name": "Howden Conditional Jockeys' Handicap Hurdle",
+          "course": "Ascot",
+          "distance": "2m 5f 146y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Amatchmadeinheaven",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Grenadier Jed",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Zarakerjack",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "name": "Howden Maiden Hurdle (GBB Race)",
+          "course": "Ascot",
+          "distance": "2m 5f 146y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Leader Allen",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Jet Bay",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Howden Novices' Limited Handicap Chase (GBB Race)",
+          "course": "Ascot",
+          "distance": "2m 172y",
+          "going": "Good",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Cinquenta",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            }
+          ]
+        }
+      ]
+    },
     {
       "course": "Uttoxeter",
       "races": [
@@ -59,6 +130,200 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "12:35",
+          "name": "Doncaster Mansion House Mares' Hurdle (Listed) (GBB Race)",
+          "course": "Uttoxeter",
+          "distance": "2m 7f 70y",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Jackie Hobbs",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Molto Bene",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "13:05",
+          "name": "Hinton Design & Build Up To Christmas Handicap Hurdle",
+          "course": "Uttoxeter",
+          "distance": "2m 7f 70y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Staff Sergeant Len",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Presenting Milan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "I Heard A Rumour",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "name": "SFD Group Brown Gold Handicap Hurdle",
+          "course": "Uttoxeter",
+          "distance": "2m 3f 207y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Monsieur Jaco",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Best Trump",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Play Pretend",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "races": [
+        {
+          "time": "13:28",
+          "name": "AWC Finals Day At Newcastle 26th March Restricted Novice Stakes (GBB Race)",
+          "course": "Southwell",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Madeleine",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Cyberspace",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.67
+            }
+          ]
+        },
+        {
+          "time": "13:58",
+          "name": "AWC Season 14 Handicap",
+          "course": "Southwell",
+          "distance": "1m 3f 23y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Felix Gem",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Moontune",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Oracle Mission",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Meydan",
+      "races": [
+        {
+          "time": "13:30",
+          "name": "Race 1 - L Maktoum Challenge Sponsored By Emaar Stakes (Arab Group 1) - Dirt",
+          "course": "Meydan",
+          "distance": "1m",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mubeed",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Ah Tahan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Lahoub Nr",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 67.0
+            }
+          ]
+        },
+        {
+          "time": "14:05",
+          "name": "Race 2 - Business Bay Challenge Sponsored By Emaar Listed Stakes",
+          "course": "Meydan",
+          "distance": "7f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Noble Champion",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Vafortino",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Treble Tee",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
             }
           ]
         }
