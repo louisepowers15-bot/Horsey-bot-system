@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source": "sportinglife",
-  "scraped_at": "2026-12-18T18:00:51.909184Z",
+  "scraped_at": "2026-12-18T18:40:11.758008Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -750,6 +750,34 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "18:00",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Moving Shadow",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Walsingham",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "Anthropologist",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
         }
       ]
     },
@@ -837,6 +865,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 10.0
+            }
+          ]
+        },
+        {
+          "time": "17:50",
+          "name": "ML Quinn Construction Ltd Handicap (Div 2)",
+          "course": "Dundalk",
+          "distance": "7f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Watch Tower",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Go Out",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Alfred Tennyson",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "18:20",
+          "name": "EIS - Equine International Shipping Maiden",
+          "course": "Dundalk",
+          "distance": "1m",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "My Shayla",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Cleasai",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Wedding",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
             }
           ]
         }
@@ -1066,6 +1150,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "18:10",
+          "name": "Race 9 - Emaar Signature Race Maiden Stakes - Dirt",
+          "course": "Meydan",
+          "distance": "7f",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Qasseer",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Blanc Canvas",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Golden Wings",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
             }
           ]
         }

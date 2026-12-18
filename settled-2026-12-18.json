@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "settled_at": "2026-12-18T18:00:51.952221Z",
+  "settled_at": "2026-12-18T18:40:11.815316Z",
   "summary": {
     "date": "2026-12-18",
     "tips": 11,
-    "settled": 9,
-    "unknown": 2,
-    "pnl": 0.0
+    "settled": 10,
+    "unknown": 1,
+    "pnl": -2.0
   },
   "races": [
     {
@@ -442,11 +442,15 @@
           "class_move": "",
           "reason": "Coincidental Glory is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 014132 \u2014 was out of the first three last time; has 2 recent wins in the figures. At Dundalk: 1st over 5f (2026-11-11); 4th over 6f (2026-11-04) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 5f at Dundalk (2026-11-11); 4th over 6f at Dundalk (2026-11-04). Trainer A McGuinness is 19% at Dundalk from 28 runs in our results store \u2014 a positive yard signal here. Ridden by Camillus Byrne. A McGuinness is 19% (n=28) at Dundalk in our results store. Jockey\u2013trainer combo 18% together from 8 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Dundalk, 7f, Standard; field 14. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Dundalk",
           "time": "17:50",
           "race": "ML Quinn Construction Ltd Handicap (Div 2)"
