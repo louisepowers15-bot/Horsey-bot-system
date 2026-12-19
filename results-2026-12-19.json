@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T14:53:34.699036Z",
+  "scraped_at": "2026-12-19T15:07:50.346064Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -468,6 +468,28 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 1.83
+            }
+          ]
+        },
+        {
+          "time": "14:47",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Moving Force",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Twilight Fun",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
             }
           ]
         }
