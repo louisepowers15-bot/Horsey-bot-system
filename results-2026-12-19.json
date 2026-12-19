@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T13:41:31.048899Z",
+  "scraped_at": "2026-12-19T14:53:34.699036Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -59,6 +59,44 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Howden Noel Novices' Chase (Grade 2) (GBB Race)",
+          "course": "Ascot",
+          "distance": "2m 2f 181y",
+          "going": "Good",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Callisto Du Nord",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.88
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "name": "Howden Long Walk Hurdle (Grade 1) (GBB Race)",
+          "course": "Ascot",
+          "distance": "3m 102y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Wade Out",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Ma Shantou",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
             }
           ]
         }
@@ -166,6 +204,56 @@
               "sp": 3.25
             }
           ]
+        },
+        {
+          "time": "14:00",
+          "name": "Betway Mares' Novices' Hurdle (Listed) (Registered As The Abram Hurdle) (GBB Race)",
+          "course": "Haydock",
+          "distance": "2m 2f 191y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Boombox",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Lune Brillante",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "14:38",
+          "name": "Betway Tommy Whittle Handicap Chase (GBB Race)",
+          "course": "Haydock",
+          "distance": "3m 1f 125y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Jacks Parrot",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Thomas Mor",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Fortunedefortunata",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
         }
       ]
     },
@@ -247,6 +335,139 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "13:32",
+          "name": "Treehouse Sporting Colours Handicap Hurdle",
+          "course": "Hereford",
+          "distance": "2m 53y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "In This World",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Thetype Istitle",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Valenciaga",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "14:03",
+          "name": "Merry Christmas Spectra Handicap Hurdle",
+          "course": "Hereford",
+          "distance": "2m 3f 147y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Watamu",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Fire Flyer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "14:33",
+          "name": "Perilla Luxury Socks Handicap Chase (GBB Race)",
+          "course": "Hereford",
+          "distance": "3m 1f 44y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Jupiter Des Bordes",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Mountain Mike",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "13:39",
+          "name": "AWC Finals Day - Newcastle 26th March Nursery",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Wadacre Gabriel",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Divine Concerto",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Dashing Digger",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "14:09",
+          "name": "AWC Season 14 Has Begun EBF Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Fredegund",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Diablesa",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Enchanted Lily",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 1.83
             }
           ]
         }
@@ -358,6 +579,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 21.0
+            }
+          ]
+        },
+        {
+          "time": "13:52",
+          "name": "William Hill Challenge Series Maiden Hurdle (Div 1)",
+          "course": "Thurles",
+          "distance": "1m 7f 165y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Mighty Mallard",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Bold Script",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Eleen Alana",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "14:27",
+          "name": "William Hill Challenge Series Maiden Hurdle (Div 2)",
+          "course": "Thurles",
+          "distance": "1m 7f 165y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Red Seagull",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Pelican Hill",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.62
+            },
+            {
+              "name": "Quest For Answers",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
             }
           ]
         }
