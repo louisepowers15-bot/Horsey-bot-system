@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T18:58:31.351020+00:00",
-  "runs": 9428,
+  "updated_at": "2026-12-19T19:26:30.467054+00:00",
+  "runs": 9442,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -339,8 +339,8 @@
     },
     "phillipmakin|newcastle": {
       "wins": 0,
-      "n": 4,
-      "rate": 0.08
+      "n": 5,
+      "rate": 0.0738
     },
     "tculhanesbarclay|newcastle": {
       "wins": 1,
@@ -7678,9 +7678,9 @@
       "rate": 0.1067
     },
     "rcraggs|newcastle": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "cbyrnes|dundalk": {
       "wins": 0,
@@ -12476,6 +12476,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "dshaw|newcastle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_code": {
@@ -16885,9 +16890,9 @@
       "rate": 0.1633
     },
     "rcraggs|flat": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "danielmurphy|flat": {
       "wins": 0,
@@ -17060,6 +17065,16 @@
       "rate": 0.2178
     },
     "gbrown|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "dshaw|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "phillipmakin|flat": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -17368,8 +17383,8 @@
     },
     "phillipmakin|AW": {
       "wins": 1,
-      "n": 6,
-      "rate": 0.14
+      "n": 7,
+      "rate": 0.1307
     },
     "tculhanesbarclay|AW": {
       "wins": 1,
@@ -17758,8 +17773,8 @@
     },
     "dshaw|AW": {
       "wins": 1,
-      "n": 8,
-      "rate": 0.1225
+      "n": 9,
+      "rate": 0.1153
     },
     "nplittmoden|AW": {
       "wins": 1,
@@ -20797,9 +20812,9 @@
       "rate": 0.1067
     },
     "rcraggs|AW": {
-      "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "wins": 2,
+      "n": 4,
+      "rate": 0.2467
     },
     "cbyrnes|AW": {
       "wins": 0,
@@ -27985,8 +28000,8 @@
     },
     "rowanscott|phillipmakin": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "ojorr|pneville": {
       "wins": 0,
@@ -29005,8 +29020,8 @@
     },
     "joannamason|dshaw": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "lmorris|mrsachamilton": {
       "wins": 0,
@@ -35217,6 +35232,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "ojorr|rcraggs": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "jockey_horse": {
@@ -62954,6 +62974,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "joannamason|gustavgraves": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ojorr|unclesam": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "rowanscott|ganesha": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_course": {
@@ -79338,9 +79373,9 @@
       "rate": 0.1067
     },
     "unclesam|newcastle": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "queensmaite|newcastle": {
       "wins": 0,
@@ -91421,6 +91456,16 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "gustavgraves|newcastle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ganesha|newcastle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -92581,8 +92626,8 @@
     },
     "gustavgraves|AW": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "boldreturn|AW": {
       "wins": 0,
@@ -107415,9 +107460,9 @@
       "rate": 0.1067
     },
     "unclesam|AW": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "queensmaite|AW": {
       "wins": 0,
@@ -117510,6 +117555,11 @@
       "rate": 0.1067
     },
     "pennysspirit|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ganesha|AW": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -133085,6 +133135,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "gustavgraves|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "unclesam|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "ganesha|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -134245,8 +134310,8 @@
     },
     "gustavgraves|aw": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "boldreturn|aw": {
       "wins": 0,
@@ -149149,9 +149214,9 @@
       "rate": 0.1067
     },
     "unclesam|aw": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "queensmaite|aw": {
       "wins": 0,
@@ -159522,6 +159587,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "ganesha|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_distance": {
@@ -160682,8 +160752,8 @@
     },
     "gustavgraves|sprint": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "boldreturn|sprint": {
       "wins": 0,
@@ -175581,9 +175651,9 @@
       "rate": 0.1067
     },
     "unclesam|sprint": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "queensmaite|sprint": {
       "wins": 0,
@@ -186129,6 +186199,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "ganesha|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -187519,10 +187594,10 @@
       "win_pct": 0.3333
     },
     "gustavgraves|AW": {
-      "places": 2,
-      "n": 3,
-      "rate": 0.4089,
-      "win_pct": 0.6667
+      "places": 3,
+      "n": 4,
+      "rate": 0.468,
+      "win_pct": 0.75
     },
     "boldreturn|AW": {
       "places": 1,
@@ -205321,9 +205396,9 @@
       "win_pct": 0.0
     },
     "unclesam|AW": {
-      "places": 2,
-      "n": 2,
-      "rate": 0.46,
+      "places": 3,
+      "n": 3,
+      "rate": 0.52,
       "win_pct": 1.0
     },
     "queensmaite|AW": {
@@ -217435,6 +217510,12 @@
       "win_pct": 1.0
     },
     "pennysspirit|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "ganesha|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -236121,6 +236202,24 @@
       "win_pct": 1.0
     },
     "ardaddy|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "gustavgraves|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "unclesam|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "ganesha|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,

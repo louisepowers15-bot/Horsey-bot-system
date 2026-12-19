@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T18:58:30.823970Z",
+  "scraped_at": "2026-12-19T19:26:29.887038Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -724,6 +724,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Newcastle",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Uncle Sam",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Gustav Graves",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Ganesha",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
             }
           ]
         }
