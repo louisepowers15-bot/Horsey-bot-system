@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T17:29:39.939543Z",
+  "scraped_at": "2026-12-19T18:08:33.367620Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -642,6 +642,34 @@
               "sp": 2.5
             }
           ]
+        },
+        {
+          "time": "17:45",
+          "name": "All-Weather Championship Season 14 Has Begun Handicap",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Chapman's Peak",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Ganthorpe",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Henry Halflight",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
         }
       ]
     },
@@ -835,6 +863,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "ARC 1M Bonus Handicap (Div 1)",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Power Cut",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Aspire To Glory",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Joud",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
