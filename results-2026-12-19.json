@@ -1,6 +1,40 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T01:45:51.670283Z",
-  "meetings": []
+  "scraped_at": "2026-12-19T11:50:01.023841Z",
+  "meetings": [
+    {
+      "course": "Thurles",
+      "races": [
+        {
+          "time": "11:32",
+          "name": "Adare Manor Opportunity Handicap Chase",
+          "course": "Thurles",
+          "distance": "2m 5f 88y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Walks In June",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Busselton",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "Spellacy's Cross",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
