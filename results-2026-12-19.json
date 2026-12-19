@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T16:46:27.992226Z",
+  "scraped_at": "2026-12-19T17:29:39.939543Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -598,6 +598,50 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "16:45",
+          "name": "AWC Season 14 Has Begun Nursery",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Fully Stocked",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Valdoro",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "17:15",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Dragonflame",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Spent All Me Money",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
         }
       ]
     },
@@ -763,6 +807,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Blue Hill",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Manton Road",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Shielas Well",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
             }
           ]
         }

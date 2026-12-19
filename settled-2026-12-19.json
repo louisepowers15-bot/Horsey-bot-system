@@ -1,12 +1,12 @@
 {
   "date": "2026-12-19",
-  "settled_at": "2026-12-19T16:46:28.036328Z",
+  "settled_at": "2026-12-19T17:29:39.982088Z",
   "summary": {
     "date": "2026-12-19",
     "tips": 19,
-    "settled": 17,
-    "unknown": 2,
-    "pnl": 0.75
+    "settled": 18,
+    "unknown": 1,
+    "pnl": 1.75
   },
   "races": [
     {
@@ -546,11 +546,15 @@
           "class_move": "similar",
           "reason": "Manton Road is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 133451 \u2014 won last time; has 2 recent wins in the figures. At Wolverhampton: 3rd over 1m 1f 104y (2026-09-29); 3rd over 1m 142y (2026-09-15) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 1m 2f 1y at Lingfield (2026-11-22); 3rd over 1m 1f 104y at Wolverhampton (2026-09-29). Trained by R T Phillips. Ridden by Kieren Fox. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wolverhampton, 1m 1f 104y, Standard; field 13. Each-way only at this price (confidence 63%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "place",
+          "stake": 2.0,
+          "return": 3.0,
+          "pnl": 1.0,
+          "position": 2,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "17:00",
           "race": "Make The Move To Midnite Handicap (Class 6)"
