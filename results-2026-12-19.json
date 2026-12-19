@@ -1,8 +1,235 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T11:50:01.023841Z",
+  "scraped_at": "2026-12-19T13:30:52.271355Z",
   "meetings": [
+    {
+      "course": "Ascot",
+      "races": [
+        {
+          "time": "12:35",
+          "name": "Ascot Shop Novices' Handicap Hurdle (GBB Race)",
+          "course": "Ascot",
+          "distance": "3m 102y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Typhoon Warrior",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Bold Step",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Masterius",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "13:10",
+          "name": "Howden Handicap Chase (GBB Race)",
+          "course": "Ascot",
+          "distance": "2m 2f 181y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rightsotom",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Wreckless Eric",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Etalon",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Haydock",
+      "races": [
+        {
+          "time": "11:40",
+          "name": "Betway Bet 10 Get 40 Conditional Jockeys' Handicap Hurdle",
+          "course": "Haydock",
+          "distance": "2m 2f 191y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Bertie's Ballet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "El Gavilan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Azahara Palace",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "12:15",
+          "name": "Betway Free Bet Club 'Chasing Excellence' Beginners' Chase (GBB Race)",
+          "course": "Haydock",
+          "distance": "2m 3f 203y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Mossy Fen Road",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Gee Force Flyer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "12:50",
+          "name": "Read Paul Townend's Betway Blog Handicap Hurdle",
+          "course": "Haydock",
+          "distance": "1m 7f 144y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Virtual Rock",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "The Cistercian",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Japetus",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Hereford",
+      "races": [
+        {
+          "time": "11:50",
+          "name": "Tallis Amos Group Novices' Hurdle (GBB Race)",
+          "course": "Hereford",
+          "distance": "2m 53y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Stars Align",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Soviet Sailor",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "The Mad Poet",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "12:25",
+          "name": "Sunshine Radio Handicap Chase",
+          "course": "Hereford",
+          "distance": "3m 1f 44y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Could Be You",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Johnny Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "7One7 Novices' Handicap Hurdle",
+          "course": "Hereford",
+          "distance": "3m 1f 119y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Of Corse I Can",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Wistmans Prince",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Doctor Midas",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        }
+      ]
+    },
     {
       "course": "Thurles",
       "races": [
@@ -31,6 +258,84 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "12:07",
+          "name": "Molony Cup Handicap Chase",
+          "course": "Thurles",
+          "distance": "3m 136y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Moorish Castle",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Island Mccoo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Orkneys Jack",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "12:42",
+          "name": "Billy Harney Memorial Irish EBF Boreen Belle Mares Novice Hurdle (Listed)",
+          "course": "Thurles",
+          "distance": "1m 7f 165y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Palinca",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Coole Cafe",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "13:17",
+          "name": "WTW Willis Handicap Hurdle",
+          "course": "Thurles",
+          "distance": "1m 7f 165y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Euro Maker",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "The Captain's Word",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Zuzukel",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
             }
           ]
         }
