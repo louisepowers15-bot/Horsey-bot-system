@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T18:08:34.083181+00:00",
-  "runs": 9395,
+  "updated_at": "2026-12-19T18:58:31.351020+00:00",
+  "runs": 9428,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 0,
@@ -349,8 +349,8 @@
     },
     "missjacamacho|newcastle": {
       "wins": 3,
-      "n": 16,
-      "rate": 0.165
+      "n": 17,
+      "rate": 0.1584
     },
     "lrussellmscudamore|newcastle": {
       "wins": 2,
@@ -459,8 +459,8 @@
     },
     "bsmart|newcastle": {
       "wins": 0,
-      "n": 15,
-      "rate": 0.0417
+      "n": 16,
+      "rate": 0.04
     },
     "olivercole|newcastle": {
       "wins": 0,
@@ -503,14 +503,14 @@
       "rate": 0.2114
     },
     "kscott|newcastle": {
-      "wins": 0,
-      "n": 9,
-      "rate": 0.0565
+      "wins": 1,
+      "n": 10,
+      "rate": 0.1089
     },
     "mrsrcarr|newcastle": {
-      "wins": 1,
-      "n": 13,
-      "rate": 0.0933
+      "wins": 2,
+      "n": 14,
+      "rate": 0.1345
     },
     "pakirby|newcastle": {
       "wins": 0,
@@ -858,9 +858,9 @@
       "rate": 0.1067
     },
     "jmackie|wolverhampton": {
-      "wins": 1,
-      "n": 9,
-      "rate": 0.1153
+      "wins": 2,
+      "n": 10,
+      "rate": 0.1644
     },
     "jriches|wolverhampton": {
       "wins": 0,
@@ -2494,8 +2494,8 @@
     },
     "sdixon|newcastle": {
       "wins": 1,
-      "n": 12,
-      "rate": 0.098
+      "n": 13,
+      "rate": 0.0933
     },
     "abrittain|newcastle": {
       "wins": 0,
@@ -6294,8 +6294,8 @@
     },
     "mappleby|wolverhampton": {
       "wins": 2,
-      "n": 6,
-      "rate": 0.2114
+      "n": 7,
+      "rate": 0.1973
     },
     "hmain|wolverhampton": {
       "wins": 0,
@@ -7529,8 +7529,8 @@
     },
     "jryan|newcastle": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "adriannicholls|newcastle": {
       "wins": 0,
@@ -12471,6 +12471,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "gbrown|wolverhampton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_code": {
@@ -16336,8 +16341,8 @@
     },
     "bsmart|flat": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "mdeasterby|flat": {
       "wins": 1,
@@ -16411,8 +16416,8 @@
     },
     "sdixon|flat": {
       "wins": 2,
-      "n": 5,
-      "rate": 0.2277
+      "n": 6,
+      "rate": 0.2114
     },
     "olliesangster|flat": {
       "wins": 2,
@@ -16431,8 +16436,8 @@
     },
     "mappleby|flat": {
       "wins": 4,
-      "n": 4,
-      "rate": 0.4133
+      "n": 5,
+      "rate": 0.3815
     },
     "joeyramsden|flat": {
       "wins": 0,
@@ -16810,9 +16815,9 @@
       "rate": 0.1067
     },
     "jmackie|flat": {
-      "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "wins": 2,
+      "n": 2,
+      "rate": 0.296
     },
     "johnberry|flat": {
       "wins": 1,
@@ -16871,8 +16876,8 @@
     },
     "missjacamacho|flat": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "dylancunha|flat": {
       "wins": 1,
@@ -17035,6 +17040,26 @@
       "rate": 0.1067
     },
     "lbailey|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "mrsrcarr|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "jryan|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kscott|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "gbrown|flat": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -17353,8 +17378,8 @@
     },
     "missjacamacho|AW": {
       "wins": 4,
-      "n": 27,
-      "rate": 0.1417
+      "n": 28,
+      "rate": 0.1378
     },
     "lrussellmscudamore|AW": {
       "wins": 2,
@@ -17428,8 +17453,8 @@
     },
     "mappleby|AW": {
       "wins": 13,
-      "n": 40,
-      "rate": 0.2908
+      "n": 41,
+      "rate": 0.2849
     },
     "lwilliamson|AW": {
       "wins": 0,
@@ -17463,8 +17488,8 @@
     },
     "bsmart|AW": {
       "wins": 0,
-      "n": 18,
-      "rate": 0.0369
+      "n": 19,
+      "rate": 0.0356
     },
     "olivercole|AW": {
       "wins": 1,
@@ -17507,14 +17532,14 @@
       "rate": 0.1414
     },
     "kscott|AW": {
-      "wins": 0,
-      "n": 9,
-      "rate": 0.0565
+      "wins": 1,
+      "n": 10,
+      "rate": 0.1089
     },
     "mrsrcarr|AW": {
-      "wins": 3,
-      "n": 25,
-      "rate": 0.12
+      "wins": 4,
+      "n": 26,
+      "rate": 0.1459
     },
     "pakirby|AW": {
       "wins": 0,
@@ -17648,8 +17673,8 @@
     },
     "sdixon|AW": {
       "wins": 8,
-      "n": 43,
-      "rate": 0.1757
+      "n": 44,
+      "rate": 0.1723
     },
     "fayebramley|AW": {
       "wins": 1,
@@ -17827,9 +17852,9 @@
       "rate": 0.1558
     },
     "jmackie|AW": {
-      "wins": 2,
-      "n": 14,
-      "rate": 0.1345
+      "wins": 3,
+      "n": 15,
+      "rate": 0.1722
     },
     "jriches|AW": {
       "wins": 0,
@@ -20448,8 +20473,8 @@
     },
     "gbrown|AW": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "jlflint|AW": {
       "wins": 0,
@@ -20693,8 +20718,8 @@
     },
     "jryan|AW": {
       "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "n": 4,
+      "rate": 0.08
     },
     "adriannicholls|AW": {
       "wins": 1,
@@ -22134,9 +22159,9 @@
       "rate": 0.096
     },
     "jpsullivan|mrsrcarr": {
-      "wins": 2,
-      "n": 13,
-      "rate": 0.141
+      "wins": 3,
+      "n": 14,
+      "rate": 0.18
     },
     "kstott|pakirby": {
       "wins": 0,
@@ -22325,8 +22350,8 @@
     },
     "ktoneill|sdixon": {
       "wins": 7,
-      "n": 34,
-      "rate": 0.1895
+      "n": 35,
+      "rate": 0.1851
     },
     "williamcox|fayebramley": {
       "wins": 0,
@@ -24625,8 +24650,8 @@
     },
     "alistairrawlinson|mappleby": {
       "wins": 2,
-      "n": 6,
-      "rate": 0.2114
+      "n": 7,
+      "rate": 0.1973
     },
     "danielmuscutt|jtgosden": {
       "wins": 1,
@@ -24720,8 +24745,8 @@
     },
     "pmulrennan|bsmart": {
       "wins": 0,
-      "n": 11,
-      "rate": 0.0505
+      "n": 12,
+      "rate": 0.048
     },
     "judemaher|shanlon": {
       "wins": 0,
@@ -30019,9 +30044,9 @@
       "rate": 0.08
     },
     "tylerheard|jmackie": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "georgiadobie|cgcox": {
       "wins": 1,
@@ -30804,9 +30829,9 @@
       "rate": 0.0873
     },
     "rhyselliott|kscott": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "callumrodriguez|tkent": {
       "wins": 0,
@@ -34000,8 +34025,8 @@
     },
     "sdbowen|jryan": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "hcrouch|jinsole": {
       "wins": 0,
@@ -35179,6 +35204,16 @@
       "rate": 0.1067
     },
     "kierenfox|rtphillips": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "rowanscott|missjacamacho": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "poppyscott|gbrown": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -39627,8 +39662,8 @@
     },
     "ktoneill|woolridge": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "christianhowarth|poet": {
       "wins": 0,
@@ -50657,8 +50692,8 @@
     },
     "alistairrawlinson|ardaddy": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "finleymarsh|keskon": {
       "wins": 0,
@@ -51456,9 +51491,9 @@
       "rate": 0.1067
     },
     "rhyselliott|lumenbourg": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "ryansexton|veydari": {
       "wins": 0,
@@ -54807,8 +54842,8 @@
     },
     "pmulrennan|blazingson": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "camhardie|eldeyaar": {
       "wins": 0,
@@ -54816,9 +54851,9 @@
       "rate": 0.1067
     },
     "jpsullivan|habrdi": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "joannamason|havanagreattime": {
       "wins": 0,
@@ -59257,8 +59292,8 @@
     },
     "sdbowen|brazenidol": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "lewisedmunds|thecoffeepoddotco": {
       "wins": 1,
@@ -62904,6 +62939,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "rowanscott|raatea": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "tylerheard|saeculamation": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "poppyscott|pennysspirit": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_course": {
@@ -63613,9 +63663,9 @@
       "rate": 0.1067
     },
     "lumenbourg|newcastle": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "mythicalphoenix|newcastle": {
       "wins": 1,
@@ -63639,8 +63689,8 @@
     },
     "raatea|newcastle": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "bravetraveller|newcastle": {
       "wins": 0,
@@ -67354,8 +67404,8 @@
     },
     "woolridge|newcastle": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "poet|newcastle": {
       "wins": 0,
@@ -82579,8 +82629,8 @@
     },
     "blazingson|newcastle": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "eldeyaar|newcastle": {
       "wins": 0,
@@ -82588,9 +82638,9 @@
       "rate": 0.1067
     },
     "habrdi|newcastle": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "havanagreattime|newcastle": {
       "wins": 0,
@@ -91351,6 +91401,26 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "brazenidol|newcastle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "saeculamation|wolverhampton": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "pennysspirit|wolverhampton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ardaddy|wolverhampton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -92060,9 +92130,9 @@
       "rate": 0.1067
     },
     "lumenbourg|AW": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "mythicalphoenix|AW": {
       "wins": 1,
@@ -92086,8 +92156,8 @@
     },
     "raatea|AW": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "bravetraveller|AW": {
       "wins": 0,
@@ -95796,8 +95866,8 @@
     },
     "woolridge|AW": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "poet|AW": {
       "wins": 0,
@@ -97955,9 +98025,9 @@
       "rate": 0.1782
     },
     "saeculamation|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "indenial|AW": {
       "wins": 0,
@@ -106566,8 +106636,8 @@
     },
     "ardaddy|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "keskon|AW": {
       "wins": 0,
@@ -110361,8 +110431,8 @@
     },
     "blazingson|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "eldeyaar|AW": {
       "wins": 0,
@@ -110370,9 +110440,9 @@
       "rate": 0.1067
     },
     "habrdi|AW": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "havanagreattime|AW": {
       "wins": 0,
@@ -114271,8 +114341,8 @@
     },
     "brazenidol|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "thecoffeepoddotco|AW": {
       "wins": 1,
@@ -117435,6 +117505,11 @@
       "rate": 0.2178
     },
     "aspiretoglory|AW": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "pennysspirit|AW": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -132965,6 +133040,51 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "raatea|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "habrdi|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "brazenidol|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "blazingson|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "woolridge|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "lumenbourg|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "saeculamation|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "pennysspirit|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "ardaddy|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -133674,9 +133794,9 @@
       "rate": 0.1067
     },
     "lumenbourg|aw": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "mythicalphoenix|aw": {
       "wins": 1,
@@ -133700,8 +133820,8 @@
     },
     "raatea|aw": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "bravetraveller|aw": {
       "wins": 0,
@@ -137410,8 +137530,8 @@
     },
     "woolridge|aw": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "poet|aw": {
       "wins": 0,
@@ -139579,9 +139699,9 @@
       "rate": 0.1782
     },
     "saeculamation|aw": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "indenial|aw": {
       "wins": 0,
@@ -148250,8 +148370,8 @@
     },
     "ardaddy|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "keskon|aw": {
       "wins": 0,
@@ -152110,8 +152230,8 @@
     },
     "blazingson|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "eldeyaar|aw": {
       "wins": 0,
@@ -152119,9 +152239,9 @@
       "rate": 0.1067
     },
     "habrdi|aw": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "havanagreattime|aw": {
       "wins": 0,
@@ -156120,8 +156240,8 @@
     },
     "brazenidol|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "thecoffeepoddotco|aw": {
       "wins": 1,
@@ -159397,6 +159517,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "pennysspirit|aw": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_distance": {
@@ -160106,9 +160231,9 @@
       "rate": 0.1067
     },
     "lumenbourg|sprint": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "mythicalphoenix|sprint": {
       "wins": 1,
@@ -160132,8 +160257,8 @@
     },
     "raatea|sprint": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "bravetraveller|sprint": {
       "wins": 0,
@@ -163847,8 +163972,8 @@
     },
     "woolridge|sprint": {
       "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "n": 4,
+      "rate": 0.1633
     },
     "poet|sprint": {
       "wins": 0,
@@ -166011,9 +166136,9 @@
       "rate": 0.1782
     },
     "saeculamation|sprint": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "indenial|sprint": {
       "wins": 0,
@@ -174677,8 +174802,8 @@
     },
     "ardaddy|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "keskon|sprint": {
       "wins": 0,
@@ -178512,8 +178637,8 @@
     },
     "blazingson|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "eldeyaar|sprint": {
       "wins": 0,
@@ -178521,9 +178646,9 @@
       "rate": 0.1067
     },
     "habrdi|sprint": {
-      "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "wins": 1,
+      "n": 2,
+      "rate": 0.196
     },
     "havanagreattime|sprint": {
       "wins": 0,
@@ -182562,8 +182687,8 @@
     },
     "brazenidol|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "thecoffeepoddotco|sprint": {
       "wins": 1,
@@ -185999,6 +186124,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "pennysspirit|sprint": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -186849,9 +186979,9 @@
       "win_pct": 0.0
     },
     "lumenbourg|AW": {
-      "places": 2,
-      "n": 2,
-      "rate": 0.46,
+      "places": 3,
+      "n": 3,
+      "rate": 0.52,
       "win_pct": 1.0
     },
     "mythicalphoenix|AW": {
@@ -186879,10 +187009,10 @@
       "win_pct": 0.0
     },
     "raatea|AW": {
-      "places": 0,
-      "n": 2,
-      "rate": 0.21,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 3,
+      "rate": 0.2978,
+      "win_pct": 0.3333
     },
     "bravetraveller|AW": {
       "places": 1,
@@ -191331,10 +191461,10 @@
       "win_pct": 0.5
     },
     "woolridge|AW": {
-      "places": 1,
-      "n": 3,
-      "rate": 0.2978,
-      "win_pct": 0.3333
+      "places": 2,
+      "n": 4,
+      "rate": 0.368,
+      "win_pct": 0.5
     },
     "poet|AW": {
       "places": 0,
@@ -193923,10 +194053,10 @@
       "win_pct": 0.6667
     },
     "saeculamation|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "indenial|AW": {
       "places": 0,
@@ -204255,9 +204385,9 @@
       "win_pct": 0.0
     },
     "ardaddy|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "keskon|AW": {
@@ -208809,10 +208939,10 @@
       "win_pct": 1.0
     },
     "blazingson|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "eldeyaar|AW": {
       "places": 0,
@@ -208821,9 +208951,9 @@
       "win_pct": 0.0
     },
     "habrdi|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "havanagreattime|AW": {
@@ -213501,9 +213631,9 @@
       "win_pct": 1.0
     },
     "brazenidol|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "thecoffeepoddotco|AW": {
@@ -217299,6 +217429,12 @@
       "win_pct": 1.0
     },
     "aspiretoglory|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "pennysspirit|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -235931,6 +236067,60 @@
       "win_pct": 1.0
     },
     "joud|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "raatea|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "habrdi|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "brazenidol|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "blazingson|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "woolridge|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "lumenbourg|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "saeculamation|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "pennysspirit|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "ardaddy|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,

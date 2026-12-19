@@ -1,12 +1,12 @@
 {
   "date": "2026-12-19",
-  "settled_at": "2026-12-19T18:08:33.411914Z",
+  "settled_at": "2026-12-19T18:58:30.857586Z",
   "summary": {
     "date": "2026-12-19",
     "tips": 19,
-    "settled": 18,
-    "unknown": 1,
-    "pnl": 1.75
+    "settled": 19,
+    "unknown": 0,
+    "pnl": -0.25
   },
   "races": [
     {
@@ -424,11 +424,15 @@
           "class_move": "similar",
           "reason": "Lord Abama is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 513143 \u2014 has 2 recent wins in the figures. At Newcastle: 1st over 6f (2026-11-23); 3rd over 6f (2026-11-06) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 6f at Newcastle (2026-11-23); 3rd over 6f at Newcastle (2026-11-06). Trainer M Dods is 15% at Newcastle from 12 runs in our results store \u2014 a positive yard signal here. Ridden by Jack Callan. M Dods is 15% (n=12) at Newcastle in our results store. Lord Abama is 20% at Newcastle from 2 runs on file. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Newcastle, 6f, Standard; field 12. Each-way only at this price (confidence 67%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Newcastle",
           "time": "18:15",
           "race": "Midnite Ain't Your Grandad's Bookie Handicap (Div 1) (Class 6)"

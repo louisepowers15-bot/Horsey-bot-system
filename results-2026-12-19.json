@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T18:08:33.367620Z",
+  "scraped_at": "2026-12-19T18:58:30.823970Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -670,6 +670,62 @@
               "sp": 7.0
             }
           ]
+        },
+        {
+          "time": "18:15",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap (Div 1)",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Habrdi",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Brazen Idol",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Raatea",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap (Div 2)",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lumenbourg",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Woolridge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Blazing Son",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
         }
       ]
     },
@@ -891,6 +947,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "ARC 1M Bonus Handicap (Div 2)",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Saeculamation",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Ardaddy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Penny's Spirit",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
             }
           ]
         }
