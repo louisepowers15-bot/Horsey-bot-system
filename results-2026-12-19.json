@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T15:15:33.779742Z",
+  "scraped_at": "2026-12-19T15:42:19.945523Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -282,6 +282,28 @@
               "sp": 15.0
             }
           ]
+        },
+        {
+          "time": "15:15",
+          "name": "Betway Merry Christmas Everyone Handicap Hurdle",
+          "course": "Haydock",
+          "distance": "3m 58y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Libre De Choeur",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Serious Chat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
         }
       ]
     },
@@ -437,6 +459,67 @@
               "sp": 2.62
             }
           ]
+        },
+        {
+          "time": "15:10",
+          "name": "Hereford Festive Family Raceday 27th December 'Junior' NH Flat Race (GBB Race)",
+          "course": "Hereford",
+          "distance": "2m 53y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Logical Dreamer",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Intakt",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Waverley",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "races": [
+        {
+          "time": "15:05",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "course": "Newcastle",
+          "distance": "1m 2f 42y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Suddenly I See",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Maneuver",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Golspie",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
         }
       ]
     },
@@ -518,6 +601,34 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "15:19",
+          "name": "Midnite, A Next Generation Betting App Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "South Shore",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "El Bufalo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Alondra",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
@@ -682,6 +793,34 @@
             },
             {
               "name": "Quest For Answers",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "Horse & Jockey Hotel Rated Novice Hurdle",
+          "course": "Thurles",
+          "distance": "2m 6f 63y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Little Ginger",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Thisain'tthat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Ravendark",
               "position": 3,
               "status": "FINISHED",
               "sp": 4.0
