@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "source": "sportinglife",
-  "scraped_at": "2026-12-19T15:42:19.945523Z",
+  "scraped_at": "2026-12-19T16:46:27.992226Z",
   "meetings": [
     {
       "course": "Ascot",
@@ -125,6 +125,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "15:30",
+          "name": "Festive Handicap Hurdle (Premier Handicap) (GBB Race)",
+          "course": "Ascot",
+          "distance": "1m 7f 157y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Turenne",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 101.0
+            },
+            {
+              "name": "Morning Mayhem",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Trustintimes",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
             }
           ]
         }
@@ -520,6 +548,56 @@
               "sp": 4.5
             }
           ]
+        },
+        {
+          "time": "15:40",
+          "name": "AWC Finals Day At Newcastle 26th March Novice Stakes (GBB Race)",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Official",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Asander",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "16:15",
+          "name": "All-Weather Championship Is Back EBF Restricted Maiden Stakes (GBB Race)",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "True Heart",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Storm Raider",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Lady's Grace",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
         }
       ]
     },
@@ -629,6 +707,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:55",
+          "name": "Midnite Built Different Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Partisan Hero",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Tatterstall",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Atomic Force",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "16:30",
+          "name": "AW Trials Day - Lingfield 2nd January Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Drifts Away",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Rogue Messiah",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Warm Spell",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
             }
           ]
         }
@@ -824,6 +958,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "15:35",
+          "name": "Irish Stallion Farms EBF Mares Flat Race",
+          "course": "Thurles",
+          "distance": "1m 7f 165y",
+          "going": "Good (Good to Yielding in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Arivabodiva",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Storm Ella",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Artofthepossible",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
             }
           ]
         }

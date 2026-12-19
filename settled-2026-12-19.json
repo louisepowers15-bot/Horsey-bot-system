@@ -1,12 +1,12 @@
 {
   "date": "2026-12-19",
-  "settled_at": "2026-12-19T15:42:20.001431Z",
+  "settled_at": "2026-12-19T16:46:28.036328Z",
   "summary": {
     "date": "2026-12-19",
     "tips": 19,
-    "settled": 15,
-    "unknown": 4,
-    "pnl": 4.75
+    "settled": 17,
+    "unknown": 2,
+    "pnl": 0.75
   },
   "races": [
     {
@@ -102,11 +102,15 @@
           "class_move": "similar",
           "reason": "Tennessee Tango is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 236P13 \u2014 finished second last time; has been top-three 4 times recently. At a similar trip: 2nd over 2m 87y at Cheltenham (2026-11-15); 3rd over 2m 16y at Chepstow (2026-10-09). Trained by J Tizzard (5 on the card today). Ridden by Brendan Powell. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Ascot, 1m 7f 157y, Good; field 15. Each-way only at this price (confidence 65%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Ascot",
           "time": "15:30",
           "race": "Festive Handicap Hurdle (Premier Handicap) (GBB Race) (Class 1)"
@@ -506,11 +510,15 @@
           "class_move": "up",
           "reason": "Tan Rapido is the each-way pick at about 9.50 because the place case is stronger than a blind stab at a big price. Form on the card is 173218 \u2014 won last time; has 2 recent wins in the figures. At Wolverhampton: 3rd over 5f 21y (2026-11-16); 2nd over 6f 20y (2026-11-03) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 5f at Chelmsford City (2026-12-03); 3rd over 5f 21y at Wolverhampton (2026-11-16). Trainer C Fellowes is 30% at Wolverhampton from 5 runs in our results store \u2014 a positive yard signal here. Ridden by L Morris. C Fellowes is 30% (n=5) at Wolverhampton in our results store. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wolverhampton, 5f 21y, Standard; field 8. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "15:55",
           "race": "Midnite Built Different Handicap (Class 2)"
