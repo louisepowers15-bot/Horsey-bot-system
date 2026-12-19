@@ -1,12 +1,12 @@
 {
   "date": "2026-12-19",
-  "settled_at": "2026-12-19T15:07:50.389535Z",
+  "settled_at": "2026-12-19T15:15:33.824097Z",
   "summary": {
     "date": "2026-12-19",
     "tips": 19,
-    "settled": 9,
-    "unknown": 10,
-    "pnl": -9.25
+    "settled": 10,
+    "unknown": 9,
+    "pnl": -11.25
   },
   "races": [
     {
@@ -72,11 +72,15 @@
           "class_move": "similar",
           "reason": "Viroflay is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 110212 \u2014 won last time; has 3 recent wins in the figures. At Ascot: 1st over 2m 7f 185y (2026-10-31) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 2m 7f 185y at Ascot (2026-10-31); 1st over 3m 1f 170y at Newton Abbot (2026-05-13). Trained by P F Nicholls. Ridden by Mr Lucas Murphy. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Ascot, 2m 7f 185y, Good; field 13. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Ascot",
           "time": "14:55",
           "race": "Howden Silver Cup Handicap Chase (Premier Handicap) (GBB Race) (Class 1)"
