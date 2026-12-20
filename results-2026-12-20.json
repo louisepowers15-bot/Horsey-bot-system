@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "source": "sportinglife",
-  "scraped_at": "2026-12-20T15:03:15.640886Z",
+  "scraped_at": "2026-12-20T15:24:32.826390Z",
   "meetings": [
     {
       "course": "Fakenham",
@@ -324,6 +324,28 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "15:03",
+          "name": "Midnite Built Different Handicap (GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Fallacious Promise",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Duke's Command",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
             }
           ]
         }
