@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "source": "sportinglife",
-  "scraped_at": "2026-12-20T13:41:45.305212Z",
+  "scraped_at": "2026-12-20T13:53:17.163954Z",
   "meetings": [
     {
       "course": "Fakenham",
@@ -180,6 +180,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "13:33",
+          "name": "ARC All Weather Bonus Handicap",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Fulford Cross",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Ararat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Charlatan",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
             }
           ]
         }
