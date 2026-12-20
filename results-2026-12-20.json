@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "source": "sportinglife",
-  "scraped_at": "2026-12-20T13:53:17.163954Z",
+  "scraped_at": "2026-12-20T15:03:15.640886Z",
   "meetings": [
     {
       "course": "Fakenham",
@@ -63,6 +63,72 @@
               "position": 1,
               "status": "FINISHED",
               "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Sky Bet Price Boosts Maiden Hurdle (GBB Race)",
+          "course": "Fakenham",
+          "distance": "2m 4f 1y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Galashiels",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Glenhead",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "14:15",
+          "name": "Happy Christmas From Sky Bet Handicap Chase (GBB Race)",
+          "course": "Fakenham",
+          "distance": "3m 5f 24y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Enjoy D'allen",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Brother Boris",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "14:45",
+          "name": "Sky Bet Extra Places Female Jockeys' Handicap Chase (GBB Race)",
+          "course": "Fakenham",
+          "distance": "2m 5f 44y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "William Cody",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Onemorefortheroad",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
@@ -208,6 +274,56 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "14:03",
+          "name": "All-Weather Championship Handicap",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "On The Inlet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Giorgio M",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Port Road",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "14:33",
+          "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "San Juanito",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Yehudi",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
