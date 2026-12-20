@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "source": "sportinglife",
-  "scraped_at": "2026-12-20T15:28:41.796255Z",
+  "scraped_at": "2026-12-20T15:58:05.760472Z",
   "meetings": [
     {
       "course": "Fakenham",
@@ -129,6 +129,22 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Sky Bet Handicap Hurdle",
+          "course": "Fakenham",
+          "distance": "2m 7f 95y",
+          "going": "Good to Soft",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Apieceovfortune",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
             }
           ]
         }
@@ -346,6 +362,34 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "15:33",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Crimson Rambler",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Freda",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Somkiyr",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
             }
           ]
         }
