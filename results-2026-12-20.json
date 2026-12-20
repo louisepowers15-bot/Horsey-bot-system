@@ -1,6 +1,40 @@
 {
   "date": "2026-12-20",
   "source": "sportinglife",
-  "scraped_at": "2026-12-20T01:30:34.255366Z",
-  "meetings": []
+  "scraped_at": "2026-12-20T11:55:59.469370Z",
+  "meetings": [
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "11:33",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap (Div 1)",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Shaws Phoenix",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Twilight Madness",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Sir Rodneyredblood",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
