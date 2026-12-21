@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "source": "sportinglife",
-  "scraped_at": "2026-12-21T17:21:53.026231Z",
+  "scraped_at": "2026-12-21T18:39:03.337094Z",
   "meetings": [
     {
       "course": "Musselburgh",
@@ -580,6 +580,50 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "All Weather Championship Nursery",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Calef",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Cosmocrat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Secret Harvest",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Blue Deveron",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
             }
           ]
         }

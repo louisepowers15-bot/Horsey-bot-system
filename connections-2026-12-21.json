@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T17:21:51.638987+00:00",
+  "generated_at": "2026-12-21T18:39:02.829472+00:00",
   "history_runs": 9569,
   "trainers": [
     {
@@ -731,7 +731,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 10.0,
+          "odds": 5.5,
           "jockey": "Rowan Scott",
           "trainer": "D Loughnane",
           "trainer_course_hist": {
@@ -924,7 +924,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.0,
+          "odds": 4.0,
           "jockey": "Lewis Edmunds",
           "trainer": "J Candlish",
           "trainer_course_hist": {
@@ -1332,7 +1332,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 101.0,
+          "odds": 126.0,
           "jockey": "William Carson",
           "trainer": "A W Carroll",
           "trainer_course_hist": {
@@ -2458,7 +2458,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 5.0,
           "jockey": "K T O'Neill",
           "trainer": "S Dixon",
           "trainer_course_hist": {
@@ -2799,7 +2799,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.5,
+          "odds": 4.33,
           "jockey": "Billy Loughnane",
           "trainer": "D O'Meara",
           "trainer_course_hist": {
@@ -2832,7 +2832,7 @@
           "race": "ARC 1M Bonus Handicap (Div 2) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 34.0,
+          "odds": 41.0,
           "jockey": "Mark Winn",
           "trainer": "D O'Meara",
           "trainer_course_hist": {
@@ -3269,157 +3269,6 @@
       "score": 35
     },
     {
-      "name": "J Butler",
-      "runners_today": [
-        {
-          "horse": "Goomah",
-          "course": "Wolverhampton",
-          "time": "17:00",
-          "race": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
-          "distance": "1m 142y",
-          "going": "Standard",
-          "odds": 5.0,
-          "jockey": "D Egan",
-          "trainer": "J Butler",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "D Egan",
-            "wins": 2,
-            "n": 11,
-            "rate": 0.18181818181818182
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "combo"
-          ]
-        },
-        {
-          "horse": "Native Chief",
-          "course": "Wolverhampton",
-          "time": "18:30",
-          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
-          "distance": "6f 20y",
-          "going": "Standard",
-          "odds": 36.0,
-          "jockey": "S M Levey",
-          "trainer": "J Butler",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "S M Levey",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Sinex",
-          "course": "Wolverhampton",
-          "time": "18:30",
-          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
-          "distance": "6f 20y",
-          "going": "Standard",
-          "odds": 10.0,
-          "jockey": "D Egan",
-          "trainer": "J Butler",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "D Egan",
-            "wins": 2,
-            "n": 11,
-            "rate": 0.18181818181818182
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": [
-            "combo"
-          ]
-        }
-      ],
-      "n_today": 3,
-      "hist_wins": 5,
-      "hist_runs": 25,
-      "hist_rate": 0.2,
-      "top_courses": [
-        {
-          "course": "kempton",
-          "wins": 3,
-          "n": 10,
-          "rate": 0.22
-        },
-        {
-          "course": "lingfield",
-          "wins": 1,
-          "n": 4,
-          "rate": 0.1633
-        },
-        {
-          "course": "chelmsfordcity",
-          "wins": 1,
-          "n": 4,
-          "rate": 0.1633
-        },
-        {
-          "course": "wolverhampton",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        },
-        {
-          "course": "newcastle",
-          "wins": 0,
-          "n": 3,
-          "rate": 0.0873
-        }
-      ],
-      "codes": [
-        {
-          "code": "flat",
-          "wins": 3,
-          "n": 3,
-          "rate": 1.0
-        }
-      ],
-      "today_course_hist": {
-        "course": "Wolverhampton",
-        "wins": 0,
-        "n": 3,
-        "rate": 0.0
-      },
-      "highlight_courses": [
-        {
-          "course": "kempton",
-          "wins": 3,
-          "n": 10,
-          "rate": 0.22
-        }
-      ],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 35
-    },
-    {
       "name": "J Mackie",
       "runners_today": [
         {
@@ -3429,7 +3278,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 67.0,
+          "odds": 41.0,
           "jockey": "Lewis Edmunds",
           "trainer": "J Mackie",
           "trainer_course_hist": {
@@ -3634,6 +3483,128 @@
       "score": 33
     },
     {
+      "name": "J Butler",
+      "runners_today": [
+        {
+          "horse": "Goomah",
+          "course": "Wolverhampton",
+          "time": "17:00",
+          "race": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "odds": 5.0,
+          "jockey": "D Egan",
+          "trainer": "J Butler",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "D Egan",
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": [
+            "combo"
+          ]
+        },
+        {
+          "horse": "Native Chief",
+          "course": "Wolverhampton",
+          "time": "18:30",
+          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "odds": 34.0,
+          "jockey": "S M Levey",
+          "trainer": "J Butler",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "S M Levey",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        }
+      ],
+      "n_today": 2,
+      "hist_wins": 5,
+      "hist_runs": 25,
+      "hist_rate": 0.2,
+      "top_courses": [
+        {
+          "course": "kempton",
+          "wins": 3,
+          "n": 10,
+          "rate": 0.22
+        },
+        {
+          "course": "lingfield",
+          "wins": 1,
+          "n": 4,
+          "rate": 0.1633
+        },
+        {
+          "course": "chelmsfordcity",
+          "wins": 1,
+          "n": 4,
+          "rate": 0.1633
+        },
+        {
+          "course": "wolverhampton",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0873
+        },
+        {
+          "course": "newcastle",
+          "wins": 0,
+          "n": 3,
+          "rate": 0.0873
+        }
+      ],
+      "codes": [
+        {
+          "code": "flat",
+          "wins": 3,
+          "n": 3,
+          "rate": 1.0
+        }
+      ],
+      "today_course_hist": {
+        "course": "Wolverhampton",
+        "wins": 0,
+        "n": 3,
+        "rate": 0.0
+      },
+      "highlight_courses": [
+        {
+          "course": "kempton",
+          "wins": 3,
+          "n": 10,
+          "rate": 0.22
+        }
+      ],
+      "dream_team_count": 0,
+      "course_flag_count": 0,
+      "score": 33
+    },
+    {
       "name": "Adam Kirby",
       "runners_today": [
         {
@@ -3643,7 +3614,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 13.0,
+          "odds": 19.0,
           "jockey": "Shay Farmer",
           "trainer": "Adam Kirby",
           "trainer_course_hist": {
@@ -3672,7 +3643,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 101.0,
+          "odds": 67.0,
           "jockey": "Shay Farmer",
           "trainer": "Adam Kirby",
           "trainer_course_hist": {
@@ -4221,7 +4192,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 7.0,
+          "odds": 9.0,
           "jockey": "S M Levey",
           "trainer": "R Hannon",
           "trainer_course_hist": {
@@ -4570,7 +4541,7 @@
           "race": "Make The Move To Midnite Handicap (Class 5)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 5.0,
+          "odds": 4.5,
           "jockey": "O J Orr",
           "trainer": "R A Fahey",
           "trainer_course_hist": {
@@ -5422,54 +5393,6 @@
       ],
       "today_course_hist": {
         "course": "Taunton",
-        "wins": 1,
-        "n": 1,
-        "rate": 1.0
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 19
-    },
-    {
-      "name": "I Mohammed & J Santos",
-      "runners_today": [
-        {
-          "horse": "Desert Phantom",
-          "course": "Wolverhampton",
-          "time": "18:30",
-          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
-          "distance": "6f 20y",
-          "going": "Standard",
-          "odds": 2.2,
-          "jockey": "Marco Ghiani",
-          "trainer": "I Mohammed & J Santos",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Marco Ghiani",
-            "wins": 2,
-            "n": 5,
-            "rate": 0.4
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 1,
-      "hist_wins": 3,
-      "hist_runs": 7,
-      "hist_rate": 0.4286,
-      "top_courses": [],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Wolverhampton",
         "wins": 1,
         "n": 1,
         "rate": 1.0
@@ -7506,7 +7429,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 51.0,
           "jockey": "David Probert",
           "trainer": "E Bethell",
           "trainer_course_hist": {
@@ -8096,7 +8019,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 2.88,
+          "odds": 1.83,
           "jockey": "Billy Loughnane",
           "trainer": "C G Cox",
           "trainer_course_hist": {
@@ -8922,7 +8845,7 @@
           "race": "Make The Move To Midnite Handicap (Class 5)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 7.5,
+          "odds": 8.0,
           "jockey": "Lewis Edmunds",
           "trainer": "Jessica Macey",
           "trainer_course_hist": null,
@@ -8979,7 +8902,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.0,
+          "odds": 2.88,
           "jockey": "Warren Fentiman",
           "trainer": "D Thompson",
           "trainer_course_hist": null,
@@ -9520,7 +9443,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 9.0,
+          "odds": 9.5,
           "jockey": "Joanna Mason",
           "trainer": "D Shaw",
           "trainer_course_hist": {
@@ -9798,7 +9721,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 41.0,
+          "odds": 34.0,
           "jockey": "Jack Doughty",
           "trainer": "L Williamson",
           "trainer_course_hist": {
@@ -9895,7 +9818,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 81.0,
+          "odds": 126.0,
           "jockey": "Finley Marsh",
           "trainer": "A Wintle",
           "trainer_course_hist": {
@@ -10149,7 +10072,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 12.0,
+          "odds": 19.0,
           "jockey": "Oliver Stammers",
           "trainer": "Grant Tuer",
           "trainer_course_hist": {
@@ -11540,7 +11463,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.75,
+          "odds": 2.88,
           "jockey": "C Lee",
           "trainer": "Joey Ramsden",
           "trainer_course_hist": {
@@ -11635,7 +11558,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 5.5,
+          "odds": 3.25,
           "jockey": "C Lee",
           "trainer": "J Tate",
           "trainer_course_hist": {
@@ -11835,7 +11758,7 @@
           "race": "ARC 1M Bonus Handicap (Div 2) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 151.0,
+          "odds": 101.0,
           "jockey": "Shay Farmer",
           "trainer": "D Flood",
           "trainer_course_hist": {
@@ -11919,7 +11842,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.5,
+          "odds": 4.33,
           "jockey": "Billy Loughnane",
           "trainer": "D O'Meara",
           "horse_course_hist": {
@@ -11941,7 +11864,7 @@
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
-            "wins": 0,
+            "wins": 1,
             "n": 6
           },
           "race_code": "flat",
@@ -11958,7 +11881,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 2.88,
+          "odds": 1.83,
           "jockey": "Billy Loughnane",
           "trainer": "C G Cox",
           "horse_course_hist": null,
@@ -11970,7 +11893,10 @@
             "rate": 0.2
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -12330,8 +12256,8 @@
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
           "horse_distance_hist": {
-            "wins": 0,
-            "n": 1
+            "wins": 1,
+            "n": 2
           },
           "race_code": "flat",
           "new_yard": false,
@@ -12745,43 +12671,6 @@
           "flags": []
         },
         {
-          "horse": "Desert Phantom",
-          "course": "Wolverhampton",
-          "time": "18:30",
-          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
-          "distance": "6f 20y",
-          "going": "Standard",
-          "odds": 2.2,
-          "jockey": "Marco Ghiani",
-          "trainer": "I Mohammed & J Santos",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "I Mohammed & J Santos",
-            "wins": 2,
-            "n": 5,
-            "rate": 0.4
-          },
-          "trainer_course_hist": {
-            "trainer": "I Mohammed & J Santos",
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "jockey_horse_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 2
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
           "horse": "Freddie's Star",
           "course": "Wolverhampton",
           "time": "19:00",
@@ -12823,7 +12712,7 @@
           "flags": []
         }
       ],
-      "n_today": 3,
+      "n_today": 2,
       "top_trainer_combos": [
         {
           "trainer": "mbotti",
@@ -12865,7 +12754,7 @@
       "hist_combo_wins": 17,
       "hist_combo_runs": 59,
       "dream_team_count": 0,
-      "score": 40
+      "score": 38
     },
     {
       "name": "Danny McMenamin",
@@ -14197,7 +14086,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 10.0,
+          "odds": 5.5,
           "jockey": "Rowan Scott",
           "trainer": "D Loughnane",
           "horse_course_hist": null,
@@ -14214,7 +14103,10 @@
             "rate": 0.26666666666666666
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -14351,7 +14243,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 9.0,
+          "odds": 9.5,
           "jockey": "Joanna Mason",
           "trainer": "D Shaw",
           "horse_course_hist": null,
@@ -14370,7 +14262,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -14514,7 +14406,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 5.0,
           "jockey": "K T O'Neill",
           "trainer": "S Dixon",
           "horse_course_hist": {
@@ -14541,7 +14433,7 @@
           },
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -15319,7 +15211,7 @@
           "race": "Make The Move To Midnite Handicap (Class 5)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 5.0,
+          "odds": 4.5,
           "jockey": "O J Orr",
           "trainer": "R A Fahey",
           "horse_course_hist": {
@@ -15410,7 +15302,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.75,
+          "odds": 2.88,
           "jockey": "C Lee",
           "trainer": "Joey Ramsden",
           "horse_course_hist": null,
@@ -15427,7 +15319,10 @@
             "rate": 0.0
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -15440,7 +15335,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 5.5,
+          "odds": 3.25,
           "jockey": "C Lee",
           "trainer": "J Tate",
           "horse_course_hist": null,
@@ -15457,7 +15352,10 @@
             "rate": 0.0
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -15728,7 +15626,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.0,
+          "odds": 4.0,
           "jockey": "Lewis Edmunds",
           "trainer": "J Candlish",
           "horse_course_hist": null,
@@ -15745,7 +15643,10 @@
             "rate": 0.0
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -15758,7 +15659,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 67.0,
+          "odds": 41.0,
           "jockey": "Lewis Edmunds",
           "trainer": "J Mackie",
           "horse_course_hist": {
@@ -15781,7 +15682,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -15797,7 +15698,7 @@
           "race": "Make The Move To Midnite Handicap (Class 5)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 7.5,
+          "odds": 8.0,
           "jockey": "Lewis Edmunds",
           "trainer": "Jessica Macey",
           "horse_course_hist": null,
@@ -16152,194 +16053,6 @@
       "score": 16
     },
     {
-      "name": "D Egan",
-      "rides_today": [
-        {
-          "horse": "Concert Party",
-          "course": "Wolverhampton",
-          "time": "16:30",
-          "race": "Midnite: Built For 2026 Not 2006 Handicap (Class 6)",
-          "distance": "1m 4f 51y",
-          "going": "Standard",
-          "odds": 11.0,
-          "jockey": "D Egan",
-          "trainer": "H Palmer",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "H Palmer",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "trainer_course_hist": {
-            "trainer": "H Palmer",
-            "wins": 1,
-            "n": 2,
-            "rate": 0.5
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 6
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Goomah",
-          "course": "Wolverhampton",
-          "time": "17:00",
-          "race": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
-          "distance": "1m 142y",
-          "going": "Standard",
-          "odds": 5.0,
-          "jockey": "D Egan",
-          "trainer": "J Butler",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "J Butler",
-            "wins": 2,
-            "n": 11,
-            "rate": 0.18181818181818182
-          },
-          "trainer_course_hist": {
-            "trainer": "J Butler",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": {
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 5
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "combo"
-          ]
-        },
-        {
-          "horse": "Sinex",
-          "course": "Wolverhampton",
-          "time": "18:30",
-          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
-          "distance": "6f 20y",
-          "going": "Standard",
-          "odds": 10.0,
-          "jockey": "D Egan",
-          "trainer": "J Butler",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "J Butler",
-            "wins": 2,
-            "n": 11,
-            "rate": 0.18181818181818182
-          },
-          "trainer_course_hist": {
-            "trainer": "J Butler",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 1
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "combo"
-          ]
-        },
-        {
-          "horse": "Educating Sheila",
-          "course": "Wolverhampton",
-          "time": "19:30",
-          "race": "AWC Season 14 Fillies' Handicap (Class 5)",
-          "distance": "1m 142y",
-          "going": "Standard",
-          "odds": 6.5,
-          "jockey": "D Egan",
-          "trainer": "Jane Chapple-Hyam",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "Jane Chapple-Hyam",
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "trainer_course_hist": {
-            "trainer": "Jane Chapple-Hyam",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 2
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        }
-      ],
-      "n_today": 4,
-      "top_trainer_combos": [
-        {
-          "trainer": "jbutler",
-          "wins": 2,
-          "n": 11,
-          "rate": 0.1558
-        },
-        {
-          "trainer": "rhughes",
-          "wins": 1,
-          "n": 1,
-          "rate": 0.2178
-        },
-        {
-          "trainer": "tomclover",
-          "wins": 0,
-          "n": 4,
-          "rate": 0.08
-        },
-        {
-          "trainer": "ggmargarson",
-          "wins": 0,
-          "n": 2,
-          "rate": 0.096
-        },
-        {
-          "trainer": "janechapplehyam",
-          "wins": 0,
-          "n": 2,
-          "rate": 0.096
-        },
-        {
-          "trainer": "hmorrison",
-          "wins": 0,
-          "n": 2,
-          "rate": 0.096
-        }
-      ],
-      "hist_combo_wins": 3,
-      "hist_combo_runs": 41,
-      "dream_team_count": 0,
-      "score": 14
-    },
-    {
       "name": "Darragh O'Sullivan",
       "rides_today": [
         {
@@ -16488,39 +16201,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 13.0,
-          "jockey": "Shay Farmer",
-          "trainer": "Adam Kirby",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": {
-            "trainer": "Adam Kirby",
-            "wins": 4,
-            "n": 9,
-            "rate": 0.4444444444444444
-          },
-          "trainer_course_hist": {
-            "trainer": "Adam Kirby",
-            "wins": 2,
-            "n": 3,
-            "rate": 0.6666666666666666
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": null,
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": [
-            "combo"
-          ]
-        },
-        {
-          "horse": "Babybojangles",
-          "course": "Wolverhampton",
-          "time": "18:30",
-          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
-          "distance": "6f 20y",
-          "going": "Standard",
-          "odds": 101.0,
+          "odds": 19.0,
           "jockey": "Shay Farmer",
           "trainer": "Adam Kirby",
           "horse_course_hist": null,
@@ -16549,13 +16230,48 @@
           ]
         },
         {
+          "horse": "Babybojangles",
+          "course": "Wolverhampton",
+          "time": "18:30",
+          "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "odds": 67.0,
+          "jockey": "Shay Farmer",
+          "trainer": "Adam Kirby",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "Adam Kirby",
+            "wins": 4,
+            "n": 9,
+            "rate": 0.4444444444444444
+          },
+          "trainer_course_hist": {
+            "trainer": "Adam Kirby",
+            "wins": 2,
+            "n": 3,
+            "rate": 0.6666666666666666
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 2
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "combo"
+          ]
+        },
+        {
           "horse": "Miss Gold",
           "course": "Wolverhampton",
           "time": "20:30",
           "race": "ARC 1M Bonus Handicap (Div 2) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 151.0,
+          "odds": 101.0,
           "jockey": "Shay Farmer",
           "trainer": "D Flood",
           "horse_course_hist": {
@@ -17431,6 +17147,159 @@
       "score": 12
     },
     {
+      "name": "D Egan",
+      "rides_today": [
+        {
+          "horse": "Concert Party",
+          "course": "Wolverhampton",
+          "time": "16:30",
+          "race": "Midnite: Built For 2026 Not 2006 Handicap (Class 6)",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "odds": 11.0,
+          "jockey": "D Egan",
+          "trainer": "H Palmer",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "H Palmer",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "trainer_course_hist": {
+            "trainer": "H Palmer",
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 6
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        },
+        {
+          "horse": "Goomah",
+          "course": "Wolverhampton",
+          "time": "17:00",
+          "race": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "odds": 5.0,
+          "jockey": "D Egan",
+          "trainer": "J Butler",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "J Butler",
+            "wins": 2,
+            "n": 11,
+            "rate": 0.18181818181818182
+          },
+          "trainer_course_hist": {
+            "trainer": "J Butler",
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0
+          },
+          "jockey_horse_hist": {
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 5
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": [
+            "combo"
+          ]
+        },
+        {
+          "horse": "Educating Sheila",
+          "course": "Wolverhampton",
+          "time": "19:30",
+          "race": "AWC Season 14 Fillies' Handicap (Class 5)",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "odds": 6.5,
+          "jockey": "D Egan",
+          "trainer": "Jane Chapple-Hyam",
+          "horse_course_hist": null,
+          "jockey_trainer_hist": {
+            "trainer": "Jane Chapple-Hyam",
+            "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "trainer_course_hist": {
+            "trainer": "Jane Chapple-Hyam",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 2
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        }
+      ],
+      "n_today": 3,
+      "top_trainer_combos": [
+        {
+          "trainer": "jbutler",
+          "wins": 2,
+          "n": 11,
+          "rate": 0.1558
+        },
+        {
+          "trainer": "rhughes",
+          "wins": 1,
+          "n": 1,
+          "rate": 0.2178
+        },
+        {
+          "trainer": "tomclover",
+          "wins": 0,
+          "n": 4,
+          "rate": 0.08
+        },
+        {
+          "trainer": "ggmargarson",
+          "wins": 0,
+          "n": 2,
+          "rate": 0.096
+        },
+        {
+          "trainer": "janechapplehyam",
+          "wins": 0,
+          "n": 2,
+          "rate": 0.096
+        },
+        {
+          "trainer": "hmorrison",
+          "wins": 0,
+          "n": 2,
+          "rate": 0.096
+        }
+      ],
+      "hist_combo_wins": 3,
+      "hist_combo_runs": 41,
+      "dream_team_count": 0,
+      "score": 12
+    },
+    {
       "name": "S M Levey",
       "rides_today": [
         {
@@ -17481,7 +17350,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 7.0,
+          "odds": 9.0,
           "jockey": "S M Levey",
           "trainer": "R Hannon",
           "horse_course_hist": {
@@ -17504,7 +17373,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 3
+            "n": 4
           },
           "race_code": "flat",
           "new_yard": false,
@@ -17518,7 +17387,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 36.0,
+          "odds": 34.0,
           "jockey": "S M Levey",
           "trainer": "J Butler",
           "horse_course_hist": null,
@@ -17537,7 +17406,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "flat",
           "new_yard": false,
@@ -17599,7 +17468,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 81.0,
+          "odds": 126.0,
           "jockey": "Finley Marsh",
           "trainer": "A Wintle",
           "horse_course_hist": {
@@ -17622,7 +17491,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -18901,7 +18770,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 101.0,
+          "odds": 126.0,
           "jockey": "William Carson",
           "trainer": "A W Carroll",
           "horse_course_hist": null,
@@ -18918,7 +18787,10 @@
             "rate": 0.125
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -19903,7 +19775,7 @@
           "race": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race) (Class 4)",
           "distance": "6f 20y",
           "going": "Standard",
-          "odds": 23.0,
+          "odds": 51.0,
           "jockey": "David Probert",
           "trainer": "E Bethell",
           "horse_course_hist": null,
@@ -19917,7 +19789,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -21669,7 +21541,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 41.0,
+          "odds": 34.0,
           "jockey": "Jack Doughty",
           "trainer": "L Williamson",
           "horse_course_hist": null,
@@ -21683,7 +21555,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "flat",
           "new_yard": false,
@@ -22255,7 +22127,7 @@
           "race": "AW Trials Day - Lingfield 2nd January Novice Stakes (GBB Race) (Class 4)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 12.0,
+          "odds": 19.0,
           "jockey": "Oliver Stammers",
           "trainer": "Grant Tuer",
           "horse_course_hist": null,
@@ -22274,7 +22146,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "flat",
           "new_yard": false,
@@ -22330,7 +22202,7 @@
           "race": "ARC 1M Bonus Handicap (Div 2) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 34.0,
+          "odds": 41.0,
           "jockey": "Mark Winn",
           "trainer": "D O'Meara",
           "horse_course_hist": {
@@ -23650,7 +23522,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -24323,7 +24195,7 @@
           "race": "All Weather Championship Nursery (Class 6)",
           "distance": "5f 21y",
           "going": "Standard",
-          "odds": 3.0,
+          "odds": 2.88,
           "jockey": "Warren Fentiman",
           "trainer": "D Thompson",
           "horse_course_hist": {
