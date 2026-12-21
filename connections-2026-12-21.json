@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T19:20:43.544161+00:00",
+  "generated_at": "2026-12-21T19:36:33.549892+00:00",
   "history_runs": 9569,
   "trainers": [
     {
@@ -1633,7 +1633,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 2.63,
+          "odds": 2.5,
           "jockey": "Billy Loughnane",
           "trainer": "D M Loughnane",
           "trainer_course_hist": {
@@ -2580,7 +2580,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 5.0,
+          "odds": 4.5,
           "jockey": "Billy Loughnane",
           "trainer": "G Boughey",
           "trainer_course_hist": {
@@ -4621,7 +4621,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 2.63,
+          "odds": 2.75,
           "jockey": "Kaiya Fraser",
           "trainer": "G Tutty",
           "trainer_course_hist": {
@@ -4933,7 +4933,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 12.0,
+          "odds": 15.0,
           "jockey": "L Morris",
           "trainer": "D M Simcock",
           "trainer_course_hist": {
@@ -5810,7 +5810,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 15.0,
+          "odds": 17.0,
           "jockey": "Conor Whiteley",
           "trainer": "Ian Williams",
           "trainer_course_hist": {
@@ -8267,7 +8267,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 3.25,
+          "odds": 3.5,
           "jockey": "David Probert",
           "trainer": "D Donovan",
           "trainer_course_hist": {
@@ -10541,7 +10541,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 7.5,
+          "odds": 7.0,
           "jockey": "D Egan",
           "trainer": "Jane Chapple-Hyam",
           "trainer_course_hist": {
@@ -11944,7 +11944,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 5.0,
+          "odds": 4.5,
           "jockey": "Billy Loughnane",
           "trainer": "G Boughey",
           "horse_course_hist": null,
@@ -11961,7 +11961,10 @@
             "rate": 0.0
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -11976,7 +11979,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 2.63,
+          "odds": 2.5,
           "jockey": "Billy Loughnane",
           "trainer": "D M Loughnane",
           "horse_course_hist": {
@@ -13741,7 +13744,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 12.0,
+          "odds": 15.0,
           "jockey": "L Morris",
           "trainer": "D M Simcock",
           "horse_course_hist": null,
@@ -13758,7 +13761,10 @@
             "rate": 0.16666666666666666
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -16351,7 +16357,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 2.63,
+          "odds": 2.75,
           "jockey": "Kaiya Fraser",
           "trainer": "G Tutty",
           "horse_course_hist": {
@@ -16378,7 +16384,7 @@
           },
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "flat",
           "new_yard": false,
@@ -17228,7 +17234,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 7.5,
+          "odds": 7.0,
           "jockey": "D Egan",
           "trainer": "Jane Chapple-Hyam",
           "horse_course_hist": null,
@@ -17247,7 +17253,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -19803,7 +19809,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 3.25,
+          "odds": 3.5,
           "jockey": "David Probert",
           "trainer": "D Donovan",
           "horse_course_hist": null,
@@ -19816,8 +19822,8 @@
           },
           "jockey_horse_hist": null,
           "horse_distance_hist": {
-            "wins": 0,
-            "n": 2
+            "wins": 1,
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -24317,7 +24323,7 @@
           "race": "AWC Season 14 Fillies' Handicap (Class 5)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 15.0,
+          "odds": 17.0,
           "jockey": "Conor Whiteley",
           "trainer": "Ian Williams",
           "horse_course_hist": null,
@@ -24331,7 +24337,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 5
+            "n": 6
           },
           "race_code": "flat",
           "new_yard": false,
