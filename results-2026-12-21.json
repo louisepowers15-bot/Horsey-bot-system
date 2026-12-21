@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "source": "sportinglife",
-  "scraped_at": "2026-12-21T18:39:03.337094Z",
+  "scraped_at": "2026-12-21T19:20:44.991895Z",
   "meetings": [
     {
       "course": "Musselburgh",
@@ -624,6 +624,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "AWC Finals Day - Newcastle 26th March Maiden Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Capitalised",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "La Bassette",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Native Chief",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Freddie's Star",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.73
+            },
+            {
+              "name": "Jenever",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Magna",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }
