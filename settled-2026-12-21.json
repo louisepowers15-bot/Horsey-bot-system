@@ -1,12 +1,12 @@
 {
   "date": "2026-12-21",
-  "settled_at": "2026-12-21T14:52:42.082430Z",
+  "settled_at": "2026-12-21T17:07:58.050197Z",
   "summary": {
     "date": "2026-12-21",
     "tips": 4,
-    "settled": 3,
-    "unknown": 1,
-    "pnl": 0.75
+    "settled": 4,
+    "unknown": 0,
+    "pnl": -1.25
   },
   "races": [
     {
@@ -212,11 +212,15 @@
           "class_move": "similar",
           "reason": "Heart Sign is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 351673 \u2014 finished third last time; has been top-three 3 times recently. At Wolverhampton: 3rd over 1m 4f 51y (2026-11-16) \u2014 that course form is a real reason to expect another place. At a similar trip: 3rd over 1m 4f 51y at Wolverhampton (2026-11-16); 1st over 1m 4f at Chepstow (2026-08-29). Trainer A W Carroll is 12% at Wolverhampton from 16 runs in our results store \u2014 a positive yard signal here. Ridden by Darragh O'Sullivan. A W Carroll is 12% (n=16) at Wolverhampton in our results store. Jockey\u2013trainer combo 25% together from 12 runs we have logged. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Wolverhampton, 1m 4f 51y, Standard; field 12. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "16:30",
           "race": "Midnite: Built For 2026 Not 2006 Handicap (Class 6)"

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "source": "sportinglife",
-  "scraped_at": "2026-12-21T14:52:42.026670Z",
+  "scraped_at": "2026-12-21T17:07:57.995125Z",
   "meetings": [
     {
       "course": "Musselburgh",
@@ -133,6 +133,56 @@
               "sp": 4.0
             }
           ]
+        },
+        {
+          "time": "14:40",
+          "name": "Gamble Responsibly With BetGoodwin Handicap Hurdle",
+          "course": "Musselburgh",
+          "distance": "2m 3f 171y",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Evaluation",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Foster's Fortune",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "name": "BetGoodwin 2-Up Early Payout Open NH Flat Race (GBB Race)",
+          "course": "Musselburgh",
+          "distance": "1m 7f 124y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Magic Feld",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Desert Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Saint De Gemix",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
         }
       ]
     },
@@ -258,6 +308,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "14:50",
+          "name": "CopyBet Overnight Best Odds Guaranteed Handicap Chase",
+          "course": "Huntingdon",
+          "distance": "2m 3f 189y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Grain Trade",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Rap Soul",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Cloudy Wednesday",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "15:20",
+          "name": "Merry Christmas From Huntingdon Racecourse Handicap Hurdle",
+          "course": "Huntingdon",
+          "distance": "2m 3f 137y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Moi Mon Vieux",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Frost Moon",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Little Pi",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
             }
           ]
         }
@@ -391,6 +497,61 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "Savanna Stevens Conditional Jockeys' Handicap Hurdle",
+          "course": "Taunton",
+          "distance": "2m 7f 198y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Dalcassian Girl",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Elusiveness",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "16:30",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Harlington",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Concert Party",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Saxophonic",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
             }
           ]
         }
