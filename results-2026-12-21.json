@@ -1,6 +1,400 @@
 {
   "date": "2026-12-21",
   "source": "sportinglife",
-  "scraped_at": "2026-12-21T01:40:10.025504Z",
-  "meetings": []
+  "scraped_at": "2026-12-21T14:52:42.026670Z",
+  "meetings": [
+    {
+      "course": "Musselburgh",
+      "races": [
+        {
+          "time": "12:10",
+          "name": "BetGoodwin Festive Daily Price Boosts Maiden Hurdle (GBB Race)",
+          "course": "Musselburgh",
+          "distance": "2m 3f 171y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Absence Of Ego",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Neptunes Staircase",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Jeu De Maine",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "12:40",
+          "name": "Iain Robertson Memorial Handicap Hurdle",
+          "course": "Musselburgh",
+          "distance": "2m 3f 171y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Knighton",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Kinbara Firstdraft",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Karma De Cotte",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.12
+            }
+          ]
+        },
+        {
+          "time": "13:10",
+          "name": "M&S Elite Roofing And Cladding Handicap Chase",
+          "course": "Musselburgh",
+          "distance": "2m 4f 68y",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Parish Star",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Lecanvey Lady",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "13:40",
+          "name": "BetGoodwin Rated Great On Trustpilot Handicap Hurdle",
+          "course": "Musselburgh",
+          "distance": "2m 7f 180y",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Half Track",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Forged Well",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "14:10",
+          "name": "Sticking Out Cuzani Christmas Cracker Handicap Chase (GBB Race)",
+          "course": "Musselburgh",
+          "distance": "2m 7f 138y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "One More Stroke",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Always Busy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Dearkeithandkaty",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Huntingdon",
+      "races": [
+        {
+          "time": "12:20",
+          "name": "Celebrating George Alder's 90th Birthday Novices' Handicap Chase",
+          "course": "Huntingdon",
+          "distance": "2m 104y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Blackijo Dagrostis",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Glance At Me",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Leech",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.5
+            }
+          ]
+        },
+        {
+          "time": "12:50",
+          "name": "CopyBet Support Safer Gambling Mares' Novices' Hurdle (GBB Race)",
+          "course": "Huntingdon",
+          "distance": "1m 7f 171y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Belladaball",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Glory Be To Sea",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Moyanna",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "13:20",
+          "name": "CopyBet Pay First Past The Post EBF Fillies' Junior 'National Hunt' Hurdle (GBB Race)",
+          "course": "Huntingdon",
+          "distance": "1m 7f 171y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Annies Pass",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.4
+            },
+            {
+              "name": "Leslie's Pride",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "13:50",
+          "name": "CopyBet Supporting UK Horse Racing Handicap Chase (GBB Race)",
+          "course": "Huntingdon",
+          "distance": "2m 7f 129y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Midweek Voices",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Law Of Supply",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "name": "CopyBet For Darts Profit Boosts Handicap Hurdle",
+          "course": "Huntingdon",
+          "distance": "1m 7f 171y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Sears Crossing",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Cotton Socks",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Taunton",
+      "races": [
+        {
+          "time": "12:30",
+          "name": "RoR Horses For Courses Black Corton Maiden Hurdle (GBB Race)",
+          "course": "Taunton",
+          "distance": "2m 104y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sittin Ona Fortune",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Indulto Rouge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Mighty Zeus",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "BoyleSports New Years Meeting 30 December Handicap Hurdle",
+          "course": "Taunton",
+          "distance": "2m 3f 1y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Nobody Told Me",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Innamorato",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Dirty Den",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Racing TV Mares' Handicap Chase (GBB Race)",
+          "course": "Taunton",
+          "distance": "2m 7f 3y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Kilworth",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Easy Love",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "Mavis Brownson Memorial Handicap Hurdle",
+          "course": "Taunton",
+          "distance": "2m 104y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Talap",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 67.0
+            },
+            {
+              "name": "River Glance",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Arbitration",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "14:30",
+          "name": "Christmas Jumper Handicap Chase",
+          "course": "Taunton",
+          "distance": "3m 2f 57y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Edgewell",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Yorgunnabeplucky",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
