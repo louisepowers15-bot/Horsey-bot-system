@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T19:36:33.549892+00:00",
+  "generated_at": "2026-12-21T20:05:49.234635+00:00",
   "history_runs": 9569,
   "trainers": [
     {
@@ -760,7 +760,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 4.33,
+          "odds": 4.5,
           "jockey": "Rowan Scott",
           "trainer": "D Loughnane",
           "trainer_course_hist": {
@@ -1450,7 +1450,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 26.0,
+          "odds": 34.0,
           "jockey": "William Carson",
           "trainer": "A W Carroll",
           "trainer_course_hist": {
@@ -1633,7 +1633,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 2.5,
+          "odds": 2.62,
           "jockey": "Billy Loughnane",
           "trainer": "D M Loughnane",
           "trainer_course_hist": {
@@ -9504,7 +9504,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 67.0,
+          "odds": 151.0,
           "jockey": "Charlie Tucker",
           "trainer": "Kathy Turner",
           "trainer_course_hist": {
@@ -9770,7 +9770,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 51.0,
+          "odds": 151.0,
           "jockey": "Ben Ffrench-Davis",
           "trainer": "L Williamson",
           "trainer_course_hist": {
@@ -9849,7 +9849,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 51.0,
+          "odds": 101.0,
           "jockey": "Finley Marsh",
           "trainer": "A Wintle",
           "trainer_course_hist": {
@@ -11979,7 +11979,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 2.5,
+          "odds": 2.62,
           "jockey": "Billy Loughnane",
           "trainer": "D M Loughnane",
           "horse_course_hist": {
@@ -14127,7 +14127,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 4.33,
+          "odds": 4.5,
           "jockey": "Rowan Scott",
           "trainer": "D Loughnane",
           "horse_course_hist": {
@@ -15916,7 +15916,7 @@
             "rate": 0.0
           },
           "horse_distance_hist": {
-            "wins": 0,
+            "wins": 1,
             "n": 6
           },
           "race_code": "flat",
@@ -17511,7 +17511,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 51.0,
+          "odds": 101.0,
           "jockey": "Finley Marsh",
           "trainer": "A Wintle",
           "horse_course_hist": {
@@ -17534,7 +17534,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 3
+            "n": 4
           },
           "race_code": "flat",
           "new_yard": false,
@@ -18846,7 +18846,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 26.0,
+          "odds": 34.0,
           "jockey": "William Carson",
           "trainer": "A W Carroll",
           "horse_course_hist": null,
@@ -18865,7 +18865,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -22876,7 +22876,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 51.0,
+          "odds": 151.0,
           "jockey": "Ben Ffrench-Davis",
           "trainer": "L Williamson",
           "horse_course_hist": null,
@@ -22893,7 +22893,10 @@
             "rate": 0.0
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -23631,7 +23634,7 @@
           "race": "ARC 1M Bonus Handicap (Div 1) (Class 6)",
           "distance": "1m 142y",
           "going": "Standard",
-          "odds": 67.0,
+          "odds": 151.0,
           "jockey": "Charlie Tucker",
           "trainer": "Kathy Turner",
           "horse_course_hist": null,
@@ -23650,7 +23653,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "flat",
           "new_yard": false,
