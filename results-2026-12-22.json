@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "source": "sportinglife",
-  "scraped_at": "2026-12-22T13:50:20.741122Z",
+  "scraped_at": "2026-12-22T15:16:17.156271Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -71,6 +71,84 @@
               "sp": 3.0
             }
           ]
+        },
+        {
+          "time": "14:00",
+          "name": "Surrey National Handicap Chase (GBB Race)",
+          "course": "Lingfield",
+          "distance": "3m 4f 178y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Jaccours",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Miralago",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Karnaval Point",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "14:30",
+          "name": "James (Jimmy) Cumber Memorial Novices' Handicap Chase",
+          "course": "Lingfield",
+          "distance": "2m 6f 10y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Gorcombe And Wise",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Le Galli Bier",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Pop's Folly",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "Drainage Solutions (JP) Ltd Handicap Hurdle",
+          "course": "Lingfield",
+          "distance": "2m 7f",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Presenting Milan",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Glance Of Glory",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
         }
       ]
     },
@@ -134,6 +212,84 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Winning Connections Conference Hire Handicap Hurdle",
+          "course": "Sedgefield",
+          "distance": "2m 178y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Langton Wold",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Bruce Banner",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Character Testing",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "14:15",
+          "name": "Virtus FM Handicap Chase",
+          "course": "Sedgefield",
+          "distance": "2m 77y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Yourcardismarked",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.5
+            },
+            {
+              "name": "Zara's Universe",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "14:45",
+          "name": "SG Petch Hyundai Durham Handicap Hurdle",
+          "course": "Sedgefield",
+          "distance": "2m 3f 188y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Luckie Devil",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Rupert The Prince",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "T Or Coffey",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
             }
           ]
         }
