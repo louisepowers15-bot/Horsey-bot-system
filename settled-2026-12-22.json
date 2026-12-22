@@ -1,12 +1,12 @@
 {
   "date": "2026-12-22",
-  "settled_at": "2026-12-22T17:05:32.703015Z",
+  "settled_at": "2026-12-22T17:18:56.036460Z",
   "summary": {
     "date": "2026-12-22",
     "tips": 3,
-    "settled": 0,
-    "unknown": 3,
-    "pnl": 0.0
+    "settled": 2,
+    "unknown": 1,
+    "pnl": -3.0
   },
   "races": [
     {
@@ -114,10 +114,10 @@
           "class_move": "similar",
           "reason": "Barachiel fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 151266 \u2014 won last time; has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Wolverhampton over 1m 4f 51y (Standard) on 2026-12-14. Course evidence at Wolverhampton: 1st over 1m 4f 51y on 2026-12-14; 5th over 1m 4f 51y on 2026-11-23 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 1m 4f 51y at Wolverhampton (2026-12-14); 1st over 1m 4f 51y at Wolverhampton (2026-11-03). Today's race: Wolverhampton, 1m 4f 51y, going Standard, Class 4, field of 9. Also on the card: official rating 68; carries 8-11. Connections: trained by R Stephens (3 on the card today); L Morris rides and has 5 booked today. Barachiel is 20% at Wolverhampton from 2 runs on file. Barachiel is at the head of the market around 3.50 on our prices. Worth a win bet at around 3.50 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Wolverhampton",
           "time": "17:00",
@@ -133,11 +133,15 @@
           "class_move": "up",
           "reason": "The Dark Baron is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 135914 \u2014 won last time; has 2 recent wins in the figures. At Wolverhampton: 1st over 1m 4f 51y (2026-12-08); 3rd over 1m 1f 104y (2026-11-20) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 1m 4f 51y at Wolverhampton (2026-12-08). Trained by Kathy Turner (2 on the card today). Ridden by K T O'Neill. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wolverhampton, 1m 4f 51y, Standard; field 9. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "17:00",
           "race": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race) (Class 4)"

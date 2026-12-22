@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "source": "sportinglife",
-  "scraped_at": "2026-12-22T17:05:32.664761Z",
+  "scraped_at": "2026-12-22T17:18:55.999470Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -373,6 +373,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 3.12
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Duc De Kent",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Rajapour",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Brasil Power",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
