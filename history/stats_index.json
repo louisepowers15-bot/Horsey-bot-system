@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T20:39:01.090979+00:00",
-  "runs": 9995,
+  "updated_at": "2026-12-22T21:11:14.279228+00:00",
+  "runs": 10004,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 1,
@@ -784,8 +784,8 @@
     },
     "rstephens|wolverhampton": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "dmsimcock|wolverhampton": {
       "wins": 1,
@@ -839,8 +839,8 @@
     },
     "dmloughnane|wolverhampton": {
       "wins": 3,
-      "n": 18,
-      "rate": 0.1523
+      "n": 19,
+      "rate": 0.1467
     },
     "jgmoshea|wolverhampton": {
       "wins": 1,
@@ -903,9 +903,9 @@
       "rate": 0.1067
     },
     "hpalmer|wolverhampton": {
-      "wins": 1,
-      "n": 3,
-      "rate": 0.1782
+      "wins": 2,
+      "n": 4,
+      "rate": 0.2467
     },
     "georgebaker|wolverhampton": {
       "wins": 0,
@@ -17216,8 +17216,8 @@
     },
     "dmloughnane|flat": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "cbanham|flat": {
       "wins": 1,
@@ -17265,9 +17265,9 @@
       "rate": 0.2178
     },
     "hpalmer|flat": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "adamkirby|flat": {
       "wins": 1,
@@ -17458,6 +17458,11 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "rstephens|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "trainer_surface": {
@@ -17987,9 +17992,9 @@
       "rate": 0.096
     },
     "hpalmer|AW": {
-      "wins": 2,
-      "n": 14,
-      "rate": 0.1345
+      "wins": 3,
+      "n": 15,
+      "rate": 0.1722
     },
     "misstracywaggott|AW": {
       "wins": 0,
@@ -18183,8 +18188,8 @@
     },
     "rstephens|AW": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "dmsimcock|AW": {
       "wins": 5,
@@ -18233,8 +18238,8 @@
     },
     "dmloughnane|AW": {
       "wins": 4,
-      "n": 37,
-      "rate": 0.1102
+      "n": 38,
+      "rate": 0.1078
     },
     "jgmoshea|AW": {
       "wins": 1,
@@ -22659,9 +22664,9 @@
       "rate": 0.1067
     },
     "cierenfallon|hpalmer": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "dnolan|misstracywaggott": {
       "wins": 0,
@@ -25995,8 +26000,8 @@
     },
     "billyloughnane|dmloughnane": {
       "wins": 1,
-      "n": 7,
-      "rate": 0.1307
+      "n": 8,
+      "rate": 0.1225
     },
     "harrydavies|scrisford": {
       "wins": 6,
@@ -27520,8 +27525,8 @@
     },
     "williamcarson|rstephens": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "ginamangan|aforbes": {
       "wins": 0,
@@ -49407,8 +49412,8 @@
     },
     "williamcarson|sneakyblinder": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "josephinegordon|sueshine": {
       "wins": 0,
@@ -64084,6 +64089,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "cierenfallon|tassarolo": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "billyloughnane|pappalouis": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_course": {
@@ -93251,6 +93266,21 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "tassarolo|wolverhampton": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "sneakyblinder|wolverhampton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "pappalouis|wolverhampton": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_surface": {
@@ -106721,8 +106751,8 @@
     },
     "sneakyblinder|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "sueshine|AW": {
       "wins": 0,
@@ -110046,8 +110076,8 @@
     },
     "pappalouis|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "letmeseethecolts|AW": {
       "wins": 0,
@@ -119755,6 +119785,11 @@
       "rate": 0.1067
     },
     "harrymole|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "tassarolo|AW": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -135975,6 +136010,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "tassarolo|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "sneakyblinder|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "pappalouis|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -149500,8 +149550,8 @@
     },
     "sneakyblinder|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "sueshine|aw": {
       "wins": 0,
@@ -152875,8 +152925,8 @@
     },
     "pappalouis|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "letmeseethecolts|aw": {
       "wins": 0,
@@ -162909,6 +162959,11 @@
       "rate": 0.1067
     },
     "harrymole|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "tassarolo|aw": {
       "wins": 1,
       "n": 1,
       "rate": 0.2178
@@ -176427,8 +176482,8 @@
     },
     "sneakyblinder|middle": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "sueshine|middle": {
       "wins": 0,
@@ -189969,6 +190024,16 @@
       "wins": 1,
       "n": 1,
       "rate": 0.2178
+    },
+    "tassarolo|middle": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "pappalouis|middle": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_place_surface": {
@@ -206131,10 +206196,10 @@
       "win_pct": 1.0
     },
     "sneakyblinder|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "sueshine|AW": {
       "places": 0,
@@ -210121,10 +210186,10 @@
       "win_pct": 0.0
     },
     "pappalouis|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "letmeseethecolts|AW": {
       "places": 0,
@@ -221773,6 +221838,12 @@
       "win_pct": 1.0
     },
     "harrymole|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "tassarolo|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -241233,6 +241304,24 @@
       "win_pct": 1.0
     },
     "kippkelly|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "tassarolo|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "sneakyblinder|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "pappalouis|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
