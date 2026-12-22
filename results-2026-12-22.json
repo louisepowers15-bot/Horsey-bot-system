@@ -1,6 +1,143 @@
 {
   "date": "2026-12-22",
   "source": "sportinglife",
-  "scraped_at": "2026-12-22T03:36:39.972734Z",
-  "meetings": []
+  "scraped_at": "2026-12-22T13:50:20.741122Z",
+  "meetings": [
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "12:30",
+          "name": "Ossie's 70th Birthday EBF Junior 'National Hunt' Hurdle (GBB Race)",
+          "course": "Lingfield",
+          "distance": "2m",
+          "going": "Soft",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Backstabber",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "Stair And Banister Ltd Conditional Jockeys' Handicap Chase (GBB Race)",
+          "course": "Lingfield",
+          "distance": "2m",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "In Limbo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Just Forty",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
+          "course": "Lingfield",
+          "distance": "2m 3f 110y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Royale Navy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Western Charm",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Madam To You",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Sedgefield",
+      "races": [
+        {
+          "time": "12:15",
+          "name": "Roxyfet Sports Lounge For Private Hire Novices' Hurdle (GBB Race)",
+          "course": "Sedgefield",
+          "distance": "2m 3f 188y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Mysterland",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Midday Rendezvous",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "12:45",
+          "name": "Sedgefield Racecourse For Outdoor Events EBF 'National Hunt' Maiden Hurdle (GBB Race)",
+          "course": "Sedgefield",
+          "distance": "2m 178y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Junior Minister",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.73
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "name": "MW Civils And Groundworks Handicap Chase (GBB Race)",
+          "course": "Sedgefield",
+          "distance": "2m 3f 65y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Nevershedatear",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Rock Dj",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
