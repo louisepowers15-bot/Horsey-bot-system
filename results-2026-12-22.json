@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "source": "sportinglife",
-  "scraped_at": "2026-12-22T16:30:21.973519Z",
+  "scraped_at": "2026-12-22T17:05:32.664761Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -340,6 +340,39 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 29.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "16:30",
+          "name": "Midnite A Next Generation Betting App Novice Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Provencal",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Why Not Win",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Sergei Breeze",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.12
             }
           ]
         }
