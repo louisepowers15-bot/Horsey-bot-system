@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T19:51:21.075064+00:00",
-  "runs": 9984,
+  "updated_at": "2026-12-22T20:15:00.383208+00:00",
+  "runs": 9995,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 1,
@@ -718,9 +718,9 @@
       "rate": 0.096
     },
     "stephhollinshead|wolverhampton": {
-      "wins": 0,
-      "n": 3,
-      "rate": 0.0873
+      "wins": 1,
+      "n": 4,
+      "rate": 0.1633
     },
     "drrnewland|wolverhampton": {
       "wins": 0,
@@ -754,8 +754,8 @@
     },
     "dshaw|wolverhampton": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "nplittmoden|wolverhampton": {
       "wins": 0,
@@ -6694,8 +6694,8 @@
     },
     "cbanham|wolverhampton": {
       "wins": 1,
-      "n": 4,
-      "rate": 0.1633
+      "n": 5,
+      "rate": 0.1508
     },
     "mbotti|wolverhampton": {
       "wins": 1,
@@ -17221,8 +17221,8 @@
     },
     "cbanham|flat": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "tfaulkner|flat": {
       "wins": 0,
@@ -17306,8 +17306,8 @@
     },
     "dshaw|flat": {
       "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "n": 3,
+      "rate": 0.0873
     },
     "phillipmakin|flat": {
       "wins": 0,
@@ -17453,6 +17453,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "stephhollinshead|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "trainer_surface": {
@@ -18122,9 +18127,9 @@
       "rate": 0.0738
     },
     "stephhollinshead|AW": {
-      "wins": 0,
-      "n": 4,
-      "rate": 0.08
+      "wins": 1,
+      "n": 5,
+      "rate": 0.1508
     },
     "cgcox|AW": {
       "wins": 2,
@@ -18148,8 +18153,8 @@
     },
     "dshaw|AW": {
       "wins": 1,
-      "n": 10,
-      "rate": 0.1089
+      "n": 11,
+      "rate": 0.1032
     },
     "nplittmoden|AW": {
       "wins": 1,
@@ -20763,8 +20768,8 @@
     },
     "cbanham|AW": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "pjmcbride|AW": {
       "wins": 0,
@@ -29350,8 +29355,8 @@
     },
     "joeyhaynes|cbanham": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "cierenfallon|martindunne": {
       "wins": 0,
@@ -29405,8 +29410,8 @@
     },
     "joannamason|dshaw": {
       "wins": 1,
-      "n": 5,
-      "rate": 0.1508
+      "n": 6,
+      "rate": 0.14
     },
     "lmorris|mrsachamilton": {
       "wins": 0,
@@ -35767,6 +35772,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "degan|stephhollinshead": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "jockey_horse": {
@@ -48157,8 +48167,8 @@
     },
     "joannamason|kippkelly": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "lmorris|blackcab": {
       "wins": 0,
@@ -59157,8 +59167,8 @@
     },
     "joeyhaynes|alottofkane": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "benffrenchdavis|redwalls": {
       "wins": 0,
@@ -64069,6 +64079,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "degan|harrymole": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -76514,8 +76529,8 @@
     },
     "kippkelly|wolverhampton": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "powernap|wolverhampton": {
       "wins": 0,
@@ -87504,8 +87519,8 @@
     },
     "alottofkane|wolverhampton": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "cosmicclarets|wolverhampton": {
       "wins": 1,
@@ -93231,6 +93246,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "harrymole|wolverhampton": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_surface": {
@@ -105506,8 +105526,8 @@
     },
     "kippkelly|AW": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "outeredge|AW": {
       "wins": 0,
@@ -115631,8 +115651,8 @@
     },
     "alottofkane|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "redwalls|AW": {
       "wins": 0,
@@ -119733,6 +119753,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "harrymole|AW": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_code": {
@@ -135935,6 +135960,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "harrymole|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "alottofkane|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "kippkelly|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -148250,8 +148290,8 @@
     },
     "kippkelly|aw": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "outeredge|aw": {
       "wins": 0,
@@ -158550,8 +158590,8 @@
     },
     "alottofkane|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "redwalls|aw": {
       "wins": 0,
@@ -162867,6 +162907,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "harrymole|aw": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_distance": {
@@ -175182,8 +175227,8 @@
     },
     "kippkelly|sprint": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "outeredge|sprint": {
       "wins": 0,
@@ -185467,8 +185512,8 @@
     },
     "alottofkane|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "redwalls|sprint": {
       "wins": 0,
@@ -189919,6 +189964,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "harrymole|sprint": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_place_surface": {
@@ -204647,9 +204697,9 @@
       "win_pct": 0.0
     },
     "kippkelly|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "outeredge|AW": {
@@ -216797,9 +216847,9 @@
       "win_pct": 1.0
     },
     "alottofkane|AW": {
-      "places": 1,
-      "n": 1,
-      "rate": 0.3829,
+      "places": 2,
+      "n": 2,
+      "rate": 0.46,
       "win_pct": 1.0
     },
     "redwalls|AW": {
@@ -221717,6 +221767,12 @@
       "win_pct": 1.0
     },
     "artagnan|AW": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "harrymole|AW": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
@@ -241159,6 +241215,24 @@
       "win_pct": 1.0
     },
     "citycyclone|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "harrymole|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "alottofkane|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "kippkelly|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
