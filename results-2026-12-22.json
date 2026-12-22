@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "source": "sportinglife",
-  "scraped_at": "2026-12-22T15:23:13.540197Z",
+  "scraped_at": "2026-12-22T16:30:21.973519Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -149,6 +149,28 @@
               "sp": 4.0
             }
           ]
+        },
+        {
+          "time": "15:30",
+          "name": "Sky Sports Racing Virgin 512 Handicap Hurdle",
+          "course": "Lingfield",
+          "distance": "2m 3f 110y",
+          "going": "Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Don't Rein Me In",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Emerald Tir",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.44
+            }
+          ]
         }
       ]
     },
@@ -290,6 +312,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Patricia Hodgson Is Nearly 70 Mares' Open NH Flat Race (GBB Race)",
+          "course": "Sedgefield",
+          "distance": "2m 178y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mini Kate",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Sarah's Sister",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Lucky Linda",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
             }
           ]
         }
