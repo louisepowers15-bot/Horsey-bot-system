@@ -1,12 +1,12 @@
 {
   "date": "2026-12-26",
-  "settled_at": "2026-12-26T14:26:05.874315Z",
+  "settled_at": "2026-12-26T14:32:46.519706Z",
   "summary": {
     "date": "2026-12-26",
     "tips": 16,
-    "settled": 7,
-    "unknown": 9,
-    "pnl": -4.25
+    "settled": 8,
+    "unknown": 8,
+    "pnl": -6.25
   },
   "races": [
     {
@@ -104,11 +104,15 @@
           "class_move": "similar",
           "reason": "I Wish You is the each-way pick at about 8.00 because the place case is stronger than a blind stab at a big price. Form on the card is 4U3134 \u2014 has been top-three 3 times recently. At a similar trip: 3rd over 3m 20y at Ayr (2026-04-18); 1st over 3m 45y at Wetherby (2026-02-26). Trained by L Russell & M Scudamore (7 on the card today). Ridden by D R Fox. Jockey\u2013trainer combo 7% together from 22 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Aintree, 3m 210y, Good; field 8. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Aintree",
           "time": "14:15",
           "race": "William Hill Best Odds Guaranteed Handicap Chase (GBB Race) (Class 3)"
