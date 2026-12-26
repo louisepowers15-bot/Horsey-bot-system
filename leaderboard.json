@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:07:21.440019+00:00",
+  "updated_at": "2026-12-26T01:54:36.453695+00:00",
   "reset_from": "2026-12-17",
   "bots": {
     "BloodlineBetty": {
@@ -7,7 +7,7 @@
       "wins": 4,
       "places": 0,
       "losses": 10,
-      "unknown": 0,
+      "unknown": 4,
       "voids": 0,
       "stakes": 14.0,
       "returns": 11.48,
@@ -50,7 +50,7 @@
       "wins": 2,
       "places": 8,
       "losses": 16,
-      "unknown": 0,
+      "unknown": 12,
       "voids": 0,
       "stakes": 52.0,
       "returns": 49.0,
@@ -97,7 +97,7 @@
           "wins": 4,
           "places": 0,
           "losses": 10,
-          "unknown": 0,
+          "unknown": 4,
           "voids": 0,
           "stakes": 14.0,
           "returns": 11.48,
@@ -140,7 +140,7 @@
           "wins": 2,
           "places": 8,
           "losses": 16,
-          "unknown": 0,
+          "unknown": 12,
           "voids": 0,
           "stakes": 52.0,
           "returns": 49.0,
@@ -189,7 +189,7 @@
           "wins": 2,
           "places": 0,
           "losses": 7,
-          "unknown": 0,
+          "unknown": 4,
           "voids": 0,
           "stakes": 9.0,
           "returns": 6.75,
@@ -232,7 +232,7 @@
           "wins": 2,
           "places": 3,
           "losses": 12,
-          "unknown": 0,
+          "unknown": 12,
           "voids": 0,
           "stakes": 34.0,
           "returns": 33.0,
@@ -281,7 +281,7 @@
           "wins": 4,
           "places": 0,
           "losses": 10,
-          "unknown": 0,
+          "unknown": 4,
           "voids": 0,
           "stakes": 14.0,
           "returns": 11.48,
@@ -324,7 +324,7 @@
           "wins": 2,
           "places": 8,
           "losses": 16,
-          "unknown": 0,
+          "unknown": 12,
           "voids": 0,
           "stakes": 52.0,
           "returns": 49.0,
@@ -373,7 +373,7 @@
           "wins": 4,
           "places": 0,
           "losses": 10,
-          "unknown": 0,
+          "unknown": 4,
           "voids": 0,
           "stakes": 14.0,
           "returns": 11.48,
@@ -416,7 +416,7 @@
           "wins": 2,
           "places": 8,
           "losses": 16,
-          "unknown": 0,
+          "unknown": 12,
           "voids": 0,
           "stakes": 52.0,
           "returns": 49.0,
@@ -571,7 +571,14 @@
       "settled": 0,
       "unknown": 0,
       "pnl": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "tips": 16,
+      "settled": 0,
+      "unknown": 16,
+      "pnl": 0.0
     }
   ],
-  "last_settled": "2026-12-25"
+  "last_settled": "2026-12-26"
 }
