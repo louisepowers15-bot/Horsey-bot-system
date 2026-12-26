@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "sportinglife",
-  "scraped_at": "2026-12-26T15:59:26.083965Z",
+  "scraped_at": "2026-12-26T16:48:10.697387Z",
   "meetings": [
     {
       "course": "Kempton",
@@ -1286,6 +1286,50 @@
               "sp": 3.25
             }
           ]
+        },
+        {
+          "time": "16:00",
+          "name": "AWC Trials Day - Lingfield 2nd January Fillies' Handicap",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Dazzling Haze",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Persian Spirit",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            }
+          ]
+        },
+        {
+          "time": "16:30",
+          "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 4f 51y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Haku",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Nolton Cross",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 21.0
+            }
+          ]
         }
       ]
     },
@@ -1658,6 +1702,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "15:52",
+          "name": "Voyage Property Mares Flat Race",
+          "course": "Limerick",
+          "distance": "2m",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eagle Eye Mary",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Goliath's Sun",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Miss Sacree",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
