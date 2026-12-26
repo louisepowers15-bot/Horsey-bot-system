@@ -1,12 +1,12 @@
 {
   "date": "2026-12-26",
-  "settled_at": "2026-12-26T16:48:10.743095Z",
+  "settled_at": "2026-12-26T17:30:21.664138Z",
   "summary": {
     "date": "2026-12-26",
     "tips": 16,
-    "settled": 15,
-    "unknown": 1,
-    "pnl": -12.0
+    "settled": 16,
+    "unknown": 0,
+    "pnl": -9.25
   },
   "races": [
     {
@@ -579,11 +579,11 @@
           "class_move": "similar",
           "reason": "Canvas fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 521612 \u2014 has 2 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 5th at Newcastle over 1m 2f 42y (Standard) on 2026-12-05. Course evidence at Wolverhampton: 1st over 1m 1f 104y on 2026-10-23; 1st over 1m 1f 104y on 2026-10-05 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 2nd over 1m 5y at Newcastle (2026-11-25); 1st over 1m 1f 104y at Wolverhampton (2026-10-23). Trainer signal: S Dixon is 11% at Wolverhampton from 19 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Wolverhampton, 1m 1f 104y, going Standard, Class 3, field of 6. Also on the card: official rating 88; carries 9-6; about 5lb lower than a comparable winning weight on the card; cheek pieces. Connections: trained by S Dixon (2 on the card today); K T O'Neill rides and has 2 booked today. S Dixon is 11% (n=19) at Wolverhampton in our results store. Jockey\u2013trainer combo 18% together from 36 runs we have logged. Canvas is at the head of the market around 3.75 on our prices. Worth a win bet at around 3.75 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "win",
+          "stake": 1.0,
+          "return": 3.75,
+          "pnl": 2.75,
+          "position": 1,
           "course": "Wolverhampton",
           "time": "17:00",
           "race": "Midnite Built Different Handicap (Class 3)"
