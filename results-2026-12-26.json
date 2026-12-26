@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "sportinglife",
-  "scraped_at": "2026-12-26T14:32:46.466554Z",
+  "scraped_at": "2026-12-26T15:33:52.314937Z",
   "meetings": [
     {
       "course": "Kempton",
@@ -69,6 +69,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 1.83
+            }
+          ]
+        },
+        {
+          "time": "14:30",
+          "name": "Ladbrokes King George VI Chase (Grade 1) (GBB Race)",
+          "course": "Kempton",
+          "distance": "3m",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lulamba",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Koktail Divin",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Kolokico",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "15:07",
+          "name": "Ladbrokes 'Grab Today's Free Sports Bet' Novices' Limited Handicap Chase (GBB Race)",
+          "course": "Kempton",
+          "distance": "2m 4f 110y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hardly Surprising",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Aguellid",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "General Briar",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
             }
           ]
         }
@@ -190,6 +246,22 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "14:50",
+          "name": "William Hill Extra Place Races Novices' Limited Handicap Chase (GBB Race)",
+          "course": "Aintree",
+          "distance": "1m 7f 176y",
+          "going": "Soft",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Imperfectlyperfect",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
@@ -319,6 +391,28 @@
               "sp": 2.75
             }
           ]
+        },
+        {
+          "time": "14:45",
+          "name": "Boyle Sports Handicap Chase (GBB Race)",
+          "course": "Wetherby",
+          "distance": "2m 3f 85y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Bowenspark",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "He Knows Better",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
         }
       ]
     },
@@ -402,6 +496,50 @@
               "sp": 7.0
             }
           ]
+        },
+        {
+          "time": "14:38",
+          "name": "A Beaver Tale Lord Stalbridge Memorial Handicap Chase (GBB Race)",
+          "course": "Wincanton",
+          "distance": "3m 1f 30y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Buckna",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Solar System",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "15:13",
+          "name": "Pertemps Network Handicap Hurdle (GBB Race)",
+          "course": "Wincanton",
+          "distance": "3m 150y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "French Ship",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Reallyntruthfully",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
         }
       ]
     },
@@ -477,6 +615,50 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "14:22",
+          "name": "Rand Farm Park Yule Be Sorry Handicap Chase",
+          "course": "Market Rasen",
+          "distance": "2m 7f 191y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Glengolly",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Moyganny Phil",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "14:57",
+          "name": "Pallinc Lincolnshire National Handicap Chase (GBB Race)",
+          "course": "Market Rasen",
+          "distance": "3m 3f 123y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Muskerry Rock",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Getaway Vic",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
@@ -610,6 +792,28 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "14:52",
+          "name": "betting.bet Horse Racing Tips Handicap Chase",
+          "course": "Fontwell",
+          "distance": "2m 1f 165y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Klassy Pearl",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Valirann Gold",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
             }
           ]
         }
@@ -761,6 +965,50 @@
               "sp": 4.0
             }
           ]
+        },
+        {
+          "time": "14:35",
+          "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "National History",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Aqua Bear",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:09",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Freddie's Star",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Serenity Dream",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
         }
       ]
     },
@@ -808,6 +1056,28 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "14:59",
+          "name": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Raslan",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Cuban Cloud",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
             }
           ]
         }
@@ -933,6 +1203,62 @@
               "sp": 51.0
             }
           ]
+        },
+        {
+          "time": "14:20",
+          "name": "Racing Post Novice Chase (Grade 1)",
+          "course": "Leopardstown",
+          "distance": "2m 1f",
+          "going": "Good to Yielding",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Mighty Park",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Matin Midi Et Soir",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "14:55",
+          "name": "Racing Post Handicap Chase",
+          "course": "Leopardstown",
+          "distance": "2m 1f",
+          "going": "Good to Yielding",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Path D'oroux",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Jet To Monte Carlo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Mode Avion",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Costacurta",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
         }
       ]
     },
@@ -1042,6 +1368,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "14:43",
+          "name": "O'Kelly Brothers Demolition Rated Novice Chase",
+          "course": "Limerick",
+          "distance": "2m 1f 180y",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Grey Jude",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Our Uncle Jack",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 101.0
+            },
+            {
+              "name": "Oaks Soldier",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
@@ -1193,6 +1547,62 @@
               "position": 4,
               "status": "FINISHED",
               "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "14:33",
+          "name": "BAR 1 Betting Hunters Chase",
+          "course": "Down Royal",
+          "distance": "3m",
+          "going": "Good (Good to Yielding in places )",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "West Of Idaho",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Its On The Line",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Hearts And Spades",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "name": "BAR 1 Betting (Pro/Am) Flat Race",
+          "course": "Down Royal",
+          "distance": "2m 1f 53y",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Certain Escape",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "The Aussie Warbler",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "What'sforlunch",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
             }
           ]
         }
