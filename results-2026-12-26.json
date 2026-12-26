@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "sportinglife",
-  "scraped_at": "2026-12-26T15:51:45.053784Z",
+  "scraped_at": "2026-12-26T15:59:26.083965Z",
   "meetings": [
     {
       "course": "Kempton",
@@ -125,6 +125,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "name": "Ladbrokes 'Get Racing Bet Builder Boosts' Mares' Handicap Hurdle (GBB Race)",
+          "course": "Kempton",
+          "distance": "3m 121y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Take No Chances",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "That's Nice",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Della Casa Lunga",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
             }
           ]
         }
@@ -594,6 +622,28 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "15:45",
+          "name": "Fitzdares Harry And John Dufosee Memorial Handicap Chase (GBB Race)",
+          "course": "Wincanton",
+          "distance": "2m 4f 35y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Kilnew Supreme",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.8
+            },
+            {
+              "name": "Five Bar Gate",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
