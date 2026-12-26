@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "sportinglife",
-  "scraped_at": "2026-12-26T15:33:52.314937Z",
+  "scraped_at": "2026-12-26T15:51:45.053784Z",
   "meetings": [
     {
       "course": "Kempton",
@@ -264,6 +264,34 @@
               "sp": 11.0
             }
           ]
+        },
+        {
+          "time": "15:25",
+          "name": "William Hill Keep Your Raceday Positive Open NH Flat Race (GBB Race)",
+          "course": "Aintree",
+          "distance": "2m 209y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hit The Spot",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Miretix Du Moulin",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Brazilian Blue",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
         }
       ]
     },
@@ -411,6 +439,34 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "15:17",
+          "name": "Boyle Sports Back Yourself Handicap Hurdle",
+          "course": "Wetherby",
+          "distance": "2m",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Lights Go Down",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Stroll On By",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Jolyjump",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
@@ -661,6 +717,34 @@
               "sp": 5.5
             }
           ]
+        },
+        {
+          "time": "15:27",
+          "name": "Rand Farm Park Bubble And Squeak Handicap Hurdle",
+          "course": "Market Rasen",
+          "distance": "2m 2f 140y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eddie My Eagle",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Teofimo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Diamond Koda",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.12
+            }
+          ]
         }
       ]
     },
@@ -814,6 +898,34 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "15:22",
+          "name": "betting.bet Betting Your Way Open NH Flat Race (GBB Race)",
+          "course": "Fontwell",
+          "distance": "2m 1f 162y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kiss Rose",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Gartalin Talisker",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Back In Stock",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
             }
           ]
         }
@@ -1009,6 +1121,28 @@
               "sp": 9.5
             }
           ]
+        },
+        {
+          "time": "15:39",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Lingfield",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Educator",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Raintown",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
         }
       ]
     },
@@ -1078,6 +1212,28 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "15:29",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Macanudo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Lieutenant Kije",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
             }
           ]
         }
@@ -1259,6 +1415,34 @@
               "sp": 12.0
             }
           ]
+        },
+        {
+          "time": "15:32",
+          "name": "Sandyford House Flat Race",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cleverfox",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Ocean Ranger",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Doyouhearmenow",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
         }
       ]
     },
@@ -1396,6 +1580,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "15:20",
+          "name": "BRC McMahon Reinforcements Handicap Chase",
+          "course": "Limerick",
+          "distance": "2m 1f 180y",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Harty Cup",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Dontcavein",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Prince Palace",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
             }
           ]
         }
