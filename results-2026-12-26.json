@@ -1,8 +1,79 @@
 {
   "date": "2026-12-26",
   "source": "sportinglife",
-  "scraped_at": "2026-12-26T12:49:33.542819Z",
+  "scraped_at": "2026-12-26T14:26:05.838047Z",
   "meetings": [
+    {
+      "course": "Kempton",
+      "races": [
+        {
+          "time": "12:45",
+          "name": "'Join Ladbrokes Bet 5 Pound Get 30 Pound' Maiden Hurdle (GBB Race)",
+          "course": "Kempton",
+          "distance": "2m",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Wolf Rayet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Doubly Blessed",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Prince Rupert",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "13:20",
+          "name": "Ladbrokes Wayward Lad Novices' Chase (Grade 2) (GBB Race)",
+          "course": "Kempton",
+          "distance": "2m",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Sinnatra",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.8
+            }
+          ]
+        },
+        {
+          "time": "13:55",
+          "name": "Ladbrokes Christmas Hurdle (Grade 1) (GBB Race)",
+          "course": "Kempton",
+          "distance": "2m",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Alexei",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Mydaddypaddy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.83
+            }
+          ]
+        }
+      ]
+    },
     {
       "course": "Aintree",
       "races": [
@@ -47,6 +118,56 @@
               "position": 1,
               "status": "FINISHED",
               "sp": 2.0
+            }
+          ]
+        },
+        {
+          "time": "13:05",
+          "name": "William Hill Formby Novices' Hurdle (Grade 1) (GBB Race)",
+          "course": "Aintree",
+          "distance": "2m 209y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Jet Of Stars",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Get Out Of My Way",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "13:40",
+          "name": "William Hill Daily Bet Boosts Handicap Hurdle",
+          "course": "Aintree",
+          "distance": "2m 4f",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Castle Ivers",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Miss Maverick",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Race To Base",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
             }
           ]
         }
@@ -110,6 +231,232 @@
               "sp": 6.5
             }
           ]
+        },
+        {
+          "time": "13:00",
+          "name": "Boyle Sports Novices' Handicap Hurdle (GBB Race)",
+          "course": "Wetherby",
+          "distance": "2m 3f 154y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Wonder Flying",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Capricciose",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Largy Meadow",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "name": "Boyle Sports Rowland Meyrick Handicap Chase (Premier Handicap) (GBB Race)",
+          "course": "Wetherby",
+          "distance": "3m 45y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Handstands",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Caughtinyourtrance",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "14:10",
+          "name": "Boyle Sports Best Odds Guaranteed Handicap Hurdle",
+          "course": "Wetherby",
+          "distance": "3m 26y",
+          "going": "Good",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Ikarak",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wincanton",
+      "races": [
+        {
+          "time": "12:53",
+          "name": "fitzdares.com Conditional Jockeys' Handicap Hurdle",
+          "course": "Wincanton",
+          "distance": "1m 7f 50y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Final Surprise",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Mach Ten",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Western Soldier",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "13:28",
+          "name": "How Good Is Track Radio Mares' Handicap Chase (GBB Race)",
+          "course": "Wincanton",
+          "distance": "2m 4f 35y",
+          "going": "Good (Good to Firm in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Briefly",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Kittys Glance",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "14:03",
+          "name": "Fitzdares Mares' Novices' Hurdle (GBB Race)",
+          "course": "Wincanton",
+          "distance": "1m 7f 50y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Flaggy Shore",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.33
+            },
+            {
+              "name": "Storm Cracker",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Maxi Mirage",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Market Rasen",
+      "races": [
+        {
+          "time": "12:40",
+          "name": "Pallinc Novices' Hurdle (GBB Race)",
+          "course": "Market Rasen",
+          "distance": "2m 125y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sea Tempest",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.4
+            },
+            {
+              "name": "Tandy's Bridge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Beau De Maine",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "name": "Rand Farm Park An All Weather Attraction Novices' Handicap Chase (GBB Race)",
+          "course": "Market Rasen",
+          "distance": "2m 1f 43y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Smart Decision",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Zahra Dodville",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "13:47",
+          "name": "Rand Farm Park Family Days Out Novices' Handicap Hurdle",
+          "course": "Market Rasen",
+          "distance": "2m 4f 139y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Miss Jocund",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Contemplation",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
         }
       ]
     },
@@ -163,6 +510,56 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "13:07",
+          "name": "tigerbet.co.uk Pigs In Blankets Handicap Hurdle",
+          "course": "Fontwell",
+          "distance": "3m 1f 166y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Paso Doble",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Thank You Ma'am",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Double Click",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "13:42",
+          "name": "tigerbet.co.uk Happy New Year Handicap Chase",
+          "course": "Fontwell",
+          "distance": "2m 3f 104y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Mutley Crew",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Ronnies Reflection",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
@@ -254,6 +651,93 @@
               "sp": 11.0
             }
           ]
+        },
+        {
+          "time": "12:50",
+          "name": "Midnite It's Actually Pretty Good Novice Stakes (GBB Race)",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "Albertilini",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "13:25",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Lingfield",
+          "distance": "5f 6y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Diomed Spirit",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Forager",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "Midnite Quebec Stakes (Listed)",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Warrant Holder",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Sky Safari",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "13:50",
+          "name": "All Weather Championships Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Aurora Majesty",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Bobby Bennu",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
         }
       ]
     },
@@ -315,6 +799,68 @@
               "sp": 2.1
             }
           ]
+        },
+        {
+          "time": "13:10",
+          "name": "Sandyford House/Paschal's Juvenile Hurdle (Grade 2)",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rare Et Precieux",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Interstellar",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Atomic City",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Sandyford House/Panacea Novice Handicap Hurdle",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Yielding",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Build A Bridge",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Detroit Maverick",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Cosmic Front",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Suresuresure",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
         }
       ]
     },
@@ -346,6 +892,56 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 6.5
+            }
+          ]
+        },
+        {
+          "time": "12:58",
+          "name": "Signsplus Maiden Hurdle",
+          "course": "Limerick",
+          "distance": "2m",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "M'as Tu Vu Lord",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            },
+            {
+              "name": "Carey's Road",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Provoque La Chaos",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "13:33",
+          "name": "Defender Novice Hurdle (Grade 2)",
+          "course": "Limerick",
+          "distance": "2m 7f",
+          "going": "Soft to Heavy",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Unflinching",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Jury Time",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
             }
           ]
         }
@@ -407,6 +1003,96 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "12:48",
+          "name": "Adare Manor Opportunity Handicap Hurdle (0-100)",
+          "course": "Down Royal",
+          "distance": "2m 1f 53y",
+          "going": "Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Secret Order",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Leitzel",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Dark Berkshire",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
+            }
+          ]
+        },
+        {
+          "time": "13:23",
+          "name": "Irish Stallion Farms EBF Beginners Chase",
+          "course": "Down Royal",
+          "distance": "2m 4f 130y",
+          "going": "Good (Good to Yielding in places )",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Speculateur",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Avalo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Dubhain",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "13:58",
+          "name": "BAR 1 Betting Handicap Chase (0-100)",
+          "course": "Down Royal",
+          "distance": "2m 4f 130y",
+          "going": "Good (Good to Yielding in places )",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Brother Hollie",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Revolut Ned",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Everystep Oftheway",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Rockstown Girl",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 9.5
             }
           ]
         }
