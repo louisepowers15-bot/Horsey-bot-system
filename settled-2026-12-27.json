@@ -1,12 +1,12 @@
 {
   "date": "2026-12-27",
-  "settled_at": "2026-12-27T17:18:10.070081Z",
+  "settled_at": "2026-12-27T17:54:26.345888Z",
   "summary": {
     "date": "2026-12-27",
     "tips": 17,
-    "settled": 16,
-    "unknown": 1,
-    "pnl": -10.75
+    "settled": 17,
+    "unknown": 0,
+    "pnl": -12.75
   },
   "races": [
     {
@@ -453,11 +453,15 @@
           "class_move": "similar",
           "reason": "Karakula Dancer is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 116843 \u2014 won last time; has 2 recent wins in the figures. At Wolverhampton: 1st over 1m 142y (2026-12-07) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 1m 142y at Wolverhampton (2026-12-07); 1st over 1m at Kempton (2026-11-25). Trained by Martin Dunne. Ridden by Alice Bond. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wolverhampton, 1m 1f 104y, Standard; field 12. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "17:15",
           "race": "Make The Move To Midnite Handicap (Class 5)"
