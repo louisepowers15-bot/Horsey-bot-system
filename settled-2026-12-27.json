@@ -1,12 +1,12 @@
 {
   "date": "2026-12-27",
-  "settled_at": "2026-12-27T16:43:45.683769Z",
+  "settled_at": "2026-12-27T17:18:10.070081Z",
   "summary": {
     "date": "2026-12-27",
     "tips": 17,
-    "settled": 15,
-    "unknown": 2,
-    "pnl": -8.75
+    "settled": 16,
+    "unknown": 1,
+    "pnl": -10.75
   },
   "races": [
     {
@@ -423,11 +423,15 @@
           "class_move": "similar",
           "reason": "African Spirit is the each-way pick at about 9.00 because the place case is stronger than a blind stab at a big price. Form on the card is 337133 \u2014 finished third last time; has been top-three 5 times recently. At Wolverhampton: 1st over 1m 142y (2026-09-29); 3rd over 7f 36y (2026-07-30) \u2014 that course form is a real reason to expect another place. At a similar trip: 3rd over 1m 13y at Southwell (2026-12-18); 3rd over 1m 5y at Newcastle (2026-11-23). Trainer Ian Williams is 17% at Wolverhampton from 21 runs in our results store \u2014 a positive yard signal here. Ridden by Charles Bishop. Ian Williams is 17% (n=21) at Wolverhampton in our results store. Jockey\u2013trainer combo 8% together from 4 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wolverhampton, 1m 142y, Standard; field 13. Each-way only at this price (confidence 61%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "16:45",
           "race": "AWC Season 14 Handicap (Class 6)"
