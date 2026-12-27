@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "sportinglife",
-  "scraped_at": "2026-12-27T15:52:59.065104Z",
+  "scraped_at": "2026-12-27T16:30:16.066847Z",
   "meetings": [
     {
       "course": "Kempton",
@@ -622,6 +622,34 @@
               "sp": 21.0
             }
           ]
+        },
+        {
+          "time": "16:12",
+          "name": "AW Trials Day - Lingfield 2nd January Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Studious",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "The Sweet Escape",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Hitched",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
         }
       ]
     },
@@ -795,6 +823,34 @@
               "sp": 101.0
             }
           ]
+        },
+        {
+          "time": "15:42",
+          "name": "Paddy Power The Flat One Flat Race",
+          "course": "Leopardstown",
+          "distance": "2m 4f",
+          "going": "Good to Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hartford",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Runningtostandstil",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Tea Biscuit",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
         }
       ]
     },
@@ -966,6 +1022,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "15:55",
+          "name": "D & J Glazing Flat Race",
+          "course": "Limerick",
+          "distance": "2m 2f",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Tale Of Intrigue",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Flamm De Kerbarh",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Franktom Boy",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.62
             }
           ]
         }
