@@ -1,6 +1,194 @@
 {
   "date": "2026-12-27",
   "source": "sportinglife",
-  "scraped_at": "2026-12-27T02:03:50.295978Z",
-  "meetings": []
+  "scraped_at": "2026-12-27T12:59:33.960358Z",
+  "meetings": [
+    {
+      "course": "Kempton",
+      "races": [
+        {
+          "time": "12:35",
+          "name": "'Join Ladbrokes Bet 5 Pound Get 30 Pound' 'Introductory' Juvenile Hurdle (GBB Race)",
+          "course": "Kempton",
+          "distance": "2m",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Golden Dagger",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Temple",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wetherby",
+      "races": [
+        {
+          "time": "12:07",
+          "name": "Boyle Sports Novices' Hurdle (GBB Race)",
+          "course": "Wetherby",
+          "distance": "2m",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Wilde's Legacy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Got To Be Real",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Static Charm",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Hereford",
+      "races": [
+        {
+          "time": "11:45",
+          "name": "BetTOM Christmas Racing Maiden Hurdle (GBB Race)",
+          "course": "Hereford",
+          "distance": "2m 53y",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ruling Planet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Lucky Vick",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Jury Roses",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "12:20",
+          "name": "BetTOM Horse Racing Today Maiden Hurdle (GBB Race)",
+          "course": "Hereford",
+          "distance": "2m 3f 147y",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Lightmaker",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Seeyasunday",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 51.0
+            },
+            {
+              "name": "Clondaw Park",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Leopardstown",
+      "races": [
+        {
+          "time": "12:15",
+          "name": "Paddy Power I Have No Idea What Day It Is 3-Y-O Maiden Hurdle",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Good to Yielding",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dnipro",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Rebel Ascendant",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Quitos",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Limerick",
+      "races": [
+        {
+          "time": "12:27",
+          "name": "Earl Of Harrington Mares Maiden Hurdle",
+          "course": "Limerick",
+          "distance": "2m 4f",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Viva Laa Vida",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Carsons Dreamboat",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Tacograph",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
