@@ -1,12 +1,12 @@
 {
   "date": "2026-12-27",
-  "settled_at": "2026-12-27T14:56:21.306825Z",
+  "settled_at": "2026-12-27T15:52:59.107833Z",
   "summary": {
     "date": "2026-12-27",
     "tips": 17,
-    "settled": 12,
-    "unknown": 5,
-    "pnl": -3.75
+    "settled": 14,
+    "unknown": 3,
+    "pnl": -7.75
   },
   "races": [
     {
@@ -96,11 +96,15 @@
           "class_move": "up",
           "reason": "Highlands Legacy is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 621221 \u2014 has 2 recent wins in the figures. At a similar trip: 2nd over 1m 7f 176y at Aintree (2026-04-09); 1st over 2m 37y at Windsor (2026-01-18). Trained by J & A O'Neill (4 on the card today). Ridden by Jonjo O'Neill Jr.. Jockey\u2013trainer combo 16% together from 24 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Kempton, 2m, Good-good to soft in places; field 10. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Kempton",
           "time": "14:55",
           "race": "Ladbrokes Desert Orchid Handicap Chase (Grade 2 Limited Handicap) (GBB Race) (Class 1)"
@@ -315,11 +319,15 @@
           "class_move": "similar",
           "reason": "Modern Style is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 110321 \u2014 won last time; has 3 recent wins in the figures. At a similar trip: 1st over 2m 3f 179y at Wincanton (2026-12-13); 3rd over 2m 3f at Warwick (2026-06-03). Trained by N J Hawke. Ridden by James Best. Jockey\u2013trainer combo 13% together from 7 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Hereford, 2m 3f 147y, Good to soft-good in places on chase course; field 15. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Hereford",
           "time": "15:15",
           "race": "BetTOM Free Bets Handicap Hurdle (Class 3)"
