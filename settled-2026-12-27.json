@@ -1,12 +1,12 @@
 {
   "date": "2026-12-27",
-  "settled_at": "2026-12-27T14:46:30.223763Z",
+  "settled_at": "2026-12-27T14:56:21.306825Z",
   "summary": {
     "date": "2026-12-27",
     "tips": 17,
-    "settled": 11,
-    "unknown": 6,
-    "pnl": -1.75
+    "settled": 12,
+    "unknown": 5,
+    "pnl": -3.75
   },
   "races": [
     {
@@ -541,11 +541,15 @@
           "class_move": "",
           "reason": "Belle The Tigress is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 683163 \u2014 has been top-three 3 times recently. At a similar trip: 3rd over 2m 100y at Punchestown (2025-06-07); 1st over 2m 159y at Clonmel (2025-05-15). Trained by H De Bromhead (10 on the card today). Ridden by Jordan Gainford. Jockey\u2013trainer combo 16% together from 23 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Leopardstown, 2m, Hurdle: yielding; chase: good to yielding; field 16. Each-way only at this price (confidence 60%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Leopardstown",
           "time": "14:35",
           "race": "Cancer Fund For Children Ireland Handicap Hurdle"

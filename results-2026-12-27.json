@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "sportinglife",
-  "scraped_at": "2026-12-27T14:46:30.179589Z",
+  "scraped_at": "2026-12-27T14:56:21.264934Z",
   "meetings": [
     {
       "course": "Kempton",
@@ -371,6 +371,34 @@
               "sp": 7.0
             }
           ]
+        },
+        {
+          "time": "14:40",
+          "name": "BetTOM Hereford Races Novices' Limited Handicap Hurdle",
+          "course": "Hereford",
+          "distance": "2m 3f 147y",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Nancefordshore",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Border Gem",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Delilah's Boy",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
+            }
+          ]
         }
       ]
     },
@@ -529,6 +557,40 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "14:35",
+          "name": "Cancer Fund For Children Ireland Handicap Hurdle",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Good to Yielding",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Castleheath",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Balko D'ange",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Sommesky",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Joe Cool",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 11.0
             }
           ]
         }
