@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "source": "sportinglife",
-  "scraped_at": "2026-12-28T16:12:38.205587Z",
+  "scraped_at": "2026-12-28T18:06:47.123430Z",
   "meetings": [
     {
       "course": "Chepstow",
@@ -664,6 +664,84 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "16:30",
+          "name": "ARC All Weather Bonus Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eduardo Calderon",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "King Of Ithaca",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "King Of York",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Midnite Are Upping The Betting Game Handicap (GBBPlus Race)",
+          "course": "Southwell",
+          "distance": "2m 102y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Senor Cortez",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Codiak",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "name": "Midnite A Next Generation Betting App Handicap (Div 1)",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dashing Donkey",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Triple P",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Jesse Luc",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
