@@ -1,12 +1,12 @@
 {
   "date": "2026-12-28",
-  "settled_at": "2026-12-28T18:06:47.168836Z",
+  "settled_at": "2026-12-28T18:17:50.193095Z",
   "summary": {
     "date": "2026-12-28",
     "tips": 51,
-    "settled": 49,
-    "unknown": 2,
-    "pnl": -24.634999999999998
+    "settled": 51,
+    "unknown": 0,
+    "pnl": -24.134999999999998
   },
   "races": [
     {
@@ -848,10 +848,10 @@
           "class_move": "similar",
           "reason": "Overbudget fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 733118 \u2014 has 2 recent wins in the figures. Latest recorded start: 7th at Wolverhampton over 6f 20y (Standard) on 2026-11-30. Course evidence at Southwell: 3rd over 6f 16y on 2026-10-26; 1st over 6f 16y on 2026-10-06 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 3rd over 7f at Chelmsford City (2026-11-26); 3rd over 6f 16y at Southwell (2026-10-26). Trainer signal: M Appleby is 32% at Southwell from 14 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Southwell, 6f 16y, going Standard, Class 6, field of 10. Also on the card: official rating 63; carries 9-7; about 5lb higher than a comparable winning weight on the card; cheek pieces. Connections: trained by M Appleby (2 on the card today); A Mullen rides and has 3 booked today. M Appleby is 32% (n=14) at Southwell in our results store. The market is led by Skewsby around 3.50 (form 898623); Overbudget is available at about 4.33, which is the price this case is built on. Worth a win bet at around 4.33 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Southwell",
           "time": "18:00",
@@ -867,11 +867,15 @@
           "class_move": "similar",
           "reason": "Beach Partee is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 109440 \u2014 won last time; has a win in the recent figures. At Southwell: 4th over 4f 214y (2026-10-26) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 6f 1y at Lingfield (2026-12-17); 4th over 5f 21y at Wolverhampton (2026-11-03). Trainer S Dixon is 23% at Southwell from 9 runs in our results store \u2014 a positive yard signal here. Ridden by K T O'Neill. S Dixon is 23% (n=9) at Southwell in our results store. Jockey\u2013trainer combo 22% together from 38 runs we have logged. On this going band, 18% from 3 runs in our history. Race conditions: Southwell, 6f 16y, Standard; field 10. Each-way only at this price (confidence 62%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "place",
+          "stake": 2.0,
+          "return": 3.5,
+          "pnl": 1.5,
+          "position": 3,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Southwell",
           "time": "18:00",
           "race": "Midnite A Next Generation Betting App Handicap (Div 2) (Class 6)"

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "source": "sportinglife",
-  "scraped_at": "2026-12-28T18:06:47.123430Z",
+  "scraped_at": "2026-12-28T18:17:50.139775Z",
   "meetings": [
     {
       "course": "Chepstow",
@@ -742,6 +742,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "Midnite A Next Generation Betting App Handicap (Div 2)",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Skewsby",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Contorno",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Beach Partee",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
             }
           ]
         }
