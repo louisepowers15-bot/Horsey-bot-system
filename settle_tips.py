@@ -22,9 +22,9 @@ from pathlib import Path
 ROOT = Path(".").resolve()
 
 # Leaderboard counts only settled days on/after this date (reset point)
-LEADERBOARD_FROM = date(2026, 12, 17)
+LEADERBOARD_FROM = date(2026, 12, 28)
 
-BOTS = ["BloodlineBetty", "PlaceHunter"]
+BOTS = ["BloodlineBetty", "PlaceHunter", "ValueFinder"]
 
 
 def parse_date(arg: str) -> date:
@@ -40,13 +40,9 @@ def norm(name: str) -> str:
 
 
 def place_terms(field_size: int, race_name: str = "", enhanced: bool = True):
-    """Each-way place terms.
+    """Each-way place terms (enhanced ≈ bookie extra places).
 
-    Standard industry-ish baseline, with optional *enhanced* places closer to
-    what Sky Bet / extra-places offers often pay (4–5 places in bigger fields).
-
-    We cannot read every bookie's board for free, so enhanced=True is a
-    practical model: bigger fields and handicaps get extra places.
+    Typical board: 8+ → 3 places; 12+ → 4; 16+ handicaps → 5.
     Returns (fraction_of_odds, n_places) or None if EW not sensible.
     """
     n = int(field_size or 0)
@@ -57,23 +53,18 @@ def place_terms(field_size: int, race_name: str = "", enhanced: bool = True):
         return None
 
     if enhanced:
-        # Sky-style / extra-places leaning rules (best-effort, not a quote)
-        if n >= 16 and is_handicap:
-            return 0.20, 5   # 1/5, 5 places — common enhanced handicap
-        if n >= 14:
-            return 0.20, 4 if is_handicap else 3
+        if n >= 16:
+            return (0.20, 5) if is_handicap else (0.20, 4)
         if n >= 12:
-            return 0.25, 4 if is_handicap else 3   # 1/4, 4 places handicaps
+            return (0.25, 4)
         if n >= 8:
-            return 0.20, 4 if is_handicap else 3   # extra place on many handicaps
-        # 5–7 runners
-        return 0.25, 2
+            return (0.20, 4) if is_handicap else (0.20, 3)
+        if n >= 5:
+            return (0.25, 2)
+        return None
 
-    # Conservative standard terms
-    if n >= 16 and is_handicap:
+    if n >= 16:
         return 0.25, 4
-    if n >= 12:
-        return 0.25, 3
     if n >= 8:
         return 0.20, 3
     if n >= 5:

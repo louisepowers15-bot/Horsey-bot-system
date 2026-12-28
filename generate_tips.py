@@ -51,13 +51,15 @@ except Exception:
 
 
 BOT_NAMES = [
-    "BloodlineBetty",  # sole win tipster — trip + going + form
-    "PlaceHunter",     # EW only, odds 8/1+, field must fit, can pass
+    "BloodlineBetty",  # win — form/trip/going; fade soft short favs with penalties
+    "PlaceHunter",     # EW — 8+ runners (3–5 places), odds 8/1+
+    "ValueFinder",     # value — model % vs price; weight/penalty; any odds
 ]
 
 WEIGHTS = {
-    "BloodlineBetty": {"form": 0.20, "trend": 0.12, "trainer": 0.10, "jockey": 0.06, "combo": 0.08, "value": 0.04, "field": 0.04, "going": 0.18, "trip": 0.18},
-    "PlaceHunter":    {"form": 0.24, "trend": 0.08, "trainer": 0.16, "jockey": 0.08, "combo": 0.10, "value": 0.10, "field": 0.10, "going": 0.06, "trip": 0.08},
+    "BloodlineBetty": {"form": 0.20, "trend": 0.12, "trainer": 0.12, "jockey": 0.06, "combo": 0.08, "value": 0.06, "field": 0.04, "going": 0.16, "trip": 0.16},
+    "PlaceHunter":    {"form": 0.22, "trend": 0.08, "trainer": 0.16, "jockey": 0.08, "combo": 0.10, "value": 0.10, "field": 0.14, "going": 0.06, "trip": 0.06},
+    "ValueFinder":    {"form": 0.14, "trend": 0.08, "trainer": 0.14, "jockey": 0.08, "combo": 0.08, "value": 0.28, "field": 0.04, "going": 0.08, "trip": 0.08},
 }
 
 # Common UK/IRE all-weather tracks
@@ -568,12 +570,25 @@ def score_bot(bot, r, rng):
     if r.get("_rank") == 1 and r["_form"] >= 0.60:
         s += 0.02
     # Punish short prices with soft form (market fav we don't trust)
+    odds_now = float(r.get("odds") or 99)
     if r.get("_rank") == 1 and r["_form"] < 0.48:
+        s -= 0.08
+    if r.get("_rank") == 1 and odds_now <= 2.5 and r["_form"] < 0.55:
         s -= 0.06
-    if r.get("_rank") == 1 and float(r.get("odds") or 99) <= 2.5 and r["_form"] < 0.55:
-        s -= 0.04
-    # Longshot tax unless form is strong
-    if float(r.get("odds") or 99) >= 12 and r["_form"] < 0.60:
+    delta_w = r.get("_weight_delta_lbs")
+    try:
+        delta_w = float(delta_w) if delta_w is not None else None
+    except (TypeError, ValueError):
+        delta_w = None
+    form_raw = str(r.get("_form_raw") or r.get("form") or "")
+    recent_wins = sum(1 for ch in form_raw[:4] if ch == "1")
+    if odds_now <= 3.5 and delta_w is not None and delta_w >= 3 and recent_wins >= 2:
+        s -= 0.10  # serial winner now carrying a real penalty
+    elif odds_now <= 4.0 and delta_w is not None and delta_w >= 5:
+        s -= 0.07
+    if odds_now <= 2.2 and (r.get("_class_move") or "") == "up":
+        s -= 0.05
+    if odds_now >= 12 and r["_form"] < 0.60:
         s -= 0.05
 
     # --- History rates (hard factors when samples exist) ---
@@ -659,8 +674,7 @@ def score_bot(bot, r, rng):
     model_p = max(0.04, min(0.45, s * 0.42))
     edge = model_p - implied
     r["_edge"] = round(edge, 4)
-    if bot == "DevilAdvocate":
-        # Mild price sensitivity + fade weak favourites
+    if False and bot == "DevilAdvocate":
         s += max(-0.03, min(0.06, edge * 0.35))
         if r["_rank"] == 1 and r["_form"] < 0.55:
             s += 0.03
@@ -762,11 +776,43 @@ def score_bot(bot, r, rng):
     except (TypeError, ValueError):
         mw, mp = None, None
     if bot == "BloodlineBetty" and mw is not None:
-        s = 0.65 * s + 0.35 * max(0.05, min(0.9, mw * 3.0))  # scale race-softmax ~ into score space
+        s = 0.65 * s + 0.35 * max(0.05, min(0.9, mw * 3.0))
     if bot == "PlaceHunter" and mp is not None:
         s = 0.60 * s + 0.40 * max(0.05, min(0.9, mp))
         if mw is not None:
             s += 0.05 * max(0.0, min(0.5, mw))
+    if bot == "ValueFinder":
+        implied = 1.0 / max(1.01, float(r.get("odds") or 10))
+        model_p = mw if mw is not None else max(0.04, min(0.40, s * 0.38))
+        edge = model_p - implied
+        r["_edge"] = round(edge, 4)
+        r["_model_p_est"] = round(float(model_p), 4)
+        s = 0.45 * s + 0.55 * max(0.05, min(0.92, 0.5 + edge * 2.2))
+        w_lbs, w_avg = r.get("_weight_lbs"), r.get("_field_avg_weight_lbs")
+        try:
+            w_lbs = float(w_lbs) if w_lbs is not None else None
+            w_avg = float(w_avg) if w_avg is not None else None
+        except (TypeError, ValueError):
+            w_lbs, w_avg = None, None
+        fur = r.get("_furlongs")
+        try:
+            fur = float(fur) if fur is not None else None
+        except (TypeError, ValueError):
+            fur = None
+        if w_lbs is not None and w_avg is not None:
+            rel = w_avg - w_lbs
+            if rel >= 5:
+                s += 0.08
+            elif rel >= 3:
+                s += 0.05
+            elif rel <= -5:
+                s -= 0.05
+            if fur is not None and fur >= 12 and rel >= 3:
+                s += 0.04
+        if delta_w is not None and delta_w <= -3:
+            s += 0.04
+        if delta_w is not None and delta_w >= 4 and odds_now <= 4:
+            s -= 0.06
 
     s += rng.uniform(-0.015, 0.015)
     return max(0.05, min(0.93, s))
@@ -781,6 +827,8 @@ def choose_type(bot, r, field_size, prob):
     # PlaceHunter is EW-only by design (caller already filtered odds/field)
     if bot == "PlaceHunter":
         return "ew"
+    if bot == "ValueFinder":
+        return "win"
     # Betty is a win tipster — stay on win bets (short favs allowed)
     if field_size < 7 or odds < 6.0:
         return "win"
@@ -804,9 +852,8 @@ def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True)
         form = float(r.get("_form") or 0)
         rank = int(r.get("_rank") or 99)
         if bot == "PlaceHunter":
-            # EW specialist: 8/1+, room for places, form must support a place angle
-            # Upper cap 100/1 — only if model still ranks them (rare)
-            if field_size < 7:
+            # EW: 8+ runners for 3+ places (12→4, 16→5 enhanced)
+            if field_size < 8:
                 continue
             if odds < 8.0:
                 continue
@@ -818,8 +865,21 @@ def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True)
                 continue
             if rank == 1 and odds < 8.5:
                 continue
-            # Prefer horses with some place shape in figures (not total blanks)
             if not (r.get("_form_raw") or r.get("form") or "").strip() and form < 0.50:
+                continue
+            candidates.append((prob, r))
+            continue
+        if bot == "ValueFinder":
+            edge = r.get("_edge")
+            try:
+                edge = float(edge) if edge is not None else None
+            except (TypeError, ValueError):
+                edge = None
+            if odds < 1.5:
+                continue
+            if edge is not None and edge < 0.02:
+                continue
+            if form < 0.30 and odds < 8:
                 continue
             candidates.append((prob, r))
             continue
@@ -837,7 +897,7 @@ def pick_for_bot(bot, ranked, field_size, used_names=None, force_diversity=True)
             continue
         candidates.append((prob, r))
     if not candidates:
-        if bot == "PlaceHunter":
+        if bot in ("PlaceHunter", "ValueFinder"):
             return None, None, None  # signal: pass the race
         # Betty may tip short favs; do not drop sub-2.4 prices here
         candidates = list(ranked[:5]) or list(ranked[:3])
@@ -914,6 +974,51 @@ def tipster_reason(bot, r, tip_type, conf, field_size, rivals: list | None = Non
     In-depth tip note (target 50+ words) using only card + history facts.
     Always includes form figures when present, plus concrete race context.
     """
+
+    
+    if bot == "ValueFinder":
+        name = (r.get("name") or "This horse").strip()
+        odds = float(r.get("odds") or 0)
+        form = str(r.get("_form_raw") or r.get("form") or "").strip()
+        trainer = (r.get("trainer") or "").strip()
+        edge = r.get("_edge")
+        model_p = r.get("_model_p_est") or r.get("_model_win_p_race") or r.get("_model_win_p")
+        try:
+            edge = float(edge) if edge is not None else None
+            model_p = float(model_p) if model_p is not None else None
+        except (TypeError, ValueError):
+            edge, model_p = None, None
+        implied = (1.0 / odds * 100) if odds > 1 else 0
+        bits = []
+        bits.append(f"{name} is the value angle at {odds:.1f}.")
+        if model_p is not None:
+            bits.append(f"Our model puts the win chance around {model_p*100:.0f}% versus the market's ~{implied:.0f}% implied by the price.")
+        if edge is not None and edge > 0:
+            bits.append(f"That is roughly {edge*100:.0f} points of edge before the book.")
+        delta = r.get("_weight_delta_lbs")
+        try:
+            delta = float(delta) if delta is not None else None
+        except (TypeError, ValueError):
+            delta = None
+        w_lbs, w_avg = r.get("_weight_lbs"), r.get("_field_avg_weight_lbs")
+        try:
+            w_lbs = float(w_lbs) if w_lbs is not None else None
+            w_avg = float(w_avg) if w_avg is not None else None
+        except (TypeError, ValueError):
+            w_lbs, w_avg = None, None
+        if w_lbs is not None and w_avg is not None and (w_avg - w_lbs) >= 3:
+            bits.append(f"They are about {w_avg-w_lbs:.0f}lb lighter than the field average — a real help if this develops into a stamina test.")
+        if delta is not None and delta <= -2:
+            bits.append(f"They are down about {abs(delta):.0f}lb versus a recent winning mark.")
+        if delta is not None and delta >= 4 and odds <= 5:
+            bits.append("The market still loves them despite a clear rise in the weights — that is often a trap for short prices, not a value ticket.")
+        if trainer:
+            bits.append(f"{trainer}'s runners and the trip/going signals on the card are part of why the model price is above the board.")
+        if form:
+            bits.append(f"Form figures {form} are only one input; value is the gap between chance and odds, not a beauty contest of recent wins.")
+        bits.append(f"Conf {conf}% — this is a price play, not a 'must be favourite' play.")
+        text = " ".join(bits)
+        return text
 
     if bot == "PlaceHunter":
         name = (r.get("name") or "This horse").strip()
@@ -1468,6 +1573,13 @@ def build_tips_for_races(d, flat_races):
                 mwp = None
             if mwp is not None and bot == "BloodlineBetty":
                 conf = int(round(0.7 * conf + 0.3 * max(40, min(85, mwp * 100 * 2.2))))
+            if bot == "ValueFinder":
+                edge_c = best.get("_edge")
+                try:
+                    edge_c = float(edge_c) if edge_c is not None else 0.0
+                except (TypeError, ValueError):
+                    edge_c = 0.0
+                conf = int(round(min(82, max(48, conf + edge_c * 120))))
             if bot == "PlaceHunter":
                 mpp = best.get("_model_place_p")
                 try:
@@ -1488,9 +1600,9 @@ def build_tips_for_races(d, flat_races):
             # --- Selective: each bot may PASS this race ---
             pass_reason = None
             if bot == "PlaceHunter":
-                # EW book: 8/1+ up to 100/1, field must support places
-                if field_size < 7:
-                    pass_reason = "field too small for EW place terms"
+                # EW: 8+ runners (3 places; 12→4; 16→5 enhanced)
+                if field_size < 8:
+                    pass_reason = "need 8+ runners for solid EW place terms"
                 elif odds_f < 8.0:
                     pass_reason = "price under 8/1 — not an EW target"
                 elif odds_f > 80.0:
@@ -1504,7 +1616,21 @@ def build_tips_for_races(d, flat_races):
                 elif conf < 58:
                     pass_reason = "confidence below PlaceHunter bar (need 58%+)"
                 else:
-                    tip_type = "ew"  # force
+                    tip_type = "ew"
+            elif bot == "ValueFinder":
+                edge_f = best.get("_edge")
+                try:
+                    edge_f = float(edge_f) if edge_f is not None else None
+                except (TypeError, ValueError):
+                    edge_f = None
+                if odds_f < 1.5:
+                    pass_reason = "price too short for a value play"
+                elif edge_f is not None and edge_f < 0.025:
+                    pass_reason = "no value edge vs market implied odds"
+                elif conf < 55:
+                    pass_reason = "confidence below ValueFinder bar (need 55%+)"
+                else:
+                    tip_type = "win"
             elif conf < 66:
                 pass_reason = "confidence below threshold (need 66%+)"
             elif form_f < 0.48:
@@ -1622,7 +1748,8 @@ def build_tips_for_races(d, flat_races):
             "history_runs": int(hist_index.get("runs") or 0),
             "active_bots": ["BloodlineBetty", "PlaceHunter"],
             "hot_pick_rules": "BloodlineBetty single best win tip of the day",
-            "placehunter_rules": "EW only, odds 8.0–100, field 7+, form required",
+            "placehunter_rules": "EW only, odds 8.0–100, field 8+ (3–5 places), form required",
+            "valuefinder_rules": "Win bets where model win% beats market implied; weight/penalty aware; any odds",
         },
     }
 
