@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "sportinglife",
-  "scraped_at": "2026-12-29T17:38:07.238372Z",
+  "scraped_at": "2026-12-29T18:33:53.483890Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -578,6 +578,34 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 2.88
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "name": "All Weather Championships Season 14 Nursery",
+          "course": "Wolverhampton",
+          "distance": "6f 20y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Raslan",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.36
+            },
+            {
+              "name": "True Charm",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Romeo Guest",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
             }
           ]
         }

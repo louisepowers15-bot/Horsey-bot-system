@@ -1,12 +1,12 @@
 {
   "date": "2026-12-29",
-  "settled_at": "2026-12-29T17:38:07.290669Z",
+  "settled_at": "2026-12-29T18:33:53.529466Z",
   "summary": {
     "date": "2026-12-29",
     "tips": 18,
-    "settled": 17,
-    "unknown": 1,
-    "pnl": -1.995000000000001
+    "settled": 18,
+    "unknown": 0,
+    "pnl": -3.995000000000001
   },
   "races": [
     {
@@ -462,11 +462,15 @@
           "class_move": "similar",
           "reason": "Harry's Pop is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 342351 \u2014 finished third last time; has been top-three 4 times recently. At Wolverhampton: 2nd over 6f 20y (2026-11-16) \u2014 that course form is a real reason to expect another place. At a similar trip: 3rd over 6f 1y at Lingfield (2026-12-14); 4th over 6f at Chelmsford City (2026-11-26). Trainer Dylan Cunha is 7% at Wolverhampton from 5 runs in our results store \u2014 a positive yard signal here. Ridden by L Morris. Dylan Cunha is 7% (n=5) at Wolverhampton in our results store. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Wolverhampton, 6f 20y, Standard; field 10. Each-way only at this price (confidence 62%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "18:00",
           "race": "All Weather Championships Season 14 Nursery (Class 5)"
