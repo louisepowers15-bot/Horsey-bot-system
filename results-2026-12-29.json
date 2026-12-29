@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "sportinglife",
-  "scraped_at": "2026-12-29T16:59:08.407390Z",
+  "scraped_at": "2026-12-29T17:30:12.714429Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -529,6 +529,33 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "17:00",
+          "name": "Midnite, A Next Generation Betting App Apprentice Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 5f 219y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Sycamore Gap",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Belle Of Kt",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
             }
           ]
         }
