@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "sportinglife",
-  "scraped_at": "2026-12-29T14:52:43.912088Z",
+  "scraped_at": "2026-12-29T15:56:40.810814Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -125,6 +125,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "14:57",
+          "name": "Coral Challow Novices' Hurdle (Grade 1) (In Memory of Tom O'Brien) (GBB Race)",
+          "course": "Newbury",
+          "distance": "2m 4f 118y",
+          "going": "Good to Soft (Soft in Places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Smokehouse",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Diamond Street",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Fairy Park",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "15:30",
+          "name": "Join Coral 'Bet 10 Pound Get 50 Pound' Handicap Hurdle",
+          "course": "Newbury",
+          "distance": "2m 4f 118y",
+          "going": "Good to Soft (Soft in Places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Beat The Bat",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Sappingirl",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "King Of The Road",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
             }
           ]
         }
@@ -252,6 +308,50 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "14:48",
+          "name": "Chas Handicap Hurdle",
+          "course": "Kelso",
+          "distance": "2m 6f 151y",
+          "going": "Good to Soft (Good in places )",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Sunset Hill",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Thorneylands",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            }
+          ]
+        },
+        {
+          "time": "15:22",
+          "name": "Aspall Amateur Jockeys' Handicap Chase (GBB Race)",
+          "course": "Kelso",
+          "distance": "3m 2f 39y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Blakey Boy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Big John Wayne",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
             }
           ]
         }
@@ -409,6 +509,28 @@
               "sp": 3.0
             }
           ]
+        },
+        {
+          "time": "15:10",
+          "name": "Bet 10 Pound Get 10 Pound With BetTOM Handicap Chase (GBB Race)",
+          "course": "Doncaster",
+          "distance": "2m 7f 214y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Leader Crik",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Docpickedme",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
         }
       ]
     },
@@ -558,6 +680,84 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "14:40",
+          "name": "Ryanair December Hurdle (Grade 1)",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Good to Yielding",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Lossiemouth",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.2
+            },
+            {
+              "name": "Mange Tout",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:14",
+          "name": "Paddy Power Apparently It's Tuesday Handicap Hurdle (0-150) (Listed)",
+          "course": "Leopardstown",
+          "distance": "2m 4f 103y",
+          "going": "Good to Yielding",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Lieber Nicc",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Le Moulin Rouge",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Dream On Baby",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Blake",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 12.0
+            }
+          ]
+        },
+        {
+          "time": "15:44",
+          "name": "Paddy Power Social Battery's Gone Flat Race",
+          "course": "Leopardstown",
+          "distance": "2m",
+          "going": "Good to Yielding",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Ceasar's Ball",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Golden Current",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
             }
           ]
         }
@@ -731,6 +931,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 1.83
+            }
+          ]
+        },
+        {
+          "time": "15:03",
+          "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+          "course": "Limerick",
+          "distance": "2m 3f",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dieux Diligence",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.8
+            },
+            {
+              "name": "Barrow Side Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 126.0
+            },
+            {
+              "name": "For My Lady",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:33",
+          "name": "Limerick Racecourse Vets Maiden Hurdle (In Memory Of Andrew McNamara)",
+          "course": "Limerick",
+          "distance": "2m 3f",
+          "going": "Soft to Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Whispered Verdict",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Nothingtodowithyou",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Coq Noir",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
             }
           ]
         }
