@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "sportinglife",
-  "scraped_at": "2026-12-29T18:33:53.483890Z",
+  "scraped_at": "2026-12-29T19:45:52.184277Z",
   "meetings": [
     {
       "course": "Newbury",
@@ -606,6 +606,78 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "name": "AW Trials Day At Newcastle 13th February Novice Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Veronique",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Star Baby",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "name": "AWC Finals Day At Newcastle 26th March Nursery",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Hello You Ten",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Percy Shaw",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Orfilia",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Bridget's Baby",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Shalaa Asker",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
             }
           ]
         }
