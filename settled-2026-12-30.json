@@ -1,12 +1,12 @@
 {
   "date": "2026-12-30",
-  "settled_at": "2026-12-30T18:19:04.220771Z",
+  "settled_at": "2026-12-30T19:14:35.289390Z",
   "summary": {
     "date": "2026-12-30",
     "tips": 7,
-    "settled": 5,
-    "unknown": 2,
-    "pnl": -8.0
+    "settled": 7,
+    "unknown": 0,
+    "pnl": -11.0
   },
   "races": [
     {
@@ -262,10 +262,10 @@
           "class_move": "similar",
           "reason": "Justmyluck fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 111407 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Newcastle over 5f (Standard) on 2026-12-12. Course evidence at Newcastle: 1st over 5f on 2026-12-12; 1st over 5f on 2026-12-05 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 5f at Newcastle (2026-12-12); 1st over 5f at Newcastle (2026-12-05). Trainer signal: Miss L A Perratt is 22% at Newcastle from 10 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 6f, going Standard, Class 5, field of 13. Also on the card: official rating 69; carries 9-3; hood. Connections: trained by Miss L A Perratt (2 on the card today); William Pyle rides and has 2 booked today. Miss L A Perratt is 22% (n=10) at Newcastle in our results store. Justmyluck is 36% at Newcastle from 3 runs on file. The market is led by Kimbara around 2.38 (form 267303); Justmyluck is available at about 8.50, which is the price this case is built on. Worth a win bet at around 8.50 on the evidence above.",
           "stars": 2,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Newcastle",
           "time": "18:55",
@@ -281,11 +281,15 @@
           "class_move": "similar",
           "reason": "Justmyluck is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 111407 \u2014 won last time; has 3 recent wins in the figures. At Newcastle: 1st over 5f (2026-12-12); 1st over 5f (2026-12-05) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 5f at Newcastle (2026-12-12); 1st over 5f at Newcastle (2026-12-05). Trainer Miss L A Perratt is 22% at Newcastle from 10 runs in our results store \u2014 a positive yard signal here. Ridden by William Pyle. Miss L A Perratt is 22% (n=10) at Newcastle in our results store. Justmyluck is 36% at Newcastle from 3 runs on file. On this going band, 36% from 3 runs in our history. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Newcastle, 6f, Standard; field 13. Each-way only at this price (confidence 70%).",
           "stars": 2,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Newcastle",
           "time": "18:55",
           "race": "Midnite It's Actually Pretty Good Handicap (Class 5)"

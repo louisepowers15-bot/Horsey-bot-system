@@ -1,52 +1,52 @@
 {
   "ok": true,
-  "n_races_total": 1198,
-  "n_train": 838,
-  "n_test": 360,
+  "n_races_total": 1220,
+  "n_train": 854,
+  "n_test": 366,
   "market_favourite_win": {
-    "n": 360,
-    "wins": 130,
-    "strike": 36.11,
-    "stakes": 360.0,
-    "returns": 328.64,
-    "pnl": -31.36,
-    "roi": -8.71
+    "n": 366,
+    "wins": 135,
+    "strike": 36.89,
+    "stakes": 366.0,
+    "returns": 333.21,
+    "pnl": -32.79,
+    "roi": -8.96
   },
   "model_win": {
-    "n": 360,
-    "wins": 129,
-    "strike": 35.83,
-    "stakes": 360.0,
-    "returns": 330.51,
-    "pnl": -29.49,
-    "roi": -8.19
+    "n": 366,
+    "wins": 135,
+    "strike": 36.89,
+    "stakes": 366.0,
+    "returns": 337.58,
+    "pnl": -28.42,
+    "roi": -7.77
   },
   "model_win_by_odds_band": {
     "1-3": {
-      "n": 205,
-      "wins": 94,
-      "strike": 45.85,
-      "stakes": 205.0,
-      "returns": 196.68,
-      "pnl": -8.32,
-      "roi": -4.06
+      "n": 212,
+      "wins": 103,
+      "strike": 48.58,
+      "stakes": 212.0,
+      "returns": 217.25,
+      "pnl": 5.25,
+      "roi": 2.48
     },
     "3-6": {
       "n": 149,
-      "wins": 35,
-      "strike": 23.49,
+      "wins": 32,
+      "strike": 21.48,
       "stakes": 149.0,
-      "returns": 133.83,
-      "pnl": -15.17,
-      "roi": -10.18
+      "returns": 120.33,
+      "pnl": -28.67,
+      "roi": -19.24
     },
     "6-12": {
-      "n": 6,
+      "n": 5,
       "wins": 0,
       "strike": 0.0,
-      "stakes": 6.0,
+      "stakes": 5.0,
       "returns": 0,
-      "pnl": -6.0,
+      "pnl": -5.0,
       "roi": -100.0
     },
     "12+": {
@@ -58,14 +58,14 @@
     }
   },
   "model_ew_long_price": {
-    "n": 357,
-    "wins": 38,
-    "places": 119,
-    "place_pct": 33.33,
-    "stakes": 714.0,
-    "returns": 639.38,
-    "pnl": -74.62,
-    "roi": -10.45
+    "n": 364,
+    "wins": 35,
+    "places": 123,
+    "place_pct": 33.79,
+    "stakes": 728.0,
+    "returns": 629.12,
+    "pnl": -98.88,
+    "roi": -13.58
   },
   "note": "Walk-forward: train on earlier races only. EW uses place model among odds>=6."
 }

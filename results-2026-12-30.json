@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T18:19:04.184967Z",
+  "scraped_at": "2026-12-30T19:14:35.253837Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -531,6 +531,56 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 15.0
+            }
+          ]
+        },
+        {
+          "time": "18:25",
+          "name": "ARC AW Bonus Is One Of A Kind Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Ephron",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "You Sexy Thing",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.2
+            }
+          ]
+        },
+        {
+          "time": "18:55",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Massimo Blue",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Mythical Phoenix",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Yorkshire Glory",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
             }
           ]
         }
