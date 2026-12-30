@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T14:00:08.561267Z",
+  "scraped_at": "2026-12-30T15:30:21.454141Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -111,6 +111,62 @@
               "sp": 19.0
             }
           ]
+        },
+        {
+          "time": "14:18",
+          "name": "Betway All The Best Novices' Handicap Chase (GBB Race)",
+          "course": "Haydock",
+          "distance": "3m 1f 125y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Senator",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "The Burren Man",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Laganhill",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "14:53",
+          "name": "Betway Last Fling Happy New Year Handicap Chase (GBB Race)",
+          "course": "Haydock",
+          "distance": "3m 4f 97y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cadell",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 41.0
+            },
+            {
+              "name": "Jupiter Des Bordes",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Famous Bridge",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
+            }
+          ]
         }
       ]
     },
@@ -192,6 +248,84 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 5.5
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "Byerley Stud Golden Ace Mares' Novices' Hurdle (Listed) (GBB Race)",
+          "course": "Taunton",
+          "distance": "2m 104y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Mets Ta Ceinture",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Sorgean",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "14:35",
+          "name": "Boyle Sports Handicap Hurdle",
+          "course": "Taunton",
+          "distance": "2m 7f 198y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ugo Bingo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Cooler Than Me",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Dalcassian Girl",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "name": "Boyle Sports Now Open In Exmouth Handicap Chase",
+          "course": "Taunton",
+          "distance": "3m 2f 57y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Anytrixwilldo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Kayf Baha",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Kit's Coty",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
             }
           ]
         }

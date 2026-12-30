@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-30T14:00:08.618086+00:00",
+  "updated_at": "2026-12-30T15:30:21.514290+00:00",
   "reset_from": "2026-12-28",
   "bots": {
     "BloodlineBetty": {
-      "tips": 27,
+      "tips": 28,
       "wins": 4,
       "places": 0,
-      "losses": 23,
-      "unknown": 3,
+      "losses": 24,
+      "unknown": 2,
       "voids": 0,
-      "stakes": 27.0,
+      "stakes": 28.0,
       "returns": 14.12,
-      "pnl": -12.88,
-      "avg_odds": 4.5,
+      "pnl": -13.88,
+      "avg_odds": 4.47,
       "style": {
-        "win": 27,
+        "win": 28,
         "ew": 0
       },
-      "win_tips": 27,
+      "win_tips": 28,
       "win_wins": 4,
       "ew_tips": 0,
       "ew_places": 0,
@@ -29,9 +29,9 @@
           "win_pct": 0.0
         },
         "mid": {
-          "n": 10,
+          "n": 11,
           "wins": 1,
-          "win_pct": 10.0
+          "win_pct": 9.1
         },
         "high": {
           "n": 17,
@@ -39,30 +39,30 @@
           "win_pct": 17.6
         }
       },
-      "win_pct": 14.8,
-      "win_bet_pct": 14.8,
+      "win_pct": 14.3,
+      "win_bet_pct": 14.3,
       "ew_place_pct": null,
       "ew_win_pct": null,
-      "roi_pct": -47.7
+      "roi_pct": -49.6
     },
     "PlaceHunter": {
-      "tips": 32,
+      "tips": 33,
       "wins": 2,
       "places": 9,
-      "losses": 21,
-      "unknown": 2,
+      "losses": 22,
+      "unknown": 1,
       "voids": 0,
-      "stakes": 64.0,
+      "stakes": 66.0,
       "returns": 52.25,
-      "pnl": -11.75,
-      "avg_odds": 10.81,
+      "pnl": -13.75,
+      "avg_odds": 10.88,
       "style": {
         "win": 0,
-        "ew": 32
+        "ew": 33
       },
       "win_tips": 0,
       "win_wins": 0,
-      "ew_tips": 32,
+      "ew_tips": 33,
       "ew_places": 11,
       "ew_wins": 2,
       "conf": {
@@ -72,9 +72,9 @@
           "win_pct": 0.0
         },
         "mid": {
-          "n": 24,
+          "n": 25,
           "wins": 1,
-          "win_pct": 4.2
+          "win_pct": 4.0
         },
         "high": {
           "n": 8,
@@ -82,11 +82,11 @@
           "win_pct": 12.5
         }
       },
-      "win_pct": 6.2,
+      "win_pct": 6.1,
       "win_bet_pct": null,
-      "ew_place_pct": 34.4,
-      "ew_win_pct": 6.2,
-      "roi_pct": -18.4
+      "ew_place_pct": 33.3,
+      "ew_win_pct": 6.1,
+      "roi_pct": -20.8
     },
     "ValueFinder": {
       "tips": 12,
@@ -136,21 +136,21 @@
     "all": {
       "bots": {
         "BloodlineBetty": {
-          "tips": 27,
+          "tips": 28,
           "wins": 4,
           "places": 0,
-          "losses": 23,
-          "unknown": 3,
+          "losses": 24,
+          "unknown": 2,
           "voids": 0,
-          "stakes": 27.0,
+          "stakes": 28.0,
           "returns": 14.12,
-          "pnl": -12.88,
-          "avg_odds": 4.5,
+          "pnl": -13.88,
+          "avg_odds": 4.47,
           "style": {
-            "win": 27,
+            "win": 28,
             "ew": 0
           },
-          "win_tips": 27,
+          "win_tips": 28,
           "win_wins": 4,
           "ew_tips": 0,
           "ew_places": 0,
@@ -162,9 +162,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 10,
+              "n": 11,
               "wins": 1,
-              "win_pct": 10.0
+              "win_pct": 9.1
             },
             "high": {
               "n": 17,
@@ -172,30 +172,30 @@
               "win_pct": 17.6
             }
           },
-          "win_pct": 14.8,
-          "win_bet_pct": 14.8,
+          "win_pct": 14.3,
+          "win_bet_pct": 14.3,
           "ew_place_pct": null,
           "ew_win_pct": null,
-          "roi_pct": -47.7
+          "roi_pct": -49.6
         },
         "PlaceHunter": {
-          "tips": 32,
+          "tips": 33,
           "wins": 2,
           "places": 9,
-          "losses": 21,
-          "unknown": 2,
+          "losses": 22,
+          "unknown": 1,
           "voids": 0,
-          "stakes": 64.0,
+          "stakes": 66.0,
           "returns": 52.25,
-          "pnl": -11.75,
-          "avg_odds": 10.81,
+          "pnl": -13.75,
+          "avg_odds": 10.88,
           "style": {
             "win": 0,
-            "ew": 32
+            "ew": 33
           },
           "win_tips": 0,
           "win_wins": 0,
-          "ew_tips": 32,
+          "ew_tips": 33,
           "ew_places": 11,
           "ew_wins": 2,
           "conf": {
@@ -205,9 +205,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 24,
+              "n": 25,
               "wins": 1,
-              "win_pct": 4.2
+              "win_pct": 4.0
             },
             "high": {
               "n": 8,
@@ -215,11 +215,11 @@
               "win_pct": 12.5
             }
           },
-          "win_pct": 6.2,
+          "win_pct": 6.1,
           "win_bet_pct": null,
-          "ew_place_pct": 34.4,
-          "ew_win_pct": 6.2,
-          "roi_pct": -18.4
+          "ew_place_pct": 33.3,
+          "ew_win_pct": 6.1,
+          "roi_pct": -20.8
         },
         "ValueFinder": {
           "tips": 12,
@@ -271,21 +271,21 @@
     "week": {
       "bots": {
         "BloodlineBetty": {
-          "tips": 27,
+          "tips": 28,
           "wins": 4,
           "places": 0,
-          "losses": 23,
-          "unknown": 3,
+          "losses": 24,
+          "unknown": 2,
           "voids": 0,
-          "stakes": 27.0,
+          "stakes": 28.0,
           "returns": 14.12,
-          "pnl": -12.88,
-          "avg_odds": 4.5,
+          "pnl": -13.88,
+          "avg_odds": 4.47,
           "style": {
-            "win": 27,
+            "win": 28,
             "ew": 0
           },
-          "win_tips": 27,
+          "win_tips": 28,
           "win_wins": 4,
           "ew_tips": 0,
           "ew_places": 0,
@@ -297,9 +297,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 10,
+              "n": 11,
               "wins": 1,
-              "win_pct": 10.0
+              "win_pct": 9.1
             },
             "high": {
               "n": 17,
@@ -307,30 +307,30 @@
               "win_pct": 17.6
             }
           },
-          "win_pct": 14.8,
-          "win_bet_pct": 14.8,
+          "win_pct": 14.3,
+          "win_bet_pct": 14.3,
           "ew_place_pct": null,
           "ew_win_pct": null,
-          "roi_pct": -47.7
+          "roi_pct": -49.6
         },
         "PlaceHunter": {
-          "tips": 32,
+          "tips": 33,
           "wins": 2,
           "places": 9,
-          "losses": 21,
-          "unknown": 2,
+          "losses": 22,
+          "unknown": 1,
           "voids": 0,
-          "stakes": 64.0,
+          "stakes": 66.0,
           "returns": 52.25,
-          "pnl": -11.75,
-          "avg_odds": 10.81,
+          "pnl": -13.75,
+          "avg_odds": 10.88,
           "style": {
             "win": 0,
-            "ew": 32
+            "ew": 33
           },
           "win_tips": 0,
           "win_wins": 0,
-          "ew_tips": 32,
+          "ew_tips": 33,
           "ew_places": 11,
           "ew_wins": 2,
           "conf": {
@@ -340,9 +340,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 24,
+              "n": 25,
               "wins": 1,
-              "win_pct": 4.2
+              "win_pct": 4.0
             },
             "high": {
               "n": 8,
@@ -350,11 +350,11 @@
               "win_pct": 12.5
             }
           },
-          "win_pct": 6.2,
+          "win_pct": 6.1,
           "win_bet_pct": null,
-          "ew_place_pct": 34.4,
-          "ew_win_pct": 6.2,
-          "roi_pct": -18.4
+          "ew_place_pct": 33.3,
+          "ew_win_pct": 6.1,
+          "roi_pct": -20.8
         },
         "ValueFinder": {
           "tips": 12,
@@ -406,21 +406,21 @@
     "month": {
       "bots": {
         "BloodlineBetty": {
-          "tips": 27,
+          "tips": 28,
           "wins": 4,
           "places": 0,
-          "losses": 23,
-          "unknown": 3,
+          "losses": 24,
+          "unknown": 2,
           "voids": 0,
-          "stakes": 27.0,
+          "stakes": 28.0,
           "returns": 14.12,
-          "pnl": -12.88,
-          "avg_odds": 4.5,
+          "pnl": -13.88,
+          "avg_odds": 4.47,
           "style": {
-            "win": 27,
+            "win": 28,
             "ew": 0
           },
-          "win_tips": 27,
+          "win_tips": 28,
           "win_wins": 4,
           "ew_tips": 0,
           "ew_places": 0,
@@ -432,9 +432,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 10,
+              "n": 11,
               "wins": 1,
-              "win_pct": 10.0
+              "win_pct": 9.1
             },
             "high": {
               "n": 17,
@@ -442,30 +442,30 @@
               "win_pct": 17.6
             }
           },
-          "win_pct": 14.8,
-          "win_bet_pct": 14.8,
+          "win_pct": 14.3,
+          "win_bet_pct": 14.3,
           "ew_place_pct": null,
           "ew_win_pct": null,
-          "roi_pct": -47.7
+          "roi_pct": -49.6
         },
         "PlaceHunter": {
-          "tips": 32,
+          "tips": 33,
           "wins": 2,
           "places": 9,
-          "losses": 21,
-          "unknown": 2,
+          "losses": 22,
+          "unknown": 1,
           "voids": 0,
-          "stakes": 64.0,
+          "stakes": 66.0,
           "returns": 52.25,
-          "pnl": -11.75,
-          "avg_odds": 10.81,
+          "pnl": -13.75,
+          "avg_odds": 10.88,
           "style": {
             "win": 0,
-            "ew": 32
+            "ew": 33
           },
           "win_tips": 0,
           "win_wins": 0,
-          "ew_tips": 32,
+          "ew_tips": 33,
           "ew_places": 11,
           "ew_wins": 2,
           "conf": {
@@ -475,9 +475,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 24,
+              "n": 25,
               "wins": 1,
-              "win_pct": 4.2
+              "win_pct": 4.0
             },
             "high": {
               "n": 8,
@@ -485,11 +485,11 @@
               "win_pct": 12.5
             }
           },
-          "win_pct": 6.2,
+          "win_pct": 6.1,
           "win_bet_pct": null,
-          "ew_place_pct": 34.4,
-          "ew_win_pct": 6.2,
-          "roi_pct": -18.4
+          "ew_place_pct": 33.3,
+          "ew_win_pct": 6.1,
+          "roi_pct": -20.8
         },
         "ValueFinder": {
           "tips": 12,
@@ -541,21 +541,21 @@
     "year": {
       "bots": {
         "BloodlineBetty": {
-          "tips": 27,
+          "tips": 28,
           "wins": 4,
           "places": 0,
-          "losses": 23,
-          "unknown": 3,
+          "losses": 24,
+          "unknown": 2,
           "voids": 0,
-          "stakes": 27.0,
+          "stakes": 28.0,
           "returns": 14.12,
-          "pnl": -12.88,
-          "avg_odds": 4.5,
+          "pnl": -13.88,
+          "avg_odds": 4.47,
           "style": {
-            "win": 27,
+            "win": 28,
             "ew": 0
           },
-          "win_tips": 27,
+          "win_tips": 28,
           "win_wins": 4,
           "ew_tips": 0,
           "ew_places": 0,
@@ -567,9 +567,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 10,
+              "n": 11,
               "wins": 1,
-              "win_pct": 10.0
+              "win_pct": 9.1
             },
             "high": {
               "n": 17,
@@ -577,30 +577,30 @@
               "win_pct": 17.6
             }
           },
-          "win_pct": 14.8,
-          "win_bet_pct": 14.8,
+          "win_pct": 14.3,
+          "win_bet_pct": 14.3,
           "ew_place_pct": null,
           "ew_win_pct": null,
-          "roi_pct": -47.7
+          "roi_pct": -49.6
         },
         "PlaceHunter": {
-          "tips": 32,
+          "tips": 33,
           "wins": 2,
           "places": 9,
-          "losses": 21,
-          "unknown": 2,
+          "losses": 22,
+          "unknown": 1,
           "voids": 0,
-          "stakes": 64.0,
+          "stakes": 66.0,
           "returns": 52.25,
-          "pnl": -11.75,
-          "avg_odds": 10.81,
+          "pnl": -13.75,
+          "avg_odds": 10.88,
           "style": {
             "win": 0,
-            "ew": 32
+            "ew": 33
           },
           "win_tips": 0,
           "win_wins": 0,
-          "ew_tips": 32,
+          "ew_tips": 33,
           "ew_places": 11,
           "ew_wins": 2,
           "conf": {
@@ -610,9 +610,9 @@
               "win_pct": 0.0
             },
             "mid": {
-              "n": 24,
+              "n": 25,
               "wins": 1,
-              "win_pct": 4.2
+              "win_pct": 4.0
             },
             "high": {
               "n": 8,
@@ -620,11 +620,11 @@
               "win_pct": 12.5
             }
           },
-          "win_pct": 6.2,
+          "win_pct": 6.1,
           "win_bet_pct": null,
-          "ew_place_pct": 34.4,
-          "ew_win_pct": 6.2,
-          "roi_pct": -18.4
+          "ew_place_pct": 33.3,
+          "ew_win_pct": 6.1,
+          "roi_pct": -20.8
         },
         "ValueFinder": {
           "tips": 12,
@@ -677,12 +677,12 @@
   "best_roi": "PlaceHunter",
   "best_win": "BloodlineBetty",
   "hot_pick": {
-    "n": 2,
+    "n": 3,
     "wins": 0,
     "places": 0,
-    "stakes": 2.0,
+    "stakes": 3.0,
     "returns": 0.0,
-    "pnl": -2.0,
+    "pnl": -3.0,
     "days": [
       {
         "date": "2026-12-28",
@@ -697,6 +697,13 @@
         "wins": 0,
         "pnl": -1.0,
         "horse": "Saxophonic"
+      },
+      {
+        "date": "2026-12-30",
+        "n": 1,
+        "wins": 0,
+        "pnl": -1.0,
+        "horse": "Jukebox D'eddy"
       }
     ],
     "win_pct": 0.0,
@@ -720,9 +727,9 @@
     {
       "date": "2026-12-30",
       "tips": 7,
-      "settled": 2,
-      "unknown": 5,
-      "pnl": -4.0
+      "settled": 4,
+      "unknown": 3,
+      "pnl": -7.0
     }
   ],
   "last_settled": "2026-12-30"

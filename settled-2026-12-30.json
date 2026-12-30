@@ -1,12 +1,12 @@
 {
   "date": "2026-12-30",
-  "settled_at": "2026-12-30T14:00:08.612013Z",
+  "settled_at": "2026-12-30T15:30:21.508099Z",
   "summary": {
     "date": "2026-12-30",
     "tips": 7,
-    "settled": 2,
-    "unknown": 5,
-    "pnl": -4.0
+    "settled": 4,
+    "unknown": 3,
+    "pnl": -7.0
   },
   "races": [
     {
@@ -102,11 +102,15 @@
           "class_move": "similar",
           "reason": "I Wish You is the each-way pick at about 13.00 because the place case is stronger than a blind stab at a big price. Form on the card is 4U3134 \u2014 has been top-three 3 times recently. At Haydock: 3rd over 3m 1f 125y (2025-12-30) \u2014 that course form is a real reason to expect another place. At a similar trip: 4th over 3m 5f 190y at Newcastle (2026-11-28). Trained by L Russell & M Scudamore (6 on the card today). Ridden by P W Wadge. Jockey\u2013trainer combo 15% together from 5 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Haydock, 3m 4f 97y, Chase: soft-good to soft in places; hurdle: good to soft-soft in places; field 15. Each-way only at this price (confidence 62%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Haydock",
           "time": "14:53",
           "race": "Betway Last Fling Happy New Year Handicap Chase (GBB Race) (Class 3)"
@@ -164,10 +168,10 @@
           "class_move": "similar",
           "reason": "Jukebox D'eddy fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 421311 \u2014 has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 4th at Market Rasen over 2m 7f 191y (Good to Soft (Good in places)) on 2026-11-26. Course evidence at Taunton: 1st over 3m 2f 57y on 2025-12-30 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 2nd over 3m 1f 44y at Hereford (2026-04-06); 1st over 3m 2f 57y at Taunton (2025-12-30). Today's race: Taunton, 3m 2f 57y, going Good, Class 5, field of 10. Also on the card: official rating 89; carries 11-4; tongue strap, visor. Connections: trained by T R Gretton; S Bowen rides and has 5 booked today. Jukebox D'eddy is at the head of the market around 3.75 on our prices. Worth a win bet at around 3.75 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Taunton",
           "time": "15:10",
