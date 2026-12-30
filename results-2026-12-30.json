@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T15:30:21.454141Z",
+  "scraped_at": "2026-12-30T15:38:39.179814Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -167,6 +167,28 @@
               "sp": 15.0
             }
           ]
+        },
+        {
+          "time": "15:28",
+          "name": "Betway Handicap Hurdle",
+          "course": "Haydock",
+          "distance": "1m 7f 144y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Static",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Bucephalus",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            }
+          ]
         }
       ]
     },
@@ -326,6 +348,33 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 10.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "races": [
+        {
+          "time": "15:20",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Newcastle",
+          "distance": "1m 4f 98y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "West Tyrone",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "It's All About You",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
             }
           ]
         }
