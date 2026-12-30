@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T15:38:39.179814Z",
+  "scraped_at": "2026-12-30T16:50:25.686128Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -350,6 +350,28 @@
               "sp": 10.0
             }
           ]
+        },
+        {
+          "time": "15:45",
+          "name": "Boyle Sports Conditional Jockeys' Training Series Handicap Hurdle",
+          "course": "Taunton",
+          "distance": "2m 3f 1y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Poet Laureate",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Walkadina",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
         }
       ]
     },
@@ -375,6 +397,56 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "15:55",
+          "name": "ARC 1M Bonus Nursery",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Longshanks Luke",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Thai Ginger",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Court Legend",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "16:25",
+          "name": "ARC All Weather Bonus EBF Novice Stakes (GBB Race)",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Miami To Ibiza",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Kalyra",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
             }
           ]
         }
