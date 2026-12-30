@@ -1,6 +1,201 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T03:07:16.740867Z",
-  "meetings": []
+  "scraped_at": "2026-12-30T14:00:08.561267Z",
+  "meetings": [
+    {
+      "course": "Haydock",
+      "races": [
+        {
+          "time": "12:15",
+          "name": "Betway Best Odds Guaranteed Conditional Jockeys' Handicap Hurdle",
+          "course": "Haydock",
+          "distance": "3m 58y",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Supreme Force",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Lost Frequencies",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Doctor Midas",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 29.0
+            }
+          ]
+        },
+        {
+          "time": "12:45",
+          "name": "Betway Bet 10 Pound Get 40 Pound EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+          "course": "Haydock",
+          "distance": "1m 7f 144y",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Twentysixsoldiers",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Littlebobbydazzler",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "A Likeable Rogue",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "name": "Betway 2027 Is My Year EBF Junior 'National Hunt' Hurdle",
+          "course": "Haydock",
+          "distance": "1m 7f 144y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Bump And Run",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.8
+            },
+            {
+              "name": "Invino Honnetete",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "Betway Bet The Responsible Way Handicap Chase (GBB Race)",
+          "course": "Haydock",
+          "distance": "2m 3f 203y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Modern Man",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Heeztheboy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Walking On A Dream",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Taunton",
+      "races": [
+        {
+          "time": "12:30",
+          "name": "Boyle Sports Now Open In Taunton Juvenile Hurdle (GBB Race)",
+          "course": "Taunton",
+          "distance": "2m 104y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Pass The Buck",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Valpovo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Nicomede",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "Boyle Sports Novices' Hurdle (GBB Race)",
+          "course": "Taunton",
+          "distance": "2m 3f 1y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Moore Brion",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.73
+            },
+            {
+              "name": "Skeeter Rock",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Le Cold Grey",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Thank You Dr Tim Tilsley Novices' Handicap Chase (GBB Race)",
+          "course": "Taunton",
+          "distance": "2m 7f 3y",
+          "going": "Good",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Ignore The Door",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Noble Blue",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

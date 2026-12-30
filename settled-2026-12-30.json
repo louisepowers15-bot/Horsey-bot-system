@@ -1,12 +1,12 @@
 {
   "date": "2026-12-30",
-  "settled_at": "2026-12-30T03:07:16.793155Z",
+  "settled_at": "2026-12-30T14:00:08.612013Z",
   "summary": {
     "date": "2026-12-30",
     "tips": 7,
-    "settled": 0,
-    "unknown": 7,
-    "pnl": 0.0
+    "settled": 2,
+    "unknown": 5,
+    "pnl": -4.0
   },
   "races": [
     {
@@ -24,11 +24,15 @@
           "class_move": "similar",
           "reason": "Clondaw Royale is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 186P31 \u2014 won last time; has 2 recent wins in the figures. At a similar trip: 1st over 2m 7f 32y at Bangor-on-Dee (2026-11-28); 3rd over 2m 7f 191y at Ffos Las (2026-03-01). Trained by J & A O'Neill (5 on the card today). Ridden by Benjamin Macey. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Haydock, 3m 58y, Chase: soft-good to soft in places; hurdle: good to soft-soft in places; field 9. Each-way only at this price (confidence 72%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Haydock",
           "time": "12:15",
           "race": "Betway Best Odds Guaranteed Conditional Jockeys' Handicap Hurdle (Class 4)"
@@ -62,11 +66,15 @@
           "class_move": "similar",
           "reason": "Ned Tanner is the each-way pick at about 8.50 because the place case is stronger than a blind stab at a big price. Form on the card is 14335P \u2014 won last time; has been top-three 3 times recently. At Haydock: 1st over 2m 3f 203y (2026-12-02) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 2m 3f 203y at Haydock (2026-12-02); 3rd over 2m 4f 20y at Perth (2026-10-15). Trained by N W Alexander. Ridden by Danny McMenamin. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Haydock, 2m 3f 203y, Chase: soft-good to soft in places; hurdle: good to soft-soft in places; field 11. Each-way only at this price (confidence 72%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Haydock",
           "time": "13:45",
           "race": "Betway Bet The Responsible Way Handicap Chase (GBB Race) (Class 3)"
