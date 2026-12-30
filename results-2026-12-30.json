@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T17:23:10.027611Z",
+  "scraped_at": "2026-12-30T18:19:04.184967Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -475,6 +475,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "17:25",
+          "name": "ARC AW Horse Of The Month Bonus Handicap (Div 1)",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mythical Isle",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.83
+            },
+            {
+              "name": "Concert Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Front Gunner",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
+        },
+        {
+          "time": "17:55",
+          "name": "ARC AW Horse Of The Month Bonus Handicap (Div 2)",
+          "course": "Newcastle",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Tasever",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Pallas Lord",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Ottawa",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
             }
           ]
         }
