@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "sportinglife",
-  "scraped_at": "2026-12-30T19:14:35.253837Z",
+  "scraped_at": "2026-12-30T20:07:13.452945Z",
   "meetings": [
     {
       "course": "Haydock",
@@ -581,6 +581,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "19:25",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Auntie Jo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Lord Abama",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Orbital Chime",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
             }
           ]
         }

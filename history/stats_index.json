@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T19:14:35.866979+00:00",
-  "runs": 12413,
+  "updated_at": "2026-12-30T20:07:14.471547+00:00",
+  "runs": 12427,
   "trainer_course": {
     "celongsdon|huntingdon": {
       "wins": 1,
@@ -474,8 +474,8 @@
     },
     "mdods|newcastle": {
       "wins": 2,
-      "n": 12,
-      "rate": 0.148
+      "n": 13,
+      "rate": 0.141
     },
     "rafahey|newcastle": {
       "wins": 2,
@@ -503,9 +503,9 @@
       "rate": 0.264
     },
     "kscott|newcastle": {
-      "wins": 1,
-      "n": 11,
-      "rate": 0.1032
+      "wins": 2,
+      "n": 12,
+      "rate": 0.148
     },
     "mrsrcarr|newcastle": {
       "wins": 2,
@@ -534,8 +534,8 @@
     },
     "helencuthbert|newcastle": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "charlieclover|newcastle": {
       "wins": 0,
@@ -18356,8 +18356,8 @@
     },
     "mdods|flat": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "tkent|flat": {
       "wins": 1,
@@ -18415,9 +18415,9 @@
       "rate": 0.1067
     },
     "kscott|flat": {
-      "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "wins": 2,
+      "n": 3,
+      "rate": 0.2691
     },
     "gbrown|flat": {
       "wins": 0,
@@ -18820,6 +18820,11 @@
       "rate": 0.1067
     },
     "bhaslam|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "helencuthbert|flat": {
       "wins": 0,
       "n": 1,
       "rate": 0.1067
@@ -19263,8 +19268,8 @@
     },
     "mdods|AW": {
       "wins": 2,
-      "n": 15,
-      "rate": 0.1287
+      "n": 16,
+      "rate": 0.1233
     },
     "rafahey|AW": {
       "wins": 4,
@@ -19292,9 +19297,9 @@
       "rate": 0.1653
     },
     "kscott|AW": {
-      "wins": 1,
-      "n": 11,
-      "rate": 0.1032
+      "wins": 2,
+      "n": 12,
+      "rate": 0.148
     },
     "mrsrcarr|AW": {
       "wins": 4,
@@ -19323,8 +19328,8 @@
     },
     "helencuthbert|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "charlieclover|AW": {
       "wins": 1,
@@ -24025,8 +24030,8 @@
     },
     "markwinn|helencuthbert": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "joannamason|mrsrcarr": {
       "wins": 1,
@@ -24040,8 +24045,8 @@
     },
     "billyloughnane|mdods": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "dfentiman|tdeasterby": {
       "wins": 0,
@@ -38037,6 +38042,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "conorwhiteley|kscott": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "jockey_horse": {
@@ -38827,8 +38837,8 @@
     },
     "markwinn|orbitalchime": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "omcsweeney|reeniesdream": {
       "wins": 0,
@@ -38852,8 +38862,8 @@
     },
     "billyloughnane|lordabama": {
       "wins": 1,
-      "n": 1,
-      "rate": 0.2178
+      "n": 2,
+      "rate": 0.196
     },
     "dfentiman|triplep": {
       "wins": 0,
@@ -68669,6 +68679,11 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "conorwhiteley|auntiejo": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
     }
   },
   "horse_course": {
@@ -69459,8 +69474,8 @@
     },
     "orbitalchime|newcastle": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "reeniesdream|newcastle": {
       "wins": 0,
@@ -69484,8 +69499,8 @@
     },
     "lordabama|newcastle": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "triplep|newcastle": {
       "wins": 0,
@@ -73108,9 +73123,9 @@
       "rate": 0.096
     },
     "auntiejo|newcastle": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "kingscrown|newcastle": {
       "wins": 1,
@@ -101341,8 +101356,8 @@
     },
     "orbitalchime|AW": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "reeniesdream|AW": {
       "wins": 0,
@@ -101366,8 +101381,8 @@
     },
     "lordabama|AW": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "triplep|AW": {
       "wins": 0,
@@ -104985,9 +105000,9 @@
       "rate": 0.096
     },
     "auntiejo|AW": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "kingscrown|AW": {
       "wins": 1,
@@ -146595,6 +146610,21 @@
       "wins": 0,
       "n": 1,
       "rate": 0.1067
+    },
+    "orbitalchime|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
+    },
+    "auntiejo|flat": {
+      "wins": 1,
+      "n": 1,
+      "rate": 0.2178
+    },
+    "lordabama|flat": {
+      "wins": 0,
+      "n": 1,
+      "rate": 0.1067
     }
   },
   "horse_going": {
@@ -147385,8 +147415,8 @@
     },
     "orbitalchime|aw": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "reeniesdream|aw": {
       "wins": 0,
@@ -147410,8 +147440,8 @@
     },
     "lordabama|aw": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "triplep|aw": {
       "wins": 0,
@@ -151029,9 +151059,9 @@
       "rate": 0.096
     },
     "auntiejo|aw": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "kingscrown|aw": {
       "wins": 1,
@@ -176142,8 +176172,8 @@
     },
     "orbitalchime|sprint": {
       "wins": 0,
-      "n": 1,
-      "rate": 0.1067
+      "n": 2,
+      "rate": 0.096
     },
     "reeniesdream|sprint": {
       "wins": 0,
@@ -176167,8 +176197,8 @@
     },
     "lordabama|sprint": {
       "wins": 1,
-      "n": 2,
-      "rate": 0.196
+      "n": 3,
+      "rate": 0.1782
     },
     "triplep|sprint": {
       "wins": 0,
@@ -179791,9 +179821,9 @@
       "rate": 0.096
     },
     "auntiejo|sprint": {
-      "wins": 0,
-      "n": 2,
-      "rate": 0.096
+      "wins": 1,
+      "n": 3,
+      "rate": 0.1782
     },
     "kingscrown|sprint": {
       "wins": 1,
@@ -205175,10 +205205,10 @@
       "win_pct": 0.0
     },
     "orbitalchime|AW": {
-      "places": 0,
-      "n": 1,
-      "rate": 0.24,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 2,
+      "rate": 0.335,
+      "win_pct": 0.5
     },
     "reeniesdream|AW": {
       "places": 0,
@@ -205205,10 +205235,10 @@
       "win_pct": 0.0
     },
     "lordabama|AW": {
-      "places": 1,
-      "n": 2,
-      "rate": 0.335,
-      "win_pct": 0.5
+      "places": 2,
+      "n": 3,
+      "rate": 0.4089,
+      "win_pct": 0.6667
     },
     "triplep|AW": {
       "places": 2,
@@ -209549,10 +209579,10 @@
       "win_pct": 0.5
     },
     "auntiejo|AW": {
-      "places": 0,
-      "n": 2,
-      "rate": 0.21,
-      "win_pct": 0.0
+      "places": 1,
+      "n": 3,
+      "rate": 0.2978,
+      "win_pct": 0.3333
     },
     "kingscrown|AW": {
       "places": 1,
@@ -259477,6 +259507,24 @@
       "win_pct": 1.0
     },
     "yorkshireglory|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "orbitalchime|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "auntiejo|flat": {
+      "places": 1,
+      "n": 1,
+      "rate": 0.3829,
+      "win_pct": 1.0
+    },
+    "lordabama|flat": {
       "places": 1,
       "n": 1,
       "rate": 0.3829,
