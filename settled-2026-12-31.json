@@ -1,12 +1,12 @@
 {
   "date": "2026-12-31",
-  "settled_at": "2026-12-31T03:13:55.174307Z",
+  "settled_at": "2026-12-31T14:16:21.527739Z",
   "summary": {
     "date": "2026-12-31",
     "tips": 4,
-    "settled": 0,
-    "unknown": 4,
-    "pnl": 0.0
+    "settled": 2,
+    "unknown": 2,
+    "pnl": -4.0
   },
   "races": [
     {
@@ -36,11 +36,15 @@
           "class_move": "similar",
           "reason": "Churchman is the each-way pick at about 13.00 because the place case is stronger than a blind stab at a big price. Form on the card is 912632 \u2014 has been top-three 4 times recently. At a similar trip: 1st over 2m 2f 148y at Stratford (2026-10-29); 2nd over 2m 4f at Worcester (2026-05-28). Trained by A Ralph (5 on the card today). Ridden by Jay Tidball. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Warwick, 2m 3f, Good to soft-good in places; field 14. Each-way only at this price (confidence 60%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Warwick",
           "time": "13:15",
           "race": "Moore & Tibbits Solicitors New Year's Eve Novices' Handicap Hurdle (Class 5)"
@@ -128,11 +132,15 @@
           "class_move": "similar",
           "reason": "Ernie Mccrew is the each-way pick at about 11.00 because the place case is stronger than a blind stab at a big price. Form on the card is 197136 \u2014 won last time; has 2 recent wins in the figures. At Lingfield: 1st over 1m 1y (2026-12-14); 1st over 1m 1y (2026-09-12) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 1m 1y at Lingfield (2026-12-14); 1st over 1m 1y at Lingfield (2026-09-12). Trainer J S Moore is 15% at Lingfield from 5 runs in our results store \u2014 a positive yard signal here. Ridden by S C Cronin. J S Moore is 15% (n=5) at Lingfield in our results store. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Lingfield, 1m 1y, Standard; field 12. Each-way only at this price (confidence 61%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Lingfield",
           "time": "11:10",
           "race": "Midnite, Building The Future Of Betting Handicap (Class 6)"
