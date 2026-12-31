@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "source": "sportinglife",
-  "scraped_at": "2026-12-31T14:16:21.481681Z",
+  "scraped_at": "2026-12-31T15:40:20.277815Z",
   "meetings": [
     {
       "course": "Warwick",
@@ -117,6 +117,62 @@
               "sp": 13.0
             }
           ]
+        },
+        {
+          "time": "14:25",
+          "name": "Moore & Tibbits Solicitors 'In With The New' Handicap Hurdle",
+          "course": "Warwick",
+          "distance": "3m 2f",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Jaytee",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Vaguely Royal",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Faded Fantasy",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "M&T's New Years Honours Handicap Chase",
+          "course": "Warwick",
+          "distance": "2m 54y",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "A Good Yomp",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Thorgath",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Mary",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
         }
       ]
     },
@@ -226,6 +282,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "14:15",
+          "name": "Malcolm Harrison Handicap Hurdle",
+          "course": "Uttoxeter",
+          "distance": "1m 7f 168y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eric Carmen",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Amberelli",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "L'inoubliable",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "14:50",
+          "name": "M A Equestrian Midnight Handicap Chase",
+          "course": "Uttoxeter",
+          "distance": "3m 10y",
+          "going": "Heavy (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Scottish King",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Jo Lescribaa",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Jasmin De Cotte",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.0
             }
           ]
         }
@@ -395,6 +507,50 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "14:35",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "On The Inlet",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.36
+            },
+            {
+              "name": "Brosay",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "name": "ARC All Weather Bonus Is Back Handicap (GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "El Ra'ady",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Suddenly I See",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
         }
       ]
     },
@@ -482,6 +638,90 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 2.38
+            }
+          ]
+        },
+        {
+          "time": "14:06",
+          "name": "Tote Guarantee, Never Beaten By SP Hurdle",
+          "course": "Punchestown",
+          "distance": "2m 3f",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "El Fabiolo",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.67
+            },
+            {
+              "name": "Firefox",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "14:41",
+          "name": "Follow Tote On X 110 Series Final Handicap Hurdle",
+          "course": "Punchestown",
+          "distance": "2m 105y",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Max Meridius",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Better Times",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Zuzukel",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "15:16",
+          "name": "Adare Manor Opportunity Handicap Hurdle (0-100)",
+          "course": "Punchestown",
+          "distance": "2m 105y",
+          "going": "Soft",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Eagle River",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 81.0
+            },
+            {
+              "name": "Nukie's Artic",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Magic Olinger",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Seeitoldya",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 26.0
             }
           ]
         }

@@ -1,12 +1,12 @@
 {
   "date": "2026-12-31",
-  "settled_at": "2026-12-31T14:16:21.527739Z",
+  "settled_at": "2026-12-31T15:40:20.321744Z",
   "summary": {
     "date": "2026-12-31",
     "tips": 4,
-    "settled": 2,
-    "unknown": 2,
-    "pnl": -4.0
+    "settled": 3,
+    "unknown": 1,
+    "pnl": -5.0
   },
   "races": [
     {
@@ -192,10 +192,10 @@
           "class_move": "up",
           "reason": "Giorgio M is the value angle at 8.5. Our model puts the win chance around 16% versus the market's ~12% implied by the price. That is roughly 5 points of edge before the book. They are about 5lb lighter than the field average \u2014 a real help if this develops into a stamina test. They are down about 9lb versus a recent winning mark. D M Loughnane's runners and the trip/going signals on the card are part of why the model price is above the board. Form figures 222119 are only one input; value is the gap between chance and odds, not a beauty contest of recent wins. Conf 78% \u2014 this is a price play, not a 'must be favourite' play.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Lingfield",
           "time": "14:35",
