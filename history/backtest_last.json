@@ -1,44 +1,44 @@
 {
   "ok": true,
-  "n_races_total": 1221,
-  "n_train": 854,
-  "n_test": 367,
+  "n_races_total": 1251,
+  "n_train": 875,
+  "n_test": 376,
   "market_favourite_win": {
-    "n": 367,
-    "wins": 135,
-    "strike": 36.78,
-    "stakes": 367.0,
-    "returns": 333.21,
-    "pnl": -33.79,
-    "roi": -9.21
+    "n": 376,
+    "wins": 147,
+    "strike": 39.1,
+    "stakes": 376.0,
+    "returns": 360.35,
+    "pnl": -15.65,
+    "roi": -4.16
   },
   "model_win": {
-    "n": 367,
-    "wins": 135,
-    "strike": 36.78,
-    "stakes": 367.0,
-    "returns": 337.58,
-    "pnl": -29.42,
-    "roi": -8.02
+    "n": 376,
+    "wins": 145,
+    "strike": 38.56,
+    "stakes": 376.0,
+    "returns": 356.22,
+    "pnl": -19.78,
+    "roi": -5.26
   },
   "model_win_by_odds_band": {
     "1-3": {
-      "n": 213,
-      "wins": 103,
-      "strike": 48.36,
-      "stakes": 213.0,
-      "returns": 217.25,
-      "pnl": 4.25,
-      "roi": 2.0
+      "n": 222,
+      "wins": 111,
+      "strike": 50.0,
+      "stakes": 222.0,
+      "returns": 231.14,
+      "pnl": 9.14,
+      "roi": 4.12
     },
     "3-6": {
       "n": 149,
-      "wins": 32,
-      "strike": 21.48,
+      "wins": 34,
+      "strike": 22.82,
       "stakes": 149.0,
-      "returns": 120.33,
-      "pnl": -28.67,
-      "roi": -19.24
+      "returns": 125.08,
+      "pnl": -23.92,
+      "roi": -16.05
     },
     "6-12": {
       "n": 5,
@@ -58,14 +58,14 @@
     }
   },
   "model_ew_long_price": {
-    "n": 365,
-    "wins": 35,
-    "places": 123,
-    "place_pct": 33.7,
-    "stakes": 730.0,
-    "returns": 629.12,
-    "pnl": -100.88,
-    "roi": -13.82
+    "n": 374,
+    "wins": 31,
+    "places": 128,
+    "place_pct": 34.22,
+    "stakes": 748.0,
+    "returns": 612.75,
+    "pnl": -135.25,
+    "roi": -18.08
   },
   "note": "Walk-forward: train on earlier races only. EW uses place model among odds>=6."
 }
