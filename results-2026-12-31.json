@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "source": "sportinglife",
-  "scraped_at": "2026-12-31T15:40:20.277815Z",
+  "scraped_at": "2026-12-31T15:51:29.883020Z",
   "meetings": [
     {
       "course": "Warwick",
@@ -173,6 +173,34 @@
               "sp": 8.0
             }
           ]
+        },
+        {
+          "time": "15:35",
+          "name": "Happy New Year From Moore & Tibbits Solicitors Open NH Flat Race (GBB Race)",
+          "course": "Warwick",
+          "distance": "2m",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Conna King",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Clos Du Mouche",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Moltenblue",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
         }
       ]
     },
@@ -338,6 +366,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 7.0
+            }
+          ]
+        },
+        {
+          "time": "15:25",
+          "name": "QuinnBet Mares' Open Maiden NH Flat Race (GBB Race)",
+          "course": "Uttoxeter",
+          "distance": "1m 7f 168y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mifa D'airy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.5
+            },
+            {
+              "name": "Pass The Chablis",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Auction Fever",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
             }
           ]
         }
