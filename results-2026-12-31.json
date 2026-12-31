@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "source": "sportinglife",
-  "scraped_at": "2026-12-31T15:51:29.883020Z",
+  "scraped_at": "2026-12-31T16:59:37.358443Z",
   "meetings": [
     {
       "course": "Warwick",
@@ -607,6 +607,34 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "15:40",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Lingfield",
+          "distance": "1m 2f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kathleen Mary",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Upsomdowns",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Circle Of Secrets",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
+            }
+          ]
         }
       ]
     },
@@ -776,6 +804,34 @@
             {
               "name": "Seeitoldya",
               "position": 4,
+              "status": "FINISHED",
+              "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "15:46",
+          "name": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
+          "course": "Punchestown",
+          "distance": "2m 2f 62y",
+          "going": "Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Polly Piper",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Wordsmith",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.5
+            },
+            {
+              "name": "Susiethewarrior",
+              "position": 3,
               "status": "FINISHED",
               "sp": 26.0
             }

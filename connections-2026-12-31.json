@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:51:28.651977+00:00",
+  "generated_at": "2026-12-31T16:59:36.201828+00:00",
   "history_runs": 12427,
   "trainers": [
     {
@@ -8354,7 +8354,7 @@
           "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
           "distance": "2m 2f 62y",
           "going": "Soft",
-          "odds": 23.0,
+          "odds": 26.0,
           "jockey": "Mr B T Stone",
           "trainer": "D Queally",
           "trainer_course_hist": null,
@@ -15209,7 +15209,7 @@
           "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
           "distance": "2m 2f 62y",
           "going": "Soft",
-          "odds": 29.0,
+          "odds": 34.0,
           "jockey": "Mr J G Chute",
           "trainer": "T Cooper",
           "trainer_course_hist": null,
@@ -15284,7 +15284,7 @@
           "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
           "distance": "2m 2f 62y",
           "going": "Soft",
-          "odds": 12.0,
+          "odds": 13.0,
           "jockey": "Mr D McGill",
           "trainer": "Peter Buchanan",
           "trainer_course_hist": null,
@@ -21995,7 +21995,10 @@
             "rate": 0.5
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -27790,7 +27793,10 @@
           "jockey_trainer_hist": null,
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -29409,7 +29415,10 @@
           "jockey_trainer_hist": null,
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -30481,7 +30490,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 3
+            "n": 4
           },
           "race_code": "flat",
           "new_yard": false,
@@ -30566,7 +30575,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 3
+            "n": 4
           },
           "race_code": "flat",
           "new_yard": false,
@@ -30610,7 +30619,7 @@
           "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
           "distance": "2m 2f 62y",
           "going": "Soft",
-          "odds": 23.0,
+          "odds": 26.0,
           "jockey": "Mr B T Stone",
           "trainer": "D Queally",
           "horse_course_hist": null,
@@ -30622,7 +30631,10 @@
           },
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -32629,7 +32641,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 4
+            "n": 5
           },
           "race_code": "flat",
           "new_yard": false,
@@ -32673,7 +32685,7 @@
           "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
           "distance": "2m 2f 62y",
           "going": "Soft",
-          "odds": 29.0,
+          "odds": 34.0,
           "jockey": "Mr J G Chute",
           "trainer": "T Cooper",
           "horse_course_hist": null,
@@ -32682,7 +32694,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 1
+            "n": 2
           },
           "race_code": "flat",
           "new_yard": false,
@@ -32721,7 +32733,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 3
+            "n": 4
           },
           "race_code": "flat",
           "new_yard": false,
@@ -32803,14 +32815,17 @@
           "race": "Irish Stallion Farms EBF Mares (Pro/Am) Flat Race",
           "distance": "2m 2f 62y",
           "going": "Soft",
-          "odds": 12.0,
+          "odds": 13.0,
           "jockey": "Mr D McGill",
           "trainer": "Peter Buchanan",
           "horse_course_hist": null,
           "jockey_trainer_hist": null,
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -32866,7 +32881,10 @@
           "jockey_trainer_hist": null,
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -32902,7 +32920,10 @@
           },
           "trainer_course_hist": null,
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
