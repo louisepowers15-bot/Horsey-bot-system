@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "sportinglife",
-  "scraped_at": "2027-01-01T14:50:45.582085Z",
+  "scraped_at": "2027-01-01T16:00:16.800967Z",
   "meetings": [
     {
       "course": "Windsor",
@@ -127,6 +127,56 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "14:48",
+          "name": "Hollywoodbets New Welcome Bonus Mares' Handicap Hurdle",
+          "course": "Windsor",
+          "distance": "2m 4f",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Indannya",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Pismo Beach",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Roxy Russet",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "15:23",
+          "name": "Hollywoodbets Mega Treble Handicap Chase",
+          "course": "Windsor",
+          "distance": "3m 60y",
+          "going": "Good to Soft",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Three Zambezi's",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Le Galli Bier",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
         }
       ]
     },
@@ -218,6 +268,62 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "14:46",
+          "name": "BetGoodwin Best Odds Guaranteed Handicap Hurdle",
+          "course": "Musselburgh",
+          "distance": "2m 7f 180y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Agent Tequila",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Sledgehammer",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Reflection Of You",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "15:20",
+          "name": "Bet Clever BetGoodwin Handicap Hurdle",
+          "course": "Musselburgh",
+          "distance": "1m 7f 124y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Star Of Guiting",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Lips Freedom",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Bel Amigo",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
             }
           ]
         }
@@ -365,6 +471,62 @@
               "sp": 13.0
             }
           ]
+        },
+        {
+          "time": "14:40",
+          "name": "Best Odds At Oddschecker Novices' Handicap Chase",
+          "course": "Exeter",
+          "distance": "2m 3f 48y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "King Of The Lake",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Berkenshtaaap",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Sinchi Roca",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Oddschecker Open Maiden NH Flat Race",
+          "course": "Exeter",
+          "distance": "2m 161y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Noble Viking",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Oakworth",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Richmond Park",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
         }
       ]
     },
@@ -418,6 +580,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "14:53",
+          "name": "Make The Move To Midnite Restricted Novice Stakes (GBB Race)",
+          "course": "Newcastle",
+          "distance": "6f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Goldtrader",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Blowing Up A Storm",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Best Believe",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "15:29",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "course": "Newcastle",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Teardrops",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Sugar Baby",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Hunky Dory",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
             }
           ]
         }
@@ -495,6 +713,56 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "name": "AW Trials Day At Newcastle 13th Feb Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Lord Ragnar",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Zambezi Shark",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            }
+          ]
+        },
+        {
+          "time": "15:39",
+          "name": "Midnite: Built For 2027 Not 2007 Handicap",
+          "course": "Southwell",
+          "distance": "7f 14y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dapper Guest",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Montassib",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Kodi Lion",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
             }
           ]
         }
@@ -636,6 +904,62 @@
               "sp": 4.0
             }
           ]
+        },
+        {
+          "time": "14:55",
+          "name": "SIS Supporting Irish Racing Rated Novice Chase",
+          "course": "Tramore",
+          "distance": "1m 7f 180y",
+          "going": "Soft (Soft to Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Courtbrack Boy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "The Monkey Pole",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "King In Love",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        },
+        {
+          "time": "15:30",
+          "name": "Tom Carroll Memorial Handicap Chase (0-100)",
+          "course": "Tramore",
+          "distance": "2m 6f 170y",
+          "going": "Soft (Soft to Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Notimelikedpresent",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Another Ocana",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Revolut Ned",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
         }
       ]
     },
@@ -723,6 +1047,84 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "14:05",
+          "name": "Race 4 - Jumeirah Stakes Sponsored By The Jockey Club - Turf",
+          "course": "Meydan",
+          "distance": "7f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sommood",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Al Muhallab",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Quequen",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "14:40",
+          "name": "Race 5 - Dubawi Stakes Sponsored By Phi Advertising (Group 3) - Dirt",
+          "course": "Meydan",
+          "distance": "6f",
+          "going": "Fast",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Cats By Five",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "El Nasseeb",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.5
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "name": "Race 6 - Zabeel Mile Sponsored By France Galop (Group 2) - Turf",
+          "course": "Meydan",
+          "distance": "1m",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Quddwah",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.5
+            },
+            {
+              "name": "Saber Strike",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Andreas Vesalius",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
             }
           ]
         }
