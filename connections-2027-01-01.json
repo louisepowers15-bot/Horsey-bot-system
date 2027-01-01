@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T17:40:43.107247+00:00",
+  "generated_at": "2027-01-01T17:50:04.370832+00:00",
   "history_runs": 12779,
   "trainers": [
     {
@@ -9577,275 +9577,6 @@
       "score": 27
     },
     {
-      "name": "I Jardine",
-      "runners_today": [
-        {
-          "horse": "Falcon Nine",
-          "course": "Catterick",
-          "time": "12:15",
-          "race": "Happy New Year Maiden Hurdle (GBB Race) (Class 4)",
-          "distance": "1m 7f 156y",
-          "going": "Good",
-          "odds": 8.0,
-          "jockey": "Sean Quinlan",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Sean Quinlan",
-            "wins": 2,
-            "n": 2,
-            "rate": 1.0
-          },
-          "race_code": "hurdle",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Haveyoumissedme",
-          "course": "Newcastle",
-          "time": "13:44",
-          "race": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
-          "distance": "1m 2f 42y",
-          "going": "Standard",
-          "odds": 6.0,
-          "jockey": "A Mullen",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "A Mullen",
-            "wins": 0,
-            "n": 7,
-            "rate": 0.0
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "flags": []
-        },
-        {
-          "horse": "Elemental Eye",
-          "course": "Catterick",
-          "time": "15:10",
-          "race": "Racing Again 15th January Handicap Hurdle (Class 5)",
-          "distance": "1m 7f 156y",
-          "going": "Good",
-          "odds": 6.0,
-          "jockey": "Sean Quinlan",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 1,
-            "rate": 1.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Sean Quinlan",
-            "wins": 2,
-            "n": 2,
-            "rate": 1.0
-          },
-          "race_code": "hurdle",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Moon Reign",
-          "course": "Musselburgh",
-          "time": "15:20",
-          "race": "Bet Clever BetGoodwin Handicap Hurdle (Class 3)",
-          "distance": "1m 7f 124y",
-          "going": "Soft (Good to Soft in places)",
-          "odds": 41.0,
-          "jockey": "P W Wadge",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 1,
-            "n": 2,
-            "rate": 0.5
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "hurdle",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Little Mi Mi",
-          "course": "Newcastle",
-          "time": "15:29",
-          "race": "Midnite It's Actually Pretty Good Handicap (Class 4)",
-          "distance": "5f",
-          "going": "Standard",
-          "odds": 17.0,
-          "jockey": "A Mullen",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "A Mullen",
-            "wins": 0,
-            "n": 7,
-            "rate": 0.0
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Wen Moon",
-          "course": "Newcastle",
-          "time": "15:29",
-          "race": "Midnite It's Actually Pretty Good Handicap (Class 4)",
-          "distance": "5f",
-          "going": "Standard",
-          "odds": 9.5,
-          "jockey": "Greg Fairley",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Greg Fairley",
-            "wins": 0,
-            "n": 1,
-            "rate": 0.0
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Izzari",
-          "course": "Newcastle",
-          "time": "16:00",
-          "race": "ARC AW Bonus Is One Of A Kind Handicap (Class 5)",
-          "distance": "1m 5y",
-          "going": "Standard",
-          "odds": 21.0,
-          "jockey": "Cara Tuke",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "Cara Tuke",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "flags": []
-        },
-        {
-          "horse": "Second Fiddle",
-          "course": "Newcastle",
-          "time": "16:00",
-          "race": "ARC AW Bonus Is One Of A Kind Handicap (Class 5)",
-          "distance": "1m 5y",
-          "going": "Standard",
-          "odds": 15.0,
-          "jockey": "A Mullen",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": {
-            "jockey": "A Mullen",
-            "wins": 0,
-            "n": 7,
-            "rate": 0.0
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        },
-        {
-          "horse": "Pickersgill",
-          "course": "Newcastle",
-          "time": "17:30",
-          "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
-          "distance": "5f",
-          "going": "Standard",
-          "odds": 10.0,
-          "jockey": "Jack Nicholls",
-          "trainer": "I Jardine",
-          "trainer_course_hist": {
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": null,
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "horse_course_hist": null,
-          "flags": []
-        }
-      ],
-      "n_today": 9,
-      "hist_wins": 2,
-      "hist_runs": 16,
-      "hist_rate": 0.125,
-      "top_courses": [
-        {
-          "course": "newcastle",
-          "wins": 0,
-          "n": 12,
-          "rate": 0.048
-        }
-      ],
-      "codes": [],
-      "today_course_hist": {
-        "course": "Newcastle",
-        "wins": 0,
-        "n": 12,
-        "rate": 0.0
-      },
-      "highlight_courses": [],
-      "dream_team_count": 0,
-      "course_flag_count": 0,
-      "score": 26
-    },
-    {
       "name": "N W Alexander",
       "runners_today": [
         {
@@ -10516,6 +10247,253 @@
       "dream_team_count": 0,
       "course_flag_count": 0,
       "score": 25
+    },
+    {
+      "name": "I Jardine",
+      "runners_today": [
+        {
+          "horse": "Falcon Nine",
+          "course": "Catterick",
+          "time": "12:15",
+          "race": "Happy New Year Maiden Hurdle (GBB Race) (Class 4)",
+          "distance": "1m 7f 156y",
+          "going": "Good",
+          "odds": 8.0,
+          "jockey": "Sean Quinlan",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Sean Quinlan",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "race_code": "hurdle",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Haveyoumissedme",
+          "course": "Newcastle",
+          "time": "13:44",
+          "race": "Midnite Ain't Your Grandad's Bookie Handicap (Class 5)",
+          "distance": "1m 2f 42y",
+          "going": "Standard",
+          "odds": 6.0,
+          "jockey": "A Mullen",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 12,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "A Mullen",
+            "wins": 0,
+            "n": 7,
+            "rate": 0.0
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "flags": []
+        },
+        {
+          "horse": "Elemental Eye",
+          "course": "Catterick",
+          "time": "15:10",
+          "race": "Racing Again 15th January Handicap Hurdle (Class 5)",
+          "distance": "1m 7f 156y",
+          "going": "Good",
+          "odds": 6.0,
+          "jockey": "Sean Quinlan",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 1,
+            "rate": 1.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Sean Quinlan",
+            "wins": 2,
+            "n": 2,
+            "rate": 1.0
+          },
+          "race_code": "hurdle",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Moon Reign",
+          "course": "Musselburgh",
+          "time": "15:20",
+          "race": "Bet Clever BetGoodwin Handicap Hurdle (Class 3)",
+          "distance": "1m 7f 124y",
+          "going": "Soft (Good to Soft in places)",
+          "odds": 41.0,
+          "jockey": "P W Wadge",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 1,
+            "n": 2,
+            "rate": 0.5
+          },
+          "jockey_trainer_hist": null,
+          "race_code": "hurdle",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Little Mi Mi",
+          "course": "Newcastle",
+          "time": "15:29",
+          "race": "Midnite It's Actually Pretty Good Handicap (Class 4)",
+          "distance": "5f",
+          "going": "Standard",
+          "odds": 17.0,
+          "jockey": "A Mullen",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 12,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "A Mullen",
+            "wins": 0,
+            "n": 7,
+            "rate": 0.0
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Wen Moon",
+          "course": "Newcastle",
+          "time": "15:29",
+          "race": "Midnite It's Actually Pretty Good Handicap (Class 4)",
+          "distance": "5f",
+          "going": "Standard",
+          "odds": 9.5,
+          "jockey": "Greg Fairley",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 12,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Greg Fairley",
+            "wins": 0,
+            "n": 1,
+            "rate": 0.0
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        },
+        {
+          "horse": "Izzari",
+          "course": "Newcastle",
+          "time": "16:00",
+          "race": "ARC AW Bonus Is One Of A Kind Handicap (Class 5)",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "odds": 21.0,
+          "jockey": "Cara Tuke",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 12,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "Cara Tuke",
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "flags": []
+        },
+        {
+          "horse": "Second Fiddle",
+          "course": "Newcastle",
+          "time": "16:00",
+          "race": "ARC AW Bonus Is One Of A Kind Handicap (Class 5)",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "odds": 15.0,
+          "jockey": "A Mullen",
+          "trainer": "I Jardine",
+          "trainer_course_hist": {
+            "wins": 0,
+            "n": 12,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": {
+            "jockey": "A Mullen",
+            "wins": 0,
+            "n": 7,
+            "rate": 0.0
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "horse_course_hist": null,
+          "flags": []
+        }
+      ],
+      "n_today": 8,
+      "hist_wins": 2,
+      "hist_runs": 16,
+      "hist_rate": 0.125,
+      "top_courses": [
+        {
+          "course": "newcastle",
+          "wins": 0,
+          "n": 12,
+          "rate": 0.048
+        }
+      ],
+      "codes": [],
+      "today_course_hist": {
+        "course": "Newcastle",
+        "wins": 0,
+        "n": 12,
+        "rate": 0.0
+      },
+      "highlight_courses": [],
+      "dream_team_count": 0,
+      "course_flag_count": 0,
+      "score": 24
     },
     {
       "name": "Chester Williams",
@@ -44504,84 +44482,6 @@
       "score": 4
     },
     {
-      "name": "Jack Nicholls",
-      "rides_today": [
-        {
-          "horse": "Powernap",
-          "course": "Newcastle",
-          "time": "17:00",
-          "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 1) (Class 6)",
-          "distance": "5f",
-          "going": "Standard",
-          "odds": 34.0,
-          "jockey": "Jack Nicholls",
-          "trainer": "J Bedi",
-          "horse_course_hist": {
-            "wins": 0,
-            "n": 2,
-            "rate": 0.0
-          },
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "J Bedi",
-            "wins": 0,
-            "n": 3,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 6
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        },
-        {
-          "horse": "Pickersgill",
-          "course": "Newcastle",
-          "time": "17:30",
-          "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
-          "distance": "5f",
-          "going": "Standard",
-          "odds": 10.0,
-          "jockey": "Jack Nicholls",
-          "trainer": "I Jardine",
-          "horse_course_hist": null,
-          "jockey_trainer_hist": null,
-          "trainer_course_hist": {
-            "trainer": "I Jardine",
-            "wins": 0,
-            "n": 12,
-            "rate": 0.0
-          },
-          "jockey_horse_hist": null,
-          "horse_distance_hist": {
-            "wins": 0,
-            "n": 3
-          },
-          "race_code": "flat",
-          "new_yard": false,
-          "prev_trainer": "",
-          "flags": []
-        }
-      ],
-      "n_today": 2,
-      "top_trainer_combos": [
-        {
-          "trainer": "krburke",
-          "wins": 0,
-          "n": 1,
-          "rate": 0.1067
-        }
-      ],
-      "hist_combo_wins": 0,
-      "hist_combo_runs": 1,
-      "dream_team_count": 0,
-      "score": 4
-    },
-    {
       "name": "Non Runner",
       "rides_today": [
         {
@@ -46738,6 +46638,56 @@
       ],
       "hist_combo_wins": 0,
       "hist_combo_runs": 3,
+      "dream_team_count": 0,
+      "score": 2
+    },
+    {
+      "name": "Jack Nicholls",
+      "rides_today": [
+        {
+          "horse": "Powernap",
+          "course": "Newcastle",
+          "time": "17:00",
+          "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 1) (Class 6)",
+          "distance": "5f",
+          "going": "Standard",
+          "odds": 34.0,
+          "jockey": "Jack Nicholls",
+          "trainer": "J Bedi",
+          "horse_course_hist": {
+            "wins": 0,
+            "n": 2,
+            "rate": 0.0
+          },
+          "jockey_trainer_hist": null,
+          "trainer_course_hist": {
+            "trainer": "J Bedi",
+            "wins": 0,
+            "n": 3,
+            "rate": 0.0
+          },
+          "jockey_horse_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 6
+          },
+          "race_code": "flat",
+          "new_yard": false,
+          "prev_trainer": "",
+          "flags": []
+        }
+      ],
+      "n_today": 1,
+      "top_trainer_combos": [
+        {
+          "trainer": "krburke",
+          "wins": 0,
+          "n": 1,
+          "rate": 0.1067
+        }
+      ],
+      "hist_combo_wins": 0,
+      "hist_combo_runs": 1,
       "dream_team_count": 0,
       "score": 2
     },
