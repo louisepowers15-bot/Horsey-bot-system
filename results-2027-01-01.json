@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "sportinglife",
-  "scraped_at": "2027-01-01T16:12:24.791108Z",
+  "scraped_at": "2027-01-01T17:08:28.610393Z",
   "meetings": [
     {
       "course": "Windsor",
@@ -666,6 +666,34 @@
               "sp": 9.5
             }
           ]
+        },
+        {
+          "time": "16:30",
+          "name": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ana Emaraaty",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Concert Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.12
+            },
+            {
+              "name": "Union Island",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
         }
       ]
     },
@@ -791,6 +819,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "16:10",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Southwell",
+          "distance": "6f 16y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Caviar Cowboy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Tip Foster",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Evening Blues",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Southwell",
+          "distance": "4f 214y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kylian",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Elara May",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Rhythm N Hooves",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 21.0
             }
           ]
         }
@@ -1181,6 +1265,40 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 2.25
+            }
+          ]
+        },
+        {
+          "time": "16:25",
+          "name": "Race 8 - Irish Thoroughbred Marketing Handicap - Turf",
+          "course": "Meydan",
+          "distance": "6f",
+          "going": "Good",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Indian Springs",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Far Above Dream",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Evening Saigon",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Shaatir",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 19.0
             }
           ]
         }
