@@ -1,6 +1,732 @@
 {
   "date": "2027-01-01",
   "source": "sportinglife",
-  "scraped_at": "2027-01-01T03:22:18.984214Z",
-  "meetings": []
+  "scraped_at": "2027-01-01T14:50:45.582085Z",
+  "meetings": [
+    {
+      "course": "Windsor",
+      "races": [
+        {
+          "time": "11:55",
+          "name": "Hollywoodbets Wishes You A Happy New Year Novices' Hurdle (GBB Race)",
+          "course": "Windsor",
+          "distance": "2m 6f",
+          "going": "Good to Soft",
+          "field_size": 1,
+          "runners": [
+            {
+              "name": "New Rules",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.62
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "name": "Hollywoodbets Daily Mission Rewards Novices' Handicap Chase",
+          "course": "Windsor",
+          "distance": "2m 37y",
+          "going": "Good to Soft (Good in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Soldier's Leap",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Jhentong Enki",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "13:05",
+          "name": "Hollywoodbets New Years Day Handicap Hurdle (GBB Race)",
+          "course": "Windsor",
+          "distance": "2m 4f",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Macktoad",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Manlaga",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Indeevar Bleu",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.5
+            }
+          ]
+        },
+        {
+          "time": "13:38",
+          "name": "Hollywoodbets First Past The Post Novices' Limited Handicap Hurdle",
+          "course": "Windsor",
+          "distance": "2m",
+          "going": "Good to Soft (Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Future Times",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Tobi Kanobee",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 23.0
+            },
+            {
+              "name": "Saccary",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 1.91
+            }
+          ]
+        },
+        {
+          "time": "14:13",
+          "name": "Hollywoodbets Acca Insurance Handicap Chase (GBB Race)",
+          "course": "Windsor",
+          "distance": "2m 4f 42y",
+          "going": "Good to Soft",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Kalif D'airy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 17.0
+            },
+            {
+              "name": "Le Tiep's Sacre",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Nardaran",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Musselburgh",
+      "races": [
+        {
+          "time": "12:25",
+          "name": "BetGoodwin Rated Great On Trustpilot Juvenile Hurdle (GBB Race)",
+          "course": "Musselburgh",
+          "distance": "1m 7f 124y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Chico Dorado",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Northern Man",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "Start The Year With BetGoodwin Novices' Handicap Chase",
+          "course": "Musselburgh",
+          "distance": "2m 4f 68y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Wearelongterm",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Soldier In Mayo",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "name": "BetGoodwin Hogmaneigh Handicap Hurdle",
+          "course": "Musselburgh",
+          "distance": "2m 3f 171y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Sanilam",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Wise Eagle",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "14:10",
+          "name": "BetGoodwin Auld Reekie Handicap Chase (GBB Race)",
+          "course": "Musselburgh",
+          "distance": "2m 4f 68y",
+          "going": "Soft (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Go West",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.2
+            },
+            {
+              "name": "Jet To Vegas",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Exeter",
+      "races": [
+        {
+          "time": "11:45",
+          "name": "Passage House Inn, Topsham Conditional Jockeys' Handicap Chase",
+          "course": "Exeter",
+          "distance": "2m 3f 48y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Purple Owl",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Bonza Boy",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Exmoor Forest",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.0
+            }
+          ]
+        },
+        {
+          "time": "12:20",
+          "name": "Bet Direct At Oddschecker Mares' Maiden Hurdle (GBB Race)",
+          "course": "Exeter",
+          "distance": "2m 2f 111y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Diamond Lily",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Rosie's Honour",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Guste's Dance",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.0
+            }
+          ]
+        },
+        {
+          "time": "12:55",
+          "name": "Thurlestone Hotel Novices' Hurdle (GBB Race)",
+          "course": "Exeter",
+          "distance": "2m 161y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Sub Editor",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 21.0
+            },
+            {
+              "name": "Magimax",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 51.0
+            },
+            {
+              "name": "Hoo's The Jet",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Happy New Year From Oddschecker Handicap Chase",
+          "course": "Exeter",
+          "distance": "3m 54y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Lightonthewing",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Gingerbred",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "14:05",
+          "name": "Andy Holding Tips At Oddschecker Handicap Hurdle",
+          "course": "Exeter",
+          "distance": "2m 5f 137y",
+          "going": "Good (Good to Soft in places)",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Timmie Two",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Blue In The West",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Locked Down Lad",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Gold Hill",
+              "position": 4,
+              "status": "FINISHED",
+              "sp": 13.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Newcastle",
+      "races": [
+        {
+          "time": "13:44",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "course": "Newcastle",
+          "distance": "1m 2f 42y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Rory's Gold",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Haveyoumissedme",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "14:19",
+          "name": "Midnite: Built For 2027 Not 2007 Handicap",
+          "course": "Newcastle",
+          "distance": "1m 4f 98y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Eagles Dream",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Letmeseethecolts",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Bruce Banner",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "races": [
+        {
+          "time": "13:15",
+          "name": "ARC AW Bonus Is One Of A Kind Novice Stakes (GBBPlus Race)",
+          "course": "Southwell",
+          "distance": "1m 3f 23y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Medaali",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "Lord D'or",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.25
+            },
+            {
+              "name": "Zaffiro",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 23.0
+            }
+          ]
+        },
+        {
+          "time": "13:50",
+          "name": "ARC All Weather Bonus Fillies' Handicap (GBBPlus Race)",
+          "course": "Southwell",
+          "distance": "1m 3f 23y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Caramay",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Maneater",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
+        },
+        {
+          "time": "14:25",
+          "name": "AWC Season 14 Classified Selling Stakes",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Hitched",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Glyndwr",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Tramore",
+      "races": [
+        {
+          "time": "12:02",
+          "name": "David Flynn Construction Maiden Hurdle",
+          "course": "Tramore",
+          "distance": "2m 180y",
+          "going": "Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Way With Words",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Legionnaire Forez",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Broadway Ted",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.1
+            }
+          ]
+        },
+        {
+          "time": "12:37",
+          "name": "Jimmy Shanahan Memorial Handicap Hurdle",
+          "course": "Tramore",
+          "distance": "2m 180y",
+          "going": "Heavy",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Rockbrook",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Lanzhou",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.1
+            }
+          ]
+        },
+        {
+          "time": "13:10",
+          "name": "Ryans Cleaning Services Maiden Hurdle",
+          "course": "Tramore",
+          "distance": "2m 5f 120y",
+          "going": "Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Manuscrit",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.73
+            },
+            {
+              "name": "Captains Speech",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.88
+            },
+            {
+              "name": "Marie D'angos",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 34.0
+            }
+          ]
+        },
+        {
+          "time": "13:45",
+          "name": "CCS Group Handicap Hurdle (0-100)",
+          "course": "Tramore",
+          "distance": "2m 5f 120y",
+          "going": "Heavy",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Cobblers Wife",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Mullanour",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Johnny Cakes",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "name": "O'Driscoll's Irish Whiskey New Year's Day Chase (Grade 3)",
+          "course": "Tramore",
+          "distance": "2m 6f 170y",
+          "going": "Soft (Soft to Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "The Big Westerner",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.8
+            },
+            {
+              "name": "Soldier In Milan",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Champ Kiely",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Meydan",
+      "races": [
+        {
+          "time": "12:20",
+          "name": "Race 1 - The Madjani Stakes Sponsored By Racecourse Media Group (RMG) (Group 2) - Dirt",
+          "course": "Meydan",
+          "distance": "1m 1f 110y",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rb Kingmaker",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.1
+            },
+            {
+              "name": "Vizhir",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.5
+            },
+            {
+              "name": "Unleashed",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 7.5
+            }
+          ]
+        },
+        {
+          "time": "12:55",
+          "name": "Race 2 - Zabeel Turf  Handicap Sponsored By Binghatti - Turf",
+          "course": "Meydan",
+          "distance": "1m 2f",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dioptase",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Hypercore",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Lion Of Alba",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "name": "Race 3 - Binghatti Handicap - Dirt",
+          "course": "Meydan",
+          "distance": "6f",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Al Leith Shadow",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.4
+            },
+            {
+              "name": "Welcome Dream",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 19.0
+            },
+            {
+              "name": "Northcliff",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
