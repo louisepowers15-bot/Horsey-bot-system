@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "sportinglife",
-  "scraped_at": "2027-01-01T17:08:28.610393Z",
+  "scraped_at": "2027-01-01T17:40:44.555261Z",
   "meetings": [
     {
       "course": "Windsor",
@@ -694,6 +694,34 @@
               "sp": 9.5
             }
           ]
+        },
+        {
+          "time": "17:00",
+          "name": "Midnite A Next Generation Betting App Apprentice Handicap (Div 1)",
+          "course": "Newcastle",
+          "distance": "5f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Ay Gee Ell",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Uncle Sam",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.0
+            },
+            {
+              "name": "Water Of Leith",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
         }
       ]
     },
@@ -1299,6 +1327,34 @@
               "position": 4,
               "status": "FINISHED",
               "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "name": "Race 9 - Al Marmoom Stakes (Listed) Sponsored By Autism In Racing - Turf",
+          "course": "Meydan",
+          "distance": "1m 6f 11y",
+          "going": "Good",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Dubai Future",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Race To The Stars",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.91
+            },
+            {
+              "name": "Mr Colonel",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 26.0
             }
           ]
         }

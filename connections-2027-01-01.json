@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T17:08:27.666548+00:00",
+  "generated_at": "2027-01-01T17:40:43.107247+00:00",
   "history_runs": 12779,
   "trainers": [
     {
@@ -7145,7 +7145,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 5.5,
           "jockey": "Tom Kiely-Marshall",
           "trainer": "Miss J A Camacho",
           "trainer_course_hist": {
@@ -9805,7 +9805,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 9.0,
+          "odds": 10.0,
           "jockey": "Jack Nicholls",
           "trainer": "I Jardine",
           "trainer_course_hist": {
@@ -11551,7 +11551,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 5.5,
+          "odds": 4.5,
           "jockey": "Warren Fentiman",
           "trainer": "Mrs R Carr",
           "trainer_course_hist": {
@@ -12013,7 +12013,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 21.0,
+          "odds": 26.0,
           "jockey": "Lauren Young",
           "trainer": "J S Goldie",
           "trainer_course_hist": {
@@ -13569,7 +13569,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 4.5,
           "jockey": "Rhys Elliott",
           "trainer": "M Dods",
           "trainer_course_hist": {
@@ -14173,7 +14173,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 6.5,
+          "odds": 7.0,
           "jockey": "Jake Dickson",
           "trainer": "P A Kirby",
           "trainer_course_hist": {
@@ -14516,7 +14516,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 3.5,
+          "odds": 4.0,
           "jockey": "Ashley Lewis",
           "trainer": "K Scott",
           "trainer_course_hist": {
@@ -27079,7 +27079,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 4.0,
+          "odds": 4.5,
           "jockey": "Rhys Elliott",
           "trainer": "M Dods",
           "horse_course_hist": {
@@ -27100,7 +27100,10 @@
             "rate": 0.15384615384615385
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 1,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -35688,7 +35691,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 21.0,
+          "odds": 26.0,
           "jockey": "Lauren Young",
           "trainer": "J S Goldie",
           "horse_course_hist": {
@@ -36477,7 +36480,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 4.5,
+          "odds": 5.5,
           "jockey": "Tom Kiely-Marshall",
           "trainer": "Miss J A Camacho",
           "horse_course_hist": {
@@ -39799,7 +39802,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 5.5,
+          "odds": 4.5,
           "jockey": "Warren Fentiman",
           "trainer": "Mrs R Carr",
           "horse_course_hist": {
@@ -39815,7 +39818,10 @@
             "rate": 0.14285714285714285
           },
           "jockey_horse_hist": null,
-          "horse_distance_hist": null,
+          "horse_distance_hist": {
+            "wins": 0,
+            "n": 1
+          },
           "race_code": "flat",
           "new_yard": false,
           "prev_trainer": "",
@@ -41239,7 +41245,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 3.5,
+          "odds": 4.0,
           "jockey": "Ashley Lewis",
           "trainer": "K Scott",
           "horse_course_hist": {
@@ -44539,7 +44545,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 9.0,
+          "odds": 10.0,
           "jockey": "Jack Nicholls",
           "trainer": "I Jardine",
           "horse_course_hist": null,
@@ -44553,7 +44559,7 @@
           "jockey_horse_hist": null,
           "horse_distance_hist": {
             "wins": 0,
-            "n": 2
+            "n": 3
           },
           "race_code": "flat",
           "new_yard": false,
@@ -46817,7 +46823,7 @@
           "race": "Midnite A Next Generation Betting App Apprentice Handicap (Div 2) (Class 6)",
           "distance": "5f",
           "going": "Standard",
-          "odds": 6.5,
+          "odds": 7.0,
           "jockey": "Jake Dickson",
           "trainer": "P A Kirby",
           "horse_course_hist": null,
