@@ -1,12 +1,12 @@
 {
   "date": "2027-01-01",
-  "settled_at": "2027-01-01T16:00:16.852951Z",
+  "settled_at": "2027-01-01T16:12:24.845187Z",
   "summary": {
     "date": "2027-01-01",
     "tips": 20,
-    "settled": 12,
-    "unknown": 8,
-    "pnl": 12.625
+    "settled": 14,
+    "unknown": 6,
+    "pnl": 13.375
   },
   "races": [
     {
@@ -466,10 +466,10 @@
           "class_move": "similar",
           "reason": "Dragonflame fits this trip and ground better than a cold reading of the headlines suggests. The form figures on the card are 111706 \u2014 won last time; has 3 recent wins in the figures. Those recent runs are solid enough that the form is a genuine reason to be involved, not just a name on the sheet. Latest recorded start: 1st at Newcastle over 1m 5y (Standard) on 2026-12-19. Course evidence at Newcastle: 1st over 1m 5y on 2026-12-19; 1st over 1m 5y on 2026-12-18 \u2014 highlight this if you're weighing the tip. Similar-trip evidence: 1st over 1m 5y at Newcastle (2026-12-19); 1st over 1m 5y at Newcastle (2026-12-18). Trainer signal: R Menzies is 23% at Newcastle from 9 runs we have logged \u2014 that is a genuine yard edge, not fluff. Today's race: Newcastle, 1m 5y, going Standard, Class 5, field of 9. Also on the card: official rating 66; carries 9-6; about 5lb lower than a comparable winning weight on the card; visor. Connections: trained by R Menzies (5 on the card today); Paddy Bradley rides and has 3 booked today. R Menzies is 23% (n=9) at Newcastle in our results store. Dragonflame is 36% at Newcastle from 3 runs on file. The market is led by Poppeye around 2.75 (form 152474); Dragonflame is available at about 3.25, which is the price this case is built on. Worth a win bet at around 3.25 on the evidence above.",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 1.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -1.0,
           "position": null,
           "course": "Newcastle",
           "time": "16:00",
@@ -485,11 +485,15 @@
           "class_move": "similar",
           "reason": "Barleybrown is the each-way pick at about 12.00 because the place case is stronger than a blind stab at a big price. Form on the card is 012442 \u2014 was out of the first three last time; has been top-three 3 times recently. At Newcastle: 1st over 1m 5y (2026-11-23); 2nd over 1m 5y (2026-11-06) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 1m 5y at Newcastle (2026-11-23); 2nd over 1m 5y at Newcastle (2026-11-06). Trainer Mrs R Carr is 13% at Newcastle from 14 runs in our results store \u2014 a positive yard signal here. Ridden by Joanna Mason. Mrs R Carr is 13% (n=14) at Newcastle in our results store. Jockey\u2013trainer combo 13% together from 7 runs we have logged. The figures support a place better than the double-figure price implies, which is the each-way edge. Race conditions: Newcastle, 1m 5y, Standard; field 9. Each-way only at this price (confidence 59%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
-          "return": 0.0,
-          "pnl": 0.0,
-          "position": null,
+          "outcome": "place",
+          "stake": 2.0,
+          "return": 3.75,
+          "pnl": 1.75,
+          "position": 2,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Newcastle",
           "time": "16:00",
           "race": "ARC AW Bonus Is One Of A Kind Handicap (Class 5)"

@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "sportinglife",
-  "scraped_at": "2027-01-01T16:00:16.800967Z",
+  "scraped_at": "2027-01-01T16:12:24.791108Z",
   "meetings": [
     {
       "course": "Windsor",
@@ -638,6 +638,34 @@
               "sp": 8.5
             }
           ]
+        },
+        {
+          "time": "16:00",
+          "name": "ARC AW Bonus Is One Of A Kind Handicap",
+          "course": "Newcastle",
+          "distance": "1m 5y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Francesi",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Barleybrown",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Sea Legend",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 9.5
+            }
+          ]
         }
       ]
     },
@@ -1125,6 +1153,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 26.0
+            }
+          ]
+        },
+        {
+          "time": "15:50",
+          "name": "Race 7 - UAE 2000 Guineas Trial Stakes Sponsored By Churchill Downs - Dirt",
+          "course": "Meydan",
+          "distance": "7f",
+          "going": "Fast",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Majd Al Leith",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Al Leith Warrior",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Mooeadd",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 2.25
             }
           ]
         }
