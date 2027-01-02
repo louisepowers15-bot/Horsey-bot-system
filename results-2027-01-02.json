@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "source": "sportinglife",
-  "scraped_at": "2027-01-02T14:46:40.584696Z",
+  "scraped_at": "2027-01-02T14:55:43.758028Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -272,6 +272,28 @@
               "sp": 6.0
             }
           ]
+        },
+        {
+          "time": "14:33",
+          "name": "Karaoke At The Golf Inn Prestwick Novices' Handicap Chase",
+          "course": "Ayr",
+          "distance": "2m 110y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Platin Moon",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "That One",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
         }
       ]
     },
@@ -476,6 +498,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 41.0
+            }
+          ]
+        },
+        {
+          "time": "14:40",
+          "name": "Finbarr Quaid Electrical Handicap Chase",
+          "course": "Cork",
+          "distance": "2m 4f",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Rusheen",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Moylussa",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "King's Bucks",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.0
             }
           ]
         }
