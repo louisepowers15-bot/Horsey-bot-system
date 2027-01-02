@@ -1,12 +1,12 @@
 {
   "date": "2027-01-02",
-  "settled_at": "2027-01-02T15:59:43.842481Z",
+  "settled_at": "2027-01-02T16:30:56.191923Z",
   "summary": {
     "date": "2027-01-02",
     "tips": 24,
-    "settled": 16,
-    "unknown": 8,
-    "pnl": -19.0
+    "settled": 17,
+    "unknown": 7,
+    "pnl": -21.0
   },
   "races": [
     {
@@ -401,11 +401,15 @@
           "class_move": "similar",
           "reason": "Mister Moet is the each-way pick at about 10.00 because the place case is stronger than a blind stab at a big price. Form on the card is 751774 \u2014 has a win in the recent figures. At Wolverhampton: 1st over 6f 20y (2026-12-08) \u2014 that course form is a real reason to expect another place. At a similar trip: 1st over 6f 20y at Wolverhampton (2026-12-08); 4th over 4f 214y at Southwell (2026-10-26). Trainer S Dixon is 20% at Wolverhampton from 22 runs in our results store \u2014 a positive yard signal here. Ridden by K T O'Neill. S Dixon is 20% (n=22) at Wolverhampton in our results store. Jockey\u2013trainer combo 23% together from 40 runs we have logged. Mister Moet is 20% at Wolverhampton from 2 runs on file. Still close enough to the market frame that a place is realistic, while the odds pay for the risk. Race conditions: Wolverhampton, 5f 21y, Standard; field 11. Each-way only at this price (confidence 58%).",
           "stars": 1,
-          "outcome": "unknown",
-          "stake": 0.0,
+          "outcome": "lose",
+          "stake": 2.0,
           "return": 0.0,
-          "pnl": 0.0,
+          "pnl": -2.0,
           "position": null,
+          "place_terms": "0.25 odds, 4 places",
+          "places_paid": 4,
+          "enhanced_places": true,
+          "ew_stake": "1x2",
           "course": "Wolverhampton",
           "time": "16:10",
           "race": "Midnite It's Actually Pretty Good Classified Stakes (Class 6)"
