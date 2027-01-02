@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "source": "sportinglife",
-  "scraped_at": "2027-01-02T13:27:29.548565Z",
+  "scraped_at": "2027-01-02T14:46:40.584696Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -111,6 +111,62 @@
               "sp": 5.0
             }
           ]
+        },
+        {
+          "time": "13:40",
+          "name": "Midnite AWC Sprint Trial Handicap",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Mitbaahy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Ferrous",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "So Darn Hot",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 19.0
+            }
+          ]
+        },
+        {
+          "time": "14:15",
+          "name": "All-Weather Championships Season XIV Mile Trial Handicap",
+          "course": "Lingfield",
+          "distance": "1m 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Elan D'or",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "Room Service",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Superposition",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 5.5
+            }
+          ]
         }
       ]
     },
@@ -158,6 +214,123 @@
               "position": 2,
               "status": "FINISHED",
               "sp": 3.25
+            }
+          ]
+        },
+        {
+          "time": "13:28",
+          "name": "Matchbook Exchange For The Ayr Stayers Trophy Handicap Hurdle",
+          "course": "Ayr",
+          "distance": "3m 70y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "My Trump Card",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Libre De Choeur",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.5
+            },
+            {
+              "name": "Jeriko De Baune",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "Quiz Night At Golf Inn Prestwick Novices' Hurdle (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cool Companion",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.75
+            },
+            {
+              "name": "Handball Maradona",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.38
+            },
+            {
+              "name": "Jackson Court",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Wolverhampton",
+      "races": [
+        {
+          "time": "13:55",
+          "name": "Make The Move To Midnite Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 1f 104y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Law Of Design",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Light Speed",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 15.0
+            },
+            {
+              "name": "Oxford Circus",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "14:27",
+          "name": "All Weather Championships Handicap",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "He's A Gentleman",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 29.0
+            },
+            {
+              "name": "Red Hat Eagle",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Law Supreme",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 51.0
             }
           ]
         }
@@ -241,6 +414,68 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 6.5
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "name": "Irish Stallion Farms EBF Mares Handicap Hurdle",
+          "course": "Cork",
+          "distance": "2m 3f 160y",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 4,
+          "runners": [
+            {
+              "name": "Crecora Hills",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Alliteration",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Mystic Malina",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Sopelana",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 17.0
+            }
+          ]
+        },
+        {
+          "time": "14:10",
+          "name": "Mallow Beginners Chase",
+          "course": "Cork",
+          "distance": "2m 3f 100y",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Talk The Talk",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.75
+            },
+            {
+              "name": "He's On Fire",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 1.33
+            },
+            {
+              "name": "Moulin Labbe",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 41.0
             }
           ]
         }
