@@ -1,6 +1,250 @@
 {
   "date": "2027-01-02",
   "source": "sportinglife",
-  "scraped_at": "2027-01-02T02:58:31.824453Z",
-  "meetings": []
+  "scraped_at": "2027-01-02T13:27:29.548565Z",
+  "meetings": [
+    {
+      "course": "Lingfield",
+      "races": [
+        {
+          "time": "11:35",
+          "name": "All-Weather Championships Season XIV Apprentice Handicap (Div 1)",
+          "course": "Lingfield",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Concert Party",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.67
+            },
+            {
+              "name": "A Daughters Love",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 34.0
+            },
+            {
+              "name": "Champagne Beau",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "12:05",
+          "name": "All-Weather Championships Season XIV Apprentice Handicap (Div 2)",
+          "course": "Lingfield",
+          "distance": "1m 4f",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Akrivos",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 13.0
+            },
+            {
+              "name": "Pure Theory",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Shielas Well",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "12:35",
+          "name": "Midnite AWC Marathon Trial Handicap (GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 7f 169y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Level Look",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Align The Stars",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 4.33
+            },
+            {
+              "name": "Boatswain",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.75
+            }
+          ]
+        },
+        {
+          "time": "13:05",
+          "name": "All-Weather Championships Season XIV 3 Year Old Trial Handicap",
+          "course": "Lingfield",
+          "distance": "6f 1y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Arthur Carrot",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.5
+            },
+            {
+              "name": "Queen Of Christmas",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Ayr",
+      "races": [
+        {
+          "time": "12:20",
+          "name": "Golf Inn Prestwick Luxury Accommodation Maiden Hurdle (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m 4f 100y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Blofeld",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.25
+            },
+            {
+              "name": "They're Chancers",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.5
+            }
+          ]
+        },
+        {
+          "time": "12:55",
+          "name": "Matchbook 'Racing100' Novices' Limited Handicap Chase (GBB Race)",
+          "course": "Ayr",
+          "distance": "2m 4f 110y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Scorpio Rising",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Irish Champ",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Cork",
+      "races": [
+        {
+          "time": "12:00",
+          "name": "William Hill Challenge Series Maiden Hurdle",
+          "course": "Cork",
+          "distance": "2m 190y",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Maestro Des Pins",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 1.57
+            },
+            {
+              "name": "Flick Of The Wrist",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.5
+            },
+            {
+              "name": "Tsunawatari",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "name": "Goldcrop Rated Novice Hurdle",
+          "course": "Cork",
+          "distance": "2m 190y",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Thisain'tthat",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.0
+            },
+            {
+              "name": "Zambezi Moon",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            }
+          ]
+        },
+        {
+          "time": "13:00",
+          "name": "ITM Irish Stallion Trail 15th - 16th January Maiden Hurdle",
+          "course": "Cork",
+          "distance": "3m",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Northern Silence",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.0
+            },
+            {
+              "name": "Druids At Dawn",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 6.0
+            },
+            {
+              "name": "Is Charlie Around",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
