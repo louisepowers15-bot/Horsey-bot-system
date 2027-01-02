@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "source": "sportinglife",
-  "scraped_at": "2027-01-02T16:42:21.911497Z",
+  "scraped_at": "2027-01-02T17:17:34.248680Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -549,6 +549,55 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 3.5
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "course": "Wolverhampton",
+          "distance": "5f 21y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Lieutenant Kije",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "General Assembly",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "Southwell",
+      "races": [
+        {
+          "time": "17:00",
+          "name": "All-Weather Championships Fillies' Handicap",
+          "course": "Southwell",
+          "distance": "1m 13y",
+          "going": "Standard",
+          "field_size": 2,
+          "runners": [
+            {
+              "name": "Al Ghariya",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "Dream Illusion",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.25
             }
           ]
         }
