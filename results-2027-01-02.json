@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "source": "sportinglife",
-  "scraped_at": "2027-01-02T14:55:43.758028Z",
+  "scraped_at": "2027-01-02T15:59:43.790751Z",
   "meetings": [
     {
       "course": "Lingfield",
@@ -167,6 +167,62 @@
               "sp": 5.5
             }
           ]
+        },
+        {
+          "time": "14:45",
+          "name": "All-Weather Championships Season XIV Fillies And Mares Trial Handicap",
+          "course": "Lingfield",
+          "distance": "7f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Zooella",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 4.5
+            },
+            {
+              "name": "Handle With Care",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.5
+            },
+            {
+              "name": "Archer's Grace",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:22",
+          "name": "Midnite AWC Middle Distance Trial Handicap (GBBPlus Race)",
+          "course": "Lingfield",
+          "distance": "1m 2f 1y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "King's Charter",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 11.0
+            },
+            {
+              "name": "Roi De Coeur",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 3.5
+            },
+            {
+              "name": "War Hawk",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 3.5
+            }
+          ]
         }
       ]
     },
@@ -294,6 +350,62 @@
               "sp": 3.75
             }
           ]
+        },
+        {
+          "time": "15:10",
+          "name": "Matchbook Exchange Handicap Chase",
+          "course": "Ayr",
+          "distance": "3m 20y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Cowboy Cooper",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 9.0
+            },
+            {
+              "name": "Cave Hill",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 7.0
+            },
+            {
+              "name": "Arctic Conditions",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 11.0
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "name": "easyBet Racing Predictions Handicap Hurdle",
+          "course": "Ayr",
+          "distance": "2m 4f 100y",
+          "going": "Soft (Heavy in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Boston Queen",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 51.0
+            },
+            {
+              "name": "Jo Arengeot Bey Aa",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 12.0
+            },
+            {
+              "name": "Bollin Skittle",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 10.0
+            }
+          ]
         }
       ]
     },
@@ -353,6 +465,62 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 51.0
+            }
+          ]
+        },
+        {
+          "time": "15:05",
+          "name": "AWC Season 14 Fillies' Novice Stakes (GBB Race)",
+          "course": "Wolverhampton",
+          "distance": "1m 142y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "El Kahlaa",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 5.0
+            },
+            {
+              "name": "Almanueva",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 2.62
+            },
+            {
+              "name": "Sea Of Serenity",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 6.0
+            }
+          ]
+        },
+        {
+          "time": "15:35",
+          "name": "AWC Finals Day - Newcastle 26th March Handicap",
+          "course": "Wolverhampton",
+          "distance": "7f 36y",
+          "going": "Standard",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Not That Guy",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 2.25
+            },
+            {
+              "name": "Lessay",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 10.0
+            },
+            {
+              "name": "Mighty Vega",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 15.0
             }
           ]
         }
@@ -526,6 +694,34 @@
               "position": 3,
               "status": "FINISHED",
               "sp": 5.0
+            }
+          ]
+        },
+        {
+          "time": "15:17",
+          "name": "William Hill Challenge Series Beginners Chase",
+          "course": "Cork",
+          "distance": "2m 4f",
+          "going": "Soft (Yielding to Soft in places)",
+          "field_size": 3,
+          "runners": [
+            {
+              "name": "Silver King",
+              "position": 1,
+              "status": "FINISHED",
+              "sp": 26.0
+            },
+            {
+              "name": "Miss Georgina",
+              "position": 2,
+              "status": "FINISHED",
+              "sp": 8.0
+            },
+            {
+              "name": "Asthelightdeclines",
+              "position": 3,
+              "status": "FINISHED",
+              "sp": 4.0
             }
           ]
         }
